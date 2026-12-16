@@ -183,21 +183,13 @@ def main():
         dedup.append(e)
     events = sorted(dedup, key=lambda e: str(e.get("date", "")), reverse=True)
     sniff = load_json(os.path.join(ROOT, "data", "sniff", "latest.json"), {})
-    payload = {
-        "schema": "gtt-v1",
-        "generatedAt": time.strftime("%Y-%m-%dT%H:%M:%S+08:00"),
-        "trees": trees,
-        "companies": companies,
-        "crossEdges": cross.get("edges", []),
-        "events": events,
-        "sniff": sniff,
-        "stats": {
-            "trees": len(trees),
-            "nodes": len(node_global),
-            "companies": len(companies),
-            "edges": sum(len(t["edges"]) for t in trees) + len(cross.get("edges", [])),
-            "events": len(events),
-        },
+    generated_at = time.strftime("%Y-%m-%dT%H:%M:%S+08:00")
+    stats = {
+        "trees": len(trees),
+        "nodes": len(node_global),
+        "companies": len(companies),
+        "edges": sum(len(t["edges"]) for t in trees) + len(cross.get("edges", [])),
+        "events": len(events),
     }
     if errors:
         print(f"[build] {len(errors)} ERRORS")
@@ -212,10 +204,56 @@ def main():
             sys.exit(1)
         print("[build] OK (check mode)")
         return
+
+    # ---------- split into index / tree details / company details ----------
+    detail_keys = ("why", "metrics", "sources")
+    index_trees = []
+    details = {}
+    for t in trees:
+        idx_nodes = []
+        detail_nodes = {}
+        for n in t["nodes"]:
+            idx_nodes.append({k: n[k] for k in ("id", "name", "nameEn", "layer", "status", "chokepoint", "hub", "hubFor", "summary", "tree", "companies") if k in n})
+            detail_nodes[n["id"]] = {k: n[k] for k in detail_keys if n.get(k) not in (None, "", [])}
+        details[t["id"]] = {"schema": "gtt-v2-tree", "id": t["id"], "generatedAt": generated_at, "nodes": detail_nodes}
+        it = {k: t[k] for k in ("id", "name", "nameEn", "tagline", "summary", "accent", "layers", "edges", "kind") if k in t}
+        it["nodes"] = idx_nodes
+        it["companies"] = [c.get("id") for c in t.get("companies", []) if c.get("id")]
+        index_trees.append(it)
+    light_companies = {}
+    for cid, c in companies.items():
+        light_companies[cid] = {k: c[k] for k in ("id", "name", "nameEn", "role", "nodes", "trees") if k in c}
+    index_payload = {
+        "schema": "gtt-v2-index",
+        "generatedAt": generated_at,
+        "trees": index_trees,
+        "companies": light_companies,
+        "crossEdges": cross.get("edges", []),
+        "events": events,
+        "sniff": sniff,
+        "stats": stats,
+    }
+    companies_payload = {"schema": "gtt-v2-companies", "generatedAt": generated_at, "companies": companies}
+
     os.makedirs(SITE_DIR, exist_ok=True)
+    details_dir = os.path.join(SITE_DIR, "trees")
+    os.makedirs(details_dir, exist_ok=True)
+    for tid, d in details.items():
+        with open(os.path.join(details_dir, tid + ".json"), "w", encoding="utf-8") as f:
+            json.dump(d, f, ensure_ascii=False, separators=(",", ":"))
+    keep_detail = {tid + ".json" for tid in details}
+    for fn in os.listdir(details_dir):
+        if fn.endswith(".json") and fn not in keep_detail:
+            try:
+                os.remove(os.path.join(details_dir, fn))
+            except OSError:
+                pass
+    with open(os.path.join(SITE_DIR, "companies.json"), "w", encoding="utf-8") as f:
+        json.dump(companies_payload, f, ensure_ascii=False, separators=(",", ":"))
     with open(OUT, "w", encoding="utf-8") as f:
-        json.dump(payload, f, ensure_ascii=False, indent=1)
-    print(f"[build] wrote {OUT}: trees={payload['stats']['trees']} nodes={payload['stats']['nodes']} companies={payload['stats']['companies']} edges={payload['stats']['edges']} events={len(events)}")
+        json.dump(index_payload, f, ensure_ascii=False, separators=(",", ":"))
+    print(f"[build] wrote {OUT}: trees={stats['trees']} nodes={stats['nodes']} companies={stats['companies']} edges={stats['edges']} events={stats['events']}")
+    print(f"[build] split: index + {len(details)} tree detail files + companies.json")
     if errors:
         print(f"[build] note: {len(errors)} errors (non-check run still writes)")
 

@@ -6,3 +6,6 @@ Thumbs.db
 *.zip
 .tmp_*
 _gh_push.py
+_cdp_*.js
+_measure.py
+screenshots/_*

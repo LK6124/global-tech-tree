@@ -59,8 +59,16 @@
     </div>
     <div class="graph-wrap" id="graphWrap">
       <div class="graph-scroll" id="graphScroll">
-        <svg id="graphSvg" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="科技树节点图"></svg>
+        <svg id="graphSvg" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="科技树节点图" preserveAspectRatio="xMidYMid meet"></svg>
       </div>
+      <div class="graph-toolbar" id="graphToolbar" aria-label="图谱视图控制">
+        <button type="button" data-g="out" title="缩小">−</button>
+        <button type="button" data-g="in" title="放大">＋</button>
+        <button type="button" data-g="fit" title="适应窗口">适应</button>
+        <button type="button" data-g="fs" title="全屏 / 退出全屏">全屏</button>
+        <span class="zoom-pct" id="zoomPct"></span>
+      </div>
+      <div class="graph-loading" id="graphLoading"><span class="spinner"></span>正在加载科技树数据…</div>
       <div class="tooltip" id="tooltip" hidden></div>
       <div class="graph-empty" id="graphEmpty" hidden>该树暂无节点数据</div>
     </div>

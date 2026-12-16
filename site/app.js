@@ -5,7 +5,7 @@
   var NS = 'http://www.w3.org/2000/svg';
   var DATA = null;
   var TREE_ORDER = ['ai', 'energy', 'space', 'quantum', 'bci', 'network'];
-  var STATE = { tree: 'ai', node: null, side: 'events', evScope: 'all', searchIdx: -1, searchRes: [] };
+  var STATE = { tree: 'ai', node: null, company: null, side: 'events', evScope: 'all', searchIdx: -1, searchRes: [] };
 
   var $ = function (id) { return document.getElementById(id); };
   function esc(s) {
@@ -67,6 +67,77 @@
     return m ? (m[1] + '.' + m[2] + '.' + m[3]) : String(iso);
   }
 
+  /* ---------- lazy loading: tree details & company profiles ---------- */
+  var DETAIL = { trees: {}, loading: {} };      // tid -> detail payload
+  var COMPANIES = { loaded: false, promise: null, failed: false };
+  var GRAPH = { k: 1, tx: 0, ty: 0, W: 0, H: 0, fitK: 1, auto: true, lastDrag: 0 };
+
+  function fetchJSON(url) {
+    return fetch(url, { cache: 'no-store' }).then(function (r) {
+      if (!r.ok) throw new Error('HTTP ' + r.status);
+      return r.json();
+    });
+  }
+  function assignInto(dst, src) {
+    for (var k in src) if (Object.prototype.hasOwnProperty.call(src, k)) dst[k] = src[k];
+    return dst;
+  }
+  function markInlineDetails() {
+    // when data was injected inline (window.__DATA__), all details are already present
+    (DATA.trees || []).forEach(function (t) {
+      var has = (t.nodes || []).some(function (n) { return n.why || n.metrics || n.sources; });
+      if (has) DETAIL.trees[t.id] = { inline: true };
+    });
+    COMPANIES.loaded = true;
+  }
+  function ensureCompanies() {
+    if (COMPANIES.loaded) return Promise.resolve(DATA.companies || {});
+    if (COMPANIES.failed) return Promise.reject(new Error('公司档案加载失败'));
+    if (COMPANIES.promise) return COMPANIES.promise;
+    COMPANIES.promise = fetchJSON('./companies.json').then(function (d) {
+      var full = d.companies || {};
+      DATA.companies = DATA.companies || {};
+      for (var cid in full) {
+        if (!Object.prototype.hasOwnProperty.call(full, cid)) continue;
+        var base = DATA.companies[cid] || {};
+        DATA.companies[cid] = assignInto(assignInto({}, base), full[cid]);
+      }
+      COMPANIES.loaded = true;
+      return DATA.companies;
+    }).catch(function (err) {
+      COMPANIES.promise = null;
+      COMPANIES.failed = true;
+      throw err;
+    });
+    return COMPANIES.promise;
+  }
+  function ensureTreeDetail(tid) {
+    if (DETAIL.trees[tid]) return Promise.resolve(DETAIL.trees[tid]);
+    if (DETAIL.loading[tid]) return DETAIL.loading[tid];
+    DETAIL.loading[tid] = fetchJSON('./trees/' + encodeURIComponent(tid) + '.json').then(function (d) {
+      DETAIL.trees[tid] = d;
+      var t = treeById(tid);
+      var dn = d.nodes || {};
+      if (t) {
+        (t.nodes || []).forEach(function (n) {
+          var extra = dn[n.id];
+          if (!extra) return;
+          if (extra.why != null) n.why = extra.why;
+          if (extra.metrics) n.metrics = extra.metrics;
+          if (extra.sources) n.sources = extra.sources;
+        });
+      }
+      return d;
+    }).catch(function (err) {
+      DETAIL.loading[tid] = null;
+      throw err;
+    });
+    return DETAIL.loading[tid];
+  }
+  function detailState() {
+    return { tree: !!DETAIL.trees[STATE.tree], node: false };
+  }
+
   /* ---------- boot ---------- */
   function boot() {
     var inline = window.__DATA__ || null;
@@ -76,6 +147,8 @@
     });
     load.then(function (d) {
       DATA = d;
+      if (inline) markInlineDetails();
+      var gl = $('graphLoading'); if (gl) gl.hidden = true;
       if (!treeById(STATE.tree)) STATE.tree = (DATA.trees[0] || {}).id || 'ai';
       renderTabs();
       renderMetaTop();
@@ -83,13 +156,24 @@
       renderSide();
       renderTree();
       bindGlobal();
+      bindGraphView();
       var h = (location.hash || '').replace(/^#/, '');
       if (h) handleDeepLink(h);
+      prefetch();
     }).catch(function (err) {
+      var gl = $('graphLoading'); if (gl) gl.hidden = true;
       $('graphEmpty').hidden = false;
       $('graphEmpty').textContent = '数据加载失败：' + err.message + '（请先运行 python tools/build.py 生成 site/data.json）';
       $('treeTitle').textContent = '数据未就绪';
     });
+  }
+  function prefetch() {
+    var go = function () {
+      ensureTreeDetail(STATE.tree).catch(function () { });
+      ensureCompanies().then(function () { INDEX = null; }).catch(function () { });
+    };
+    if (window.requestIdleCallback) window.requestIdleCallback(go, { timeout: 2500 });
+    else setTimeout(go, 1200);
   }
 
   function handleDeepLink(h) {
@@ -282,11 +366,9 @@
       hubPos[hid] = { x: PAD_X + LEFT_LBL + HUB_W * 0.46, y: hy, r: 22, node: hn };
     });
 
-    svg.setAttribute('width', W);
-    svg.setAttribute('height', H);
-    svg.setAttribute('viewBox', '0 0 ' + W + ' ' + H);
-    svg.style.width = W + 'px';
-    svg.style.height = H + 'px';
+    GRAPH.W = W; GRAPH.H = H;
+    var grp = s('g', { id: 'graphRoot' }, svg);
+    applyView();
 
     // defs
     var defs = s('defs', {}, svg);
@@ -304,7 +386,7 @@
     s('feMergeNode', { in: 'b' }, mg); s('feMergeNode', { in: 'SourceGraphic' }, mg);
 
     // layer bands
-    var gb = s('g', { 'class': 'bands' }, svg);
+    var gb = s('g', { 'class': 'bands' }, grp);
     bands.forEach(function (B) {
       var layer = B.layer;
       var rc = s('rect', {
@@ -331,7 +413,7 @@
     }
 
     // edges
-    var ge = s('g', { 'class': 'edges' }, svg);
+    var ge = s('g', { 'class': 'edges' }, grp);
     var edgeList = (tree.edges || []).filter(function (e) { return pos[e.from] && pos[e.to]; });
     // endpoint offset grouping
     var outDeg = {}, inDeg = {};
@@ -380,7 +462,7 @@
     });
 
     // nodes
-    var gn = s('g', { 'class': 'nodes' }, svg);
+    var gn = s('g', { 'class': 'nodes' }, grp);
     nodes.forEach(function (n) {
       var g = s('g', { 'class': 'nd', 'data-nid': n.id, transform: 'translate(' + n._x.toFixed(1) + ',' + n._y.toFixed(1) + ')' }, gn);
       var accentN = tree.accent || '#4cc9f0';
@@ -423,7 +505,164 @@
 
     // apply prior selection
     if (STATE.node) applyHighlight(STATE.node, tree);
+    GRAPH.mode = 'width';
+    fitGraph();
   }
+  /* ---------- graph view: pan / zoom / fit / fullscreen ---------- */
+  function graphMetrics() {
+    var sc = $('graphScroll');
+    var cw = sc ? sc.clientWidth : 0, ch = sc ? sc.clientHeight : 0;
+    if (!cw) cw = ($('graphWrap') || {}).clientWidth || 900;
+    if (!ch) ch = ($('graphWrap') || {}).clientHeight || 560;
+    return { cw: Math.max(cw, 80), ch: Math.max(ch, 80) };
+  }
+  function clampView() {
+    var svg = $('graphSvg');
+    if (!svg || !GRAPH.k) return;
+    var m = graphMetrics();
+    var vw = m.cw / GRAPH.k, vh = m.ch / GRAPH.k;
+    if (vw >= GRAPH.W) GRAPH.tx = (GRAPH.W - vw) / 2;
+    else GRAPH.tx = clamp(GRAPH.tx, -6, GRAPH.W - vw + 6);
+    if (vh >= GRAPH.H) GRAPH.ty = (GRAPH.H - vh) / 2;
+    else GRAPH.ty = clamp(GRAPH.ty, -6, GRAPH.H - vh + 6);
+  }
+  function applyView() {
+    var svg = $('graphSvg');
+    if (!svg || !GRAPH.k || !GRAPH.W || !GRAPH.H) return;
+    clampView();
+    var m = graphMetrics();
+    var vw = m.cw / GRAPH.k, vh = m.ch / GRAPH.k;
+    svg.setAttribute('viewBox', GRAPH.tx.toFixed(2) + ' ' + GRAPH.ty.toFixed(2) + ' ' + vw.toFixed(2) + ' ' + vh.toFixed(2));
+    var pct = $('zoomPct');
+    if (pct) pct.textContent = Math.round(GRAPH.k / GRAPH.fitK * 100) + '%';
+  }
+  function fitGraph() {
+    if (!GRAPH.W || !GRAPH.H) return;
+    var m = graphMetrics();
+    var kAll = Math.min(m.cw / GRAPH.W, m.ch / GRAPH.H);
+    if (GRAPH.mode === 'width') {
+      var kW = m.cw / GRAPH.W;
+      GRAPH.fitK = kW;
+      GRAPH.k = kW;
+      GRAPH.auto = true;
+      GRAPH.tx = 0;
+      GRAPH.ty = (GRAPH.H * kW <= m.ch) ? (GRAPH.H - m.ch / kW) / 2 : 0;
+      applyView();
+      return;
+    }
+    GRAPH.fitK = kAll;
+    GRAPH.k = kAll;
+    GRAPH.auto = true;
+    GRAPH.tx = (GRAPH.W - m.cw / kAll) / 2;
+    GRAPH.ty = (GRAPH.H - m.ch / kAll) / 2;
+    applyView();
+  }
+  function zoomAt(factor, cx, cy) {
+    var m = graphMetrics();
+    if (cx == null) cx = m.cw / 2;
+    if (cy == null) cy = m.ch / 2;
+    var oldVw = m.cw / GRAPH.k, oldVh = m.ch / GRAPH.k;
+    var ux = GRAPH.tx + cx / GRAPH.k, uy = GRAPH.ty + cy / GRAPH.k;
+    var minK = GRAPH.fitK * 0.5, maxK = GRAPH.fitK * 6;
+    var nk = clamp(GRAPH.k * factor, minK, maxK);
+    if (Math.abs(nk - GRAPH.k) < 1e-6) return;
+    GRAPH.k = nk;
+    GRAPH.auto = false;
+    GRAPH.tx = ux - cx / GRAPH.k;
+    GRAPH.ty = uy - cy / GRAPH.k;
+    applyView();
+  }
+  function bindGraphView() {
+    var sc = $('graphScroll');
+    if (!sc) return;
+    var tb = $('graphToolbar');
+    if (tb) {
+      tb.addEventListener('click', function (ev) {
+        var b = ev.target.closest('[data-g]'); if (!b) return;
+        ev.stopPropagation();
+        var act = b.getAttribute('data-g');
+        if (act === 'in') zoomAt(1.25);
+        else if (act === 'out') zoomAt(0.8);
+        else if (act === 'fit') { GRAPH.mode = 'all'; fitGraph(); }
+        else if (act === 'fs') toggleFullscreen();
+      });
+    }
+    sc.addEventListener('wheel', function (ev) {
+      if (!STATE.tree) return;
+      ev.preventDefault();
+      var r = sc.getBoundingClientRect();
+      var cx = ev.clientX - r.left, cy = ev.clientY - r.top;
+      zoomAt(ev.deltaY < 0 ? 1.12 : 0.89, cx, cy);
+    }, { passive: false });
+    // drag to pan
+    var drag = null;
+    sc.addEventListener('mousedown', function (ev) {
+      if (ev.button !== 0) return;
+      if (ev.target.closest('.graph-toolbar')) return;
+      drag = { x: ev.clientX, y: ev.clientY, tx: GRAPH.tx, ty: GRAPH.ty, moved: false };
+    });
+    window.addEventListener('mousemove', function (ev) {
+      if (!drag) return;
+      var dx = ev.clientX - drag.x, dy = ev.clientY - drag.y;
+      if (Math.abs(dx) + Math.abs(dy) > 3) drag.moved = true;
+      if (!drag.moved) return;
+      GRAPH.auto = false;
+      GRAPH.tx = drag.tx - dx / GRAPH.k;
+      GRAPH.ty = drag.ty - dy / GRAPH.k;
+      applyView();
+    });
+    window.addEventListener('mouseup', function () {
+      if (drag && drag.moved) GRAPH.lastDrag = Date.now();
+      drag = null;
+    });
+    // touch pan/pinch
+    var touch = null;
+    sc.addEventListener('touchstart', function (ev) {
+      if (ev.touches.length === 1) touch = { x: ev.touches[0].clientX, y: ev.touches[0].clientY, tx: GRAPH.tx, ty: GRAPH.ty, d: 0, kind: 'pan' };
+      else if (ev.touches.length === 2) {
+        var a = ev.touches[0], b = ev.touches[1];
+        touch = { x: (a.clientX + b.clientX) / 2, y: (a.clientY + b.clientY) / 2, d: Math.hypot(a.clientX - b.clientX, a.clientY - b.clientY), kind: 'pinch' };
+      }
+    }, { passive: true });
+    sc.addEventListener('touchmove', function (ev) {
+      if (!touch) return;
+      if (touch.kind === 'pinch' && ev.touches.length === 2) {
+        var a = ev.touches[0], b = ev.touches[1];
+        var d = Math.hypot(a.clientX - b.clientX, a.clientY - b.clientY);
+        var r = sc.getBoundingClientRect();
+        if (touch.d > 0) zoomAt(d / touch.d, (a.clientX + b.clientX) / 2 - r.left, (a.clientY + b.clientY) / 2 - r.top);
+        touch.d = d;
+        ev.preventDefault();
+      } else if (touch.kind === 'pan' && ev.touches.length === 1) {
+        var dx = ev.touches[0].clientX - touch.x, dy = ev.touches[0].clientY - touch.y;
+        GRAPH.auto = false;
+        GRAPH.tx = touch.tx - dx / GRAPH.k;
+        GRAPH.ty = touch.ty - dy / GRAPH.k;
+        applyView();
+        ev.preventDefault();
+      }
+    }, { passive: false });
+    sc.addEventListener('touchend', function (ev) { if (ev.touches.length === 0) touch = null; });
+    // resize keeps auto-fit view intact
+    var rt = null;
+    window.addEventListener('resize', function () {
+      clearTimeout(rt);
+      rt = setTimeout(function () { if (GRAPH.auto) fitGraph(); else applyView(); }, 120);
+    });
+    document.addEventListener('fullscreenchange', function () {
+      setTimeout(function () { if (GRAPH.auto) fitGraph(); else applyView(); }, 60);
+      var fb = document.querySelector('#graphToolbar [data-g="fs"]');
+      if (fb) fb.textContent = document.fullscreenElement ? '退出全屏' : '全屏';
+    });
+  }
+  function toggleFullscreen() {
+    var wrap = $('graphWrap');
+    if (!wrap) return;
+    if (document.fullscreenElement) { if (document.exitFullscreen) document.exitFullscreen(); }
+    else if (wrap.requestFullscreen) wrap.requestFullscreen();
+    else if (wrap.webkitRequestFullscreen) wrap.webkitRequestFullscreen();
+  }
+
   function layerIndex(layers, lid) {
     for (var i = 0; i < layers.length; i++) if (layers[i].id === lid) return i;
     return 0;
@@ -505,13 +744,30 @@
     if (!n) return;
     STATE.node = id;
     applyHighlight(id, treeById(STATE.tree));
-    openDrawer(n);
+    openDrawer(n, true);
     setHash('node=' + encodeURIComponent(id));
+    ensureTreeDetail(n.tree).then(function () {
+      if (STATE.node !== id) return;
+      openDrawer(n, false);
+    }).catch(function () {
+      if (STATE.node !== id) return;
+      openDrawer(n, false, '详情加载失败，显示摘要信息。');
+    });
   }
   function closeDrawer() { $('drawer').classList.remove('open'); STATE.node = null; setHash('tree=' + STATE.tree); }
 
-  function openDrawer(n) {
+  function openDrawer(n, loading, warn) {
     var dr = $('drawer');
+    if (loading) {
+      var tree0 = treeOfNode(n) || {};
+      dr.innerHTML = '<div class="dr-head">' +
+        '<button class="dr-close" data-act="close" aria-label="关闭">✕</button>' +
+        '<div class="dr-tree"><i style="background:' + (tree0.accent || '#4cc9f0') + '"></i>' + esc(tree0.name || '') + '</div>' +
+        '<h3 class="dr-h">' + esc(n.name) + '</h3>' +
+        '</div><div class="dr-body"><div class="dr-loading"><span class="spinner"></span>正在加载节点详情…</div></div>';
+      dr.classList.add('open');
+      return;
+    }
     var tree = treeOfNode(n) || {};
     var accent = tree.accent || '#4cc9f0';
     var curTree = treeById(STATE.tree);
@@ -544,6 +800,7 @@
       (isHub ? '<span class="badge hub">◈ 上游枢纽 · 配套 ' + ((n.hubFor || []).map(function (tid) { var tt = treeById(tid); return tt ? tt.name : tid; }).join('/') || 'AI') + '</span>' : '') +
       '</div></div>';
     html += '<div class="dr-body">';
+    if (warn) html += '<div class="dr-warn">' + esc(warn) + '</div>';
     html += '<div class="dr-sec"><h4>这是什么</h4><p>' + esc(n.summary || '') + '</p></div>';
     if (n.why) html += '<div class="dr-sec"><h4>为什么重要</h4><p class="muted">' + esc(n.why) + '</p></div>';
     if (n.metrics && n.metrics.length) {
@@ -585,6 +842,25 @@
   }
 
   function openCompany(cid) {
+    var c = companyById(cid);
+    if (!c) return;
+    var m = $('companyModal');
+    if (!COMPANIES.loaded) {
+      $('modalCard').innerHTML = '<div class="mc-loading"><span class="spinner"></span>正在加载公司档案…</div>';
+      m.hidden = false;
+      document.body.style.overflow = 'hidden';
+      ensureCompanies().then(function () {
+        if (m.hidden) return;
+        renderCompany(cid);
+      }).catch(function () {
+        if (m.hidden) return;
+        $('modalCard').innerHTML = '<div class="mc-loading">公司档案加载失败，请刷新页面重试。<button class="nb" data-act="close" style="margin-left:8px">关闭</button></div>';
+      });
+      return;
+    }
+    renderCompany(cid);
+  }
+  function renderCompany(cid) {
     var c = companyById(cid);
     if (!c) return;
     var m = $('companyModal');
@@ -807,6 +1083,13 @@
   function doSearch(q) {
     q = (q || '').trim().toLowerCase();
     if (!q) { STATE.searchRes = []; $('searchDrop').hidden = true; return; }
+    if (!COMPANIES.loaded && !COMPANIES.failed) {
+      ensureCompanies().then(function () {
+        INDEX = null;
+        var cur = ($('searchInput') || {}).value || '';
+        if (cur.trim().toLowerCase() === q) doSearch(cur);
+      }).catch(function () { });
+    }
     if (!INDEX) INDEX = buildIndex();
     var terms = q.split(/\s+/);
     var res = INDEX.filter(function (it) {
@@ -900,6 +1183,7 @@
       }
     });
     $('graphScroll').addEventListener('click', function (ev) {
+      if (Date.now() - GRAPH.lastDrag < 260) return;
       if (!ev.target.closest('.nd') && STATE.node) { closeDrawer(); applyHighlight(null, treeById(STATE.tree)); }
     });
     window.addEventListener('hashchange', function () {
