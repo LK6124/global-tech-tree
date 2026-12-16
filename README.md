@@ -1,5 +1,8 @@
 # 全球科技树 · Global Tech Tree
 
+**在线预览（GitHub Pages）：<https://lk6124.github.io/global-tech-tree/>**
+**仓库源码：<https://github.com/LK6124/global-tech-tree>**
+
 把当前最具影响力的科技方向，按「上游 → 中游 → 下游」串成可追溯的科技树，并关联每个节点的代表公司；静态网页、开源数据、每日自动嗅探、人工审核更新。
 
 > **主树是「人工智能」**：底层制造（EDA / 设备 / 材料 / 代工 / 先进封装 / HBM）→ 算力基础设施（GPU/ASIC/网络/光模块/服务器/数据中心/液冷/电力）→ 模型与软件 → 应用层（具身智能 / 人形机器人 / 自动驾驶 / AI4Science / AI 终端）。

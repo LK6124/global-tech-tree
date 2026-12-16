@@ -5,3 +5,4 @@ Thumbs.db
 .tmp/
 *.zip
 .tmp_*
+_gh_push.py
