@@ -1,0 +1,76 @@
+{
+  "edges": [
+    {
+      "from": "en-grid",
+      "to": "ai-power",
+      "label": "并网、变压与配电设备",
+      "rel": "feed",
+      "hub": true,
+      "why": "数据中心从园区接入到机柜配电全链路依赖变压器、HVDC 与中压开关，并网容量与变压器交期（约 2-4 年）是 AI 算力落地最紧的物理瓶颈。"
+    },
+    {
+      "from": "en-gas-turbine",
+      "to": "ai-power",
+      "label": "燃气自备发电",
+      "rel": "feed",
+      "hub": true,
+      "why": "在并网排队 3-5 年的背景下，重型燃机表后自备电厂是超大规模数据中心最快的桥接电源，GE Vernova/西门子能源/三菱重工订单已排至 2029-2031 年。"
+    },
+    {
+      "from": "en-smr",
+      "to": "ai-power",
+      "label": "SMR 直供数据中心",
+      "rel": "feed",
+      "hub": true,
+      "why": "SMR 单机 50-300 MW、可贴近园区部署，Google-Kairos、Amazon-X-energy（印第安纳 960 MW）等协议把它变成 2030 年前后的专线核电方案。"
+    },
+    {
+      "from": "en-gas",
+      "to": "ai-power",
+      "label": "天然气/LNG 燃料",
+      "rel": "feed",
+      "hub": true,
+      "why": "天然气与 LNG 长协锁定自备燃机电厂 10-20 年的燃料成本与供应，是燃气发电方案的燃料底座。"
+    },
+    {
+      "from": "en-nuclear",
+      "to": "ai-datacenter",
+      "label": "核电基荷/PPA",
+      "rel": "feed",
+      "hub": true,
+      "why": "大型核电提供 24/7 零碳基荷，微软-Constellation（三里岛 1 号约 835 MW）、Meta-Vistra、Amazon-Talen 等 10-20 年 PPA 已成数据中心零碳供电的标杆结构。"
+    },
+    {
+      "from": "en-ppa",
+      "to": "ai-datacenter",
+      "label": "绿电 PPA",
+      "rel": "feed",
+      "hub": true,
+      "why": "绿电 PPA 把数据中心的长期用电需求直接转化为发电资产融资，是能源与算力之间最直接的商业接口，标的已从风光扩展至核电与 SMR。"
+    },
+    {
+      "from": "en-solar",
+      "to": "ai-datacenter",
+      "label": "光伏绿电",
+      "rel": "feed",
+      "hub": true,
+      "why": "2025 年全球新增光伏约 511 GW（IRENA），组件成本持续下降使光伏成为数据中心绿电 PPA 与「光伏+储能」表后方案的量级基础。"
+    },
+    {
+      "from": "en-wind",
+      "to": "ai-datacenter",
+      "label": "风电绿电",
+      "rel": "feed",
+      "hub": true,
+      "why": "2025 年全球风电新增约 165 GW（GWEC），陆上/海上风电是科技巨头绿电 PPA 组合的核心资产，整机交付与并网决定项目投运节奏。"
+    },
+    {
+      "from": "en-storage",
+      "to": "ai-datacenter",
+      "label": "储能调峰与备电",
+      "rel": "feed",
+      "hub": true,
+      "why": "储能为数据中心提供备电、调峰与风光时移，2025 年全球大储系统出货约 375 GWh（同比 +78%），是 24/7 零碳供电架构的必配环节。"
+    }
+  ]
+}

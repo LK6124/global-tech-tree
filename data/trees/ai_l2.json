@@ -1,0 +1,3313 @@
+{
+ "id": "ai",
+ "name": "人工智能",
+ "nameEn": "Artificial Intelligence",
+ "tagline": "从硅片到智能体，算力时代的全栈科技树",
+ "summary": "人工智能科技树以底层半导体制造为起点：EDA 与 IP 定义芯片设计，前道设备与材料支撑先进制程代工，先进封装与 HBM 决定算力芯片的带宽与集成度，存储供给支撑数据中心规模扩张；向上延伸至 GPU/ASIC、光互联、服务器与数据中心，再到基础大模型、推理服务与 AI Agent，最终落地于人形机器人、自动驾驶与 AI 终端。当前（2026 年）AI 资本开支处于高位，先进制程、CoWoS 先进封装与 HBM 仍是三大硬卡点，存储涨价周期与国产替代并行演进；本文件补充 L2 算力基础设施层（GPU/ASIC、交换、光互联、服务器 ODM、AIDC、Neocloud、液冷、供电）。",
+ "accent": "#4cc9f0",
+ "layers": [
+  {
+   "id": "L2",
+   "name": "算力基础设施",
+   "desc": "把芯片、HBM/先进封装转化为集群与数据中心的环节：GPU/ASIC、交换、光互联、服务器 ODM、AIDC 与云、Neocloud、液冷散热、供电架构，是 AI 资本开支的主战场与当前最硬的约束所在。"
+  }
+ ],
+ "nodes": [
+  {
+   "id": "ai-gpu",
+   "name": "GPU/AI 加速器",
+   "nameEn": "GPU & AI Accelerators",
+   "layer": "L2",
+   "status": "core",
+   "chokepoint": 3,
+   "hub": false,
+   "summary": "AI 加速卡是算力资本开支的核心，GPU 占 AI 服务器价值量约六至七成。NVIDIA 以 CUDA 生态与 NVLink 机柜级系统（GB200/NVL72、Rubin）主导，AMD、Intel 与中国昇腾、寒武纪、海光在训练/推理国产替代中追赶。",
+   "why": "AI 训练与推理算力的核心载体，直接决定有效算力供给，也是 HBM、先进封装、光互联与电力需求的源头。",
+   "metrics": [
+    {
+     "label": "NVIDIA 2026财年Q4 营收",
+     "value": "约 681 亿美元（2026-02）"
+    },
+    {
+     "label": "NVIDIA 2026财年Q3 营收",
+     "value": "约 570 亿美元，同比 +62%"
+    },
+    {
+     "label": "AMD 2025Q3 数据中心营收",
+     "value": "约 43 亿美元（E）"
+    },
+    {
+     "label": "全球 AI 服务器市场规模",
+     "value": "2025E 约 2980 亿美元（TrendForce）"
+    }
+   ],
+   "sources": [
+    {
+     "title": "NVIDIA GB200 NVL72 产品页",
+     "url": "https://www.nvidia.com/en-us/data-center/gb200-nvl72/",
+     "asOf": "2026-02"
+    },
+    {
+     "title": "NVIDIA 2026财年Q4 业绩",
+     "url": "https://markets.businessinsider.com/news/stocks/nvidia-announces-financial-results-for-fourth-quarter-and-fiscal-2026-1035868424",
+     "asOf": "2026-02"
+    },
+    {
+     "title": "AMD 2025Q3 业绩",
+     "url": "https://ir.amd.com/news-events/press-releases/detail/1265/amd-reports-third-quarter-2025-financial-results",
+     "asOf": "2025-11"
+    },
+    {
+     "title": "TrendForce：2025 AI 服务器市场约 2980 亿美元",
+     "url": "https://dramexchange.com/WeeklyResearch/Post/2/12221.html",
+     "asOf": "2025-05"
+    }
+   ]
+  },
+  {
+   "id": "ai-asic",
+   "name": "云厂自研 ASIC",
+   "nameEn": "Cloud Custom ASIC",
+   "layer": "L2",
+   "status": "key",
+   "chokepoint": 2,
+   "hub": false,
+   "summary": "云厂自研 ASIC 以更低成本与功耗切入训练/推理，Google TPU Ironwood、AWS Trainium、Meta MTIA、微软 Maia 已规模部署；Broadcom、Marvell、联发科、世芯提供定制设计与 IP，形成 GPU 之外第二供给。",
+   "why": "超大规模云厂为摆脱单一 GPU 依赖、压低算力成本而垂直自研，改变 AI 加速器格局与网络/光互联需求结构。",
+   "metrics": [
+    {
+     "label": "Google TPU Ironwood",
+     "value": "4614 TFLOPS FP8、192GB HBM3E（2025）"
+    },
+    {
+     "label": "Broadcom 2025财年营收",
+     "value": "约 640 亿美元，同比 +24%"
+    },
+    {
+     "label": "Broadcom 2025财年Q4 AI 半导体营收",
+     "value": "约 65 亿美元（E）"
+    },
+    {
+     "label": "定制 ASIC 占 AI 加速器市场",
+     "value": "2026E 约 25%-30%（E）"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Ironwood：Google 首款推理时代 TPU",
+     "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/ironwood-tpu-age-of-inference/",
+     "asOf": "2025-11"
+    },
+    {
+     "title": "Broadcom、Marvell 与定制 ASIC 设计伙伴",
+     "url": "https://mlq.ai/academy/custom-ai-silicon-asics-and-accelerators/broadcom-marvell-and-the-custom-asic-design-partners/",
+     "asOf": "2025-12"
+    },
+    {
+     "title": "定制 AI ASIC 全景（Broadcom 到 MTIA）",
+     "url": "https://www.tomshardware.com/tech-industry/semiconductors/custom-ai-asics-examined-from-broadcom-to-mtia",
+     "asOf": "2026-05"
+    },
+    {
+     "title": "Broadcom 2025 财年 Q4 业绩",
+     "url": "https://vectorshift.ai/research/companies/broadcom/earnings/2025-q4-summary",
+     "asOf": "2025-12"
+    }
+   ]
+  },
+  {
+   "id": "ai-net-switch",
+   "name": "交换芯片与交换机",
+   "nameEn": "Switch Chips & Switches",
+   "layer": "L2",
+   "status": "key",
+   "chokepoint": 2,
+   "hub": false,
+   "summary": "AI 集群向 800G/1.6T 以太网与 NVLink 演进，交换芯片与整机决定集群利用率；博通 Tomahawk 6（102.4T）、Arista/Cisco/白盒 ODM 与华为、新华三、锐捷主导供给，Scale-up/out 并进。",
+   "why": "网络拥塞会把 GPU 有效算力打对折，是集群可扩展性的卡点；800G/1.6T 升级直接拉动交换芯片与光模块。",
+   "metrics": [
+    {
+     "label": "Broadcom Tomahawk 6",
+     "value": "单芯片 102.4 Tbps，2025-06 出货"
+    },
+    {
+     "label": "Arista 2025 全年营收",
+     "value": "约 90 亿美元，同比 +28.6%"
+    },
+    {
+     "label": "Arista 2025Q4 营收",
+     "value": "24.88 亿美元，同比 +28.9%"
+    },
+    {
+     "label": "800G/1.6T 交换机升级",
+     "value": "2025 年主流导入、2026E 放量（E）"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Broadcom 出货 Tomahawk 6 102.4T 交换芯片",
+     "url": "https://insidehpc.com/2025/06/broadcom-ships-tomahawk-6-102-4-tbps-switch/",
+     "asOf": "2025-06"
+    },
+    {
+     "title": "Arista 2025Q4 及全年业绩",
+     "url": "https://investors.arista.com/Communications/Press-Releases-and-Events/Press-Release-Detail/2026/Arista-Networks-Inc--Reports-Fourth-Quarter-and-Year-End-2025-Financial-Results/default.aspx",
+     "asOf": "2026-02"
+    },
+    {
+     "title": "Tomahawk 6 CPO 版本 Davisson 送样",
+     "url": "https://www.servethehome.com/broadcom-tomahawk-6-davisson-102-4t-switch-with-co-packaged-optics-shipping/",
+     "asOf": "2025-10"
+    }
+   ]
+  },
+  {
+   "id": "ai-optical",
+   "name": "光模块/CPO/光互联",
+   "nameEn": "Optical Modules & CPO",
+   "layer": "L2",
+   "status": "core",
+   "chokepoint": 2,
+   "hub": false,
+   "summary": "光模块是 AI 集群 Scale-out 的「神经」，800G 于 2025 年放量、1.6T 2026 年起量，CPO/硅光/LPO 并进。中际旭创、新易盛、光迅、天孚占据份额优势，Coherent、Lumentum 掌控激光器芯片，Fabrinet 承接代工。",
+   "why": "GPU 集群带宽每代翻倍，光模块速率与数量同步升级，是算力网络价值量增长最快环节之一，也是出口管制敏感领域。",
+   "metrics": [
+    {
+     "label": "LightCounting：800G/1.6T 出货",
+     "value": "2026E 800G 出货翻倍以上、1.6T 起量（E）"
+    },
+    {
+     "label": "中际旭创 2025 归母净利",
+     "value": "98-118 亿元，同比 +89.5%~128.2%（预告）"
+    },
+    {
+     "label": "新易盛 2025 归母净利",
+     "value": "94-99 亿元，同比 +231%~249%（预告）"
+    },
+    {
+     "label": "天孚通信 2025 营收",
+     "value": "51.63 亿元，同比 +58.8%"
+    }
+   ],
+   "sources": [
+    {
+     "title": "LightCounting：AI 热潮推动光通信供应链",
+     "url": "https://www.lightcounting.com/newsletter/en/may-2026-optical-vendor-landscape-376",
+     "asOf": "2026-05"
+    },
+    {
+     "title": "中际旭创 2025 业绩预告与 1.6T 放量",
+     "url": "https://www.c-fol.net/m/news/view.php?id=20260202160802",
+     "asOf": "2026-02"
+    },
+    {
+     "title": "新易盛 2025 年归母净利 94-99 亿元",
+     "url": "https://www.nbd.com.cn/articles/2026-01-31/4244179.html",
+     "asOf": "2026-01"
+    },
+    {
+     "title": "天孚通信 2025 年报",
+     "url": "https://gg.cfi.cn/ybdata.aspx?id=20260424000272",
+     "asOf": "2026-04"
+    }
+   ]
+  },
+  {
+   "id": "ai-server",
+   "name": "AI 服务器与 ODM",
+   "nameEn": "AI Servers & ODM",
+   "layer": "L2",
+   "status": "core",
+   "chokepoint": 2,
+   "hub": false,
+   "summary": "AI 服务器把 GPU/ASIC、CPU、HBM、液冷与电源集成为整机/整柜。工业富联、广达、纬创、超微承接北美云厂与 NVIDIA GB200/GB300 代工，浪潮、新华三主导国内；2025 年全球 AI 服务器市场约 2980 亿美元。",
+   "why": "算力芯片必须经服务器/机柜集成才能交付，ODM 产能与整柜装配是 NVIDIA 机柜级系统放量的现实瓶颈之一。",
+   "metrics": [
+    {
+     "label": "TrendForce：2025 AI 服务器市场",
+     "value": "约 2980 亿美元（E）"
+    },
+    {
+     "label": "工业富联 2025 营收",
+     "value": "同比 +48.2%，净利 +52.0%"
+    },
+    {
+     "label": "浪潮信息 2025 营收",
+     "value": "1647.82 亿元，同比 +43.25%"
+    },
+    {
+     "label": "Dell 2026财年 AI 服务器订单",
+     "value": "约 640 亿美元（2026-02）"
+    },
+    {
+     "label": "HPE 2025Q4 Cloud & AI 营收",
+     "value": "113 亿美元，同比 +68.6%"
+    }
+   ],
+   "sources": [
+    {
+     "title": "TrendForce：2025 年 AI 服务器市场将达 2980 亿美元",
+     "url": "https://www.newelectronics.co.uk/content/news/ai-server-market-to-reach-298bn-in-2025",
+     "asOf": "2025-05"
+    },
+    {
+     "title": "工业富联 2025 年报点评：AI 服务器营收增超 3 倍",
+     "url": "https://www.fxbaogao.com/detail/5295959",
+     "asOf": "2026-03"
+    },
+    {
+     "title": "浪潮信息 2025 年营收增长 43.25%",
+     "url": "https://www.ijiwei.com/n/1011101",
+     "asOf": "2026-04"
+    },
+    {
+     "title": "Super Micro 2025 财年 Q4 业绩",
+     "url": "https://ir.supermicro.com/news/news-details/2025/Supermicro-Announces-Fourth-Quarter-and-Full-Fiscal-Year-2025-Financial-Results/default.aspx",
+     "asOf": "2025-08"
+    },
+    {
+     "title": "Dell 2026 财年 AI 服务器订单 640 亿美元",
+     "url": "https://www.analyticsinsight.net/news/dells-fiscal-2026-earnings-exceed-expectations-fueled-by-64b-in-ai-server-orders-and-39-growth",
+     "asOf": "2026-02"
+    },
+    {
+     "title": "HPE Cloud & AI 营收 113 亿美元",
+     "url": "https://investors.hpe.com/",
+     "asOf": "2025-12"
+    }
+   ]
+  },
+  {
+   "id": "ai-datacenter",
+   "name": "AIDC 数据中心/云",
+   "nameEn": "AI Data Centers & Cloud",
+   "layer": "L2",
+   "status": "core",
+   "chokepoint": 3,
+   "hub": false,
+   "summary": "AIDC 是高功率密度、液冷与电力约束下的新型数据中心，超大规模云厂与 IDC 运营商共同扩建。2025 年全球超大规模云厂单季资本开支约 1420 亿美元，微软、亚马逊、谷歌、阿里、腾讯加码，中国万国数据、润泽科技等转向 AIDC。",
+   "why": "算力最终落地为数据中心容量；电力、土地、并网与建设周期成为 2026-2027 年最硬约束。",
+   "metrics": [
+    {
+     "label": "Synergy：2025Q3 超大规模云厂资本开支",
+     "value": "约 1420 亿美元，同比近 3 倍"
+    },
+    {
+     "label": "微软 2025 财年 AI 数据中心投资",
+     "value": "约 800 亿美元"
+    },
+    {
+     "label": "亚马逊 2025 资本开支",
+     "value": "约 1000 亿美元"
+    },
+    {
+     "label": "阿里三年 AI 基建投入",
+     "value": "超 3800 亿元人民币"
+    },
+    {
+     "label": "世纪互联 2025 营收",
+     "value": "99.5 亿元人民币"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Synergy：超大规模云厂资本开支与数据中心容量",
+     "url": "https://www.srgresearch.com/articles/hyperscale-spending-spree-is-driving-dramatic-growth-in-data-center-capacity",
+     "asOf": "2026-01"
+    },
+    {
+     "title": "微软 2025 财年投资 800 亿美元建设 AI 数据中心",
+     "url": "https://www.zhitongcaijing.com/content/detail/1233412.html",
+     "asOf": "2025-01"
+    },
+    {
+     "title": "亚马逊 2025 年资本开支增至 1000 亿美元",
+     "url": "https://www.ithome.com/0/829/144.htm",
+     "asOf": "2025-02"
+    },
+    {
+     "title": "阿里未来三年投入超 3800 亿元建云与 AI 基建",
+     "url": "https://www.cls.cn/detail/1951664",
+     "asOf": "2025-02"
+    },
+    {
+     "title": "世纪互联 2025 年第四季度及全年财报",
+     "url": "https://www.21vbluecloud.com/vnet-group-releases-q4-and-full-year-2025-financial-report/",
+     "asOf": "2026-03"
+    },
+    {
+     "title": "润泽科技 2025 年报：AIDC 业务高速增长",
+     "url": "https://quote.cfi.cn/ybdata.aspx?id=20260514000006",
+     "asOf": "2026-05"
+    }
+   ]
+  },
+  {
+   "id": "ai-neocloud",
+   "name": "GPU 云/Neocloud",
+   "nameEn": "GPU Cloud & Neocloud",
+   "layer": "L2",
+   "status": "key",
+   "chokepoint": 1,
+   "hub": false,
+   "summary": "Neocloud 以 GPU 为核心提供训练/推理云服务，按租约向云厂与大模型公司供货。CoreWeave 2025 营收约 51 亿美元、积压 668 亿美元，Nebius、Crusoe、Lambda 与 Oracle 借 Stargate 扩张，高杠杆与客户集中是风险。",
+   "why": "算力供需错配下，专业 GPU 云成为超大规模云厂与大模型公司的「第二供给」，扩张更快但融资与折旧风险高。",
+   "metrics": [
+    {
+     "label": "CoreWeave 2025 营收",
+     "value": "约 51 亿美元（Q4 15.7 亿，+110%）"
+    },
+    {
+     "label": "CoreWeave 积压订单",
+     "value": "668 亿美元（2025 年末）"
+    },
+    {
+     "label": "Nebius 与微软协议",
+     "value": "约 174 亿美元（2025-09）"
+    },
+    {
+     "label": "Neocloud 季度收入",
+     "value": "2025Q2 超 50 亿美元，同比 +205%（E）"
+    }
+   ],
+   "sources": [
+    {
+     "title": "CoreWeave 2025Q4 及全年业绩（SEC）",
+     "url": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000094/coreweave4q25earningspress.htm",
+     "asOf": "2026-02"
+    },
+    {
+     "title": "微软与 Nebius 签署 174 亿美元 AI 容量协议",
+     "url": "https://www.etcentric.org/microsoft-contracts-with-nebius-for-17-4-billion-in-ai-capacity/",
+     "asOf": "2025-09"
+    },
+    {
+     "title": "Neocloud 2025Q2 收入同比 +205%",
+     "url": "https://rcrtech.com/ai-infrastructure-news/neoclouds-revenue-q2/",
+     "asOf": "2025-09"
+    },
+    {
+     "title": "Crusoe 13.75 亿美元 E 轮融资",
+     "url": "https://www.crusoe.ai/resources/newsroom/crusoe-announces-series-e-funding",
+     "asOf": "2025-10"
+    }
+   ]
+  },
+  {
+   "id": "ai-cooling",
+   "name": "液冷与散热",
+   "nameEn": "Liquid Cooling & Thermal",
+   "layer": "L2",
+   "status": "core",
+   "chokepoint": 2,
+   "hub": false,
+   "summary": "单机柜功率从 20kW 升至 GB200 NVL72 的约 120kW，风冷触及上限，冷板式液冷成为必选，浸没式仍在探索。Vertiv、台达、英维克、申菱、高澜与双鸿/奇鋐提供 CDU、冷板、快接头与系统集成，2025 年 AI 液冷市场约 28 亿美元。",
+   "why": "高功率密度决定 AI 集群能否稳定运行与 PUE 达标，液冷渗透是 2025-2027 年确定性最强的配套升级。",
+   "metrics": [
+    {
+     "label": "AI 数据中心液冷市场",
+     "value": "2025 约 27.9 亿美元，2035E 约 182 亿美元（CAGR 约 20.6%）"
+    },
+    {
+     "label": "Vertiv 2025Q3 订单",
+     "value": "同比约 +60%，净销售额 26.8 亿美元"
+    },
+    {
+     "label": "英维克 2025 营收",
+     "value": "60.68 亿元，同比 +32.2%"
+    },
+    {
+     "label": "双鸿 2025 营收",
+     "value": "232.76 亿新台币，同比 +47.6%"
+    },
+    {
+     "label": "高澜股份 2025 营收",
+     "value": "9.89 亿元，同比 +43.1%"
+    }
+   ],
+   "sources": [
+    {
+     "title": "AI 数据中心液冷市场规模（GMI）",
+     "url": "https://www.gminsights.com/zh/industry-analysis/ai-data-center-liquid-cooling-market",
+     "asOf": "2026-01"
+    },
+    {
+     "title": "Vertiv 2025Q3 订单 +60%",
+     "url": "https://www.stocktitan.net/news/VRT/vertiv-reports-strong-third-quarter-results-including-organic-orders-fw43pakedef7.html",
+     "asOf": "2025-11"
+    },
+    {
+     "title": "英维克 2025 营收 60.68 亿元",
+     "url": "https://wallstreetcn.com/articles/3770437",
+     "asOf": "2026-04"
+    },
+    {
+     "title": "双鸿 2025 营收与液冷占比",
+     "url": "https://www.pocket.tw/school/articles/6523/",
+     "asOf": "2026-03"
+    }
+   ]
+  },
+  {
+   "id": "ai-power",
+   "name": "数据中心供电架构",
+   "nameEn": "Data Center Power",
+   "layer": "L2",
+   "status": "core",
+   "chokepoint": 3,
+   "hub": false,
+   "summary": "AI 机柜功率攀升使传统供电架构吃紧，800V HVDC、BBU 与固态变压器成为下一代方案。Vertiv、Eaton、Schneider、台达、华为数字能源与科华、中恒、麦格米特竞争电源与 UPS/HVDC；电力接入与变压器交付是更上游瓶颈。",
+   "why": "供电架构决定单机柜可承载功率与能效，电力接入/变压器交期长达数年，是 2026-2027 年数据中心建设的首要约束。",
+   "metrics": [
+    {
+     "label": "IEA：全球数据中心用电量",
+     "value": "2024 约 415 TWh，2030E 约 945 TWh"
+    },
+    {
+     "label": "NVIDIA 800V HVDC 架构",
+     "value": "约 2027 年随 Rubin/Kyber 规模落地（E）"
+    },
+    {
+     "label": "Vertiv 2025Q3 订单",
+     "value": "同比约 +60%，积压创纪录"
+    },
+    {
+     "label": "科华数据 2025 营收",
+     "value": "81.6 亿元，同比 +5.2%"
+    },
+    {
+     "label": "中恒电气 2025 营收",
+     "value": "21.37 亿元，同比 +8.9%"
+    }
+   ],
+   "sources": [
+    {
+     "title": "IEA：数据中心能源需求到 2030 年翻倍",
+     "url": "https://www.downtoearth.org.in/energy/energy-demand-for-data-centres-to-double-by-2030-ai-biggest-driver-iea",
+     "asOf": "2025-04"
+    },
+    {
+     "title": "NVIDIA 800V HVDC 机柜供电架构",
+     "url": "https://www.high-tech-mag.com/nvidias-innovative-800v-hvdc-architecture-for-server-racks/",
+     "asOf": "2025-05"
+    },
+    {
+     "title": "Vertiv 2025Q3 订单与积压",
+     "url": "https://www.stocktitan.net/news/VRT/vertiv-reports-strong-third-quarter-results-including-organic-orders-fw43pakedef7.html",
+     "asOf": "2025-11"
+    },
+    {
+     "title": "中恒电气 2025 年报：HVDC 业务加速",
+     "url": "https://quote.cfi.cn/ybdata.aspx?id=20260424000409",
+     "asOf": "2026-04"
+    },
+    {
+     "title": "科华数据 2025 及 2026Q1 业绩",
+     "url": "https://gg.cfi.cn/ybdata.aspx?id=20260428000483",
+     "asOf": "2026-04"
+    }
+   ]
+  }
+ ],
+ "companies": [
+  {
+   "id": "co-nvidia",
+   "name": "英伟达",
+   "nameEn": "NVIDIA",
+   "ticker": "NVDA",
+   "exchange": "NASDAQ",
+   "hq": "美国 圣克拉拉",
+   "founded": "1993",
+   "website": "https://www.nvidia.com",
+   "role": "AI GPU 与机柜级算力平台龙头",
+   "strength": "以 CUDA 生态、NVLink/InfiniBand 与 GB200/NVL72 机柜级系统构筑软硬件壁垒，2026 财年 Q4 营收约 681 亿美元；Blackwell 与 Rubin 路线图锁定两年需求，AMD 等竞品短期难撼其训练市场主导地位。",
+   "focus": "2025-2026 年推进 GB300 量产与 Rubin 平台，联合产业链落地 800V HVDC 与 CPO 交换生态；对华销售受出口管制约束，特供型号成为变量。",
+   "products": [
+    "GB200 NVL72",
+    "GB300",
+    "Rubin 平台",
+    "H200",
+    "NVLink Switch",
+    "Spectrum-X"
+   ],
+   "metrics": [
+    {
+     "label": "2026财年Q4 营收",
+     "value": "约 681 亿美元（2026-02）"
+    },
+    {
+     "label": "2026财年Q3 营收",
+     "value": "约 570 亿美元，同比 +62%"
+    },
+    {
+     "label": "CUDA 生态开发者",
+     "value": "约 600 万+（E）"
+    }
+   ],
+   "nodes": [
+    "ai-gpu"
+   ],
+   "sources": [
+    {
+     "title": "NVIDIA GB200 NVL72 产品页",
+     "url": "https://www.nvidia.com/en-us/data-center/gb200-nvl72/",
+     "asOf": "2026-02"
+    },
+    {
+     "title": "NVIDIA 2026财年Q4 业绩",
+     "url": "https://markets.businessinsider.com/news/stocks/nvidia-announces-financial-results-for-fourth-quarter-and-fiscal-2026-1035868424",
+     "asOf": "2026-02"
+    },
+    {
+     "title": "NVIDIA 向 OCP 贡献 GB200 NVL72 设计",
+     "url": "https://developer.nvidia.com/blog/nvidia-contributes-nvidia-gb200-nvl72-designs-to-open-compute-project/",
+     "asOf": "2025-10"
+    }
+   ]
+  },
+  {
+   "id": "co-amd",
+   "name": "超威半导体",
+   "nameEn": "AMD",
+   "ticker": "AMD",
+   "exchange": "NASDAQ",
+   "hq": "美国 圣克拉拉",
+   "founded": "1969",
+   "website": "https://www.amd.com",
+   "role": "AI GPU 第二供应商（Instinct 系列）",
+   "strength": "Instinct MI350/MI400 以 HBM 容量与 ROCm 软件栈切入云厂训练与推理，2025Q3 数据中心营收约 43 亿美元；OpenAI 等大客户采用其 GPU，是 NVIDIA 之外规模最大的通用加速器供给。",
+   "focus": "2025 年 MI350 量产、2026 年 MI400 与 Helios 整机柜方案落地，靠 UALink/以太网开放生态与更低报价争夺云厂订单。",
+   "products": [
+    "Instinct MI350X",
+    "Instinct MI400",
+    "Helios 机柜",
+    "EPYC 服务器 CPU",
+    "ROCm"
+   ],
+   "metrics": [
+    {
+     "label": "2025Q3 数据中心营收",
+     "value": "约 43 亿美元，同比 +22%（E）"
+    },
+    {
+     "label": "2025Q3 总营收",
+     "value": "约 92 亿美元（E）"
+    }
+   ],
+   "nodes": [
+    "ai-gpu"
+   ],
+   "sources": [
+    {
+     "title": "AMD 2025Q3 业绩",
+     "url": "https://ir.amd.com/news-events/press-releases/detail/1265/amd-reports-third-quarter-2025-financial-results",
+     "asOf": "2025-11"
+    },
+    {
+     "title": "AMD MI350 发布与 MI400 路线",
+     "url": "https://xpu.pub/2025/06/12/amd-mi350/",
+     "asOf": "2025-06"
+    }
+   ]
+  },
+  {
+   "id": "co-intel",
+   "name": "英特尔",
+   "nameEn": "Intel",
+   "ticker": "INTC",
+   "exchange": "NASDAQ",
+   "hq": "美国 圣克拉拉",
+   "founded": "1968",
+   "website": "https://www.intel.com",
+   "role": "AI 加速器与服务器 CPU（Gaudi/Xeon）",
+   "strength": "Gaudi 3 以 128GB HBM2e、1.8 PFLOPS FP8 定位训练推理，但软件生态与云厂采用有限；真正的现金流来自 Xeon 服务器 CPU 与代工转型，在 AI 加速器市场处于追赶者位置。",
+   "focus": "2025 年 Gaudi 3 通过 IBM Cloud 等渠道出货，重点转向 18A/14A 代工与 Xeon 6 的 AI 推理配套，加速器战略收敛。",
+   "products": [
+    "Gaudi 3",
+    "Xeon 6",
+    "Xeon 6 with P-core",
+    "Inference 加速卡"
+   ],
+   "metrics": [
+    {
+     "label": "Gaudi 3 算力",
+     "value": "1.8 PFLOPS FP8，128GB HBM2e"
+    },
+    {
+     "label": "Gaudi 3 内存带宽",
+     "value": "3.7 TB/s"
+    }
+   ],
+   "nodes": [
+    "ai-gpu"
+   ],
+   "sources": [
+    {
+     "title": "Intel Gaudi 3 白皮书",
+     "url": "https://www.intel.com/content/www/us/en/content-details/817486/intel-gaudi-3-ai-accelerator-white-paper.html",
+     "asOf": "2025-01"
+    },
+    {
+     "title": "IBM Cloud 上线 Gaudi 3",
+     "url": "https://newsroom.ibm.com/blog-intel-and-ibm-announce-the-availability-of-intel-gaudi-3-ai-accelerators-on-ibm-cloud",
+     "asOf": "2025-04"
+    }
+   ]
+  },
+  {
+   "id": "co-huawei",
+   "name": "华为",
+   "nameEn": "Huawei",
+   "ticker": "未上市",
+   "exchange": "—",
+   "hq": "中国 深圳",
+   "founded": "1987",
+   "website": "https://www.huawei.com",
+   "role": "昇腾算力、超节点互联与数据中心能源全栈",
+   "strength": "昇腾 910C/920 与 CloudMatrix 384 超节点构成国产算力闭环，自研高速互联总线与交换机；受先进制程与 HBM 限制单卡性能落后 NVIDIA，但以系统级规模弥补，国内智算份额领先。",
+   "focus": "2025-2026 年 CloudMatrix 384 在芜湖等地规模上线，昇腾 920 规划推出；数字能源以预制模块化、HVDC 与液冷方案配套 AIDC，并推动 800V 直流供电。",
+   "products": [
+    "昇腾 910C",
+    "昇腾 920",
+    "CloudMatrix 384 超节点",
+    "Atlas 900 A3",
+    "数据中心能源方案"
+   ],
+   "metrics": [
+    {
+     "label": "CloudMatrix 384",
+     "value": "384 颗昇腾 NPU 总线互联（2025-04）"
+    },
+    {
+     "label": "昇腾 910C 定位",
+     "value": "对标 H100 级推理系统（E）"
+    }
+   ],
+   "nodes": [
+    "ai-gpu",
+    "ai-net-switch",
+    "ai-power"
+   ],
+   "sources": [
+    {
+     "title": "华为云发布 CloudMatrix 384 超节点",
+     "url": "https://news.qq.com/rain/a/20250410A08T7Z00",
+     "asOf": "2025-04"
+    },
+    {
+     "title": "华为昇腾 384 超节点线下展出",
+     "url": "https://www.c-fol.net/news/2_202507/20250728115753.html",
+     "asOf": "2025-07"
+    },
+    {
+     "title": "华为发布 2025 数据中心能源十大趋势",
+     "url": "https://digitalpower.huawei.com/cn/news/data-center-facility/3059",
+     "asOf": "2025-01"
+    }
+   ]
+  },
+  {
+   "id": "co-cambricon",
+   "name": "寒武纪",
+   "nameEn": "Cambricon",
+   "ticker": "688256.SH",
+   "exchange": "SSE",
+   "hq": "中国 北京",
+   "founded": "2016",
+   "website": "https://www.cambricon.com",
+   "role": "国产云端 AI 芯片（思元系列）",
+   "strength": "思元 590 等云端产品放量带动 2025 年前三季度营收与净利大幅增长，成为 A 股稀缺的纯 AI 芯片标的；产品覆盖训练/推理加速卡与 IP，受代工与 HBM 供应约束。",
+   "focus": "2025 年思元 590 大规模交付、思元 690 进入客户验证，聚焦互联网/运营商智算招标，并受益国产替代与政策采购。",
+   "products": [
+    "思元 590",
+    "思元 290",
+    "思元 370",
+    "MLU 加速卡",
+    "玄思集群"
+   ],
+   "metrics": [
+    {
+     "label": "2025Q1 营收",
+     "value": "11.11 亿元，同比大幅增长（E）"
+    },
+    {
+     "label": "2025 前三季度",
+     "value": "营收与归母净利同比大幅增长"
+    }
+   ],
+   "nodes": [
+    "ai-gpu"
+   ],
+   "sources": [
+    {
+     "title": "寒武纪 2025 年前三季度业绩与思元 590",
+     "url": "https://www.stcn.com/article/detail/3525947.html",
+     "asOf": "2025-10"
+    },
+    {
+     "title": "寒武纪连续单季度盈利",
+     "url": "https://zhuanlan.zhihu.com/p/1898922141044437425",
+     "asOf": "2025-04"
+    }
+   ]
+  },
+  {
+   "id": "co-hygon",
+   "name": "海光信息",
+   "nameEn": "Hygon Information",
+   "ticker": "688041.SH",
+   "exchange": "SSE",
+   "hq": "中国 天津",
+   "founded": "2014",
+   "website": "https://www.hygon.cn",
+   "role": "国产 CPU/DCU 双芯（深算系列）",
+   "strength": "CPU+DCU 双芯布局，深算系列兼容类 CUDA 软件栈、迁移成本低，在金融/电信/政企信创与智算中心出货；2025 年营收 143.77 亿元（+56.9%），DCU 加速出货。",
+   "focus": "2025 年深算三号放量、深算四号推进，受益国产算力招标与并购中科曙光整合预期，是国产 GPU 第二极。",
+   "products": [
+    "深算 3 号",
+    "深算 2 号",
+    "海光 C86 CPU",
+    "DCU 加速卡"
+   ],
+   "metrics": [
+    {
+     "label": "2025 营收",
+     "value": "143.77 亿元，同比 +56.92%"
+    },
+    {
+     "label": "2025 归母净利",
+     "value": "25.45 亿元，同比 +31.79%"
+    }
+   ],
+   "nodes": [
+    "ai-gpu"
+   ],
+   "sources": [
+    {
+     "title": "海光信息 2025 年报：DCU 加速出货",
+     "url": "https://www.fxbaogao.com/detail/5344348",
+     "asOf": "2026-04"
+    },
+    {
+     "title": "海光信息深算三号放量可期",
+     "url": "http://stock.finance.sina.com.cn/stock/go.php/vReport_Show/kind/search/rptid/790205721068/index.phtml",
+     "asOf": "2025-02"
+    }
+   ]
+  },
+  {
+   "id": "co-broadcom",
+   "name": "博通",
+   "nameEn": "Broadcom",
+   "ticker": "AVGO",
+   "exchange": "NASDAQ",
+   "hq": "美国 帕洛阿尔托",
+   "founded": "1991",
+   "website": "https://www.broadcom.com",
+   "role": "定制 ASIC 与交换芯片双龙头",
+   "strength": "全球最大定制 AI 芯片设计服务商，为 Google TPU 等提供先进封装级设计与 SerDes IP；同时以 Tomahawk/Jericho 交换芯片占据 AI 以太网核心，2025 财年营收约 640 亿美元（+24%），AI 业务占比快速提升。",
+   "focus": "2025 年 Tomahawk 6 102.4T 出货、CPO 版本 Davisson 送样；2026 年继续交付多代 TPU/ASIC 订单，AI 半导体营收目标高增，但客户高度集中于 Google/Meta 等少数云厂。",
+   "products": [
+    "Tomahawk 6",
+    "Tomahawk 5",
+    "Jericho3-AI",
+    "Google TPU 定制设计",
+    "CPO 交换芯片",
+    "PCIe/SerDes IP"
+   ],
+   "metrics": [
+    {
+     "label": "2025财年营收",
+     "value": "约 640 亿美元，同比 +24%"
+    },
+    {
+     "label": "2025财年Q4 AI 半导体营收",
+     "value": "约 65 亿美元（E）"
+    },
+    {
+     "label": "Tomahawk 6 容量",
+     "value": "102.4 Tbps"
+    }
+   ],
+   "nodes": [
+    "ai-asic",
+    "ai-net-switch"
+   ],
+   "sources": [
+    {
+     "title": "Broadcom 出货 Tomahawk 6 102.4T 交换芯片",
+     "url": "https://insidehpc.com/2025/06/broadcom-ships-tomahawk-6-102-4-tbps-switch/",
+     "asOf": "2025-06"
+    },
+    {
+     "title": "Broadcom 2025 财年 Q4 业绩",
+     "url": "https://vectorshift.ai/research/companies/broadcom/earnings/2025-q4-summary",
+     "asOf": "2025-12"
+    },
+    {
+     "title": "Broadcom、Marvell 与定制 ASIC 设计伙伴",
+     "url": "https://mlq.ai/academy/custom-ai-silicon-asics-and-accelerators/broadcom-marvell-and-the-custom-asic-design-partners/",
+     "asOf": "2025-12"
+    }
+   ]
+  },
+  {
+   "id": "co-marvell",
+   "name": "美满电子",
+   "nameEn": "Marvell",
+   "ticker": "MRVL",
+   "exchange": "NASDAQ",
+   "hq": "美国 圣克拉拉",
+   "founded": "1995",
+   "website": "https://www.marvell.com",
+   "role": "定制 ASIC 与高速互联芯片",
+   "strength": "以 400G/800G SerDes、PAM4 DSP、光互联 IP 切入云厂定制 ASIC 与数据中心互联，客户包括亚马逊 Trainium 等；定制硅规模仅次于博通，光 DSP 与相干芯片具优势。",
+   "focus": "2025 年加速交付云厂 3nm 定制 ASIC 与 1.6T 光 DSP，受大客户项目节奏影响营收波动，正拓展 AI 交换与 CPO 配套。",
+   "products": [
+    "定制 AI ASIC",
+    "800G/1.6T PAM4 DSP",
+    "相干 DSP",
+    "Ara 交换平台",
+    "SerDes IP"
+   ],
+   "metrics": [
+    {
+     "label": "定制 AI ASIC 市场地位",
+     "value": "全球第二（E）"
+    },
+    {
+     "label": "2025 财年营收",
+     "value": "约 75-80 亿美元（E）"
+    }
+   ],
+   "nodes": [
+    "ai-asic"
+   ],
+   "sources": [
+    {
+     "title": "定制 AI ASIC 全景（Marvell 定位）",
+     "url": "https://www.tomshardware.com/tech-industry/semiconductors/custom-ai-asics-examined-from-broadcom-to-mtia",
+     "asOf": "2026-05"
+    },
+    {
+     "title": "Broadcom、Marvell 与定制 ASIC 设计伙伴",
+     "url": "https://mlq.ai/academy/custom-ai-silicon-asics-and-accelerators/broadcom-marvell-and-the-custom-asic-design-partners/",
+     "asOf": "2025-12"
+    }
+   ]
+  },
+  {
+   "id": "co-google",
+   "name": "谷歌",
+   "nameEn": "Google (Alphabet)",
+   "ticker": "GOOGL",
+   "exchange": "NASDAQ",
+   "hq": "美国 山景城",
+   "founded": "1998",
+   "website": "https://abc.xyz",
+   "role": "TPU 自研、Google Cloud 与 AI 数据中心",
+   "strength": "自研 TPU 已迭代至 Ironwood（v7），单芯片 4614 TFLOPS FP8、192GB HBM3E，通过光互联超节点支撑 Gemini 与对外 TPU 云；是全球唯一大规模自研并外售 ASIC 的云厂。",
+   "focus": "2025 年 Ironwood TPU 面向推理正式商用，与 Anthropic 等达成大规模 TPU 合作；2026 年继续扩产并上调资本开支，自研芯片+光互联+能效是核心优势。",
+   "products": [
+    "TPU v7 Ironwood",
+    "TPU v6 Trillium",
+    "Google Cloud",
+    "Gemini",
+    "光互联超节点"
+   ],
+   "metrics": [
+    {
+     "label": "TPU Ironwood 算力",
+     "value": "4614 TFLOPS FP8"
+    },
+    {
+     "label": "TPU Ironwood 内存",
+     "value": "192GB HBM3E、7.37 TB/s"
+    },
+    {
+     "label": "2026 年 12 月 TPU 外部客户",
+     "value": "Anthropic 等（E）"
+    }
+   ],
+   "nodes": [
+    "ai-asic",
+    "ai-datacenter"
+   ],
+   "sources": [
+    {
+     "title": "Ironwood：Google 首款推理时代 TPU",
+     "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/ironwood-tpu-age-of-inference/",
+     "asOf": "2025-11"
+    },
+    {
+     "title": "Inside the Ironwood TPU codesigned AI stack",
+     "url": "https://cloud.google.com/blog/products/compute/inside-the-ironwood-tpu-codesigned-ai-stack",
+     "asOf": "2025-11"
+    },
+    {
+     "title": "Google Ironwood TPU GA",
+     "url": "https://blog.overbeta.com/2025/11/google-cloud-announces-ga-of-ironwood-tpus/",
+     "asOf": "2025-11"
+    }
+   ]
+  },
+  {
+   "id": "co-amazon",
+   "name": "亚马逊",
+   "nameEn": "Amazon (AWS)",
+   "ticker": "AMZN",
+   "exchange": "NASDAQ",
+   "hq": "美国 西雅图",
+   "founded": "1994",
+   "website": "https://aws.amazon.com",
+   "role": "Trainium/Inferentia 自研 + 全球最大云",
+   "strength": "Trainium2 已规模部署、Trainium3 于 2025 年底推出（3nm 级），通过 EC2 UltraServer 与 Neuron 软件栈降低训练/推理成本；依托 AWS 云规模形成自研芯片最大内需，同时仍是 NVIDIA 最大买家之一。",
+   "focus": "2025 年资本开支约 1000 亿美元，Trainium3/Trn3 超服务器放量；2026 年推进 Trainium4 与自研算法生态，以更低单位 Token 成本对抗 GPU 路线。",
+   "products": [
+    "Trainium2",
+    "Trainium3",
+    "Inferentia2",
+    "EC2 UltraServer",
+    "Neuron SDK",
+    "AWS 云"
+   ],
+   "metrics": [
+    {
+     "label": "2025 资本开支",
+     "value": "约 1000 亿美元"
+    },
+    {
+     "label": "Trainium2 定位",
+     "value": "训练/推理自研 ASIC（2024-12 发布）"
+    }
+   ],
+   "nodes": [
+    "ai-asic",
+    "ai-datacenter"
+   ],
+   "sources": [
+    {
+     "title": "AWS 推出 Trainium2 EC2 与 UltraServer",
+     "url": "https://channellife.com.au/story/aws-launches-trainium2-ec2-instances-ultraservers",
+     "asOf": "2024-12"
+    },
+    {
+     "title": "亚马逊 2025 年资本开支增至 1000 亿美元",
+     "url": "https://www.ithome.com/0/829/144.htm",
+     "asOf": "2025-02"
+    },
+    {
+     "title": "AWS Trainium 在德州与 Annapurna Labs 研发",
+     "url": "https://www.arubatoday.com/texas-at-heart-of-amazons-ai-push-in-united-states/",
+     "asOf": "2026-02"
+    }
+   ]
+  },
+  {
+   "id": "co-microsoft",
+   "name": "微软",
+   "nameEn": "Microsoft",
+   "ticker": "MSFT",
+   "exchange": "NASDAQ",
+   "hq": "美国 雷德蒙德",
+   "founded": "1975",
+   "website": "https://www.microsoft.com",
+   "role": "Azure 云、Maia 自研与最大 AI 基建买方",
+   "strength": "Azure 全球领先，2025 财年投入约 800 亿美元建设 AI 数据中心，与 OpenAI、Anthropic 等深度绑定；自研 Maia/Cobalt 降低推理成本，但云容量受限与电力并网是增长瓶颈。",
+   "focus": "2025-2026 年资本开支继续大幅扩张，Maia 200 面向推理部署；与 Nebius、CoreWeave 等签外部容量合约以补足 GPU 缺口。",
+   "products": [
+    "Azure",
+    "Maia 100",
+    "Maia 200",
+    "Cobalt CPU",
+    "Azure AI Foundry"
+   ],
+   "metrics": [
+    {
+     "label": "2025 财年 AI 数据中心投资",
+     "value": "约 800 亿美元"
+    },
+    {
+     "label": "2026 财年资本开支",
+     "value": "约 1900 亿美元（E）"
+    }
+   ],
+   "nodes": [
+    "ai-asic",
+    "ai-datacenter"
+   ],
+   "sources": [
+    {
+     "title": "微软 2025 财年投资 800 亿美元建设 AI 数据中心",
+     "url": "https://www.zhitongcaijing.com/content/detail/1233412.html",
+     "asOf": "2025-01"
+    },
+    {
+     "title": "Microsoft Maia 200 定制加速器",
+     "url": "https://aiwiki.ai/wiki/microsoft_maia_200",
+     "asOf": "2025-12"
+    },
+    {
+     "title": "Microsoft AI Capex 2026",
+     "url": "https://valueaddvc.com/blog/microsoft-190b-ai-capex-in-2026-azures-37b-run-rate-and-the-250b-openai-deal",
+     "asOf": "2026-01"
+    }
+   ]
+  },
+  {
+   "id": "co-meta",
+   "name": "元平台",
+   "nameEn": "Meta Platforms",
+   "ticker": "META",
+   "exchange": "NASDAQ",
+   "hq": "美国 门洛帕克",
+   "founded": "2004",
+   "website": "https://about.meta.com",
+   "role": "MTIA 自研推理芯片与开源算力集群",
+   "strength": "MTIA v2/450 面向推荐与生成式推理，强调每瓦性能与 OCP 开放机架协同；芯片全部自用，是定制 ASIC 需求的重要增量，同时大规模采购 NVIDIA GPU 支撑 Llama 训练。",
+   "focus": "2025-2026 年 MTIA 迭代至 450 系列并扩大推理部署，建设 Hyperion 等千兆瓦级园区，自研芯片主要替代推荐/推理负载。",
+   "products": [
+    "MTIA v2",
+    "MTIA 450",
+    "Open Rack v3",
+    "Llama 训练集群"
+   ],
+   "metrics": [
+    {
+     "label": "MTIA 450 内存带宽",
+     "value": "18.4 TB/s（E）"
+    },
+    {
+     "label": "AI 推理负载自研芯片占比",
+     "value": "目标多数推理由 MTIA 承担（E）"
+    }
+   ],
+   "nodes": [
+    "ai-asic"
+   ],
+   "sources": [
+    {
+     "title": "Meta 自研 MTIA 推理芯片",
+     "url": "https://www.nextbigfuture.com/2025/01/meta-custom-ai-inference-chips-mtia.html",
+     "asOf": "2025-01"
+    },
+    {
+     "title": "Meta MTIA 450 推理加速器",
+     "url": "https://awesomeagents.ai/hardware/meta-mtia-450/",
+     "asOf": "2026-01"
+    }
+   ]
+  },
+  {
+   "id": "co-mediatek",
+   "name": "联发科",
+   "nameEn": "MediaTek",
+   "ticker": "2454.TW",
+   "exchange": "TWSE",
+   "hq": "中国台湾 新竹",
+   "founded": "1997",
+   "website": "https://www.mediatek.com",
+   "role": "定制 ASIC 设计服务新势力",
+   "strength": "凭借 SerDes、先进封装与手机 SoC 规模切入云厂 ASIC，与多家 CSP 合作；2025 年合并营收创历史新高，2026 年数据中心 ASIC 营收目标约 10 亿美元。",
+   "focus": "2025-2026 年把数据中心 ASIC 定为「十年来最重要新战场」，与字节等洽谈定制芯片，配套 800G/1.6T 互联 IP。",
+   "products": [
+    "数据中心定制 ASIC",
+    "SerDes IP",
+    "800G 光 DSP",
+    "天玑 SoC"
+   ],
+   "metrics": [
+    {
+     "label": "2025 合并营收",
+     "value": "约 5.95 万亿新台币（E）"
+    },
+    {
+     "label": "2026E 数据中心 ASIC 营收",
+     "value": "约 10 亿美元"
+    }
+   ],
+   "nodes": [
+    "ai-asic"
+   ],
+   "sources": [
+    {
+     "title": "联发科转向数据中心 ASIC 新战场",
+     "url": "https://www.ssxjd.com/news/20260205/177024708524101.html",
+     "asOf": "2026-02"
+    },
+    {
+     "title": "字节跳动洽谈采购联发科定制芯片",
+     "url": "https://www.itiger.com/hans/news/2675530531",
+     "asOf": "2026-10"
+    }
+   ]
+  },
+  {
+   "id": "co-alchip",
+   "name": "世芯-KY",
+   "nameEn": "Alchip Technologies",
+   "ticker": "3661.TW",
+   "exchange": "TWSE",
+   "hq": "中国台湾 台北",
+   "founded": "2003",
+   "website": "https://www.alchip.com",
+   "role": "高端 ASIC 设计服务（NRE/Turnkey）",
+   "strength": "专注 7nm/5nm 以下超高算力 ASIC 后端与 Turnkey，客户以北美云厂与 AI 芯片公司为主；项目 ASP 高、客户集中，受先进封装与代工产能节奏影响大。",
+   "focus": "2025-2026 年承接北美云厂与 AI 芯片公司次世代 3nm/2nm 项目，与台积电 CoWoS 产能绑定，是定制 ASIC 放量的弹性标的。",
+   "products": [
+    "3nm/5nm ASIC Turnkey",
+    "HPC/AI 芯片后端设计",
+    "Chiplet 设计"
+   ],
+   "metrics": [
+    {
+     "label": "ASIC 设计服务定位",
+     "value": "全球前列（E）"
+    },
+    {
+     "label": "客户结构",
+     "value": "北美云厂与 AI 芯片公司为主"
+    }
+   ],
+   "nodes": [
+    "ai-asic"
+   ],
+   "sources": [
+    {
+     "title": "世芯-KY 在 AI ASIC 时代的优势",
+     "url": "https://vocus.cc/article/6821f7e3fd89780001e399da",
+     "asOf": "2025-05"
+    },
+    {
+     "title": "摩根士丹利看好世芯",
+     "url": "https://finance.technews.tw/2024/01/03/morgan-stanley-see-alchip-edge-ai-in-cars/",
+     "asOf": "2024-01"
+    }
+   ]
+  },
+  {
+   "id": "co-arista",
+   "name": "Arista Networks",
+   "nameEn": "Arista Networks",
+   "ticker": "ANET",
+   "exchange": "NYSE",
+   "hq": "美国 圣克拉拉",
+   "founded": "2004",
+   "website": "https://www.arista.com",
+   "role": "AI 以太网交换机龙头",
+   "strength": "数据中心以太网交换机龙头，EOS 软件与 Leaf/Spine 方案在云与 AI 集群广泛部署；2025 年营收约 90 亿美元（+28.6%），AI 网络收入翻倍，客户集中于北美超大规模云厂。",
+   "focus": "2025-2026 年推出 800G/1.6T 以太网与 AI Fabric 方案，受益后端网络从 InfiniBand 向以太网迁移；但依赖少数云厂，订单节奏波动大。",
+   "products": [
+    "800G 交换机",
+    "1.6T 以太网",
+    "EOS 软件",
+    "AI Fabric",
+    "CloudVision"
+   ],
+   "metrics": [
+    {
+     "label": "2025 全年营收",
+     "value": "约 90 亿美元，同比 +28.6%"
+    },
+    {
+     "label": "2025Q4 营收",
+     "value": "24.88 亿美元，同比 +28.9%"
+    }
+   ],
+   "nodes": [
+    "ai-net-switch"
+   ],
+   "sources": [
+    {
+     "title": "Arista 2025Q4 及全年业绩",
+     "url": "https://investors.arista.com/Communications/Press-Releases-and-Events/Press-Release-Detail/2026/Arista-Networks-Inc--Reports-Fourth-Quarter-and-Year-End-2025-Financial-Results/default.aspx",
+     "asOf": "2026-02"
+    },
+    {
+     "title": "Arista Q4 营收同比 +29%",
+     "url": "https://seekingalpha.com/news/4551305-arista-networks-edges-up-after-q4-results-show-29-year-over-year-revenue-surge",
+     "asOf": "2026-02"
+    }
+   ]
+  },
+  {
+   "id": "co-cisco",
+   "name": "思科",
+   "nameEn": "Cisco",
+   "ticker": "CSCO",
+   "exchange": "NASDAQ",
+   "hq": "美国 圣何塞",
+   "founded": "1984",
+   "website": "https://www.cisco.com",
+   "role": "园区+数据中心网络全栈",
+   "strength": "Nexus 800G 系列与 Silicon One 自研芯片补齐 AI 数据中心产品线，渠道与政企客户基础深厚；但 AI 以太网份额落后 Arista，靠 Splunk、安全与全栈方案差异化。",
+   "focus": "2025 年发布 Nexus 9364E-SG2 等 800G 交换机与光模块，推进 AI 网络与硅光整合，重点争夺企业/主权 AI 与云厂后门订单。",
+   "products": [
+    "Nexus 9364E-SG2",
+    "Silicon One",
+    "800G 光模块",
+    "Splunk",
+    "AI 网络方案"
+   ],
+   "metrics": [
+    {
+     "label": "800G 交换机产品",
+     "value": "Nexus 9364E 系列（2025）"
+    },
+    {
+     "label": "AI 网络定位",
+     "value": "企业+云全栈（E）"
+    }
+   ],
+   "nodes": [
+    "ai-net-switch"
+   ],
+   "sources": [
+    {
+     "title": "Cisco 推出 800G 交换机",
+     "url": "https://www.fibermall.com/news/cisco-introduces-new-800g-switches.htm",
+     "asOf": "2025-06"
+    },
+    {
+     "title": "Cisco Nexus 9364E-SG2 800G 交换机",
+     "url": "https://coda.io/@ciscoprice/nexus-9364e-sg2-800g-switch-for-ai-network",
+     "asOf": "2025-07"
+    }
+   ]
+  },
+  {
+   "id": "co-juniper",
+   "name": "瞻博网络",
+   "nameEn": "Juniper Networks",
+   "ticker": "JNPR",
+   "exchange": "NYSE",
+   "hq": "美国 森尼韦尔",
+   "founded": "1996",
+   "website": "https://www.juniper.net",
+   "role": "AI 数据中心路由与交换（HPE 旗下）",
+   "strength": "以 Junos 与 800G PTX/QFX 切入 AI 数据中心与云骨干，2025 年被 HPE 以约 140 亿美元收购，整合后与 HPE 服务器/液冷方案协同争夺 AI 基建订单。",
+   "focus": "2025 年完成 HPE 并购整合，产品并入 HPE Networking，借 HPE 渠道与企业客户拓展 AI 数据中心与主权 AI 网络项目。",
+   "products": [
+    "PTX 800G 路由",
+    "QFX 交换机",
+    "Junos",
+    "Apstra 自动化"
+   ],
+   "metrics": [
+    {
+     "label": "HPE 收购对价",
+     "value": "约 140 亿美元（2025）"
+    },
+    {
+     "label": "定位",
+     "value": "HPE Networking 核心（E）"
+    }
+   ],
+   "nodes": [
+    "ai-net-switch"
+   ],
+   "sources": [
+    {
+     "title": "HPE 与 Juniper 并购网络直播",
+     "url": "https://www.businesswire.com/news/home/20250707632513/en/Hewlett-Packard-Enterprise-to-Present-Live-Audio-Webcast-on-Juniper-Networks-Acquisition",
+     "asOf": "2025-07"
+    }
+   ]
+  },
+  {
+   "id": "co-h3c",
+   "name": "新华三（紫光股份）",
+   "nameEn": "H3C (Unisplendour)",
+   "ticker": "000938.SZ",
+   "exchange": "SZSE",
+   "hq": "中国 北京/杭州",
+   "founded": "2003",
+   "website": "https://www.h3c.com",
+   "role": "国内智算网络与服务器龙头",
+   "strength": "国内数据中心交换机与服务器主力，S12500R-128DH 盒式 DCI 交换机 51.2T，推出 DDC 无损网络与智算网络方案；政企与运营商渠道强，2025 年 AI 服务器与交换机齐发力。",
+   "focus": "2025 年发布国内最高密度盒式 DCI 交换机，推进 DDC 架构与国产业务；2026 年承接运营商/政企智算订单，海外收入增长 40% 以上。",
+   "products": [
+    "S12500R-128DH",
+    "S5580X-HI",
+    "DDC 无损网络",
+    "AI 服务器",
+    "UniServer"
+   ],
+   "metrics": [
+    {
+     "label": "DCI 交换机带宽",
+     "value": "51.2T（2025-11）"
+    },
+    {
+     "label": "智算网络",
+     "value": "DDC + 经典以太双架构"
+    }
+   ],
+   "nodes": [
+    "ai-net-switch"
+   ],
+   "sources": [
+    {
+     "title": "新华三发布国内最高密度盒式 DCI 交换机",
+     "url": "https://www.c-fol.net/news/4_202511/20251110095546.html",
+     "asOf": "2025-11"
+    },
+    {
+     "title": "新华三智算网络解决方案",
+     "url": "https://www.h3c.com/cn/Service/Document_Software/Software_Download/Switches/Catalog/H3C_S5580/H3C_S5580X-HI?CHID=920612",
+     "asOf": "2025-12"
+    },
+    {
+     "title": "财报季中国 AI 服务器三强交卷（联想/浪潮/新华三）",
+     "url": "https://field.10jqka.com.cn/20260525/c676955430.shtml",
+     "asOf": "2026-05"
+    }
+   ]
+  },
+  {
+   "id": "co-ruijie",
+   "name": "锐捷网络",
+   "nameEn": "Ruijie Networks",
+   "ticker": "301165.SZ",
+   "exchange": "SZSE",
+   "hq": "中国 福州",
+   "founded": "2000",
+   "website": "https://www.ruijie.com.cn",
+   "role": "数据中心交换机与白盒",
+   "strength": "互联网客户数据中心交换机订单高速增长（2025H1 相关收入 +70.9%），以太网交换机份额国内领先；依托母公司星网锐捷，在字节/阿里等客户 400G/800G 白盒与智算网络放量。",
+   "focus": "2025-2026 年数据中心交换机与 AI 智算网络订单加速，海外业务收入保持 40% 以上增长，亚太、欧洲市场显著放量。",
+   "products": [
+    "400G/800G 数据中心交换机",
+    "智算网络方案",
+    "白盒交换机",
+    "无线产品"
+   ],
+   "metrics": [
+    {
+     "label": "2025H1 数据中心交换机收入",
+     "value": "同比 +70.9%"
+    },
+    {
+     "label": "2025 全年营收",
+     "value": "星网锐捷约 191.6 亿元，同比 +14.3%"
+    }
+   ],
+   "nodes": [
+    "ai-net-switch"
+   ],
+   "sources": [
+    {
+     "title": "锐捷网络 2025 半年报：数据中心交换机收入 +70.9%",
+     "url": "https://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?stockid=301165&id=11325158",
+     "asOf": "2025-08"
+    },
+    {
+     "title": "星网锐捷 2025 年年度报告摘要",
+     "url": "http://static.cninfo.com.cn/finalpage/2026-03-28/1225040066.PDF",
+     "asOf": "2026-03"
+    }
+   ]
+  },
+  {
+   "id": "co-accton",
+   "name": "智邦科技",
+   "nameEn": "Accton Technology",
+   "ticker": "2345.TW",
+   "exchange": "TWSE",
+   "hq": "中国台湾 新竹",
+   "founded": "1988",
+   "website": "https://www.accton.com",
+   "role": "白盒交换机 ODM 龙头",
+   "strength": "全球最大白盒交换机 ODM 之一，为超大规模云厂提供 400G/800G/1.6T 交换机与 Tomahawk 平台代工；2025-2026 年月营收屡创新高，受益于 AI 集群以太网化。",
+   "focus": "2025-2026 年 800G/1.6T 白盒交换机与 AI 加速器模组订单同步放量，2026 年 6 月单月营收约 39.6 亿新台币（同比 +61%），产能向东南亚扩张。",
+   "products": [
+    "800G/1.6T 白盒交换机",
+    "Tomahawk 平台",
+    "AI 加速卡模组",
+    "数据中心网关"
+   ],
+   "metrics": [
+    {
+     "label": "2026年6月营收",
+     "value": "约 39.6 亿新台币，同比 +61%"
+    },
+    {
+     "label": "2026Q2 营收",
+     "value": "约 95.5 亿新台币，环比 +36%（E）"
+    }
+   ],
+   "nodes": [
+    "ai-net-switch"
+   ],
+   "sources": [
+    {
+     "title": "智邦 2026 年 6 月营收创新高",
+     "url": "https://www.fxbaogao.com/detail/5514303",
+     "asOf": "2026-07"
+    },
+    {
+     "title": "Accton 公司概况",
+     "url": "https://en.wikipedia.org/wiki/Accton",
+     "asOf": "2025-12"
+    }
+   ]
+  },
+  {
+   "id": "co-innolight",
+   "name": "中际旭创",
+   "nameEn": "InnoLight",
+   "ticker": "300308.SZ",
+   "exchange": "SZSE",
+   "hq": "中国 苏州/烟台",
+   "founded": "2008",
+   "website": "https://www.innolight.com",
+   "role": "全球光模块龙头",
+   "strength": "800G/1.6T 高速光模块出货全球领先，深度绑定 NVIDIA 与北美云厂；硅光自研与泰国产能布局，2025 年归母净利预增 89.5%-128.2%，并推进 H 股上市。",
+   "focus": "2025-2026 年 1.6T 光模块规模交付、800G 持续放量，泰国工厂扩产应对关税风险，硅光与 CPO 光引擎同步预研。",
+   "products": [
+    "800G OSFP",
+    "1.6T OSFP-XD",
+    "硅光模块",
+    "CPO 光引擎",
+    "LPO 模块"
+   ],
+   "metrics": [
+    {
+     "label": "2025 归母净利",
+     "value": "98-118 亿元，同比 +89.5%~128.2%（预告）"
+    },
+    {
+     "label": "2025 扣非净利",
+     "value": "97-117 亿元（预告）"
+    }
+   ],
+   "nodes": [
+    "ai-optical"
+   ],
+   "sources": [
+    {
+     "title": "中际旭创 2025 业绩预告与 1.6T 放量",
+     "url": "https://www.c-fol.net/m/news/view.php?id=20260202160802",
+     "asOf": "2026-02"
+    },
+    {
+     "title": "光模块三剑客 2025 业绩预告",
+     "url": "https://api3.cls.cn/share/article/2276707?os=android&sv=880",
+     "asOf": "2026-02"
+    }
+   ]
+  },
+  {
+   "id": "co-eoptolink",
+   "name": "新易盛",
+   "nameEn": "Eoptolink",
+   "ticker": "300502.SZ",
+   "exchange": "SZSE",
+   "hq": "中国 成都",
+   "founded": "2008",
+   "website": "https://www.eoptolink.com",
+   "role": "高速光模块第二大厂",
+   "strength": "800G/1.6T 产品线齐备，成本与交付响应快，切入北美云厂与 AI 集群；2025 年归母净利 94-99 亿元（+231%~249%），盈利弹性大于规模。",
+   "focus": "2025-2026 年 1.6T 产品放量、泰国基地扩产；靠高毛利与快速产能响应争夺北美云厂份额，是国内光模块盈利弹性最高的标的。",
+   "products": [
+    "800G 光模块",
+    "1.6T 光模块",
+    "相干光模块",
+    "LPO/硅光模块"
+   ],
+   "metrics": [
+    {
+     "label": "2025 归母净利",
+     "value": "94-99 亿元，同比 +231%~249%（预告）"
+    },
+    {
+     "label": "2025 扣非净利",
+     "value": "93.67-98.67 亿元（预告）"
+    }
+   ],
+   "nodes": [
+    "ai-optical"
+   ],
+   "sources": [
+    {
+     "title": "新易盛 2025 年归母净利 94-99 亿元",
+     "url": "https://www.nbd.com.cn/articles/2026-01-31/4244179.html",
+     "asOf": "2026-01"
+    },
+    {
+     "title": "光模块三剑客 2025 业绩预告",
+     "url": "https://api3.cls.cn/share/article/2276707?os=ios&sv=864",
+     "asOf": "2026-02"
+    }
+   ]
+  },
+  {
+   "id": "co-accelink",
+   "name": "光迅科技",
+   "nameEn": "Accelink",
+   "ticker": "002281.SZ",
+   "exchange": "SZSE",
+   "hq": "中国 武汉",
+   "founded": "2001",
+   "website": "https://www.accelink.com",
+   "role": "国内光器件/光模块垂直一体化",
+   "strength": "覆盖光芯片、器件与模块全链条，800G/1.6T 数通产品出货，国内云厂中标份额领先；受国内 AI 资本开支驱动，2025 年营收稳步增长。",
+   "focus": "2025-2026 年数通光模块需求激增、国内云厂资本开支加大，800G/1.6T 产品及光芯片自研比例提升。",
+   "products": [
+    "800G 光模块",
+    "1.6T 光模块",
+    "光芯片",
+    "光器件",
+    "WDM 传输"
+   ],
+   "metrics": [
+    {
+     "label": "数通光模块速率",
+     "value": "覆盖 100G-1.6T（2025）"
+    },
+    {
+     "label": "2025 业绩驱动",
+     "value": "AI 算力投资下数通需求激增"
+    }
+   ],
+   "nodes": [
+    "ai-optical"
+   ],
+   "sources": [
+    {
+     "title": "光迅科技 2025 年年度报告",
+     "url": "https://money.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?stockid=002281&id=12145451",
+     "asOf": "2026-04"
+    },
+    {
+     "title": "光迅科技 2025 半年报：数据中心光模块支持 1.6T",
+     "url": "http://static.cninfo.com.cn/finalpage/2025-08-28/1224600367.pdf",
+     "asOf": "2025-08"
+    }
+   ]
+  },
+  {
+   "id": "co-coherent",
+   "name": "Coherent",
+   "nameEn": "Coherent Corp.",
+   "ticker": "COHR",
+   "exchange": "NYSE",
+   "hq": "美国 匹兹堡",
+   "founded": "1971",
+   "website": "https://www.coherent.com",
+   "role": "光芯片与光模块全栈",
+   "strength": "全球激光器与光通信器件龙头，200G EML、VCSEL 与 800G/1.6T 模块垂直整合，FY2025 营收约 58 亿美元（+23%）；同时布局碳化硅与工业激光。",
+   "focus": "2025-2026 年扩大 200G EML 与 1.6T 光模块产能，受益 AI 数据中心光互联需求；在美系云厂「去中国化」采购中份额提升。",
+   "products": [
+    "200G EML",
+    "800G/1.6T 光模块",
+    "VCSEL",
+    "光收发器件",
+    "碳化硅衬底"
+   ],
+   "metrics": [
+    {
+     "label": "FY2025 营收",
+     "value": "约 58.1 亿美元，同比 +23%"
+    },
+    {
+     "label": "FY2025 GAAP 毛利率",
+     "value": "35.2%（+424bps）"
+    }
+   ],
+   "nodes": [
+    "ai-optical"
+   ],
+   "sources": [
+    {
+     "title": "Coherent FY2025 业绩",
+     "url": "https://markets.financialcontent.com/worldnow/article/gnwcq-2025-8-13-coherent-corp-reports-fourth-quarter-and-full-year-fiscal-2025-results",
+     "asOf": "2025-08"
+    },
+    {
+     "title": "FCC 拟禁中国光模块的影响分析",
+     "url": "https://counterpointresearch.com/en/insights/fcc-china-ban-ai-component",
+     "asOf": "2025-12"
+    }
+   ]
+  },
+  {
+   "id": "co-lumentum",
+   "name": "Lumentum",
+   "nameEn": "Lumentum",
+   "ticker": "LITE",
+   "exchange": "NASDAQ",
+   "hq": "美国 圣何塞",
+   "founded": "2015",
+   "website": "https://www.lumentum.com",
+   "role": "高速 EML/激光器芯片",
+   "strength": "200G EML 与高速激光器芯片核心供应商，直接受益 800G/1.6T 模块放量；2025 年 EML 产能扩产约 40%、2026 年再扩 40%，供应仍偏紧。",
+   "focus": "2025-2026 年激进扩产 200G EML 与 CW 激光器，Q1 FY2026 营收约 5.34 亿美元；但产能爬坡与良率决定业绩弹性。",
+   "products": [
+    "200G EML",
+    "高速 VCSEL",
+    "CW 激光器",
+    "光通信器件",
+    "工业激光"
+   ],
+   "metrics": [
+    {
+     "label": "FQ1 2026 营收",
+     "value": "5.338 亿美元"
+    },
+    {
+     "label": "200G EML 产能",
+     "value": "2025 年 +40%、2026 年再 +40%"
+    }
+   ],
+   "nodes": [
+    "ai-optical"
+   ],
+   "sources": [
+    {
+     "title": "Lumentum 2026 财年 Q1 业绩",
+     "url": "https://www.lumentum.com/en/media-room/news-releases/lumentum-announces-first-quarter-fiscal-year-2026-financial-results",
+     "asOf": "2025-11"
+    },
+    {
+     "title": "光网络业绩回顾：Lumentum EML 扩产",
+     "url": "https://industrialanalyst.substack.com/p/optical-networking-earnings-recap",
+     "asOf": "2025-12"
+    }
+   ]
+  },
+  {
+   "id": "co-fabrinet",
+   "name": "Fabrinet",
+   "nameEn": "Fabrinet",
+   "ticker": "FN",
+   "exchange": "NYSE",
+   "hq": "泰国 曼谷",
+   "founded": "1999",
+   "website": "https://www.fabrinet.com",
+   "role": "光模块与精密制造代工",
+   "strength": "为 Coherent、Lumentum、NVIDIA 等代工光模块与精密器件，泰国基地规模与良率壁垒显著；FY2026 Q1 营收约 9.78 亿美元，AI 数通代工订单饱满。",
+   "focus": "2025-2026 年 800G/1.6T 光模块代工与 NVIDIA 光器件/液冷部件代工同步扩张，泰国与北美产能布局规避关税。",
+   "products": [
+    "800G/1.6T 光模块代工",
+    "光器件封装",
+    "精密光学",
+    "液冷/服务器部件代工"
+   ],
+   "metrics": [
+    {
+     "label": "FY2026 Q1 营收",
+     "value": "9.781 亿美元，同比 +21.6%"
+    },
+    {
+     "label": "FY2026 Q1 EPS",
+     "value": "创纪录（2025-11）"
+    }
+   ],
+   "nodes": [
+    "ai-optical"
+   ],
+   "sources": [
+    {
+     "title": "Fabrinet FY2026 Q1 业绩",
+     "url": "https://www.stocktitan.net/news/FN/fabrinet-announces-first-quarter-fiscal-year-2026-financial-y1qry14m0i8r.html",
+     "asOf": "2025-11"
+    },
+    {
+     "title": "Fabrinet FY2026 Q2 业绩发布",
+     "url": "https://www.barchart.com/story/news/37366525/fabrinet-announces-second-quarter-fiscal-year-2026-financial-results",
+     "asOf": "2026-02"
+    }
+   ]
+  },
+  {
+   "id": "co-tfc",
+   "name": "天孚通信",
+   "nameEn": "TFC Communication",
+   "ticker": "300394.SZ",
+   "exchange": "SZSE",
+   "hq": "中国 苏州",
+   "founded": "2005",
+   "website": "https://www.tfcoptics.com",
+   "role": "光器件平台（无源+有源）",
+   "strength": "光引擎、透镜、隔离器等无源器件及有源封装，客户覆盖光模块厂与 AI 集群；2025 年营收 51.63 亿元（+58.8%），有源光器件增速更高。",
+   "focus": "2025-2026 年 800G/1.6T 光引擎与有源器件放量，靠高精度无源器件与光引擎代工切入 CPO 供应链。",
+   "products": [
+    "光引擎",
+    "无源光器件",
+    "隔离器/透镜",
+    "有源器件封装",
+    "CPO 配套"
+   ],
+   "metrics": [
+    {
+     "label": "2025 营收",
+     "value": "51.63 亿元，同比 +58.79%"
+    },
+    {
+     "label": "2025 归母净利",
+     "value": "20.17 亿元，同比 +50.15%"
+    }
+   ],
+   "nodes": [
+    "ai-optical"
+   ],
+   "sources": [
+    {
+     "title": "天孚通信 2025 年报",
+     "url": "https://gg.cfi.cn/ybdata.aspx?id=20260424000272",
+     "asOf": "2026-04"
+    },
+    {
+     "title": "天孚通信 2025 营收 51.63 亿元",
+     "url": "https://api.laoyaoba.com/n/1008136",
+     "asOf": "2026-04"
+    }
+   ]
+  },
+  {
+   "id": "co-foxconn",
+   "name": "工业富联",
+   "nameEn": "Foxconn Industrial Internet",
+   "ticker": "601138.SH",
+   "exchange": "SSE",
+   "hq": "中国 深圳",
+   "founded": "2015",
+   "website": "https://www.fii-foxconn.com",
+   "role": "AI 服务器 ODM 龙头（NVIDIA 核心代工）",
+   "strength": "NVIDIA GB200/GB300 整柜与 GPU 基板核心代工，同时供 AI 交换机与液冷组件；2025 年营收 +48.2%、净利 +52.0%，AI 服务器营收增超 3 倍，市值破万亿。",
+   "focus": "2025-2026 年 GB300 整柜与 Rubin 平台代工放量，800G 交换机同步增长；产能向墨西哥/东南亚布局以应对关税。",
+   "products": [
+    "GB200/GB300 整柜",
+    "GPU 基板",
+    "AI 服务器",
+    "800G 交换机",
+    "液冷组件"
+   ],
+   "metrics": [
+    {
+     "label": "2025 营收",
+     "value": "同比 +48.22%"
+    },
+    {
+     "label": "2025 归母净利",
+     "value": "同比 +51.98%"
+    },
+    {
+     "label": "2025H1 营收",
+     "value": "3607.6 亿元，同比 +35.6%"
+    }
+   ],
+   "nodes": [
+    "ai-server"
+   ],
+   "sources": [
+    {
+     "title": "工业富联 2025 年报点评：AI 服务器营收增超 3 倍",
+     "url": "https://www.fxbaogao.com/detail/5295959",
+     "asOf": "2026-03"
+    },
+    {
+     "title": "工业富联市值破万亿",
+     "url": "https://www.nbd.com.cn/articles/2025-08-29/4040524.html",
+     "asOf": "2025-08"
+    }
+   ]
+  },
+  {
+   "id": "co-inspur",
+   "name": "浪潮信息",
+   "nameEn": "Inspur Information",
+   "ticker": "000977.SZ",
+   "exchange": "SZSE",
+   "hq": "中国 济南",
+   "founded": "1998",
+   "website": "https://www.inspur.com",
+   "role": "中国 AI 服务器龙头",
+   "strength": "国内 AI 服务器份额领先，JDM 模式绑定互联网与运营商客户，全球服务器出货居前；2025 年营收 1647.8 亿元（+43.25%），但净利率低、利润弹性弱于 ODM 同行。",
+   "focus": "2025-2026 年受益国内云厂与运营商智算招标，AI 服务器收入高增；推进液冷整机柜与国产芯片适配，但竞争加剧压制毛利。",
+   "products": [
+    "AI 服务器",
+    "GPU 服务器",
+    "液冷整机柜",
+    "JDM 定制服务器",
+    "边缘服务器"
+   ],
+   "metrics": [
+    {
+     "label": "2025 营收",
+     "value": "1647.82 亿元，同比 +43.25%"
+    },
+    {
+     "label": "2025 归母净利",
+     "value": "24.13 亿元，同比 +5.20%"
+    }
+   ],
+   "nodes": [
+    "ai-server"
+   ],
+   "sources": [
+    {
+     "title": "浪潮信息 2025 年营收增长 43.25%",
+     "url": "https://www.ijiwei.com/n/1011101",
+     "asOf": "2026-04"
+    },
+    {
+     "title": "浪潮信息 2025 年报点评",
+     "url": "https://gg.cfi.cn/ybdata.aspx?id=20260429000124",
+     "asOf": "2026-04"
+    }
+   ]
+  },
+  {
+   "id": "co-supermicro",
+   "name": "超微电脑",
+   "nameEn": "Supermicro",
+   "ticker": "SMCI",
+   "exchange": "NASDAQ",
+   "hq": "美国 圣何塞",
+   "founded": "1993",
+   "website": "https://www.supermicro.com",
+   "role": "AI 服务器与整柜 ODM/品牌",
+   "strength": "模块化 Building Block 与快速交付能力，深度适配 NVIDIA HGX/GB200；FY2025 Q4 营收 58 亿美元，但毛利率仅约 9.5%，价格竞争与盈利质量承压。",
+   "focus": "2025-2026 年 GB200/GB300 整柜交付放量，液冷 DLC 方案与硅谷产能扩张；但面临 Dell/HPE 与台系 ODM 双向挤压。",
+   "products": [
+    "GPU 服务器",
+    "GB200/GB300 整柜",
+    "DLC 液冷",
+    "Building Block 方案",
+    "存储服务器"
+   ],
+   "metrics": [
+    {
+     "label": "FY2025 Q4 营收",
+     "value": "58 亿美元（2025-08）"
+    },
+    {
+     "label": "FY2025 Q4 毛利率",
+     "value": "约 9.5%"
+    }
+   ],
+   "nodes": [
+    "ai-server"
+   ],
+   "sources": [
+    {
+     "title": "Super Micro 2025 财年 Q4 业绩",
+     "url": "https://ir.supermicro.com/news/news-details/2025/Supermicro-Announces-Fourth-Quarter-and-Full-Fiscal-Year-2025-Financial-Results/default.aspx",
+     "asOf": "2025-08"
+    },
+    {
+     "title": "Super Micro 业绩指引超预期",
+     "url": "https://www.investing.com/news/stock-market-news/super-micro-forecasts-quarterly-revenue-above-estimates-on-strong-ai-server-demand-4996409",
+     "asOf": "2025-11"
+    }
+   ]
+  },
+  {
+   "id": "co-dell",
+   "name": "戴尔科技",
+   "nameEn": "Dell Technologies",
+   "ticker": "DELL",
+   "exchange": "NYSE",
+   "hq": "美国 得州朗德罗克",
+   "founded": "1984",
+   "website": "https://www.dell.com",
+   "role": "AI 服务器与企业级方案",
+   "strength": "全球企业级服务器与存储龙头，FY2026 AI 服务器订单约 640 亿美元，xAI/云厂大单驱动；通过「AI Factory」与专业服务差异化，利润率高但交付弹性弱于台系 ODM。",
+   "focus": "2025-2026 年 AI 服务器订单与积压高增，推出 GB200/GB300 整柜与液冷方案，目标从云厂大单延伸至企业私有 AI 集群。",
+   "products": [
+    "PowerEdge XE 系列",
+    "GB200/GB300 整柜",
+    "AI Factory",
+    "PowerScale 存储",
+    "液冷方案"
+   ],
+   "metrics": [
+    {
+     "label": "FY2026 AI 服务器订单",
+     "value": "约 640 亿美元"
+    },
+    {
+     "label": "FY2026 营收增长",
+     "value": "约 39%（AI 驱动）"
+    }
+   ],
+   "nodes": [
+    "ai-server"
+   ],
+   "sources": [
+    {
+     "title": "Dell 2026 财年 AI 服务器订单 640 亿美元",
+     "url": "https://www.analyticsinsight.net/news/dells-fiscal-2026-earnings-exceed-expectations-fueled-by-64b-in-ai-server-orders-and-39-growth",
+     "asOf": "2026-02"
+    },
+    {
+     "title": "Dell Technologies 公司概况 2026",
+     "url": "https://www.thecodew.com/p/dell-technologies-company-profile-2026.html",
+     "asOf": "2026-10"
+    }
+   ]
+  },
+  {
+   "id": "co-hpe",
+   "name": "慧与",
+   "nameEn": "Hewlett Packard Enterprise",
+   "ticker": "HPE",
+   "exchange": "NYSE",
+   "hq": "美国 休斯顿",
+   "founded": "2015",
+   "website": "https://www.hpe.com",
+   "role": "企业 AI 服务器与网络全栈",
+   "strength": "ProLiant/Cray 液冷超算与 GreenLake 订阅模式，2025 年 Cloud & AI 营收 113 亿美元（+68.6%），并完成 Juniper 收购补齐网络；企业客户与主权 AI 是差异化。",
+   "focus": "2025-2026 年 AI 服务器与 Cloud & AI 营收高增、完成 Juniper 整合，推进液冷超算与企业私有 AI 方案，挑战 Dell 的企业份额。",
+   "products": [
+    "ProLiant GPU 服务器",
+    "Cray 液冷超算",
+    "GreenLake 订阅",
+    "Juniper 网络",
+    "AI Factory"
+   ],
+   "metrics": [
+    {
+     "label": "2025Q4 Cloud & AI 营收",
+     "value": "113 亿美元，同比 +68.6%"
+    },
+    {
+     "label": "2025Q4 服务器营收",
+     "value": "88 亿美元，同比 +95%"
+    }
+   ],
+   "nodes": [
+    "ai-server"
+   ],
+   "sources": [
+    {
+     "title": "HPE 财报：Cloud & AI 营收 113 亿美元",
+     "url": "https://investors.hpe.com/",
+     "asOf": "2025-12"
+    },
+    {
+     "title": "HPE 上调指引，AI 需求带动营收利润",
+     "url": "https://www.wsj.com/business/earnings/hpe-lifts-outlook-as-ai-demand-boosts-revenue-profit-1ae221df",
+     "asOf": "2025-12"
+    },
+    {
+     "title": "HPE 与 Juniper 并购网络直播",
+     "url": "https://www.businesswire.com/news/home/20250707632513/en/Hewlett-Packard-Enterprise-to-Present-Live-Audio-Webcast-on-Juniper-Networks-Acquisition",
+     "asOf": "2025-07"
+    }
+   ]
+  },
+  {
+   "id": "co-lenovo",
+   "name": "联想集团",
+   "nameEn": "Lenovo",
+   "ticker": "0992.HK",
+   "exchange": "HKEX",
+   "hq": "中国 北京/香港",
+   "founded": "1984",
+   "website": "https://www.lenovo.com",
+   "role": "全球 AI 服务器与 AI 终端",
+   "strength": "服务器全球前三，2025/26 财年 AI 服务器收入 +50%、订单储备超 1400 亿元；通过 ISG 与云厂/主权 AI 项目扩量，但海外 AI 服务器份额仍低于 Dell/Supermicro。",
+   "focus": "2025-2026 年 AI 服务器与液冷方案放量，推进「混合式 AI」与海外云厂/主权 AI 项目，AI 相关收入占比升至约三分之一。",
+   "products": [
+    "ThinkSystem 服务器",
+    "Neptune 液冷",
+    "AI 服务器",
+    "AI PC",
+    "ISG 基础设施"
+   ],
+   "metrics": [
+    {
+     "label": "2025/26 财年营收",
+     "value": "约 5899 亿元，同比 +20.3%"
+    },
+    {
+     "label": "AI 服务器收入",
+     "value": "同比 +50%，订单储备超 1400 亿元"
+    }
+   ],
+   "nodes": [
+    "ai-server"
+   ],
+   "sources": [
+    {
+     "title": "财报季中国 AI 服务器三强交卷",
+     "url": "https://field.10jqka.com.cn/20260525/c676955430.shtml",
+     "asOf": "2026-05"
+    },
+    {
+     "title": "联想 2025/26 财年业绩",
+     "url": "https://zhongli-tech.com/new/779465295721942016",
+     "asOf": "2026-05"
+    }
+   ]
+  },
+  {
+   "id": "co-odm-quanta",
+   "name": "广达电脑",
+   "nameEn": "Quanta Computer",
+   "ticker": "2382.TW",
+   "exchange": "TWSE",
+   "hq": "中国台湾 桃园",
+   "founded": "1988",
+   "website": "https://www.quantatw.com",
+   "role": "云厂 AI 服务器 ODM",
+   "strength": "云服务器与 AI 整柜主力 ODM，2025 年 11 月营收同比 +36.5%，北美云厂客户集中；QCT 子公司提供 GB200 NVL72 整柜，液冷装配与规模制造是壁垒。",
+   "focus": "2025-2026 年 GB200/GB300 整柜放量与液冷产能扩张，QCT 已交付首批 GB200 NVL72；客户涵盖北美云厂与 NVIDIA 渠道。",
+   "products": [
+    "GB200 NVL72 整柜",
+    "AI 服务器",
+    "液冷机柜",
+    "云服务器",
+    "边缘计算"
+   ],
+   "metrics": [
+    {
+     "label": "2025 年 11 月营收",
+     "value": "同比 +36.5%，创单月新高"
+    },
+    {
+     "label": "GB200 NVL72",
+     "value": "QCT 已首批出货（2025-05）"
+    }
+   ],
+   "nodes": [
+    "ai-server"
+   ],
+   "sources": [
+    {
+     "title": "AI 服务器代工三巨头 11 月业绩创新高",
+     "url": "https://wallstreetcn.com/articles/3761062",
+     "asOf": "2025-12"
+    },
+    {
+     "title": "QCT 首批 NVIDIA GB200 NVL72 出货",
+     "url": "https://www.qct.io/Press-Releases/index/PR/Server/QCT-Announces-First-Shipment-of-its-NVIDIA-GB200-NVL72-System/1/",
+     "asOf": "2025-05"
+    }
+   ]
+  },
+  {
+   "id": "co-wistron",
+   "name": "纬创资通",
+   "nameEn": "Wistron",
+   "ticker": "3231.TW",
+   "exchange": "TWSE",
+   "hq": "中国台湾 新竹",
+   "founded": "2001",
+   "website": "https://www.wistron.com",
+   "role": "AI 服务器 ODM 与 GPU 基板",
+   "strength": "为北美云厂与 NVIDIA 代工 AI 服务器与 GPU 模组，2025 年 11 月营收同比 +194.6%，增速领跑台系 ODM；AI 服务器营收占比快速提升，但客户集中度高。",
+   "focus": "2025-2026 年 GB200/GB300 GPU 模组与整柜代工放量，2025 年 11 月营收同比 +194.6%；扩产集中在台湾与墨西哥。",
+   "products": [
+    "AI 服务器",
+    "GPU 模组/基板",
+    "GB200 整柜",
+    "云服务器"
+   ],
+   "metrics": [
+    {
+     "label": "2025 年 11 月营收",
+     "value": "同比 +194.6%，AI 服务器出货创新高"
+    }
+   ],
+   "nodes": [
+    "ai-server"
+   ],
+   "sources": [
+    {
+     "title": "AI 服务器代工三巨头 11 月业绩创新高",
+     "url": "https://wallstreetcn.com/articles/3761062",
+     "asOf": "2025-12"
+    },
+    {
+     "title": "英业达、广达、纬创 AI 服务器营收",
+     "url": "https://www.chinaflashmarket.com/a/182713",
+     "asOf": "2026-10"
+    }
+   ]
+  },
+  {
+   "id": "co-alibaba",
+   "name": "阿里巴巴",
+   "nameEn": "Alibaba Group",
+   "ticker": "9988.HK",
+   "exchange": "HKEX",
+   "hq": "中国 杭州",
+   "founded": "1999",
+   "website": "https://www.alibabagroup.com",
+   "role": "中国最大云厂 + 三年 3800 亿 AI 基建",
+   "strength": "阿里云国内份额第一，2025 年宣布未来三年投入超 3800 亿元建设云与 AI 硬件基础设施，通义千问带动推理算力需求；自研磐久与国产芯片并行，AIDC 扩张激进。",
+   "focus": "2025-2026 年执行三年 3800 亿元 AI 基建计划，扩建智算园区与液冷 AIDC；通义千问开源生态与云收入加速形成正循环。",
+   "products": [
+    "阿里云",
+    "通义千问",
+    "磐久服务器",
+    "AIDC 智算中心",
+    "含光/玄铁芯片"
+   ],
+   "metrics": [
+    {
+     "label": "三年 AI 基建投入",
+     "value": "超 3800 亿元（2025-2028）"
+    },
+    {
+     "label": "国内云份额",
+     "value": "第一（E）"
+    }
+   ],
+   "nodes": [
+    "ai-datacenter"
+   ],
+   "sources": [
+    {
+     "title": "阿里未来三年投入超 3800 亿元建云与 AI 基建",
+     "url": "https://www.cls.cn/detail/1951664",
+     "asOf": "2025-02"
+    },
+    {
+     "title": "阿里加码 AI 和云基建",
+     "url": "https://www.stcn.com/article/detail/1543972.html",
+     "asOf": "2025-02"
+    }
+   ]
+  },
+  {
+   "id": "co-tencent",
+   "name": "腾讯",
+   "nameEn": "Tencent",
+   "ticker": "0700.HK",
+   "exchange": "HKEX",
+   "hq": "中国 深圳",
+   "founded": "1998",
+   "website": "https://www.tencent.com",
+   "role": "云与社交 AI 算力",
+   "strength": "腾讯云与混元大模型驱动资本开支，2025 年单季资本开支约 528 亿元并加算力预付款；以 CPU/GPU 自建与租赁并行，AIDC 与液冷改造加速，资本纪律较阿里更审慎。",
+   "focus": "2025-2026 年大幅上调 AI 资本开支与算力预付款，混元大模型接入微信/游戏生态带动推理需求，Q4 资本开支同比大幅增长。",
+   "products": [
+    "腾讯云",
+    "混元大模型",
+    "智算中心",
+    "微信 AI",
+    "GPU 租赁"
+   ],
+   "metrics": [
+    {
+     "label": "2025Q2 资本开支",
+     "value": "约 528 亿元 + 514 亿元算力预付款"
+    },
+    {
+     "label": "2025 年资本开支",
+     "value": "创历史新高（E）"
+    }
+   ],
+   "nodes": [
+    "ai-datacenter"
+   ],
+   "sources": [
+    {
+     "title": "腾讯 847 亿资本开支的机遇与隐忧",
+     "url": "https://www.cls.cn/detail/2454916",
+     "asOf": "2025-08"
+    },
+    {
+     "title": "腾讯资本开支猛增",
+     "url": "https://www.geekpark.net/news/374302",
+     "asOf": "2026-04"
+    }
+   ]
+  },
+  {
+   "id": "co-gds",
+   "name": "万国数据",
+   "nameEn": "GDS Holdings",
+   "ticker": "GDS",
+   "exchange": "NASDAQ",
+   "hq": "中国 上海",
+   "founded": "2007",
+   "website": "https://www.gds-services.com",
+   "role": "中国领先第三方 IDC 运营商",
+   "strength": "运营与在建规模居中国第三方 IDC 前列，客户以阿里、腾讯等云厂为主；2025 年业绩扭亏，分拆国际业务 GDS International 并发行 REITs，向 AIDC 与海外扩张。",
+   "focus": "2025-2026 年 AIDC 订单与海外（东南亚）扩张加速，发行数据中心公募 REITs 改善资产负债表；国内新增供给受电力指标约束。",
+   "products": [
+    "AIDC 数据中心",
+    "批发型 IDC",
+    "GDS International",
+    "智算中心",
+    "数据中心 REITs"
+   ],
+   "metrics": [
+    {
+     "label": "2025Q2 净收入",
+     "value": "29.00 亿元，同比稳健增长"
+    },
+    {
+     "label": "2025 全年",
+     "value": "扭亏为盈（E）"
+    }
+   ],
+   "nodes": [
+    "ai-datacenter"
+   ],
+   "sources": [
+    {
+     "title": "万国数据 2025Q2 财报",
+     "url": "https://www.gds-services.com/zh_cn/newsshow_322.html",
+     "asOf": "2025-08"
+    },
+    {
+     "title": "万国数据 2025 全年业绩回顾",
+     "url": "https://wenxuan.news/economy/20802.html",
+     "asOf": "2026-03"
+    }
+   ]
+  },
+  {
+   "id": "co-vnet",
+   "name": "世纪互联",
+   "nameEn": "VNET Group",
+   "ticker": "VNET",
+   "exchange": "NASDAQ",
+   "hq": "中国 北京",
+   "founded": "1996",
+   "website": "https://www.21vianet.com",
+   "role": "中国第三方 IDC 与智算中心",
+   "strength": "国内第一批美股 IDC 上市企业，2025 年营收 99.5 亿元，批发型订单与智算中心转型；与 Neolink 等布局 GPU 算力服务，规模小于万国数据但灵活度高。",
+   "focus": "2025-2026 年批发型 IDC 与智算中心订单增长，Q4 营收同比 +19.6%；推进 GPU 算力服务与绿色低碳数据中心改造。",
+   "products": [
+    "批发型 IDC",
+    "智算中心",
+    "GPU 算力服务",
+    "云交换"
+   ],
+   "metrics": [
+    {
+     "label": "2025 全年营收",
+     "value": "99.5 亿元"
+    },
+    {
+     "label": "2025Q4 营收",
+     "value": "26.9 亿元，同比 +19.6%"
+    }
+   ],
+   "nodes": [
+    "ai-datacenter"
+   ],
+   "sources": [
+    {
+     "title": "世纪互联 2025Q4 及全年财报",
+     "url": "https://www.21vbluecloud.com/vnet-group-releases-q4-and-full-year-2025-financial-report/",
+     "asOf": "2026-03"
+    },
+    {
+     "title": "世纪互联 2025Q1 业绩说明会",
+     "url": "https://www.fxbaogao.com/detail/4882458",
+     "asOf": "2025-05"
+    }
+   ]
+  },
+  {
+   "id": "co-runze",
+   "name": "润泽科技",
+   "nameEn": "Runze Technology",
+   "ticker": "300442.SZ",
+   "exchange": "SZSE",
+   "hq": "中国 河北廊坊",
+   "founded": "2007",
+   "website": "https://www.runzetech.com",
+   "role": "AIDC 园区运营商（廊坊/平湖/大湾区）",
+   "strength": "园区级高等级 AIDC，廊坊、平湖、惠州等地自建大规模低 PUE 园区，承接字节等客户；2025 年营收 56.74 亿元（+30%），AIDC 收入占比过半，并探索海外与 REITs。",
+   "focus": "2025-2026 年 AIDC 业务高速增长并开启出海，2025 年营收 56.74 亿元、净利大增；2026Q1 营收同比 +53.6%，廊坊/平湖园区持续交付。",
+   "products": [
+    "AIDC 智算中心",
+    "IDC 数据中心",
+    "液冷园区",
+    "算力租赁",
+    "海外 AIDC"
+   ],
+   "metrics": [
+    {
+     "label": "2025 营收",
+     "value": "56.74 亿元，同比 +29.99%"
+    },
+    {
+     "label": "2025 归母净利",
+     "value": "50.50 亿元（含 REIT 处置收益 37.51 亿）"
+    }
+   ],
+   "nodes": [
+    "ai-datacenter"
+   ],
+   "sources": [
+    {
+     "title": "润泽科技 2025 年报：AIDC 业务高速增长",
+     "url": "https://quote.cfi.cn/ybdata.aspx?id=20260514000006",
+     "asOf": "2026-05"
+    },
+    {
+     "title": "润泽科技 2025 财报解读",
+     "url": "https://news.tielingcn.com/news/33663.html",
+     "asOf": "2026-04"
+    }
+   ]
+  },
+  {
+   "id": "co-coreweave",
+   "name": "CoreWeave",
+   "nameEn": "CoreWeave",
+   "ticker": "CRWV",
+   "exchange": "NASDAQ",
+   "hq": "美国 新泽西",
+   "founded": "2017",
+   "website": "https://www.coreweave.com",
+   "role": "全球最大纯 GPU 云",
+   "strength": "NVIDIA 投资并优先供货的纯 GPU 云，2025 年营收约 51 亿美元、积压订单 668 亿美元；客户包括微软/OpenAI 等，负债扩张与客户集中是主要风险（Q4 净亏）。",
+   "focus": "2025-2026 年产能扩张至数十万 GPU，积压订单约 668 亿美元（2027 年可见）；持续大额举债融资，Neocloud 龙头但现金流仍为负。",
+   "products": [
+    "GPU 集群租赁",
+    "CoreWeave Cloud",
+    "HGX/GB200 实例",
+    "Serverless 推理",
+    "AI 云平台"
+   ],
+   "metrics": [
+    {
+     "label": "2025 营收",
+     "value": "约 51 亿美元（Q4 15.7 亿，+110%）"
+    },
+    {
+     "label": "积压订单",
+     "value": "668 亿美元（2025 年末）"
+    },
+    {
+     "label": "Q4 净亏损",
+     "value": "EPS -0.94 美元"
+    }
+   ],
+   "nodes": [
+    "ai-neocloud"
+   ],
+   "sources": [
+    {
+     "title": "CoreWeave 2025Q4 及全年业绩",
+     "url": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000094/coreweave4q25earningspress.htm",
+     "asOf": "2026-02"
+    },
+    {
+     "title": "CoreWeave Q3 2025 业绩",
+     "url": "https://www.stocktitan.net/news/CRWV/core-weave-reports-strong-third-quarter-2025-cleos2cfu9y3.html",
+     "asOf": "2025-11"
+    },
+    {
+     "title": "CoreWeave 融资与积压订单",
+     "url": "https://www.coreweave.com/news/coreweave-advances-financing-strategy-to-fund-existing-backlog-through-2027",
+     "asOf": "2025-12"
+    }
+   ]
+  },
+  {
+   "id": "co-nebius",
+   "name": "Nebius",
+   "nameEn": "Nebius Group",
+   "ticker": "NBIS",
+   "exchange": "NASDAQ",
+   "hq": "荷兰 阿姆斯特丹",
+   "founded": "2024",
+   "website": "https://nebius.com",
+   "role": "欧洲 GPU 云新星（原 Yandex 海外业务）",
+   "strength": "继承 Yandex 工程团队与数据中心，在芬兰/美国扩建 GPU 集群；2025 年与微软签 174 亿美元协议、与 Meta 签约，营收高增但产能落地与资本开支压力大。",
+   "focus": "2025-2026 年与微软约 174 亿美元合作、与 Meta 签约，2025Q3 营收约 1.46 亿美元；加速在芬兰/美国建设 GW 级 AI 数据中心。",
+   "products": [
+    "Nebius AI Cloud",
+    "GPU 集群",
+    "AI Studio",
+    "推理服务",
+    "数据中心托管"
+   ],
+   "metrics": [
+    {
+     "label": "微软协议金额",
+     "value": "约 174 亿美元（2025-09）"
+    },
+    {
+     "label": "2025Q3 营收",
+     "value": "约 1.46 亿美元（E）"
+    }
+   ],
+   "nodes": [
+    "ai-neocloud"
+   ],
+   "sources": [
+    {
+     "title": "微软与 Nebius 签署 174 亿美元 AI 容量协议",
+     "url": "https://www.etcentric.org/microsoft-contracts-with-nebius-for-17-4-billion-in-ai-capacity/",
+     "asOf": "2025-09"
+    },
+    {
+     "title": "Nebius 2026Q3 业绩发布",
+     "url": "https://nebius.com/newsroom/nebius-reports-third-quarter-2026-financial-results",
+     "asOf": "2026-11"
+    },
+    {
+     "title": "Nebius 借微软/Meta 合约扩张",
+     "url": "https://www.marketscreener.com/news/nebius-leverages-microsoft-meta-contracts-for-ai-expansion-ce7d51dedf8ff520",
+     "asOf": "2026-01"
+    }
+   ]
+  },
+  {
+   "id": "co-crusoe",
+   "name": "Crusoe",
+   "nameEn": "Crusoe",
+   "ticker": "未上市",
+   "exchange": "—",
+   "hq": "美国 旧金山",
+   "founded": "2020",
+   "website": "https://www.crusoe.ai",
+   "role": "AI 工厂与 GPU 云",
+   "strength": "自建「AI factory」园区（德州/阿布扎比），提供 GPU 云与模块化数据中心，2025 年 E 轮 13.75 亿美元、2026 年 30 亿美元融资估值约 300 亿美元；能源与土地获取能力强。",
+   "focus": "2025-2026 年融资扩张并自建 GW 级 AI 园区，2025 年 Series E 13.75 亿美元（估值 >100 亿），2026 年 Series F 30 亿美元（估值约 300 亿）。",
+   "products": [
+    "Crusoe Cloud",
+    "AI Factory 园区",
+    "模块化数据中心",
+    "GPU 集群租赁",
+    "自备发电"
+   ],
+   "metrics": [
+    {
+     "label": "2025 Series E",
+     "value": "13.75 亿美元，估值 >100 亿美元"
+    },
+    {
+     "label": "2026 Series F",
+     "value": "30 亿美元，估值约 300 亿美元"
+    }
+   ],
+   "nodes": [
+    "ai-neocloud"
+   ],
+   "sources": [
+    {
+     "title": "Crusoe 13.75 亿美元 E 轮融资",
+     "url": "https://www.crusoe.ai/resources/newsroom/crusoe-announces-series-e-funding",
+     "asOf": "2025-10"
+    },
+    {
+     "title": "Crusoe 30 亿美元 F 轮融资",
+     "url": "https://dealroom.co/news/148809-crusoe-raises-3b-series-f-at-30b-valuation-to-build-ai-data-centres/",
+     "asOf": "2026-09"
+    }
+   ]
+  },
+  {
+   "id": "co-lambda",
+   "name": "Lambda",
+   "nameEn": "Lambda (Lambda Labs)",
+   "ticker": "未上市",
+   "exchange": "—",
+   "hq": "美国 旧金山",
+   "founded": "2012",
+   "website": "https://www.lambdalabs.com",
+   "role": "GPU 云与 AI 开发平台",
+   "strength": "面向 AI 开发者的 GPU 云与 Lambda Inference API，NVIDIA 参投；2025 年 H1 营收超 2.5 亿美元（Q2 超 1.4 亿），Series D 4.8 亿美元，规模小于 CoreWeave 但客户结构多元。",
+   "focus": "2025-2026 年营收高增并融资扩张，2025 年 H1 营收超 2.5 亿美元；主打开发者友好与推理 API，客户覆盖创业公司与研究机构。",
+   "products": [
+    "GPU 云",
+    "Lambda Inference API",
+    "1-Click Clusters",
+    "Lambda Chat"
+   ],
+   "metrics": [
+    {
+     "label": "2025 H1 营收",
+     "value": "超 2.5 亿美元（Q2 超 1.4 亿）"
+    },
+    {
+     "label": "2025 Series D",
+     "value": "4.8 亿美元（NVIDIA 参投）"
+    }
+   ],
+   "nodes": [
+    "ai-neocloud"
+   ],
+   "sources": [
+    {
+     "title": "Lambda Labs 营收与融资",
+     "url": "https://sacra.com/c/lambda-labs/",
+     "asOf": "2025-12"
+    },
+    {
+     "title": "Lambda 2025 年融资",
+     "url": "https://www.startengine.com/offering/lambda-labs-2",
+     "asOf": "2025-11"
+    }
+   ]
+  },
+  {
+   "id": "co-oracle",
+   "name": "甲骨文",
+   "nameEn": "Oracle",
+   "ticker": "ORCL",
+   "exchange": "NYSE",
+   "hq": "美国 奥斯汀",
+   "founded": "1977",
+   "website": "https://www.oracle.com",
+   "role": "OCI 云基础设施与 Stargate 承建",
+   "strength": "OCI 凭借高速 RDMA 网络与廉价 GPU 实例成为 OpenAI Stargate 主要合作方，2025 年与 OpenAI/SoftBank 扩至 5 个新站点；云收入高增，但资本开支与债务快速上升。",
+   "focus": "2025-2026 年 Stargate 新增 5 个数据中心站点、OCI 产能大幅扩张；与 OpenAI 的长期合约锁定收入，但订单执行与电力配套是风险。",
+   "products": [
+    "OCI 云",
+    "GPU 实例",
+    "Stargate 数据中心",
+    "Oracle Database",
+    "AI 推理服务"
+   ],
+   "metrics": [
+    {
+     "label": "Stargate 新增站点",
+     "value": "5 个（2025-09）"
+    },
+    {
+     "label": "OCI 定位",
+     "value": "OpenAI 主要算力承建方（E）"
+    }
+   ],
+   "nodes": [
+    "ai-neocloud"
+   ],
+   "sources": [
+    {
+     "title": "OpenAI、Oracle、SoftBank 扩展 Stargate 五个新站点",
+     "url": "https://group.softbank/en/news/press/20250924",
+     "asOf": "2025-09"
+    },
+    {
+     "title": "OpenAI、Oracle 扩展 Stargate",
+     "url": "https://www.bloomberg.com/news/articles/2025-09-23/openai-oracle-expand-stargate-with-5-new-data-center-sites-in-us",
+     "asOf": "2025-09"
+    }
+   ]
+  },
+  {
+   "id": "co-vertiv",
+   "name": "维谛技术",
+   "nameEn": "Vertiv",
+   "ticker": "VRT",
+   "exchange": "NYSE",
+   "hq": "美国 俄亥俄州",
+   "founded": "1946",
+   "website": "https://www.vertiv.com",
+   "role": "数据中心热管理与供电双龙头",
+   "strength": "全球数据中心温控与供电龙头，与 NVIDIA 联合开发 GB200 NVL72 液冷+电源参考架构；2025 年订单高增、积压创纪录，CDU/冷板/热管理全栈，但产能与交付节奏是瓶颈。",
+   "focus": "2025-2026 年订单与积压持续创纪录（Q3 订单同比 +60%），与 NVIDIA 联合推出 800V HVDC 与液冷参考架构，扩产应对交付。",
+   "products": [
+    "CDU 冷量分配单元",
+    "冷板液冷",
+    "UPS",
+    "HVDC 供电",
+    "热管理方案",
+    "预制模块化"
+   ],
+   "metrics": [
+    {
+     "label": "2025Q3 订单",
+     "value": "同比 +60%"
+    },
+    {
+     "label": "2025Q3 净销售额",
+     "value": "26.8 亿美元"
+    },
+    {
+     "label": "积压订单",
+     "value": "创纪录（2025-10）"
+    }
+   ],
+   "nodes": [
+    "ai-cooling",
+    "ai-power"
+   ],
+   "sources": [
+    {
+     "title": "Vertiv 2025Q3 订单 +60%",
+     "url": "https://www.stocktitan.net/news/VRT/vertiv-reports-strong-third-quarter-results-including-organic-orders-fw43pakedef7.html",
+     "asOf": "2025-11"
+    },
+    {
+     "title": "Vertiv 与 NVIDIA 联合开发 GB200 NVL72 供电与冷却方案",
+     "url": "https://www.vertiv.com/en-us/about/news-and-events/corporate-news/vertiv-codevelops-with-nvidia-complete-power-and-cooling-blueprint-for--nvidia-gb200-nvl72-platform/",
+     "asOf": "2025-03"
+    },
+    {
+     "title": "Vertiv 2025Q1 业绩",
+     "url": "https://aijourn.com/vertiv-reports-strong-first-quarter-2025-results/",
+     "asOf": "2025-04"
+    }
+   ]
+  },
+  {
+   "id": "co-delta",
+   "name": "台达电子",
+   "nameEn": "Delta Electronics",
+   "ticker": "2308.TW",
+   "exchange": "TWSE",
+   "hq": "中国台湾 台北",
+   "founded": "1971",
+   "website": "https://www.deltaww.com",
+   "role": "AI 电源与散热系统龙头",
+   "strength": "从电源起家，覆盖 AI 服务器电源、BBU、CDU、液冷散热与风扇，电源效率与垂直整合领先；2025 年集团营收约 5549 亿新台币（+32%），AI 电源与液冷占比快速提升。",
+   "focus": "2025-2026 年 AI 数据中心电源与散热需求爆发，2026Q1 合并营收约 1593.5 亿新台币（+34%），推进 800V HVDC 与液冷 CDU 方案。",
+   "products": [
+    "服务器电源",
+    "BBU",
+    "CDU",
+    "液冷散热",
+    "风扇",
+    "HVDC 电源"
+   ],
+   "metrics": [
+    {
+     "label": "2025 合并营收",
+     "value": "约 5549 亿新台币，同比 +32%"
+    },
+    {
+     "label": "2026Q1 合并营收",
+     "value": "约 1593.5 亿新台币，同比 +34%"
+    }
+   ],
+   "nodes": [
+    "ai-cooling",
+    "ai-power"
+   ],
+   "sources": [
+    {
+     "title": "台达电子 2025 年合并营收",
+     "url": "https://www.deltaww.com/en-US/investors/chairman-statement",
+     "asOf": "2026-03"
+    },
+    {
+     "title": "台达电 Q1 营收创新高：AI 电源需求爆发",
+     "url": "https://news.tvbs.com.tw/tech/3177081",
+     "asOf": "2026-05"
+    }
+   ]
+  },
+  {
+   "id": "co-envicool",
+   "name": "英维克",
+   "nameEn": "Envicool",
+   "ticker": "002837.SZ",
+   "exchange": "SZSE",
+   "hq": "中国 深圳",
+   "founded": "2005",
+   "website": "https://www.envicool.com",
+   "role": "中国液冷温控龙头",
+   "strength": "机房温控与液冷全链条（冷板、CDU、管路快接），产品进入 NVIDIA MGX 生态；2025 年营收 60.68 亿元（+32.2%），液冷成为 AI 数据中心核心引擎。",
+   "focus": "2025-2026 年液冷业务在 AI 数据中心放量，产品入列 NVIDIA MGX 生态；2025 年营收 60.68 亿元、净利 5.22 亿元，海外与运营商订单拓展。",
+   "products": [
+    "冷板液冷",
+    "CDU",
+    "快接头",
+    "机房温控",
+    "液冷机柜",
+    "浸没式方案"
+   ],
+   "metrics": [
+    {
+     "label": "2025 营收",
+     "value": "60.68 亿元，同比 +32.23%"
+    },
+    {
+     "label": "2025 归母净利",
+     "value": "5.22 亿元，同比 +15.30%"
+    }
+   ],
+   "nodes": [
+    "ai-cooling"
+   ],
+   "sources": [
+    {
+     "title": "英维克 2025 营收 60.68 亿元",
+     "url": "https://wallstreetcn.com/articles/3770437",
+     "asOf": "2026-04"
+    },
+    {
+     "title": "英维克：液冷龙头的成长轨迹",
+     "url": "https://zhuanlan.zhihu.com/p/1992913246169109342",
+     "asOf": "2025-12"
+    }
+   ]
+  },
+  {
+   "id": "co-shenling",
+   "name": "申菱环境",
+   "nameEn": "Shenling Environment",
+   "ticker": "301018.SZ",
+   "exchange": "SZSE",
+   "hq": "中国 佛山顺德",
+   "founded": "2000",
+   "website": "https://www.shenling.com",
+   "role": "数据中心液冷与专业空调",
+   "strength": "数据中心专业空调与液冷系统集成商，在手订单充沛，冷源/冷板/CDU 方案切入运营商与大厂；2025 年液冷业务蓄势，收入季节性明显、Q4 集中确认。",
+   "focus": "2025-2026 年液冷业务与在手订单加速，2026Q1 营收 6.17 亿元（季节性回落）；聚焦数据中心液冷与工业特种空调。",
+   "products": [
+    "数据中心液冷",
+    "冷源/CDU",
+    "精密空调",
+    "特种空调",
+    "液冷机柜"
+   ],
+   "metrics": [
+    {
+     "label": "2026Q1 营收",
+     "value": "6.17 亿元，同比 -1.8%"
+    },
+    {
+     "label": "在手订单",
+     "value": "充沛（2026-04）"
+    }
+   ],
+   "nodes": [
+    "ai-cooling"
+   ],
+   "sources": [
+    {
+     "title": "申菱环境 2026 一季报与液冷业务",
+     "url": "https://gg.cfi.cn/ybdata.aspx?id=20260429000806",
+     "asOf": "2026-04"
+    },
+    {
+     "title": "申菱环境：以冷技术精耕热市场",
+     "url": "https://www.hvacrhome.com/news/show.php?itemid=80242",
+     "asOf": "2025-12"
+    }
+   ]
+  },
+  {
+   "id": "co-gaolan",
+   "name": "高澜股份",
+   "nameEn": "Gaolan",
+   "ticker": "300499.SZ",
+   "exchange": "SZSE",
+   "hq": "中国 广州",
+   "founded": "2001",
+   "website": "https://www.gaolan.cn",
+   "role": "纯水冷却与液冷部件",
+   "strength": "电力电子纯水冷却起家，数据中心液冷产品覆盖冷板、流体连接件、CDU、TANK 与泵（澜科泵业）；2025 年营收 9.89 亿元（+43.1%），规模较小但部件自研。",
+   "focus": "2025-2026 年数据中心液冷收入高增（2025 营收 +43.1%），具备冷板式与浸没式方案及泵自研能力，但规模与客户仍处扩张期。",
+   "products": [
+    "冷板式液冷",
+    "浸没式液冷",
+    "CDU",
+    "液冷泵",
+    "流体连接件"
+   ],
+   "metrics": [
+    {
+     "label": "2025 营收",
+     "value": "9.89 亿元，同比 +43.09%"
+    },
+    {
+     "label": "2025 归母净利",
+     "value": "约 2838 万元"
+    }
+   ],
+   "nodes": [
+    "ai-cooling"
+   ],
+   "sources": [
+    {
+     "title": "高澜股份 2025 年度净利润约 2838 万元",
+     "url": "https://www.nbd.com.cn/articles/2026-04-23/4355113.html",
+     "asOf": "2026-04"
+    },
+    {
+     "title": "高澜股份：提供冷板与浸没式液冷方案",
+     "url": "https://www.nbd.com.cn/articles/2025-08-11/4007338.html",
+     "asOf": "2025-08"
+    }
+   ]
+  },
+  {
+   "id": "co-aura",
+   "name": "双鸿科技",
+   "nameEn": "Auras Technology",
+   "ticker": "3324.TW",
+   "exchange": "TWSE",
+   "hq": "中国台湾 新北",
+   "founded": "1991",
+   "website": "https://www.auras.com.tw",
+   "role": "台系 AI 液冷散热模组",
+   "strength": "散热模组转型 AI 液冷系统，2025 年营收 232.76 亿新台币（+47.6%）、EPS 创高，液冷占营收 Q4 逼近 4 成；已获 NVIDIA GB300 液冷订单，客户含北美云厂。",
+   "focus": "2025-2026 年液冷占营收比重升至约 4 成，取得 GB300 液冷订单并扩张产能；从模组厂转向系统级液冷方案商。",
+   "products": [
+    "液冷散热系统",
+    "冷板模组",
+    "散热模组",
+    "CDU",
+    "AI 服务器散热"
+   ],
+   "metrics": [
+    {
+     "label": "2025 营收",
+     "value": "232.76 亿新台币，同比 +47.6%"
+    },
+    {
+     "label": "2025 EPS",
+     "value": "28.26 新台币，历史新高"
+    }
+   ],
+   "nodes": [
+    "ai-cooling"
+   ],
+   "sources": [
+    {
+     "title": "双鸿 2025 营收与液冷转型",
+     "url": "https://www.pocket.tw/school/articles/6523/",
+     "asOf": "2026-03"
+    },
+    {
+     "title": "散热股带头冲：奇鋐、双鸿营收创新高",
+     "url": "https://www.sinotrade.com.tw/richclub/hotstock/%E6%95%A3%E7%86%B1%E8%82%A1%E5%B8%B6%E9%A0%AD%E8%A1%9D-%E5%A5%87%E9%8B%90%E9%9B%99%E9%B4%BB%E9%AB%98%E5%8A%9B9%E6%9C%88%E7%87%9F%E6%94%B6%E9%BD%8A%E5%89%B5%E6%96%B0%E9%AB%98-%E6%B6%B2%E5%86%B7%E5%95%86%E6%A9%9F%E9%BB%9E%E7%81%AB%E5%8F%B0%E8%82%A1%E4%BE%9B%E6%87%89%E9%8F%88--%E8%82%A1%E5%B8%82%E8%A9%B1%E9%A1%8C-68ef1dbf671b969c1f3cd60c",
+     "asOf": "2025-10"
+    }
+   ]
+  },
+  {
+   "id": "co-avc",
+   "name": "奇鋐科技",
+   "nameEn": "AVC (Asia Vital Components)",
+   "ticker": "3017.TW",
+   "exchange": "TWSE",
+   "hq": "中国台湾 台北",
+   "founded": "1991",
+   "website": "https://www.avc.com.tw",
+   "role": "台系散热模组与液冷龙头",
+   "strength": "全球散热模组龙头，AI 服务器冷板、CDU、风扇与机柜散热系统，2025 年 GB200 出货与 GB300 放量带动月营收屡创新高；垂直整合散热与机壳，客户覆盖 NVIDIA 链。",
+   "focus": "2025-2026 年 GB200/GB300 液冷与散热系统放量，2025 年前 9 月营收约 918 亿新台币，9 月营收创历史新高；扩产水冷板与 CDU。",
+   "products": [
+    "冷板",
+    "CDU",
+    "散热模组",
+    "风扇",
+    "机柜散热系统"
+   ],
+   "metrics": [
+    {
+     "label": "2025 年 1-9 月营收",
+     "value": "约 918 亿新台币"
+    },
+    {
+     "label": "2025 年 9 月营收",
+     "value": "单月历史新高"
+    }
+   ],
+   "nodes": [
+    "ai-cooling"
+   ],
+   "sources": [
+    {
+     "title": "散热股带头冲：奇鋐、双鸿 9 月营收创新高",
+     "url": "https://www.sinotrade.com.tw/richclub/hotstock/%E6%95%A3%E7%86%B1%E8%82%A1%E5%B8%B6%E9%A0%AD%E8%A1%9D-%E5%A5%87%E9%8B%90%E9%9B%99%E9%B4%BB%E9%AB%98%E5%8A%9B9%E6%9C%88%E7%87%9F%E6%94%B6%E9%BD%8A%E5%89%B5%E6%96%B0%E9%AB%98-%E6%B6%B2%E5%86%B7%E5%95%86%E6%A9%9F%E9%BB%9E%E7%81%AB%E5%8F%B0%E8%82%A1%E4%BE%9B%E6%87%89%E9%8F%88--%E8%82%A1%E5%B8%82%E8%A9%B1%E9%A1%8C-68ef1dbf671b969c1f3cd60c",
+     "asOf": "2025-10"
+    }
+   ]
+  },
+  {
+   "id": "co-eaton",
+   "name": "伊顿",
+   "nameEn": "Eaton",
+   "ticker": "ETN",
+   "exchange": "NYSE",
+   "hq": "爱尔兰 都柏林",
+   "founded": "1911",
+   "website": "https://www.eaton.com",
+   "role": "数据中心配电与 UPS/开关",
+   "strength": "全球电力管理龙头，UPS、PDU、母线槽与中压配电全栈，数据中心订单与积压创纪录；2025 年 Q2/Q3 连续创纪录，AI 数据中心需求是主要驱动，产能扩张激进。",
+   "focus": "2025-2026 年数据中心电气订单与积压连续创纪录，扩产 UPS、开关柜与母线槽；受益 800V HVDC 与电网接入改造。",
+   "products": [
+    "UPS",
+    "PDU",
+    "母线槽",
+    "中压开关柜",
+    "数据中心配电",
+    "BBU"
+   ],
+   "metrics": [
+    {
+     "label": "2025Q3 业绩",
+     "value": "订单与积压创纪录（2025-11）"
+    },
+    {
+     "label": "2025Q2 业绩",
+     "value": "订单加速、积压增长"
+    }
+   ],
+   "nodes": [
+    "ai-power"
+   ],
+   "sources": [
+    {
+     "title": "Eaton 2025Q3 创纪录业绩",
+     "url": "https://www.businesswire.com/news/home/20251103318985/en/Eaton-Reports-Record-Third-Quarter-2025-Results-with-Accelerating-Orders-and-Continued-Backlog-Growth",
+     "asOf": "2025-11"
+    },
+    {
+     "title": "Eaton 2025Q2 创纪录业绩",
+     "url": "https://www.eaton.com/no/no-no/company/news-insights/news-releases/2025/eaton-reports-record-second-quarter-2025-results.html",
+     "asOf": "2025-08"
+    }
+   ]
+  },
+  {
+   "id": "co-schneider-electric",
+   "name": "施耐德电气",
+   "nameEn": "Schneider Electric",
+   "ticker": "SU.PA",
+   "exchange": "Euronext Paris",
+   "hq": "法国 吕埃-马尔迈松",
+   "founded": "1836",
+   "website": "https://www.se.com",
+   "role": "配电与能效管理（UPS/母线/HVDC）",
+   "strength": "全球配电与数据中心物理基础设施龙头，UPS、配电柜、母线槽与液冷整体方案，2025 年确认数据中心驱动增长；软件（EcoStruxure）+ 全球服务网络是差异化。",
+   "focus": "2025-2026 年数据中心业务驱动营收增长，推进 800V HVDC、预制模块化与液冷整体方案；与 NVIDIA 等共建 AI 数据中心参考架构。",
+   "products": [
+    "UPS",
+    "配电柜",
+    "母线槽",
+    "EcoStruxure 软件",
+    "液冷方案",
+    "预制模块化数据中心"
+   ],
+   "metrics": [
+    {
+     "label": "2025 年展望",
+     "value": "确认数据中心驱动增长（2025-07）"
+    },
+    {
+     "label": "数据中心业务",
+     "value": "营收增长主引擎（E）"
+    }
+   ],
+   "nodes": [
+    "ai-power"
+   ],
+   "sources": [
+    {
+     "title": "施耐德电气确认 2025 展望：数据中心驱动增长",
+     "url": "https://d2649.cms.socastsrm.com/2025/07/31/schneider-electric-confirms-2025-outlook-as-data-centres-drive-growth/",
+     "asOf": "2025-07"
+    },
+    {
+     "title": "施耐德电气 AI 数据中心需求带动营收",
+     "url": "https://aistify.com/briefs/schneider-electric-ai-data-center-growth/",
+     "asOf": "2025-10"
+    }
+   ]
+  },
+  {
+   "id": "co-kehua",
+   "name": "科华数据",
+   "nameEn": "Kehua Data",
+   "ticker": "002335.SZ",
+   "exchange": "SZSE",
+   "hq": "中国 厦门",
+   "founded": "1988",
+   "website": "https://www.kehua.com",
+   "role": "UPS/HVDC 与数据中心电源",
+   "strength": "国内 UPS 起家，高压直流（HVDC）电源模块与系统出货国内领先，互联网客户销售额居前；2025 年营收 81.6 亿元（+5.2%），数据中心产品需求高增、海外扩张。",
+   "focus": "2025-2026 年从 UPS 向 HVDC 转型，国内高压直流电源模块出货与互联网行业销售额领先；2026Q1 营收 14.3 亿元（+17.6%），海外增长空间广阔。",
+   "products": [
+    "UPS",
+    "HVDC 高压直流",
+    "数据中心配电",
+    "储能变流器",
+    "微模块数据中心"
+   ],
+   "metrics": [
+    {
+     "label": "2025 营收",
+     "value": "81.6 亿元，同比 +5.2%"
+    },
+    {
+     "label": "2025 归母净利",
+     "value": "4.18 亿元，同比 +32.6%"
+    },
+    {
+     "label": "2026Q1 营收",
+     "value": "14.3 亿元，同比 +17.6%"
+    }
+   ],
+   "nodes": [
+    "ai-power"
+   ],
+   "sources": [
+    {
+     "title": "科华数据 2025 及 2026Q1 业绩",
+     "url": "https://gg.cfi.cn/ybdata.aspx?id=20260428000483",
+     "asOf": "2026-04"
+    },
+    {
+     "title": "从 UPS 王者到 HVDC 先锋——科华数据",
+     "url": "https://news.pedaily.cn/20260803/135461.shtml",
+     "asOf": "2026-08"
+    }
+   ]
+  },
+  {
+   "id": "co-zhongheng",
+   "name": "中恒电气",
+   "nameEn": "Zhongheng Electric",
+   "ticker": "002364.SZ",
+   "exchange": "SZSE",
+   "hq": "中国 杭州",
+   "founded": "1996",
+   "website": "https://www.hzzh.com",
+   "role": "HVDC 高压直流电源",
+   "strength": "国内 HVDC 先行者，通信/数据中心高压直流电源与预制化供电方案；2025 年营收 21.37 亿元（+8.9%）、Q4 净利大增，受益 AIDC 直流供电升级并推进海外。",
+   "focus": "2025-2026 年 HVDC 业务加速（2025Q4 归母净利同比 +127.5%），推进海外布局与 800V 直流供电产品，绑定互联网与运营商客户。",
+   "products": [
+    "HVDC 电源系统",
+    "高压直流模块",
+    "通信电源",
+    "预制化供电",
+    "充电桩"
+   ],
+   "metrics": [
+    {
+     "label": "2025 营收",
+     "value": "21.37 亿元，同比 +8.94%"
+    },
+    {
+     "label": "2025 归母净利",
+     "value": "1.26 亿元，同比 +15.27%"
+    },
+    {
+     "label": "2025Q4 归母净利",
+     "value": "同比 +127.5%"
+    }
+   ],
+   "nodes": [
+    "ai-power"
+   ],
+   "sources": [
+    {
+     "title": "中恒电气 2025 年报：HVDC 业务加速",
+     "url": "https://quote.cfi.cn/ybdata.aspx?id=20260424000409",
+     "asOf": "2026-04"
+    },
+    {
+     "title": "中恒电气：引领 HVDC 技术、推动海外布局",
+     "url": "https://quoteimg.cfi.cn/ybdata.aspx?id=20260506000423",
+     "asOf": "2026-05"
+    }
+   ]
+  },
+  {
+   "id": "co-megmeet",
+   "name": "麦格米特",
+   "nameEn": "Megmeet",
+   "ticker": "002851.SZ",
+   "exchange": "SZSE",
+   "hq": "中国 深圳",
+   "founded": "2003",
+   "website": "https://www.megmeet.com",
+   "role": "服务器电源与 NVIDIA 部件供应商",
+   "strength": "国内少数具备高功率高效率服务器电源与海外制造能力的厂商，NVIDIA GB200 指定数据中心部件供应商之一，参与 Blackwell 供电设计；2025 年服务器电源放量，但盈利承压。",
+   "focus": "2025-2026 年与 NVIDIA 合作 GB200/GB300 服务器电源与 HVDC 方案，成为 A 股少数进入 NVIDIA 数据中心部件链的电源厂；扩产海外产能。",
+   "products": [
+    "服务器电源",
+    "HVDC 电源",
+    "BBU",
+    "电源模块",
+    "工业电源"
+   ],
+   "metrics": [
+    {
+     "label": "NVIDIA 合作",
+     "value": "GB200 指定供应商之一（2024-10 起）"
+    },
+    {
+     "label": "市值",
+     "value": "约 427 亿元（2025-11）"
+    }
+   ],
+   "nodes": [
+    "ai-power"
+   ],
+   "sources": [
+    {
+     "title": "麦格米特的进击与困局：乘风英伟达",
+     "url": "https://m.21jingji.com/article/20251105/d631392d6ea2030e2c7c062cf15d8b33.html",
+     "asOf": "2025-11"
+    },
+    {
+     "title": "麦格米特：参与英伟达 Blackwell 架构数据中心硬件设计",
+     "url": "https://m.nbd.com.cn/articles/2025-08-31/4043571.html",
+     "asOf": "2025-08"
+    }
+   ]
+  }
+ ],
+ "edges": [
+  {
+   "from": "ai-hbm",
+   "to": "ai-asic",
+   "label": "HBM 供给",
+   "rel": "supply",
+   "why": "自研 ASIC 同样依赖 HBM3E/HBM4"
+  },
+  {
+   "from": "ai-advpkg",
+   "to": "ai-asic",
+   "label": "先进封装",
+   "rel": "supply"
+  },
+  {
+   "from": "ai-foundry",
+   "to": "ai-asic",
+   "label": "先进制程代工",
+   "rel": "supply",
+   "why": "3nm/2nm 代工是 ASIC 量产前提"
+  },
+  {
+   "from": "ai-gpu",
+   "to": "ai-server",
+   "label": "GPU 模组/整机",
+   "rel": "supply"
+  },
+  {
+   "from": "ai-asic",
+   "to": "ai-server",
+   "label": "ASIC 加速卡",
+   "rel": "supply"
+  },
+  {
+   "from": "ai-net-switch",
+   "to": "ai-server",
+   "label": "节点互联",
+   "rel": "enables",
+   "why": "交换网络决定集群互联带宽"
+  },
+  {
+   "from": "ai-optical",
+   "to": "ai-net-switch",
+   "label": "光模块/光互联",
+   "rel": "supply"
+  },
+  {
+   "from": "ai-net-switch",
+   "to": "ai-datacenter",
+   "label": "Scale-out 网络",
+   "rel": "enables"
+  },
+  {
+   "from": "ai-optical",
+   "to": "ai-datacenter",
+   "label": "跨园区光互联",
+   "rel": "enables"
+  },
+  {
+   "from": "ai-server",
+   "to": "ai-datacenter",
+   "label": "整机/整柜交付",
+   "rel": "supply"
+  },
+  {
+   "from": "ai-asic",
+   "to": "ai-datacenter",
+   "label": "自研算力部署",
+   "rel": "supply",
+   "why": "云厂 ASIC 直接部署于自有 AIDC"
+  },
+  {
+   "from": "ai-server",
+   "to": "ai-neocloud",
+   "label": "GPU 整机",
+   "rel": "supply"
+  },
+  {
+   "from": "ai-datacenter",
+   "to": "ai-neocloud",
+   "label": "批发机柜与电力容量",
+   "rel": "feed"
+  },
+  {
+   "from": "ai-cooling",
+   "to": "ai-datacenter",
+   "label": "液冷与温控",
+   "rel": "feed"
+  },
+  {
+   "from": "ai-cooling",
+   "to": "ai-server",
+   "label": "冷板/CDU",
+   "rel": "supply"
+  },
+  {
+   "from": "ai-power",
+   "to": "ai-datacenter",
+   "label": "HVDC/UPS 供电",
+   "rel": "feed"
+  },
+  {
+   "from": "ai-power",
+   "to": "ai-neocloud",
+   "label": "供电与备电",
+   "rel": "feed"
+  },
+  {
+   "from": "ai-datacenter",
+   "to": "ai-server",
+   "label": "算力采购需求",
+   "rel": "demand"
+  },
+  {
+   "from": "ai-datacenter",
+   "to": "ai-cooling",
+   "label": "液冷改造需求",
+   "rel": "demand"
+  },
+  {
+   "from": "ai-gpu",
+   "to": "ai-asic",
+   "label": "通用 GPU vs 自研 ASIC",
+   "rel": "compete",
+   "why": "云厂以 ASIC 替代部分 GPU 训练推理"
+  }
+ ],
+ "events": [
+  {
+   "date": "2025-04",
+   "title": "华为 CloudMatrix 384 超节点在芜湖规模上线",
+   "summary": "华为云发布 CloudMatrix 384 超节点，基于昇腾 910C 以 384 颗 NPU 总线互联，已通过昇腾云商用，标志国产超节点以系统级规模追赶 NVIDIA 机柜级方案。",
+   "url": "https://news.qq.com/rain/a/20250410A08T7Z00"
+  },
+  {
+   "date": "2025-05",
+   "title": "NVIDIA 牵头成立 800V HVDC 供电联盟",
+   "summary": "NVIDIA 联合电源与配电厂商推动 800V 高压直流架构，以支撑单机柜 600kW 级功率，计划 2027 年随 Rubin/Kyber 平台落地，重塑数据中心供电链。",
+   "url": "https://www.high-tech-mag.com/nvidias-innovative-800v-hvdc-architecture-for-server-racks/"
+  },
+  {
+   "date": "2025-06",
+   "title": "Broadcom 出货 Tomahawk 6 102.4T 交换芯片",
+   "summary": "单芯片 102.4 Tbps 交换容量，面向百万卡 AI 集群，CPO 版本 Davisson 同步送样，开启 1.6T 时代 Scale-out 网络升级，Juniper 以 140 亿美元被 HPE 收购同期落定。",
+   "url": "https://insidehpc.com/2025/06/broadcom-ships-tomahawk-6-102-4-tbps-switch/"
+  },
+  {
+   "date": "2025-09",
+   "title": "Nebius 与微软签署约 174 亿美元 AI 基础设施协议",
+   "summary": "Nebius 将在多年内为微软提供 GPU 集群容量，是 Neocloud 领域最大单笔合约之一；同期 CoreWeave 积压订单在年末升至 668 亿美元，Neocloud 成为云厂第二供给。",
+   "url": "https://www.etcentric.org/microsoft-contracts-with-nebius-for-17-4-billion-in-ai-capacity/"
+  },
+  {
+   "date": "2025-11",
+   "title": "Google Ironwood TPU 面向推理正式商用（GA）",
+   "summary": "第七代 TPU Ironwood 单芯片 4614 TFLOPS FP8、192GB HBM3E，以光互联超节点支撑 Gemini 及对外 TPU 云；自研 ASIC 从训练延伸至推理主力，与 NVIDIA 形成正面竞争。",
+   "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/ironwood-tpu-age-of-inference/"
+  }
+ ]
+}

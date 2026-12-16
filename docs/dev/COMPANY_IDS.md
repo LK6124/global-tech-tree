@@ -1,0 +1,23 @@
+# 公司 ID 规范（跨树复用）
+
+公司 `id` 全局唯一。**同一家公司跨树出现时必须使用同一个 id**。优先使用下表的 canonical id；
+表中没有的公司，用 `co-` + 英文名小写 slug（去空格/标点，如 `co-fanuc`、`co-zhiyuan`）。
+
+## 常见 canonical id
+
+半导体/算力: co-nvidia, co-amd, co-intel, co-tsmc, co-samsung, co-sk-hynix, co-micron, co-kioxia, co-sandisk, co-asml, co-applied-materials, co-lam-research, co-kla, co-tokyo-electron, co-advantest, co-teradyne, co-synopsys, co-cadence, co-arm, co-broadcom, co-marvell, co-mediatek, co-qualcomm, co-renesas, co-infineon, co-onsemi, co-stmicro, co-google, co-microsoft, co-amazon, co-meta, co-apple, co-openai, co-anthropic, co-xai, co-deepseek, co-alibaba, co-tencent, co-bytedance, co-baidu, co-huawei, co-smic, co-hua-hong, co-cambricon, co-horizon-robotics, co-iflytek, co-zhipu, co-moonshot, co-minimax, co-01ai, co-sensetime, co-h3c, co-inspur, co-sugon, co-lenovo, co-dell, co-hpe, co-supermicro, co-arista, co-cisco, co-accenture, co-salesforce, co-oracle, co-sap, co-adobe, co-servicenow, co-palantir, co-ibm, co-vercel, co-scale-ai, co-surge-ai, co-applied-digital, co-digitalocean, co-coreweave, co-nebius, co-crusoe, co-equinix, co-vertiv, co-vicor, co-monolithic-power, co-nvent, co-odm-quanta, co-wistron, co-foxconn
+
+能源: co-catl, co-byd, co-lg-energy-solution, co-panasonic-energy, co-samsung-sdi, co-sk-on, co-eve-energy, co-gotion, co-sungrow, co-enphase, co-solar-edge, co-first-solar, co-longi, co-jinkosolar, co-tongwei, co-trw, co-vestas, co-goldwind, co-siemens-energy, co-ge-vernova, co-mitsubishi-heavy, co-hitachi, co-toshiba, co-bwrx, co-nuscale, co-westinghouse, co-constellation, co-vistra, co-duke-energy, co-next-era-energy, co-terrapower, co-fluence, co-nextera, co-iberdrola, co-enel, co-state-grid, co-china-state-grid, co-sgcc, co-xcmg, co-zhongnan, co-dongfang-electric, co-tbea, co-xd-electric, co-plug-power, co-bloom-energy, co-fuelcell, co-exxon, co-chevron, co-aramco, co-qatarenergy, co-nexans, co-prysmian, co-hitachi-energy, co-hubbell, co-eaton, co-schneider-electric, co-abb, co-siemens, co-legrand
+
+航天: co-spacex, co-blue-origin, co-rocket-lab, co-astra, co-firefly, co-relativity, co-astra-space, co-oneweb, co-ast-spacemobile, co-iospace, co-galaxy-space, co-china-satnet, co-casic, co-landspace, co-spacesail, co-cnospace, co-orienspace, co-cASC? no. co-northwestern-polytechnical? no.
+卫星/分系统: co-maxar, co-planet-labs, co-blacksky, co-viasat, co-iridium, co-icom, co-hughes, co-intelsat, co-ses, co-eutelsat, co-telesat, co-axis, co-isl? ... 用 slug 即可。
+
+量子: co-ibm, co-google, co-microsoft, co-ionq, co-rigetti, co-psiquantum, co-dwave, co-quantinuum, co-xanadu, co-pasqal, co-quantum-circuits, co-iqm, co-origin-quantum, co-ustc? no (use 本源量子 co-origin-quantum, 国盾量子 co-guodun, 国仪量子 co-ciqtek, 华翊量子? slug)
+脑机/生物: co-neuralink, co-synchron, co-precision-neuroscience, co-blackrock-neurotech, co-axonics, co-medtronic, co-boston-scientific, co-abbott, co-brainco, co-able?, co-motif? slug; 中国: co-neuroxess(脑虎), co-stairmed(阶梯医疗), co-neuralmatrix(博睿康), co-nurotron(诺尔康), co-shenkang? slug; 生物: co-illumina, co-pacific-biosciences, co-oxford-nanopore, co-thermo-fisher, co-danaher, co-editas, co-intellia, co-crispr-therapeutics, co-vertex, co-moderna, co-biontech, co-ginkgo, co-twist, co-10x-genomics, co-recursion, co-schrodinger, co-insilico, co-wuxi, co-wuxiapptec, co-beigene, co-hutchmed? slug
+通信: co-ericsson, co-nokia, co-samsung, co-huawei, co-zte, co-datang, co-fiberhome, co-cisco, co-juniper, co-keysight, co-rakuten, co-dis (not co), co-mavenir, co-airspan, co-celona, co-commscope, co-amphenol, co-ii-vi, co-lumentum, co-coherent, co-fabrinet, co-innolight, co-accelink, co-zhongji-innolight(中际旭创 = co-innolight; 若需新易盛 co-eoptolink, 天孚通信 co-tfc, 光迅科技 co-accelink), co-keysight, co-viavi, co-rohde-schwarz, co-ast-spacemobile, co-spacex (Starlink), co-esa? no
+空间计算/XR: co-apple, co-meta, co-byte? PICO co-pico, co-xreal, co-huawei, co-samsung, co-qualcomm, co-goertek, co-song? slug, co-vuzix, co-magic-leap, co-nreal, co-rokid, co-rayneo? slug, co-lumus, co-digilens, co-amd, co-nvidia, co-unity, co-applovin? no
+机器人: co-fanuc, co-abb, co-kuka, co-yaskawa, co-ubtech, co-ubtech-robotics, co-unitree, co-agibot, co-galbot, co-dreame? slug, co-figure, co-tesla, co-boston-dynamics, co-1x, co-neura-robotics, co-agility-robotics, co-inovance, co-leader-drive, co-estun, co-huichuan, co-sanhua, co-shuanghuan, co-zhaowei, co-tuopu, co-hengli, co-beili, co-harmonic-drive, co-nidec, co-maxon, co-thk, co-tbk, co-hiwin, co-national-instruments? no
+
+规则补充:
+- 一家公司即使有两个 id 也被构建脚本按 id 合并；不同 agent 之间若不确定就用上表。名字用中文常用名（附英文名 nameEn）。
+- ticker/exchange 为可选，但上市公司尽量填（如 "NVDA" / "NASDAQ", "688017.SH" / "SSE"）。

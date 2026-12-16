@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>全球科技树 · GLOBAL TECH TREE</title>
+<meta name="description" content="全球科技树：AI 主树 + 能源、商业航天、量子计算、脑机接口与生物科技、下一代通信与空间计算。面向投研与产业进展跟踪的科技产业链图谱，含节点、核心公司、事件与每日嗅探候选。">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23050a14'/%3E%3Cpath d='M7 22 L16 9 L25 22' fill='none' stroke='%234cc9f0' stroke-width='1.6'/%3E%3Ccircle cx='16' cy='9' r='3' fill='%234cc9f0'/%3E%3Ccircle cx='7' cy='22' r='2.4' fill='%237c8cff'/%3E%3Ccircle cx='25' cy='22' r='2.4' fill='%23f472b6'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="./style.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="topbar-inner">
+    <div class="brand">
+      <svg class="brand-mark" viewBox="0 0 48 48" aria-hidden="true">
+        <defs>
+          <radialGradient id="bm-g" cx="50%" cy="50%" r="50%">
+            <stop offset="0%" stop-color="#4cc9f0" stop-opacity=".9"/>
+            <stop offset="100%" stop-color="#4cc9f0" stop-opacity="0"/>
+          </radialGradient>
+        </defs>
+        <circle cx="24" cy="24" r="22" fill="url(#bm-g)" opacity=".35"/>
+        <g stroke="#8fb6ff" stroke-opacity=".55" stroke-width="1.1" fill="none">
+          <path d="M12 33 C 17 30, 18 20, 24 15"/>
+          <path d="M24 15 C 31 21, 32 29, 37 33"/>
+          <path d="M12 33 C 21 38, 30 38, 37 33"/>
+          <path d="M15 17 L 24 15 L 34 18"/>
+        </g>
+        <g fill="#4cc9f0"><circle cx="24" cy="15" r="3.4"/><circle cx="12" cy="33" r="2.6"/><circle cx="37" cy="33" r="2.6"/></g>
+        <g fill="#7c8cff"><circle cx="15" cy="17" r="2.1"/><circle cx="34" cy="18" r="2.1"/></g>
+      </svg>
+      <div class="brand-text">
+        <h1>全球科技树 <span class="en">GLOBAL TECH TREE</span></h1>
+        <p class="tagline" id="headline">一条主线 + 五棵独立树：十年尺度的科技产业链图谱与核心公司档案，面向投研与产业进展跟踪</p>
+      </div>
+    </div>
+    <div class="search-wrap" id="searchWrap">
+      <svg class="search-ico" viewBox="0 0 20 20" aria-hidden="true"><circle cx="9" cy="9" r="6" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M13.5 13.5 L17.5 17.5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>
+      <input id="searchInput" type="search" placeholder="搜索节点 / 公司 / 事件…" autocomplete="off" spellcheck="false" aria-label="全局搜索">
+      <kbd>/</kbd>
+      <div class="search-drop" id="searchDrop" hidden></div>
+    </div>
+  </div>
+  <div class="topbar-inner tabs-row">
+    <nav class="tree-tabs" id="treeTabs" aria-label="科技树切换"></nav>
+    <div class="topbar-meta" id="topbarMeta"></div>
+  </div>
+</header>
+
+<main class="layout">
+  <section class="stage" id="stage" aria-live="polite">
+    <div class="stage-head">
+      <div class="stage-title">
+        <h2 id="treeTitle">—</h2>
+        <span class="stage-en" id="treeNameEn"></span>
+        <span class="stage-tag" id="treeTagline"></span>
+      </div>
+      <p class="stage-summary" id="treeSummary"></p>
+    </div>
+    <div class="graph-wrap" id="graphWrap">
+      <div class="graph-scroll" id="graphScroll">
+        <svg id="graphSvg" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="科技树节点图"></svg>
+      </div>
+      <div class="tooltip" id="tooltip" hidden></div>
+      <div class="graph-empty" id="graphEmpty" hidden>该树暂无节点数据</div>
+    </div>
+    <div class="stage-legend" id="stageLegend"></div>
+  </section>
+
+  <aside class="sidebar" aria-label="信息侧栏">
+    <div class="card stats-card" id="statsRow"></div>
+    <div class="card side-card">
+      <div class="side-tabs" id="sideTabs" role="tablist"></div>
+      <div class="side-body" id="sideBody"></div>
+    </div>
+  </aside>
+</main>
+
+<aside class="drawer" id="drawer" aria-label="节点详情"></aside>
+
+<div class="modal" id="companyModal" hidden>
+  <div class="modal-card" id="modalCard" role="dialog" aria-modal="true" aria-label="公司详情"></div>
+</div>
+
+<footer class="foot">
+  <span>全球科技树 · GLOBAL TECH TREE</span>
+  <span class="dot">·</span>
+  <span>静态站点 · 数据为人工整理与公开资料，含估算，非投资建议</span>
+  <span class="dot">·</span>
+  <span id="footGen"></span>
+</footer>
+
+<script src="./app.js"></script>
+</body>
+</html>

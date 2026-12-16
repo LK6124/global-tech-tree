@@ -1,0 +1,4648 @@
+{
+ "id": "ai",
+ "name": "人工智能",
+ "nameEn": "Artificial Intelligence",
+ "tagline": "从硅片到智能体，算力时代的全栈科技树",
+ "summary": "人工智能科技树以底层半导体制造为起点：EDA 与 IP 定义芯片设计，前道设备与材料支撑先进制程代工，先进封装与 HBM 决定算力芯片的带宽与集成度，存储供给支撑数据中心规模扩张；向上延伸至 GPU/ASIC、光互联、服务器与数据中心（L1-L2），再到大模型、推理服务、Agent、数据与企业/消费软件（L3），最终落地于具身智能与机器人、自动驾驶与 Robotaxi、AI for Science 与 AI 终端（L4）。当前（2026 年）AI 资本开支处于高位，先进制程、CoWoS 先进封装与 HBM 仍是三大硬卡点，模型竞争从参数规模转向长程 Agent 与推理成本，具身智能与 Robotaxi 进入量产与商业闭环验证期。",
+ "accent": "#4cc9f0",
+ "layers": [
+  {
+   "id": "L3",
+   "name": "模型与软件",
+   "desc": "基础大模型、推理与模型服务、AI Agent 与协议、数据与评测、企业 AI 软件、消费级 AI 应用——把算力转化为可调用的智能与软件收入，是整棵 AI 树的价值中枢。"
+  },
+  {
+   "id": "L4",
+   "name": "应用层",
+   "desc": "具身智能大模型与仿真、具身核心零部件、人形机器人本体、自动驾驶与 Robotaxi、AI for Science、AI 终端——模型能力进入物理世界与十亿级用户硬件的落地出口。"
+  }
+ ],
+ "nodes": [
+  {
+   "id": "ai-llm",
+   "name": "基础大模型",
+   "nameEn": "Foundation Models (LLM)",
+   "layer": "L3",
+   "status": "core",
+   "chokepoint": 2,
+   "summary": "以 Transformer 为底座的前沿通用大模型（文本、多模态、推理与代码），是整棵 AI 树的价值中枢：向下消耗算力与数据，向上通过 API、Agent 与终端分发；2026 年竞争焦点从参数规模转向长程 Agent、推理成本与开源生态。",
+   "why": "基座模型能力决定所有应用与 Agent 的能力上限，也直接牵引推理算力需求、应用付费意愿与全球算力军备竞赛节奏。",
+   "metrics": [
+    {
+     "label": "头部产品用户",
+     "value": "ChatGPT 周活跃用户约 7 亿+（2025-08）"
+    },
+    {
+     "label": "海外头部估值",
+     "value": "OpenAI 约 8500 亿美元（2026 融资，E）；Anthropic 传 >9000 亿美元（媒体，E）"
+    },
+    {
+     "label": "中国头部上市",
+     "value": "智谱 2026-01 港交所上市首日市值约 528 亿港元；MiniMax 2026-01 上市（00100.HK）"
+    },
+    {
+     "label": "模型 API 价格",
+     "value": "GPT-4 级由 2023 初约 30 美元/百万 token 降至 2026 初不足 1 美元（E）"
+    }
+   ],
+   "sources": [
+    {
+     "title": "OpenAI 发布 GPT-5",
+     "url": "https://openai.com/index/introducing-gpt-5/",
+     "asOf": "2025-08"
+    },
+    {
+     "title": "Anthropic 发布 Claude Opus 4.6",
+     "url": "https://www.anthropic.com/news/claude-opus-4-6",
+     "asOf": "2026-02"
+    },
+    {
+     "title": "Gemini 3 Pro 发布",
+     "url": "https://aiwiki.ai/wiki/gemini_3_pro",
+     "asOf": "2025-11"
+    },
+    {
+     "title": "月之暗面发布 Kimi K3（2.8 万亿参数）",
+     "url": "https://www.zhitongcaijing.com/content/detail/1468736.html",
+     "asOf": "2026-07"
+    },
+    {
+     "title": "智谱登陆港交所",
+     "url": "https://cn.technode.com/post/2026-01-08/zhipu-ai-ipo-hkex/",
+     "asOf": "2026-01"
+    }
+   ]
+  },
+  {
+   "id": "ai-inference",
+   "name": "推理与模型服务",
+   "nameEn": "Inference & Model Serving",
+   "layer": "L3",
+   "status": "key",
+   "chokepoint": 1,
+   "summary": "将训练完成的模型转化为可调用 API、推理端点与 MaaS 的环节，涵盖 GPU 云、推理优化（量化、投机解码、PD 分离）、聚合路由与私有化部署；2026 年推理算力需求超过训练，Agent 长上下文与价格战持续推高吞吐要求。",
+   "why": "模型能力落地为业务收入的必经环节，推理成本直接决定 AI 应用毛利与普及速度，也是云厂商与 Neocloud 争夺的入口。",
+   "metrics": [
+    {
+     "label": "头部推理创业估值",
+     "value": "Fireworks AI 约 175 亿美元（2026-07，D 轮 15 亿美元）"
+    },
+    {
+     "label": "中国推理平台融资",
+     "value": "硅基流动 2026 年完成超 20 亿元 B 轮，累计股权融资近 29 亿元"
+    },
+    {
+     "label": "聚合平台调用量",
+     "value": "OpenRouter 2026 年约 3130 万亿 token、2090 亿次调用"
+    },
+    {
+     "label": "MaaS/API 市场",
+     "value": "2026E 约 1850 亿美元，同比 +42%（IIM，E）"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Fireworks AI 完成 15 亿美元 D 轮、估值 175 亿美元",
+     "url": "https://valueaddvc.com/blog/fireworks-ai-valuation-2026-17-5b-series-d-and-the-1b-arr-inference-business",
+     "asOf": "2026-07"
+    },
+    {
+     "title": "硅基流动完成超 20 亿元 B 轮",
+     "url": "https://m.36kr.com/p/3855461124389767",
+     "asOf": "2026"
+    },
+    {
+     "title": "OpenRouter 2026 年度报告",
+     "url": "https://eu.36kr.com/zh/p/4104897756301057",
+     "asOf": "2026-12"
+    },
+    {
+     "title": "Baseten 拟以 110 亿美元估值融资",
+     "url": "https://www.aitntnews.com/newDetail.html?newId=25572",
+     "asOf": "2026"
+    }
+   ]
+  },
+  {
+   "id": "ai-agent",
+   "name": "AI Agent 与协议",
+   "nameEn": "AI Agents & Protocols",
+   "layer": "L3",
+   "status": "key",
+   "chokepoint": 1,
+   "summary": "以大模型为决策核心、可自主规划并调用工具完成多步任务的软件形态，配套 MCP（工具与上下文）、A2A（Agent 互通）与 AGENTS.md 等协议；2026 年从 Copilot 助手迈向企业“数字员工”，治理、可观测性与可靠性成为落地关键。",
+   "why": "Agent 是模型 token 消耗与订阅付费的主要放大器，也是企业 SaaS 被重构的核心变量；协议与平台标准决定生态入口归属。",
+   "metrics": [
+    {
+     "label": "企业渗透",
+     "value": "Gartner：仅 17% 组织已部署 AI Agent，42% 计划 12 个月内落地"
+    },
+    {
+     "label": "员工采用率",
+     "value": "2026Q2 企业 AI Agent 员工采用率单季由 23% 升至 50%+（E）"
+    },
+    {
+     "label": "Agent 创业估值",
+     "value": "Sierra 约 158 亿美元（2026-05）；LangChain 约 12.5 亿美元（2025-10）"
+    },
+    {
+     "label": "办公智能体市场",
+     "value": "2026 约 1558 亿元，年增速超 110%（E）"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Anthropic 将 MCP 捐赠给 Linux 基金会 Agentic AI Foundation",
+     "url": "https://www.anthropic.com/news/donating-the-model-context-protocol-and-establishing-of-the-agentic-ai-foundation",
+     "asOf": "2025-12"
+    },
+    {
+     "title": "OpenAI 共同发起 Agentic AI Foundation 并捐赠 AGENTS.md",
+     "url": "https://openai.com/index/agentic-ai-foundation/",
+     "asOf": "2025-12"
+    },
+    {
+     "title": "Gartner：Agentic AI 技术成熟度曲线",
+     "url": "https://www.gartner.com/cn/information-technology/articles/hype-cycle-for-agentic-ai",
+     "asOf": "2025"
+    },
+    {
+     "title": "Sierra 完成 9.5 亿美元融资、估值 158 亿美元",
+     "url": "https://faq.com.tw/en/startups/2026-05-07-sierra-ai-950m-enterprise-agents-en",
+     "asOf": "2026-05"
+    }
+   ]
+  },
+  {
+   "id": "ai-data",
+   "name": "数据与评测",
+   "nameEn": "Data & Evaluation",
+   "layer": "L3",
+   "status": "key",
+   "chokepoint": 1,
+   "summary": "为大模型提供预训练语料、指令与 RLHF 数据、专家标注、合成数据及评测（竞技场、基准、红队）的环节；数据质量与多样性成为前沿模型差距的关键，评测进一步演化为模型选型、路由与合规审计的基础设施。",
+   "why": "高质量数据是 scaling 的第三要素，合成数据与评测直接决定模型迭代效率、企业采购信任与 AI 治理合规。",
+   "metrics": [
+    {
+     "label": "Meta 入股 Scale AI",
+     "value": "143 亿美元取得 49% 股权，估值约 290 亿美元（2025-06）"
+    },
+    {
+     "label": "数据标注创业估值",
+     "value": "Surge AI 约 150 亿美元（2025-07，媒体，E）"
+    },
+    {
+     "label": "评测平台估值",
+     "value": "LMArena 约 17 亿美元（2025）"
+    },
+    {
+     "label": "合成数据市场",
+     "value": "2026E 约 185 亿美元（IIM，E）"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Meta 143 亿美元投资 Scale AI 取得 49% 股权",
+     "url": "https://www.ithome.com/0/861/063.htm",
+     "asOf": "2025-06"
+    },
+    {
+     "title": "Surge AI 估值升至约 150 亿美元",
+     "url": "https://wap.eastmoney.com/a/202507313473021372.html",
+     "asOf": "2025-07"
+    },
+    {
+     "title": "LMArena 完成 1.5 亿美元融资、估值 17 亿美元",
+     "url": "https://m.36kr.com/p/3640625073196673",
+     "asOf": "2025"
+    },
+    {
+     "title": "Databricks 营收 run-rate 超 70 亿美元",
+     "url": "https://www.databricks.com/company/newsroom/press-releases/databricks-grows-80-yoy-surpasses-7b-revenue-run-rate-scales",
+     "asOf": "2026"
+    },
+    {
+     "title": "海天瑞声 2026Q1 营收同比 +38.63%",
+     "url": "https://m.nbd.com.cn/articles/2026-04-23/4355166.html",
+     "asOf": "2026-04"
+    }
+   ]
+  },
+  {
+   "id": "ai-enterprise",
+   "name": "企业 AI 软件",
+   "nameEn": "Enterprise AI Software",
+   "layer": "L3",
+   "status": "key",
+   "chokepoint": 1,
+   "summary": "面向企业流程的 AI 原生软件与平台：Copilot/Agent 平台、数据智能、ERP/CRM 内嵌 Agent 及行业解决方案；2026 年从“加 AI 功能”转向按结果计费的 Agent 劳动力，数据治理、权限与 ROI 验证决定续费与扩张。",
+   "why": "企业软件是 AI 商业化最大的付费池，SaaS 巨头与 AI 原生公司正面竞争，重构约 6500 亿美元的企业应用市场（IDC，E）。",
+   "metrics": [
+    {
+     "label": "Salesforce",
+     "value": "FY26Q1 营收约 111 亿美元；Data Cloud+Agentforce 合计 ARR 约 12 亿美元，同比 +120%"
+    },
+    {
+     "label": "Palantir",
+     "value": "2026Q3 营收约 23.13 亿美元，同比 +96%"
+    },
+    {
+     "label": "AI 办公智能体市场",
+     "value": "2026 约 1558 亿元（E）"
+    },
+    {
+     "label": "企业应用软件存量",
+     "value": "IDC 估约 6500 亿美元市场将被 Agent 重构（E）"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Salesforce FY2026 业绩与 Agentforce 进展",
+     "url": "https://www.fxbaogao.com/detail/5441925",
+     "asOf": "2026"
+    },
+    {
+     "title": "Palantir 2026Q3 营收同比 +96%",
+     "url": "https://www.moomoo.com/hans/community/feed/palantir-q3-2026-earnings-conference-call-117549103251877",
+     "asOf": "2026-11"
+    },
+    {
+     "title": "ServiceNow 自主劳动力与 AI 治理",
+     "url": "https://www.techtarget.com/news/ServiceNow-touts-AI-governance-for-its-Autonomous-Workforce/857261/",
+     "asOf": "2026"
+    },
+    {
+     "title": "SAP Joule 企业 AI 助手",
+     "url": "https://www.sap.com/products/artificial-intelligence/ai-assistant.html",
+     "asOf": "2026"
+    }
+   ]
+  },
+  {
+   "id": "ai-consumer",
+   "name": "消费级 AI 应用",
+   "nameEn": "Consumer AI Apps",
+   "layer": "L3",
+   "status": "key",
+   "chokepoint": 1,
+   "summary": "面向个人用户的 AI 助手、内容生成（视频/音乐/图像）、编程与 AI 搜索产品，靠订阅、广告与创作者分成变现；2026 年入口争夺集中在手机助手与超级 App，AI 视频/音乐生成进入规模化收入期，留存与推理成本是核心矛盾。",
+   "why": "C 端拥有最大流量与数据飞轮，是模型品牌与生态入口；爆款应用反向牵引推理算力、终端升级与内容产业重构。",
+   "metrics": [
+    {
+     "label": "中国 AI 助手月活",
+     "value": "2026Q1 豆包约 3.4 亿、千问约 1.7 亿、DeepSeek 约 1.3 亿（QuestMobile）"
+    },
+    {
+     "label": "可灵 AI",
+     "value": "2026Q1 收入超 6.5 亿元，年化收入破 5 亿美元（媒体）"
+    },
+    {
+     "label": "AI 音乐",
+     "value": "Suno 用户超 1 亿，估值约 54 亿美元（2026-06）"
+    },
+    {
+     "label": "AI 编程",
+     "value": "Cursor 估值约 293 亿美元、ARR 约 20 亿美元（2026，媒体，E）"
+    }
+   ],
+   "sources": [
+    {
+     "title": "QuestMobile 2026Q1 AI 应用月活报告",
+     "url": "https://www.questmobile.com.cn/research/report/2046482337382842370/",
+     "asOf": "2026-04"
+    },
+    {
+     "title": "快手 2026Q1：可灵 AI 收入超 6.5 亿元",
+     "url": "https://www.pai.com.cn/news/01ksm974a6gwajh5swah3fdkz8",
+     "asOf": "2026-05"
+    },
+    {
+     "title": "华纳与 Suno 和解签约",
+     "url": "https://www.ithome.com/0/900/245.htm",
+     "asOf": "2025-11"
+    },
+    {
+     "title": "Cursor（Anysphere）估值与 ARR",
+     "url": "https://valueaddvc.com/blog/cursor-ai-valuation-how-a-code-editor-became-a-9b-company",
+     "asOf": "2026"
+    }
+   ]
+  },
+  {
+   "id": "ai-embodied-model",
+   "name": "具身智能大模型与仿真",
+   "nameEn": "Embodied Foundation Models & Simulation",
+   "layer": "L4",
+   "status": "core",
+   "chokepoint": 2,
+   "summary": "面向机器人的视觉-语言-动作（VLA）基础模型与物理仿真训练平台，负责把语言指令映射为全身/手部连续动作；以真实遥操作数据 + 合成数据驱动，可跨本体迁移；2026 年竞争从 demo 转向工业场景的泛化与数据闭环。",
+   "why": "具身模型是人形与通用机器人“大脑”，决定机器人能否脱离预编程完成开放任务；仿真与数据平台是其快速迭代的基础设施。",
+   "metrics": [
+    {
+     "label": "Physical Intelligence",
+     "value": "估值约 56 亿美元（2025-11），2026 报道近 110 亿美元（E）"
+    },
+    {
+     "label": "Skild AI",
+     "value": "融资约 14 亿美元、估值 140 亿美元+（2026-01，E）"
+    },
+    {
+     "label": "NVIDIA GR00T",
+     "value": "GR00T N1 于 2025-03 GTC 发布，开放人形基础模型"
+    },
+    {
+     "label": "银河通用",
+     "value": "估值约 30 亿美元（超 200 亿元，2025-12）"
+    }
+   ],
+   "sources": [
+    {
+     "title": "NVIDIA Isaac GR00T N1 发布",
+     "url": "https://aiwiki.ai/wiki/groot_n1",
+     "asOf": "2025-03"
+    },
+    {
+     "title": "Physical Intelligence 估值近 110 亿美元",
+     "url": "https://for.you.com/posts/physical-intelligence-valuation-nears-11b-as-robot-brains-58644cad",
+     "asOf": "2026-10"
+    },
+    {
+     "title": "Skild AI 融资约 14 亿美元",
+     "url": "https://valueaddvc.com/pulse/skild-ai-1-4b-robot-foundation-model-2026",
+     "asOf": "2026-01"
+    },
+    {
+     "title": "银河通用完成超 3 亿美元融资、估值约 200 亿元",
+     "url": "https://news.pedaily.cn/202512/558851.shtml",
+     "asOf": "2025-12"
+    },
+    {
+     "title": "Google DeepMind Gemini Robotics 1.5",
+     "url": "https://www.pymnts.com/news/artificial-intelligence/2025/google-deepmind-adds-agentic-capabilities-ai-models-robots/",
+     "asOf": "2025-09"
+    }
+   ]
+  },
+  {
+   "id": "ai-robot-core",
+   "name": "具身核心零部件",
+   "nameEn": "Robotics Core Components",
+   "layer": "L4",
+   "status": "core",
+   "chokepoint": 2,
+   "summary": "人形与具身机器人的硬件子链：关节执行器（谐波/RV/行星减速器、行星滚柱丝杠、无框力矩电机、空心杯电机与伺服驱动）、灵巧手与微型传动、六维力/力矩与 IMU 传感器、3D 视觉与激光雷达、电池与电源管理，以及轻量化材料；执行器系统约占 BOM 的 40-50%，降本与量产良率决定整机商业化。",
+   "why": "零部件是人形机器人成本与性能的主战场，丝杠、减速器、灵巧手与力控传感器是国产替代与产能卡位的关键赛道。",
+   "metrics": [
+    {
+     "label": "执行器 BOM 占比",
+     "value": "约 40-50%（大和证券，2026，E）"
+    },
+    {
+     "label": "绿的谐波",
+     "value": "全球谐波减速器第二；机构预计人形收入 2025 约 1 亿元→2026 超 3 亿元（E）"
+    },
+    {
+     "label": "三花智控",
+     "value": "市场传获特斯拉 Optimus 线性执行器订单约 6.85 亿美元（未经证实，E）"
+    },
+    {
+     "label": "速腾聚创",
+     "value": "2026H1 激光雷达销量约 71.92 万台，同比 +170%，机器人业务 +510%"
+    },
+    {
+     "label": "禾赛科技",
+     "value": "2026 规划年产能由 200 万台翻倍至 400 万台"
+    }
+   ],
+   "sources": [
+    {
+     "title": "大和：执行器占人形 BOM 约 40-50%",
+     "url": "https://www.zhitongcaijing.com/content/detail/1455486.html",
+     "asOf": "2026"
+    },
+    {
+     "title": "三花智控与特斯拉 Optimus 执行器订单传闻",
+     "url": "https://www.thepaper.cn/newsDetail_forward_31786202",
+     "asOf": "2025-10"
+    },
+    {
+     "title": "速腾聚创 2026H1 激光雷达销量 71.92 万台",
+     "url": "https://www.ithome.com/0/974/311.htm",
+     "asOf": "2026-08"
+    },
+    {
+     "title": "禾赛科技 2026 年产能翻番至 400 万台",
+     "url": "https://www.elecfans.com/d/7579525.html",
+     "asOf": "2026-01"
+    },
+    {
+     "title": "禾川科技：人形机器人核心零部件已获订单",
+     "url": "https://www.cls.cn/detail/2126059",
+     "asOf": "2025-08"
+    }
+   ]
+  },
+  {
+   "id": "ai-humanoid",
+   "name": "人形机器人本体",
+   "nameEn": "Humanoid Robots",
+   "layer": "L4",
+   "status": "core",
+   "chokepoint": 2,
+   "summary": "集成本体结构、关节模组、电池与具身模型的通用人形机器人整机，面向工厂搬运、分拣、巡检与商业服务；2026 年进入小批量量产与订单验证期，全球出货约 5 万台（德银 E），中国厂商在出货与融资节奏上领先，但盈利仍靠教育科研与政府订单。",
+   "why": "人形机器人是具身智能最大想象空间的载体，也是执行器、传感器、灵巧手等上游零部件的需求出口与量产验证场。",
+   "metrics": [
+    {
+     "label": "全球出货",
+     "value": "2026E 约 5 万台（2025 约 1.75 万台，德银，2026-10）"
+    },
+    {
+     "label": "中国人形出货",
+     "value": "2026E 上调至 5 万台（摩根士丹利，2026-06）"
+    },
+    {
+     "label": "宇树科技",
+     "value": "2026-08-19 科创板上市（688836），发行价 150.80 元，首日高开 629% 市值 4449 亿元；2026H1 营收 11.52 亿元"
+    },
+    {
+     "label": "智元机器人",
+     "value": "2026-03-30 第 10000 台产品下线（此前一季约 5000 台）"
+    },
+    {
+     "label": "优必选",
+     "value": "2026H1 营收 12.69 亿元，同比 +104.2%"
+    }
+   ],
+   "sources": [
+    {
+     "title": "德银上调 2026 全球人形出货至约 5 万台",
+     "url": "https://www.zhitongcaijing.com/content/detail/1455198.html",
+     "asOf": "2026-10"
+    },
+    {
+     "title": "宇树科技科创板上市首日",
+     "url": "https://finance.sina.com.cn/tech/roll/2026-08-19/doc-ininvfss8344497.shtml",
+     "asOf": "2026-08"
+    },
+    {
+     "title": "智元机器人第 10000 台产品下线",
+     "url": "https://m.ithome.com/html/933952.htm",
+     "asOf": "2026-03"
+    },
+    {
+     "title": "优必选 2026H1 营收 12.69 亿元",
+     "url": "https://m.36kr.com/p/3960426602658951",
+     "asOf": "2026"
+    },
+    {
+     "title": "Figure BotQ 第 1000 台 Figure 03 下线",
+     "url": "https://www.humanoidsdaily.com/news/figure-claims-production-milestone-as-botq-ramps-up-figure-03-manufacturing",
+     "asOf": "2026-07"
+    }
+   ]
+  },
+  {
+   "id": "ai-autonomy",
+   "name": "自动驾驶与 Robotaxi",
+   "nameEn": "Autonomous Driving & Robotaxi",
+   "layer": "L4",
+   "status": "core",
+   "chokepoint": 2,
+   "summary": "以端到端/世界模型算法、车端 AI 芯片、激光雷达与云仿真构成的 L4 自动驾驶体系，Robotaxi 进入规模化商业运营：Waymo 周付费订单超 45 万并已融资 160 亿美元、百度萝卜快跑周订单峰值约 35 万、小马智行/文远知行在多地实现全无人收费；2026 年核心是单位经济模型转正与车队扩张。",
+   "why": "自动驾驶是物理世界 AI 最大规模的商业化场景，拉动车端算力、传感器与仿真训练；Robotaxi 单车盈利是行业拐点指标。",
+   "metrics": [
+    {
+     "label": "Waymo",
+     "value": "周付费订单超 45 万（2026）、全美约 2500 辆；2026-02 融资 160 亿美元、估值约 1260 亿美元"
+    },
+    {
+     "label": "百度萝卜快跑",
+     "value": "周订单峰值破 35 万、日均最高 5 万；全球 27 城；部分城市单车盈亏平衡"
+    },
+    {
+     "label": "文远知行",
+     "value": "截至 2026-07-31 全球 L4 车队约 3400 辆（Robotaxi 超 1800），13 国 60+ 城"
+    },
+    {
+     "label": "华为乾崑智驾",
+     "value": "搭载量约 51.53 万辆、份额约 18.5% 居首（2026）"
+    },
+    {
+     "label": "比亚迪",
+     "value": "天神之眼+华为乾崑保有量超 333 万辆，日均里程约 2.1 亿公里（2026-06）"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Waymo 周订单突破 45 万单",
+     "url": "https://test0821.sgpjbg.com/hyshuju/bc7344f62a9a3c536e30d85c0e2e837a.html",
+     "asOf": "2026-10"
+    },
+    {
+     "title": "Waymo 融资 160 亿美元、年底周订单目标超 100 万",
+     "url": "https://api3.cls.cn/share/article/2288214",
+     "asOf": "2026-02"
+    },
+    {
+     "title": "萝卜快跑周订单峰值破 35 万",
+     "url": "https://www.qbitai.com/2026/05/419597.html",
+     "asOf": "2026-05"
+    },
+    {
+     "title": "小马智行、文远知行同日港股上市",
+     "url": "https://m.caixin.com/m/2025-11-06/102379766.html",
+     "asOf": "2025-11"
+    },
+    {
+     "title": "特斯拉 Robotaxi 奥斯汀全域无安全员运营",
+     "url": "https://chedongxi.com/p/369557.html",
+     "asOf": "2026-06"
+    }
+   ]
+  },
+  {
+   "id": "ai-ai4science",
+   "name": "AI for Science",
+   "nameEn": "AI for Science",
+   "layer": "L4",
+   "status": "key",
+   "chokepoint": 1,
+   "summary": "以 AI 加速生物医药、材料、化学与数学发现的交叉领域：包括蛋白质/分子生成与药物设计、材料基因组与晶体生成、科学推理模型与自动化实验室；2026 年从论文走向临床管线与商业化收入，AI 制药迎来首家盈利标的与港股“AI 制药第一股”。",
+   "why": "AI4Science 是模型能力外溢到实体科研的长周期赛道，可显著压缩药物与材料研发周期，兼具国家科研战略与商业价值。",
+   "metrics": [
+    {
+     "label": "Isomorphic Labs",
+     "value": "融资约 6 亿美元，推进 AlphaFold 3 引擎驱动临床前管线（E）"
+    },
+    {
+     "label": "晶泰科技",
+     "value": "2025 营收 8.026 亿元，同比 +201.2%；经调整净利 2.582 亿元"
+    },
+    {
+     "label": "英矽智能",
+     "value": "2025-12-30 港交所上市（03696.HK），成为港股“AI 制药第一股”"
+    },
+    {
+     "label": "AI 药物发现市场",
+     "value": "2024 约 18.5 亿美元→2026 突破 32 亿美元（IIM，E）"
+    },
+    {
+     "label": "深势科技",
+     "value": "完成超 7 亿元新一轮融资（2025）"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Isomorphic Labs 官网",
+     "url": "https://www.isomorphiclabs.com/",
+     "asOf": "2026"
+    },
+    {
+     "title": "晶泰科技 2025 年营收 8.026 亿元",
+     "url": "https://wiki.antpedia.com/article-1113198",
+     "asOf": "2026"
+    },
+    {
+     "title": "英矽智能港交所上市（03696.HK）",
+     "url": "https://news.pedaily.cn/202512/559340.shtml",
+     "asOf": "2025-12"
+    },
+    {
+     "title": "DeepMind AlphaEvolve 发布",
+     "url": "https://aiwiki.ai/wiki/alphaevolve",
+     "asOf": "2025-05"
+    },
+    {
+     "title": "深势科技获超 7 亿元融资",
+     "url": "https://m.elecfans.com/article/2219904.html",
+     "asOf": "2026"
+    }
+   ]
+  },
+  {
+   "id": "ai-term",
+   "name": "AI 终端",
+   "nameEn": "AI Devices (Phone/PC/Glasses/Wearables)",
+   "layer": "L4",
+   "status": "key",
+   "chokepoint": 1,
+   "summary": "承载端侧大模型与多模态交互的硬件入口：AI 手机（系统级助手）、AI PC、智能眼镜（音频拍摄/AR 显示）与可穿戴；2026 年智能眼镜成为增速最快的 AI 硬件（中国上半年出货约 50.5 万台同比 +75.7%、全球全年预计超 2368 万台），但内存涨价压制手机与 PC 换机需求。",
+   "why": "AI 终端是模型触达十亿级用户的分发入口，端侧推理芯片、麦克风阵列/光学模组与操作系统助手决定生态黏性。",
+   "metrics": [
+    {
+     "label": "全球智能眼镜",
+     "value": "2026H1 约 711.4 万台，同比 +70.5%；2026E 超 2368.7 万台（IDC）"
+    },
+    {
+     "label": "中国智能眼镜",
+     "value": "2026Q2 音频拍摄眼镜 50.5 万台 +75.7%；VR/MR 头显 54.8 万台 -23.3%（IDC）"
+    },
+    {
+     "label": "AI PC",
+     "value": "2026Q1 中国 Gen AI PC 约 587 万台、占 PC 11.9%、同比 +166.4%（IDC）"
+    },
+    {
+     "label": "手机出货",
+     "value": "IDC 预计 2026 全球手机出货约 11.2 亿部，同比 -12.9%（内存涨价，E）"
+    },
+    {
+     "label": "XREAL",
+     "value": "2023-2025 营收由 3.90 亿元增至 5.16 亿元，2026-04-01 递表港交所"
+    }
+   ],
+   "sources": [
+    {
+     "title": "IDC：2026H1 全球智能眼镜出货 711.4 万台",
+     "url": "https://www.idc.com/resource-center/blog/%E5%85%A8%E7%90%83%E6%99%BA%E8%83%BD%E7%9C%BC%E9%95%9C%E5%A2%9E%E9%95%BF35-3%EF%BC%8C%E4%B8%AD%E5%9B%BD%E9%A6%96%E7%8E%B0%E8%B4%9F%E5%A2%9E%E9%95%BF%EF%BC%8C%E5%B8%82%E5%9C%BA%E5%88%86%E5%8C%96/",
+     "asOf": "2026-08"
+    },
+    {
+     "title": "IDC：2026 全球智能眼镜出货预计突破 2368.7 万台",
+     "url": "https://finance.sina.com.cn/stock/hkstock/hkstocknews/2025-11-20/doc-infxzrce0941165.shtml",
+     "asOf": "2025-11"
+    },
+    {
+     "title": "苹果 Apple 智能国行接入阿里千问",
+     "url": "https://www.ithome.com/1/020/389.htm",
+     "asOf": "2026-10"
+    },
+    {
+     "title": "XREAL 递表港交所",
+     "url": "https://www.ithome.com/0/935/264.htm",
+     "asOf": "2026-04"
+    },
+    {
+     "title": "IDC：内存涨价致 2026 全球手机出货下滑",
+     "url": "https://m.eepw.com.cn/article/202604/480549.html",
+     "asOf": "2026-04"
+    }
+   ]
+  }
+ ],
+ "companies": [
+  {
+   "id": "co-openai",
+   "name": "OpenAI",
+   "nameEn": "OpenAI",
+   "hq": "美国 旧金山",
+   "founded": "2015",
+   "website": "https://openai.com",
+   "role": "全球大模型与 Agent 生态龙头",
+   "strength": "GPT-5 系列定义通用推理与多模态基线，ChatGPT 周活跃用户约 7 亿形成最大 C 端数据飞轮；以 API、Agent SDK、AGENTS.md 与 Stargate 算力计划绑定云厂与终端生态，估值与融资规模居行业首位。",
+   "focus": "2026 年推进 GPT-5.5 及下一代推理模型迭代，加码 Agent 平台、企业版与自研算力基础设施；同时以约 8520 亿美元估值完成新一轮大额融资（E）。",
+   "products": [
+    "GPT-5 / GPT-5.5",
+    "ChatGPT",
+    "OpenAI API",
+    "Agents SDK",
+    "gpt-oss 开源模型"
+   ],
+   "metrics": [
+    {
+     "label": "ChatGPT 周活",
+     "value": "约 7 亿+（2025-08）"
+    },
+    {
+     "label": "估值",
+     "value": "约 8520 亿美元（2026 融资，E）"
+    }
+   ],
+   "nodes": [
+    "ai-llm",
+    "ai-agent"
+   ],
+   "sources": [
+    {
+     "title": "OpenAI 发布 GPT-5",
+     "url": "https://openai.com/index/introducing-gpt-5/",
+     "asOf": "2025-08"
+    },
+    {
+     "title": "OpenAI 共同发起 Agentic AI Foundation",
+     "url": "https://openai.com/index/agentic-ai-foundation/",
+     "asOf": "2025-12"
+    }
+   ]
+  },
+  {
+   "id": "co-anthropic",
+   "name": "Anthropic",
+   "nameEn": "Anthropic",
+   "hq": "美国 旧金山",
+   "founded": "2021",
+   "website": "https://www.anthropic.com",
+   "role": "安全对齐导向的前沿模型与 Agent 工具链领导者",
+   "strength": "Claude Opus 4.5/4.6 在长程编程与 Agent 任务上长期领先，Claude Code 成为开发者付费标杆；提出并开源 MCP 协议后捐赠给 Linux 基金会，掌握 Agent 工具互联标准话语权，企业级安全与合规口碑突出。",
+   "focus": "2026 年聚焦 Agent 与企业市场（Claude Code、Bedrock/Vertex 分发），推进 MCP 标准化与 Agent Skills；市场传闻新一轮融资估值超 9000 亿美元（媒体，E）。",
+   "products": [
+    "Claude Opus 4.6",
+    "Claude Sonnet",
+    "Claude Code",
+    "MCP",
+    "Claude for Enterprise"
+   ],
+   "metrics": [
+    {
+     "label": "估值",
+     "value": "传闻 >9000 亿美元（2026，E）"
+    },
+    {
+     "label": "协议生态",
+     "value": "MCP 捐赠 Linux 基金会 AAIF（2025-12）"
+    }
+   ],
+   "nodes": [
+    "ai-llm",
+    "ai-agent"
+   ],
+   "sources": [
+    {
+     "title": "Anthropic 发布 Claude Opus 4.6",
+     "url": "https://www.anthropic.com/news/claude-opus-4-6",
+     "asOf": "2026-02"
+    },
+    {
+     "title": "Anthropic 将 MCP 捐赠给 Agentic AI Foundation",
+     "url": "https://www.anthropic.com/news/donating-the-model-context-protocol-and-establishing-of-the-agentic-ai-foundation",
+     "asOf": "2025-12"
+    }
+   ]
+  },
+  {
+   "id": "co-google",
+   "name": "谷歌",
+   "nameEn": "Google (Alphabet)",
+   "ticker": "GOOGL",
+   "exchange": "NASDAQ",
+   "hq": "美国 山景城",
+   "founded": "1998",
+   "website": "https://abc.xyz",
+   "role": "全栈 AI 领导者（模型+TPU+云+科学 AI）",
+   "strength": "Gemini 3 系列在推理与多模态比肩 OpenAI，自研 TPU 形成算力成本优势并对外供应；DeepMind 在科学发现（AlphaFold/AlphaEvolve）、具身（Gemini Robotics）与 Agent 协议（A2A）多点布局，生态纵深最强。",
+   "focus": "2026 年以 Gemini 3/3.5 + TPU + Vertex AI 一体化推进企业市场，力推 A2A 与 Agent 协议，Robotaxi（Waymo）与 Gemini Robotics 同步放量。",
+   "products": [
+    "Gemini 3 Pro",
+    "TPU",
+    "Vertex AI",
+    "Gemini Robotics 1.5",
+    "AlphaFold 3 / AlphaEvolve"
+   ],
+   "metrics": [
+    {
+     "label": "Gemini 3 Pro 发布",
+     "value": "2025-11"
+    },
+    {
+     "label": "A2A 协议",
+     "value": "2025-04 发起，50+ 企业参与"
+    }
+   ],
+   "nodes": [
+    "ai-llm",
+    "ai-agent",
+    "ai-embodied-model",
+    "ai-ai4science"
+   ],
+   "sources": [
+    {
+     "title": "Gemini 3 Pro 发布",
+     "url": "https://aiwiki.ai/wiki/gemini_3_pro",
+     "asOf": "2025-11"
+    },
+    {
+     "title": "Google A2A 协议",
+     "url": "https://juejin.cn/post/7491178664852652069",
+     "asOf": "2025-04"
+    },
+    {
+     "title": "DeepMind Gemini Robotics 1.5",
+     "url": "https://www.pymnts.com/news/artificial-intelligence/2025/google-deepmind-adds-agentic-capabilities-ai-models-robots/",
+     "asOf": "2025-09"
+    }
+   ]
+  },
+  {
+   "id": "co-meta",
+   "name": "元平台",
+   "nameEn": "Meta Platforms",
+   "ticker": "META",
+   "exchange": "NASDAQ",
+   "hq": "美国 门洛帕克",
+   "founded": "2004",
+   "website": "https://about.meta.com",
+   "role": "开源大模型与社交/终端分发巨头",
+   "strength": "Llama 系列构筑全球最大开源模型生态；2025 年成立 Meta Superintelligence Labs 并以 143 亿美元入股 Scale AI 补数据短板，超大规模 GPU 集群支撑模型训练；Ray-Ban 智能眼镜把多模态助理带入大众消费场景。",
+   "focus": "2026 年重组超级智能实验室，推进 Llama 下一代与多模态助理，同时通过 Ray-Ban Display、Neural Band 抢占 AI 眼镜入口。",
+   "products": [
+    "Llama 系列",
+    "Meta AI",
+    "Ray-Ban Meta / Display",
+    "Neural Band"
+   ],
+   "metrics": [
+    {
+     "label": "Scale AI 入股",
+     "value": "143 亿美元取得 49%，估值约 290 亿美元（2025-06）"
+    },
+    {
+     "label": "AI 眼镜",
+     "value": "Ray-Ban Display 2025-09 发布，2026 扩展新市场"
+    }
+   ],
+   "nodes": [
+    "ai-llm",
+    "ai-term"
+   ],
+   "sources": [
+    {
+     "title": "Meta Superintelligence Labs",
+     "url": "https://en.wikipedia.org/wiki/Meta_Superintelligence_Labs",
+     "asOf": "2025-06"
+    },
+    {
+     "title": "Meta 143 亿美元投资 Scale AI",
+     "url": "https://www.ithome.com/0/861/063.htm",
+     "asOf": "2025-06"
+    },
+    {
+     "title": "Meta Ray-Ban Display 新功能",
+     "url": "https://about.fb.com/news/2026/09/new-features-for-meta-ray-ban-display-navigation-hologram/",
+     "asOf": "2026-09"
+    }
+   ]
+  },
+  {
+   "id": "co-xai",
+   "name": "xAI",
+   "nameEn": "xAI",
+   "hq": "美国 帕洛阿尔托 / 孟菲斯",
+   "founded": "2023",
+   "website": "https://x.ai",
+   "role": "算力激进扩张的模型新贵",
+   "strength": "Grok 4 系列以实时 X 数据与推理能力差异化，Colossus 超级集群以“数月建成”的工程速度著称；2026 年 1 月完成 200 亿美元 E 轮，2 月被 SpaceX 收购并入估值约 1.25 万亿美元的联合体，算力与资本后盾增强。",
+   "focus": "2026 年推进 Grok 5 与长程 Agent 能力，依托 Colossus 扩容与 X/特斯拉场景落地，并随 SpaceX 整合重构融资与上市路径。",
+   "products": [
+    "Grok 4 / 4.1 Fast",
+    "Grok 5（预期）",
+    "Colossus 集群"
+   ],
+   "metrics": [
+    {
+     "label": "估值",
+     "value": "约 2300 亿美元（2026-01 E 轮）"
+    },
+    {
+     "label": "合并",
+     "value": "2026-02 被 SpaceX 收购，联合体估值约 1.25 万亿美元（E）"
+    }
+   ],
+   "nodes": [
+    "ai-llm"
+   ],
+   "sources": [
+    {
+     "title": "xAI 完成 200 亿美元 E 轮、估值 2300 亿美元",
+     "url": "https://sacra.com/c/xai/",
+     "asOf": "2026-01"
+    },
+    {
+     "title": "SpaceX 收购 xAI",
+     "url": "https://forgeglobal.com/xai_ipo/",
+     "asOf": "2026-02"
+    }
+   ]
+  },
+  {
+   "id": "co-deepseek",
+   "name": "DeepSeek 深度求索",
+   "nameEn": "DeepSeek",
+   "hq": "中国 杭州",
+   "founded": "2023",
+   "website": "https://www.deepseek.com",
+   "role": "中国开源推理模型标杆",
+   "strength": "以 R1/V3 证明低成本强化学习推理可对标前沿闭源模型，开源权重带动全球本地部署生态；API 定价极低重塑行业价格锚，在长上下文与代码任务上保持国际竞争力，是国内开发者调用量最大的模型之一。",
+   "focus": "2026 年推进 V4/V4 Pro 等下一代模型（预计 2026 年初发布，E），保持开源与高性价比 API 路线，聚焦编程与 Agent 场景。",
+   "products": [
+    "DeepSeek-V3",
+    "DeepSeek-R1",
+    "DeepSeek-V4（预期）",
+    "DeepSeek API"
+   ],
+   "metrics": [
+    {
+     "label": "AI 助手月活",
+     "value": "约 1.3 亿（2026Q1，QuestMobile）"
+    },
+    {
+     "label": "模型迭代",
+     "value": "V4 预计 2026-03 初发布（E）"
+    }
+   ],
+   "nodes": [
+    "ai-llm"
+   ],
+   "sources": [
+    {
+     "title": "DeepSeek API 更新日志",
+     "url": "https://api-docs.deepseek.com/updates/",
+     "asOf": "2026"
+    },
+    {
+     "title": "QuestMobile 2026Q1 AI 应用月活",
+     "url": "https://www.questmobile.com.cn/research/report/2046482337382842370/",
+     "asOf": "2026-04"
+    }
+   ]
+  },
+  {
+   "id": "co-alibaba",
+   "name": "阿里巴巴",
+   "nameEn": "Alibaba Group",
+   "ticker": "9988.HK",
+   "exchange": "HKEX",
+   "hq": "中国 杭州",
+   "founded": "1999",
+   "website": "https://www.alibabagroup.com",
+   "role": "中国开源大模型与云推理龙头",
+   "strength": "Qwen 系列是全球下载量领先的开源模型家族，覆盖文本、视觉、音频与代码，衍生模型数量庞大；阿里云百炼/PAI 提供 MaaS 与 Agent 平台，千问 App 与夸克构成 C 端入口，云+模型+芯片（平头哥）垂直协同。",
+   "focus": "2026 年发布 Qwen3.5 系列并持续开源中型模型，推进千问 App 增长（2026Q1 MAU 约 1.7 亿），加码 AI 云与 Agent 平台商业化。",
+   "products": [
+    "Qwen3 / Qwen3.5",
+    "阿里云百炼",
+    "通义 App / 夸克",
+    "PAI"
+   ],
+   "metrics": [
+    {
+     "label": "千问 App 月活",
+     "value": "约 1.7 亿（2026Q1，QuestMobile）"
+    },
+    {
+     "label": "开源生态",
+     "value": "Qwen 衍生模型数量全球领先（E）"
+    }
+   ],
+   "nodes": [
+    "ai-llm",
+    "ai-inference"
+   ],
+   "sources": [
+    {
+     "title": "阿里通义千问推出 Qwen 3.5 中型模型系列",
+     "url": "https://www.lukeji.com.cn/news/zx/60845.html",
+     "asOf": "2026-02"
+    },
+    {
+     "title": "Qwen3 发布",
+     "url": "https://www.ithome.com/0/842/357.htm",
+     "asOf": "2025-04"
+    }
+   ]
+  },
+  {
+   "id": "co-bytedance",
+   "name": "字节跳动（豆包）",
+   "nameEn": "ByteDance (Doubao)",
+   "hq": "中国 北京",
+   "founded": "2012",
+   "website": "https://www.volcengine.com/product/doubao",
+   "role": "中国 C 端 AI 与 Agent 平台头部",
+   "strength": "豆包大模型 2.0/2.1 Pro 覆盖多模态与长程 Agent，豆包 App 月活约 3.4 亿居国内第一；火山引擎以高性价比 API 与扣子（Coze）Agent 平台服务企业，形成“模型+云+流量入口”闭环。",
+   "focus": "2026 年发布豆包 2.0/2.1 Pro 并推进 2.2 研发，以火山引擎 Force 大会强化 Agent 与企业级交付，同时布局 AI 眼镜与具身智能等新终端（PICO）。",
+   "products": [
+    "豆包大模型 2.0",
+    "豆包 App",
+    "扣子 Coze",
+    "火山方舟"
+   ],
+   "metrics": [
+    {
+     "label": "豆包 App 月活",
+     "value": "约 3.4 亿（2026Q1，QuestMobile）"
+    },
+    {
+     "label": "模型发布",
+     "value": "豆包 2.0（2026-02）、2.1 Pro（2026-06）"
+    }
+   ],
+   "nodes": [
+    "ai-llm",
+    "ai-consumer",
+    "ai-agent"
+   ],
+   "sources": [
+    {
+     "title": "字节跳动发布豆包大模型 2.0",
+     "url": "https://www.nbd.com.cn/articles/2026-02-14/4263207.html",
+     "asOf": "2026-02"
+    },
+    {
+     "title": "豆包大模型 2.1 Pro 发布",
+     "url": "https://www.pai.com.cn/news/01kvs59qt0eh7wd7py4ec2awgk",
+     "asOf": "2026-06"
+    }
+   ]
+  },
+  {
+   "id": "co-microsoft",
+   "name": "微软",
+   "nameEn": "Microsoft",
+   "ticker": "MSFT",
+   "exchange": "NASDAQ",
+   "hq": "美国 雷德蒙德",
+   "founded": "1975",
+   "website": "https://www.microsoft.com",
+   "role": "企业 AI 平台与 Copilot 生态龙头",
+   "strength": "Azure AI Foundry 聚合 OpenAI、Anthropic、开源模型并提供 Agent 服务，Copilot 嵌入 Windows/Office/Teams 触达数亿企业席位；Azure 云与自研 Maia 芯片、大规模 OpenAI 算力合作构成基础设施壁垒，企业合规与渠道能力最强。",
+   "focus": "2026 年推进 Copilot 从助手向 Agent 劳动力升级，Azure AI Foundry 强化多模型与 Agent 治理，企业版按席位/用量混合计费放量。",
+   "products": [
+    "Azure AI Foundry",
+    "Microsoft 365 Copilot",
+    "GitHub Copilot",
+    "Copilot Studio"
+   ],
+   "metrics": [
+    {
+     "label": "生态定位",
+     "value": "Azure OpenAI 驱动 Microsoft Copilot 生态"
+    },
+    {
+     "label": "企业渠道",
+     "value": "Copilot 覆盖 Office/Windows/Teams 数亿席位（E）"
+    }
+   ],
+   "nodes": [
+    "ai-enterprise",
+    "ai-inference",
+    "ai-agent",
+    "ai-ai4science"
+   ],
+   "sources": [
+    {
+     "title": "Azure OpenAI 服务支撑 Microsoft Copilot 生态",
+     "url": "https://azure.microsoft.com/en-us/blog/azure-openai-service-powers-the-microsoft-copilot-ecosystem/",
+     "asOf": "2025"
+    },
+    {
+     "title": "Agentforce vs Copilot Studio 对比",
+     "url": "https://smartbridge.com/salesforce-agentforce-vs-microsoft-copilot-studio-2026-comparison/",
+     "asOf": "2026"
+    }
+   ]
+  },
+  {
+   "id": "co-amazon",
+   "name": "亚马逊",
+   "nameEn": "Amazon (AWS)",
+   "ticker": "AMZN",
+   "exchange": "NASDAQ",
+   "hq": "美国 西雅图",
+   "founded": "1994",
+   "website": "https://aws.amazon.com",
+   "role": "全球最大云厂商与模型分发平台",
+   "strength": "Amazon Bedrock 聚合 Anthropic、Meta、Mistral 等模型，AgentCore 提供 Agent 运行时、记忆、网关与可观测性的全托管服务；AWS 自研 Trainium/Inferentia 芯片与 SageMaker 降低推理成本，企业客户基数全球第一。",
+   "focus": "2026 年以 Bedrock AgentCore（2025-10 正式可用）抢占企业 Agent 平台，扩大 Anthropic 合作与自研芯片部署，推进行业级 Agent 解决方案。",
+   "products": [
+    "Amazon Bedrock",
+    "Bedrock AgentCore",
+    "Trainium / Inferentia",
+    "SageMaker"
+   ],
+   "metrics": [
+    {
+     "label": "AgentCore",
+     "value": "2025-10 正式可用（GA）"
+    },
+    {
+     "label": "云份额",
+     "value": "全球 IaaS 第一（E）"
+    }
+   ],
+   "nodes": [
+    "ai-inference",
+    "ai-agent"
+   ],
+   "sources": [
+    {
+     "title": "Amazon Bedrock AgentCore 正式可用",
+     "url": "https://stackfeed.io/article/2025-10-13-amazon-bedrock-agentcore-is-now-generally-available",
+     "asOf": "2025-10"
+    },
+    {
+     "title": "Amazon Bedrock AgentCore 预览",
+     "url": "https://aws.amazon.com/about-aws/whats-new/2025/07/amazon-bedrock-agentcore-preview/",
+     "asOf": "2025-07"
+    }
+   ]
+  },
+  {
+   "id": "co-baidu",
+   "name": "百度",
+   "nameEn": "Baidu",
+   "ticker": "9888.HK / BIDU",
+   "exchange": "HKEX / NASDAQ",
+   "hq": "中国 北京",
+   "founded": "2000",
+   "website": "https://www.baidu.com",
+   "role": "中国全栈 AI（模型+云+无人驾驶）代表",
+   "strength": "文心大模型 5.0（2.4 万亿参数，2025-11 发布）覆盖多模态与智能体，百度智能云千帆提供 MaaS 与企业 Agent 平台；萝卜快跑是全球规模最大的 Robotaxi 运营商之一，昆仑芯自研芯片强化算力自主。",
+   "focus": "2026 年推进文心 5.0 系列与千帆 Agent 平台商业化，萝卜快跑向 27 城扩张并探索海外全无人运营，昆仑芯新一代与超节点产品落地。",
+   "products": [
+    "文心大模型 5.0",
+    "百度智能云千帆",
+    "萝卜快跑",
+    "昆仑芯"
+   ],
+   "metrics": [
+    {
+     "label": "文心 5.0",
+     "value": "2.4 万亿参数（2025-11）"
+    },
+    {
+     "label": "萝卜快跑",
+     "value": "周订单峰值破 35 万、全球 27 城"
+    }
+   ],
+   "nodes": [
+    "ai-consumer",
+    "ai-inference",
+    "ai-autonomy"
+   ],
+   "sources": [
+    {
+     "title": "2025 百度世界大会：文心 5.0 发布",
+     "url": "http://www.news.cn/tech/20251113/9563c2ccb9ae479fa246b6df29fa855b/c.html",
+     "asOf": "2025-11"
+    },
+    {
+     "title": "萝卜快跑周订单峰值破 35 万",
+     "url": "https://www.qbitai.com/2026/05/419597.html",
+     "asOf": "2026-05"
+    }
+   ]
+  },
+  {
+   "id": "co-fireworks-ai",
+   "name": "Fireworks AI",
+   "nameEn": "Fireworks AI",
+   "hq": "美国 旧金山",
+   "founded": "2022",
+   "website": "https://fireworks.ai",
+   "role": "高性能推理与模型服务独角兽",
+   "strength": "专注开源模型的高吞吐推理与微调，自研 FireAttention 与推测解码优化，服务和吞吐指标行业领先；2026 年 7 月完成 15 亿美元 D 轮、估值约 175 亿美元，日均处理约 40 万亿 token，成为推理层最大独立玩家之一。",
+   "focus": "2026 年扩张推理集群与企业私有化部署，押注 Agent 长上下文与多模型路由，与 GPU 云和模型厂深度绑定。",
+   "products": [
+    "Serverless 推理",
+    "模型微调",
+    "企业私有部署"
+   ],
+   "metrics": [
+    {
+     "label": "估值",
+     "value": "约 175 亿美元（2026-07 D 轮 15 亿美元）"
+    },
+    {
+     "label": "日处理量",
+     "value": "约 40 万亿 token（2026-07，公司口径，E）"
+    }
+   ],
+   "nodes": [
+    "ai-inference"
+   ],
+   "sources": [
+    {
+     "title": "Fireworks AI 完成 15 亿美元 D 轮",
+     "url": "https://valueaddvc.com/blog/fireworks-ai-valuation-2026-17-5b-series-d-and-the-1b-arr-inference-business",
+     "asOf": "2026-07"
+    },
+    {
+     "title": "Fireworks AI 估值与推理业务",
+     "url": "https://faq.com.tw/zh/startups/2026-07-18-fireworks-ai-1-5b-series-d-inference-infrastructure-zh",
+     "asOf": "2026-07"
+    }
+   ]
+  },
+  {
+   "id": "co-groq",
+   "name": "Groq",
+   "nameEn": "Groq",
+   "hq": "美国 山景城",
+   "founded": "2016",
+   "website": "https://groq.com",
+   "role": "LPU 专用推理芯片与云服务商",
+   "strength": "自研 LPU（语言处理单元）以确定性低延迟和高吞吐见长，GroqCloud 提供开源模型秒级响应推理；D 轮融资约 6.4 亿美元、估值约 28 亿美元，是“非 GPU 推理”路线代表，适合实时 Agent 与语音交互负载。",
+   "focus": "2026 年扩建 GroqCloud 推理集群并拓展中东/欧洲主权 AI 项目，与模型厂合作提供超低延迟推理端点。",
+   "products": [
+    "LPU 推理芯片",
+    "GroqCloud",
+    "GroqRack"
+   ],
+   "metrics": [
+    {
+     "label": "估值",
+     "value": "约 28 亿美元（D 轮 6.4 亿美元，E）"
+    },
+    {
+     "label": "技术路线",
+     "value": "非 GPU 的确定性低延迟推理"
+    }
+   ],
+   "nodes": [
+    "ai-inference"
+   ],
+   "sources": [
+    {
+     "title": "Groq 完成 6.4 亿美元 D 轮",
+     "url": "https://www.techtarget.com/news/AI-inference-startup-Groq-raises-640M/834727/",
+     "asOf": "2025"
+    }
+   ]
+  },
+  {
+   "id": "co-siliconflow",
+   "name": "硅基流动",
+   "nameEn": "SiliconFlow",
+   "hq": "中国 北京",
+   "founded": "2023",
+   "website": "https://www.siliconflow.cn",
+   "role": "中国开源模型推理与 MaaS 平台",
+   "strength": "以高性价比 API 聚合 DeepSeek、Qwen、GLM 等主流开源模型，自研推理加速与多机多卡调度，服务大量开发者与企业；2026 年完成超 20 亿元 B 轮，累计股权融资近 29 亿元，是国内独立推理平台代表。",
+   "focus": "2026 年扩大国产芯片适配与私有化推理一体机，承接 Agent 应用的推理爆发需求，完善企业级 SLA 与多模型路由。",
+   "products": [
+    "SiliconCloud API",
+    "模型微调",
+    "私有化部署"
+   ],
+   "metrics": [
+    {
+     "label": "融资",
+     "value": "2026 年超 20 亿元 B 轮，累计近 29 亿元"
+    },
+    {
+     "label": "模型覆盖",
+     "value": "聚合 Qwen/DeepSeek/GLM 等主流开源模型"
+    }
+   ],
+   "nodes": [
+    "ai-inference"
+   ],
+   "sources": [
+    {
+     "title": "硅基流动完成超 20 亿元 B 轮",
+     "url": "https://m.36kr.com/p/3855461124389767",
+     "asOf": "2026"
+    }
+   ]
+  },
+  {
+   "id": "co-salesforce",
+   "name": "Salesforce",
+   "nameEn": "Salesforce",
+   "ticker": "CRM",
+   "exchange": "NYSE",
+   "hq": "美国 旧金山",
+   "founded": "1999",
+   "website": "https://www.salesforce.com",
+   "role": "CRM 龙头与 Agentforce 企业 Agent 平台",
+   "strength": "Agentforce 将销售、客服、营销流程重构为自主 Agent，依托 Data Cloud 打通企业数据；FY26Q1 营收约 111 亿美元、Data Cloud+Agentforce 合计 ARR 约 12 亿美元同比 +120%，拥有全球最大企业客户渠道之一，是 SaaS 巨头转型 AI 的样本。",
+   "focus": "2026 年以 Agentforce 按结果/对话计费模式扩张，推动“数字劳动力”与 Slack/Tableau 协同，同时应对 Copilot Studio 等竞争。",
+   "products": [
+    "Agentforce",
+    "Data Cloud",
+    "Sales Cloud / Service Cloud",
+    "Slack"
+   ],
+   "metrics": [
+    {
+     "label": "FY26Q1 营收",
+     "value": "约 111 亿美元（同比 +13%）"
+    },
+    {
+     "label": "AI 产品 ARR",
+     "value": "Data Cloud+Agentforce 约 12 亿美元，同比 +120%"
+    }
+   ],
+   "nodes": [
+    "ai-enterprise",
+    "ai-agent"
+   ],
+   "sources": [
+    {
+     "title": "Salesforce FY2026 业绩",
+     "url": "https://www.fxbaogao.com/detail/5441925",
+     "asOf": "2026"
+    },
+    {
+     "title": "Salesforce Q2 FY26 业绩与 Agentforce",
+     "url": "https://backfield.net/river/card/8196",
+     "asOf": "2025"
+    }
+   ]
+  },
+  {
+   "id": "co-servicenow",
+   "name": "ServiceNow",
+   "nameEn": "ServiceNow",
+   "ticker": "NOW",
+   "exchange": "NYSE",
+   "hq": "美国 圣克拉拉",
+   "founded": "2004",
+   "website": "https://www.servicenow.com",
+   "role": "企业工作流与自主劳动力 Agent 平台",
+   "strength": "以 ITSM/工作流为底座推出 Autonomous Workforce 与 L1 服务台等专家 Agent，强调 AI 治理、权限与审计；掌握企业流程数据与跨部门编排入口，是“Agent 劳动力”落地最快的企业软件厂商之一。",
+   "focus": "2026 年扩展跨部门专家 Agent 矩阵与 AI Control Tower 治理能力，按业务成果计费，切入 HR、客服、安全运营等场景。",
+   "products": [
+    "Now Assist",
+    "Autonomous Workforce",
+    "AI Control Tower",
+    "Workflow Data Fabric"
+   ],
+   "metrics": [
+    {
+     "label": "Agent 布局",
+     "value": "L1 服务台等专家 Agent（2026）"
+    },
+    {
+     "label": "定位",
+     "value": "企业工作流+AI 治理平台"
+    }
+   ],
+   "nodes": [
+    "ai-enterprise",
+    "ai-agent"
+   ],
+   "sources": [
+    {
+     "title": "ServiceNow 自主劳动力与 AI 治理",
+     "url": "https://www.techtarget.com/news/ServiceNow-touts-AI-governance-for-its-Autonomous-Workforce/857261/",
+     "asOf": "2026"
+    }
+   ]
+  },
+  {
+   "id": "co-langchain",
+   "name": "LangChain",
+   "nameEn": "LangChain",
+   "hq": "美国 旧金山",
+   "founded": "2022",
+   "website": "https://www.langchain.com",
+   "role": "开源 Agent 开发框架与可观测平台",
+   "strength": "LangChain/LangGraph 是全球使用最广的 Agent 编排框架，LangSmith 提供评测、追踪与可观测性，形成开源获客+企业订阅模式；2025 年 10 月完成 1.25 亿美元融资、估值约 12.5 亿美元，是 Agent 基础设施代表。",
+   "focus": "2026 年围绕 LangGraph 推进可控、可部署的生产级 Agent，强化 LangSmith 评测与企业治理，服务大量财富 500 强客户。",
+   "products": [
+    "LangChain",
+    "LangGraph",
+    "LangSmith"
+   ],
+   "metrics": [
+    {
+     "label": "估值",
+     "value": "约 12.5 亿美元（2025-10）"
+    },
+    {
+     "label": "融资",
+     "value": "1.25 亿美元（IVP 领投）"
+    }
+   ],
+   "nodes": [
+    "ai-agent"
+   ],
+   "sources": [
+    {
+     "title": "LangChain 完成 1.25 亿美元融资、估值 12.5 亿美元",
+     "url": "https://www.infoq.cn/article/WHkGx30RJzlCVXWNXBNo",
+     "asOf": "2025-10"
+    }
+   ]
+  },
+  {
+   "id": "co-sierra",
+   "name": "Sierra",
+   "nameEn": "Sierra",
+   "hq": "美国 旧金山",
+   "founded": "2023",
+   "website": "https://sierra.ai",
+   "role": "客服与客户体验 AI Agent 平台",
+   "strength": "由前 Salesforce 联席 CEO Bret Taylor 创立，专注品牌级客服 Agent（可对话完成退款、改签、推荐等任务），按成功解决计费；2026 年 5 月完成 9.5 亿美元融资、估值约 158 亿美元，是垂直 Agent 商业化标杆。",
+   "focus": "2026 年扩展语音与多语言客服 Agent、行业模板与 Agent OS 能力，服务大型消费品牌与金融机构。",
+   "products": [
+    "AI 客服 Agent",
+    "Agent OS",
+    "语音 Agent"
+   ],
+   "metrics": [
+    {
+     "label": "估值",
+     "value": "约 158 亿美元（2026-05，融资 9.5 亿美元）"
+    }
+   ],
+   "nodes": [
+    "ai-agent"
+   ],
+   "sources": [
+    {
+     "title": "Sierra 完成 9.5 亿美元融资、估值 158 亿美元",
+     "url": "https://faq.com.tw/en/startups/2026-05-07-sierra-ai-950m-enterprise-agents-en",
+     "asOf": "2026-05"
+    }
+   ]
+  },
+  {
+   "id": "co-scale-ai",
+   "name": "Scale AI",
+   "nameEn": "Scale AI",
+   "hq": "美国 旧金山",
+   "founded": "2016",
+   "website": "https://scale.com",
+   "role": "AI 数据标注与数据引擎龙头",
+   "strength": "为前沿实验室提供 RLHF、专家标注与数据引擎，覆盖自动驾驶、国防与政府项目；2025 年 6 月 Meta 以 143 亿美元入股 49% 后估值约 290 亿美元，创始人 Alexandr Wang 加入 Meta 领导超级智能实验室，引发部分客户分散供应商。",
+   "focus": "2026 年在 Meta 关联与客户中立性之间寻求平衡，拓展政府/国防与企业数据引擎，推进评估与合成数据产品线。",
+   "products": [
+    "数据标注",
+    "RLHF/专家数据",
+    "Scale GenAI 平台",
+    "国防数据服务"
+   ],
+   "metrics": [
+    {
+     "label": "估值",
+     "value": "约 290 亿美元（2025-06）"
+    },
+    {
+     "label": "投资",
+     "value": "Meta 143 亿美元入股 49%"
+    }
+   ],
+   "nodes": [
+    "ai-data"
+   ],
+   "sources": [
+    {
+     "title": "Meta 143 亿美元投资 Scale AI 取得 49% 股权",
+     "url": "https://www.ithome.com/0/861/063.htm",
+     "asOf": "2025-06"
+    },
+    {
+     "title": "Scale AI 客户流失风险",
+     "url": "https://www.ithome.com/0/861/076.htm",
+     "asOf": "2025-06"
+    }
+   ]
+  },
+  {
+   "id": "co-surge-ai",
+   "name": "Surge AI",
+   "nameEn": "Surge AI",
+   "hq": "美国 旧金山",
+   "founded": "2020",
+   "website": "https://www.surgehq.ai",
+   "role": "专家型 RLHF 数据与标注平台",
+   "strength": "以高学历专家众包与高质量 RLHF 数据著称，成立五年几乎零外部融资，2024 年营收约 10 亿美元（媒体）超过 Scale AI；2025 年估值升至约 150 亿美元，是前沿模型后训练数据的重要供应商。",
+   "focus": "2026 年扩张专家网络与多语言数据，切入评估、红队与 Agent 轨迹数据，服务 OpenAI、Anthropic 等头部客户。",
+   "products": [
+    "RLHF 数据",
+    "专家标注",
+    "评估与红队",
+    "Agent 轨迹数据"
+   ],
+   "metrics": [
+    {
+     "label": "估值",
+     "value": "约 150 亿美元（2025-07，媒体，E）"
+    },
+    {
+     "label": "2024 营收",
+     "value": "约 10 亿美元（媒体）"
+    }
+   ],
+   "nodes": [
+    "ai-data"
+   ],
+   "sources": [
+    {
+     "title": "Surge AI 估值升至约 150 亿美元",
+     "url": "https://wap.eastmoney.com/a/202507313473021372.html",
+     "asOf": "2025-07"
+    },
+    {
+     "title": "揭秘 Surge：成立五年零融资、去年营收 10 亿美元",
+     "url": "https://m.36kr.com/p/3344601838109574",
+     "asOf": "2025"
+    }
+   ]
+  },
+  {
+   "id": "co-snorkel-ai",
+   "name": "Snorkel AI",
+   "nameEn": "Snorkel AI",
+   "hq": "美国 帕洛阿尔托",
+   "founded": "2019",
+   "website": "https://snorkel.ai",
+   "role": "程序化数据标注与数据开发平台",
+   "strength": "源于斯坦福 Snorkel 项目，主打以程序化标注、弱监督与合成数据降低人工标注成本，服务金融、医疗、政府等受监管行业；2026 年估值约 35 亿美元（E 轮 3.5 亿美元），是“数据开发平台”路径代表。",
+   "focus": "2026 年推进面向 LLM 后训练的数据开发与合成数据管线，加强数据治理与合规，拓展企业私有数据资产化场景。",
+   "products": [
+    "Snorkel Flow",
+    "程序化标注",
+    "合成数据",
+    "数据治理"
+   ],
+   "metrics": [
+    {
+     "label": "估值",
+     "value": "约 35 亿美元（2026，E 轮 3.5 亿美元，E）"
+    }
+   ],
+   "nodes": [
+    "ai-data"
+   ],
+   "sources": [
+    {
+     "title": "Snorkel AI 融资 3.5 亿美元、估值 35 亿美元",
+     "url": "https://theaiinsider.tech/2026/09/23/snorkel-ai-raises-350m-series-e-at-3-5b-valuation-as-demand-for-ai-training-data-surges",
+     "asOf": "2026-09"
+    },
+    {
+     "title": "Snorkel AI 估值三倍增长",
+     "url": "https://startupfortune.com/snorkel-ai-triples-its-valuation-to-35-billion-on-surging-ai-data-demand",
+     "asOf": "2026"
+    }
+   ]
+  },
+  {
+   "id": "co-lmarena",
+   "name": "LMArena",
+   "nameEn": "LMArena",
+   "hq": "美国 伯克利",
+   "founded": "2024",
+   "website": "https://lmarena.ai",
+   "role": "大模型盲测竞技场与评测平台",
+   "strength": "由 LMSYS 的 Chatbot Arena 演化而来，以众包盲测 Elo 排名成为模型能力事实标准之一；2025 年完成 1.5 亿美元融资、估值约 17 亿美元，客户包括模型厂与云厂商，评测正演化为模型路由与企业采购依据。",
+   "focus": "2026 年扩展多模态、Agent 与编码专项评测，推出企业级私有评测与排行榜治理机制，应对刷分与数据污染争议。",
+   "products": [
+    "Chatbot Arena 排行榜",
+    "人类偏好评测",
+    "企业评测服务"
+   ],
+   "metrics": [
+    {
+     "label": "估值",
+     "value": "约 17 亿美元（2025）"
+    },
+    {
+     "label": "融资",
+     "value": "1.5 亿美元（2025）"
+    }
+   ],
+   "nodes": [
+    "ai-data"
+   ],
+   "sources": [
+    {
+     "title": "LMArena 完成 1.5 亿美元融资、估值 17 亿美元",
+     "url": "https://m.36kr.com/p/3640625073196673",
+     "asOf": "2025"
+    }
+   ]
+  },
+  {
+   "id": "co-databricks",
+   "name": "Databricks",
+   "nameEn": "Databricks",
+   "hq": "美国 旧金山",
+   "founded": "2013",
+   "website": "https://www.databricks.com",
+   "role": "数据智能与 AI 平台龙头",
+   "strength": "以湖仓一体（Delta Lake/Unity Catalog）承接企业数据与 AI，Mosaic AI 提供模型训练、微调与 Agent 部署；2026 年营收 run-rate 超 70 亿美元、同比增速超 80%，以约 1900 亿美元估值完成 50 亿美元融资，是企业 AI 数据层最大 player。",
+   "focus": "2026 年推 Mosaic AI Agent 与 AI/BI 产品，强化数据治理与实时数据，拓展金融、医疗、政府等行业并推进 IPO 预期（媒体传估值约 2320 亿美元，E）。",
+   "products": [
+    "Lakehouse",
+    "Mosaic AI",
+    "Unity Catalog",
+    "Databricks SQL / AI BI"
+   ],
+   "metrics": [
+    {
+     "label": "营收 run-rate",
+     "value": "超 70 亿美元，同比 +80%+（2026）"
+    },
+    {
+     "label": "估值",
+     "value": "约 1900 亿美元（2026 融资，E）"
+    }
+   ],
+   "nodes": [
+    "ai-data",
+    "ai-enterprise"
+   ],
+   "sources": [
+    {
+     "title": "Databricks 营收 run-rate 超 70 亿美元、1900 亿美元估值融资",
+     "url": "https://www.databricks.com/company/newsroom/press-releases/databricks-grows-80-yoy-surpasses-7b-revenue-run-rate-scales",
+     "asOf": "2026"
+    },
+    {
+     "title": "Databricks 洽谈 2320 亿美元估值融资",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-02/databricks-in-talks-for-232-billion-value-with-new-funding",
+     "asOf": "2026-12"
+    }
+   ]
+  },
+  {
+   "id": "co-haitian-ruisheng",
+   "name": "海天瑞声",
+   "nameEn": "SpeechOcean / Haitian Ruisheng",
+   "ticker": "688787.SH",
+   "exchange": "SSE",
+   "hq": "中国 北京",
+   "founded": "2005",
+   "website": "https://www.datatang.com",
+   "role": "中国 AI 训练数据龙头",
+   "strength": "国内稀缺的数据标注上市公司，覆盖语音、视觉、自然语言与多模态全品类训练数据，服务头部车企、互联网与终端厂商；2026Q1 营收约 9678 万元同比 +38.6%、净利约 840 万元同比 +2161%，受益于 AI 应用爆发与数据要素产业化。",
+   "focus": "2026 年向大模型后训练数据、多模态与 Agent 轨迹数据升级，拓展海外客户与合成数据能力，提升高毛利产品占比。",
+   "products": [
+    "语音识别数据",
+    "大模型训练数据",
+    "多模态数据",
+    "数据采集标注平台"
+   ],
+   "metrics": [
+    {
+     "label": "2026Q1 营收",
+     "value": "约 9678 万元，同比 +38.63%"
+    },
+    {
+     "label": "2026Q1 净利",
+     "value": "约 840 万元，同比 +2161%"
+    }
+   ],
+   "nodes": [
+    "ai-data"
+   ],
+   "sources": [
+    {
+     "title": "海天瑞声 2026Q1 净利润同比 +2161%",
+     "url": "https://m.nbd.com.cn/articles/2026-04-23/4355166.html",
+     "asOf": "2026-04"
+    }
+   ]
+  },
+  {
+   "id": "co-appen",
+   "name": "Appen",
+   "nameEn": "Appen",
+   "ticker": "APX.AX",
+   "exchange": "ASX",
+   "hq": "澳大利亚 悉尼",
+   "founded": "1996",
+   "website": "https://www.appen.com",
+   "role": "全球数据标注与语言数据服务商",
+   "strength": "拥有百万级众包标注网络与多语言数据能力，长期服务科技巨头搜索与语言模型训练；2025 年业务重组后聚焦高价值 AI 数据与政府/国防项目，2026 年 Q3 恢复正 EBITDA，是标注行业转型代表。",
+   "focus": "2026 年收缩低毛利项目、推进 AI 辅助标注平台与专家数据，拓展政府与企业客户以修复盈利能力。",
+   "products": [
+    "数据标注",
+    "多语言数据",
+    "语言模型训练数据",
+    "众包平台"
+   ],
+   "metrics": [
+    {
+     "label": "经营改善",
+     "value": "2026Q3 恢复为正的 underlying EBITDA"
+    }
+   ],
+   "nodes": [
+    "ai-data"
+   ],
+   "sources": [
+    {
+     "title": "Appen 2026Q3 AI 数据业务变化",
+     "url": "https://kalkine.com.au/news/artificial-intelligence/appen-asxapx-what-changed-in-its-global-ai-data-business-during-q3",
+     "asOf": "2026-12"
+    }
+   ]
+  },
+  {
+   "id": "co-sap",
+   "name": "SAP",
+   "nameEn": "SAP",
+   "ticker": "SAP",
+   "exchange": "NYSE / XETRA",
+   "hq": "德国 瓦尔多夫",
+   "founded": "1972",
+   "website": "https://www.sap.com",
+   "role": "全球 ERP 龙头与 Joule 企业 Agent 平台",
+   "strength": "Joule 助手嵌入 S/4HANA、SuccessFactors、Ariba 等核心流程，依托企业业务数据与权限体系实现跨模块 Agent 编排；2026 年推出 Joule Agents 覆盖财务、采购、HR 与供应链，是欧洲企业 AI 落地的主要入口。",
+   "focus": "2026 年以 Joule 与 Business Data Cloud 推进“AI 优先 ERP”，按业务结果收费，与 Microsoft/Salesforce 在企业 Agent 市场正面竞争。",
+   "products": [
+    "Joule",
+    "Joule Agents",
+    "S/4HANA",
+    "Business Data Cloud"
+   ],
+   "metrics": [
+    {
+     "label": "产品定位",
+     "value": "Joule Agents 覆盖财务/采购/HR/供应链"
+    }
+   ],
+   "nodes": [
+    "ai-enterprise",
+    "ai-agent"
+   ],
+   "sources": [
+    {
+     "title": "SAP Joule 企业 AI 助手",
+     "url": "https://www.sap.com/products/artificial-intelligence/ai-assistant.html",
+     "asOf": "2026"
+    },
+    {
+     "title": "SAP 以 Joule 与 HCM 功能推进 AI Agents",
+     "url": "https://joshbersin.com/2025/10/sap-jumps-ahead-in-ai-agents-with-joule-hcm-features-and-more/",
+     "asOf": "2025-10"
+    }
+   ]
+  },
+  {
+   "id": "co-palantir",
+   "name": "Palantir",
+   "nameEn": "Palantir",
+   "ticker": "PLTR",
+   "exchange": "NASDAQ",
+   "hq": "美国 丹佛",
+   "founded": "2003",
+   "website": "https://www.palantir.com",
+   "role": "政府与国防/工业 AI 决策平台",
+   "strength": "AIP（Artificial Intelligence Platform）把大模型接入私有数据与操作流程，落地国防、情报、医疗与制造业；2026Q3 营收约 23.13 亿美元同比 +96%，以本体建模与高安全部署形成差异化壁垒，是商业化最快的数据智能公司之一。",
+   "focus": "2026 年以 AIP Agent Studio 扩展行业 Agent，深化美国国防与盟友政府订单，并推动商用客户高速扩张。",
+   "products": [
+    "AIP",
+    "Foundry",
+    "Gotham",
+    "AIP Agent Studio"
+   ],
+   "metrics": [
+    {
+     "label": "2026Q3 营收",
+     "value": "约 23.13 亿美元，同比 +96%"
+    }
+   ],
+   "nodes": [
+    "ai-enterprise",
+    "ai-agent"
+   ],
+   "sources": [
+    {
+     "title": "Palantir 2026Q3 营收同比 +96%",
+     "url": "https://www.moomoo.com/hans/community/feed/palantir-q3-2026-earnings-conference-call-117549103251877",
+     "asOf": "2026-11"
+    }
+   ]
+  },
+  {
+   "id": "co-oracle",
+   "name": "甲骨文",
+   "nameEn": "Oracle",
+   "ticker": "ORCL",
+   "exchange": "NYSE",
+   "hq": "美国 奥斯汀",
+   "founded": "1977",
+   "website": "https://www.oracle.com",
+   "role": "云基础设施与融合数据库 AI 平台",
+   "strength": "OCI 以大规模 AI 训练集群与较低网络/存储成本承接头部模型厂订单，成为“AI 云”第二极；Fusion 应用内嵌 AI Agent，OCI Enterprise AI API 与向量检索能力服务企业数据智能化，是 OpenAI 等超大规模算力协议的核心伙伴。",
+   "focus": "2026 年加速 OCI 数据中心扩建与 gigawatt 级算力交付，推进行业 AI Agent 与数据库内 AI（Select AI/AutoML），强化主权云布局。",
+   "products": [
+    "OCI",
+    "OCI Enterprise AI",
+    "Oracle Fusion Cloud AI",
+    "Autonomous Database"
+   ],
+   "metrics": [
+    {
+     "label": "AI 云定位",
+     "value": "承接超大规模训练集群订单（E）"
+    },
+    {
+     "label": "产品更新",
+     "value": "OCI Enterprise AI API 支持 IPv6/IPv4（2026-12）"
+    }
+   ],
+   "nodes": [
+    "ai-enterprise",
+    "ai-inference"
+   ],
+   "sources": [
+    {
+     "title": "Oracle AI 2026 年 12 月更新",
+     "url": "https://blogs.oracle.com/ai-and-datascience/whats-new-in-ai-december-2026",
+     "asOf": "2026-12"
+    }
+   ]
+  },
+  {
+   "id": "co-adobe",
+   "name": "Adobe",
+   "nameEn": "Adobe",
+   "ticker": "ADBE",
+   "exchange": "NASDAQ",
+   "hq": "美国 圣何塞",
+   "founded": "1982",
+   "website": "https://www.adobe.com/ai",
+   "role": "创意内容 AI 与 Firefly 平台",
+   "strength": "Firefly 系列生成模型（图像/视频/音频）商用版权友好，嵌入 Photoshop、Premiere 等全家桶；2026 年推出 Firefly 视频与语音模型强化创意工作流，以 Creative Cloud 订阅与企业内容合规能力构建差异化。",
+   "focus": "2026 年推进 Firefly 视频生成与 AI 助手跨应用编排，绑定品牌内容治理（Content Credentials），应对 Canva/OpenAI 在创意市场的竞争。",
+   "products": [
+    "Firefly",
+    "Firefly Video",
+    "Gen Studio",
+    "Photoshop AI"
+   ],
+   "metrics": [
+    {
+     "label": "内容生成",
+     "value": "Firefly 商用安全生成模型（2026）"
+    }
+   ],
+   "nodes": [
+    "ai-consumer",
+    "ai-enterprise"
+   ],
+   "sources": [
+    {
+     "title": "Adobe 发布 Firefly 视频模型",
+     "url": "https://www.ciotimes.com/2026/06/17/adobe-firefly-video-model/",
+     "asOf": "2026-06"
+    }
+   ]
+  },
+  {
+   "id": "co-moonshot",
+   "name": "月之暗面（Kimi）",
+   "nameEn": "Moonshot AI",
+   "hq": "中国 北京",
+   "founded": "2023",
+   "website": "https://www.kimi.com",
+   "role": "中国长上下文与开源大模型代表",
+   "strength": "Kimi 以超长上下文与知识工作见长，2026 年 7 月发布 2.8 万亿参数 Kimi K3 成为当时全球最大开源模型之一，面向长程编程、知识工作与推理；Kimi Code 桌面端等编程产品开始商业化，品牌在开发者与知识工作者中认知度高。",
+   "focus": "2026 年推进 Kimi K3/K3.1 系列与 Kimi Code 编程工具，强化 Agent 与编程能力，探索订阅与 API 双轮商业化。",
+   "products": [
+    "Kimi K3",
+    "Kimi K3.1（预期）",
+    "Kimi App",
+    "Kimi Code"
+   ],
+   "metrics": [
+    {
+     "label": "Kimi K3",
+     "value": "2.8 万亿参数、KDA 混合线性注意力（2026-07）"
+    }
+   ],
+   "nodes": [
+    "ai-llm",
+    "ai-consumer"
+   ],
+   "sources": [
+    {
+     "title": "月之暗面发布 Kimi K3",
+     "url": "https://www.zhitongcaijing.com/content/detail/1468736.html",
+     "asOf": "2026-07"
+    },
+    {
+     "title": "Kimi K3.1 预期与 Kimi Code Desktop",
+     "url": "https://www.ithome.com/tags/KIMI",
+     "asOf": "2026-09"
+    }
+   ]
+  },
+  {
+   "id": "co-minimax",
+   "name": "MiniMax",
+   "nameEn": "MiniMax",
+   "ticker": "00100.HK",
+   "exchange": "HKEX",
+   "hq": "中国 上海",
+   "founded": "2021",
+   "website": "https://www.minimaxi.com",
+   "role": "开源 Agent/代码模型与多模态产品公司",
+   "strength": "M2/M2.5 系列以 Agent 原生设计与高性价比著称，编程与智能体能力比肩国际一线，API 价格约为 Claude 的个位数百分比；海外产品 Talkie/海螺 AI 贡献消费级收入，2026 年 1 月登陆港交所（00100.HK）成为头部上市模型公司。",
+   "focus": "2026 年发布 M2.5 并迭代下一代模型，强化编程与 Office 场景 Agent，扩展海外 API 与企业客户，改善盈利结构。",
+   "products": [
+    "MiniMax M2 / M2.5",
+    "海螺 AI",
+    "Talkie",
+    "MiniMax API"
+   ],
+   "metrics": [
+    {
+     "label": "上市",
+     "value": "港交所 00100.HK（2026-01）"
+    },
+    {
+     "label": "M2 定价",
+     "value": "输入 0.3 美元/输出 1.2 美元每百万 token"
+    }
+   ],
+   "nodes": [
+    "ai-llm",
+    "ai-consumer"
+   ],
+   "sources": [
+    {
+     "title": "MiniMax 开源并上线 M2",
+     "url": "https://www.cls.cn/detail/2181849",
+     "asOf": "2025-10"
+    },
+    {
+     "title": "MiniMax M2.5 发布",
+     "url": "https://developer.cloud.tencent.cn/news/3585662",
+     "asOf": "2026"
+    }
+   ]
+  },
+  {
+   "id": "co-zhipu",
+   "name": "智谱",
+   "nameEn": "Zhipu AI (Z.ai)",
+   "ticker": "02513.HK",
+   "exchange": "HKEX",
+   "hq": "中国 北京",
+   "founded": "2019",
+   "website": "https://www.z.ai",
+   "role": "中国开源基座模型与 Agent 商业化头部",
+   "strength": "GLM-5/5.3 系列面向长程 Agent 与系统工程，ARC/编程任务对标顶尖闭源；2026 年 1 月 8 日以 02513.HK 登陆港交所，成为全球首家以 AGI 基座模型为核心的上市公司，首日市值约 528 亿港元，海外 Z.ai 与开发者生态增长快。",
+   "focus": "2026 年发布 GLM-5、GLM-5.3 系列并开源，推进 Coding Plan 订阅与海外 API 收入，强化企业 Agent 与私有化交付。",
+   "products": [
+    "GLM-5",
+    "GLM-5.3",
+    "Z.ai",
+    "Coding Plan"
+   ],
+   "metrics": [
+    {
+     "label": "上市",
+     "value": "港交所 02513.HK（2026-01-08），首日市值约 528 亿港元"
+    }
+   ],
+   "nodes": [
+    "ai-llm",
+    "ai-consumer"
+   ],
+   "sources": [
+    {
+     "title": "智谱登陆港交所",
+     "url": "https://cn.technode.com/post/2026-01-08/zhipu-ai-ipo-hkex/",
+     "asOf": "2026-01"
+    },
+    {
+     "title": "智谱 GLM-5 发布",
+     "url": "https://m.36kr.com/p/3679611307617928",
+     "asOf": "2026-02"
+    },
+    {
+     "title": "智谱模型与产品发布记录",
+     "url": "https://docs.bigmodel.cn/cn/update/new-releases",
+     "asOf": "2026"
+    }
+   ]
+  },
+  {
+   "id": "co-stepfun",
+   "name": "阶跃星辰",
+   "nameEn": "StepFun",
+   "hq": "中国 上海",
+   "founded": "2023",
+   "website": "https://www.stepfun.com",
+   "role": "多模态与终端智能体模型公司",
+   "strength": "Step 系列覆盖语言、多模态与推理，多模态模型长期开源；2026 年 9 月发布 Step 5 Preview（600B 总参/27B 激活 MoE、100 万 token 上下文、原生文本+视觉），单任务成本约为头部闭源的八分之一；与终端厂商深度合作，主打“AI 终端智能体”。",
+   "focus": "2026 年推进 Step 5 开源与企业 API，聚焦 Agentic 编程、金融与专业知识工作，同时强化手机/汽车/穿戴终端端云协同。",
+   "products": [
+    "Step 5 Preview",
+    "Step 3",
+    "Step-Audio",
+    "终端智能体方案"
+   ],
+   "metrics": [
+    {
+     "label": "Step 5 Preview",
+     "value": "600B 总参数 / 27B 激活，2026-09-20 发布"
+    },
+    {
+     "label": "融资",
+     "value": "2025 年完成超 30 亿元融资（媒体，E）"
+    }
+   ],
+   "nodes": [
+    "ai-llm",
+    "ai-term"
+   ],
+   "sources": [
+    {
+     "title": "阶跃星辰发布旗舰模型 Step 5 Preview",
+     "url": "https://m.nbd.com.cn/articles/2026-09-20/4586403.html",
+     "asOf": "2026-09"
+    },
+    {
+     "title": "Step 5 Preview 成本与开源定位",
+     "url": "https://juejin.cn/post/7687542245026922496",
+     "asOf": "2026-09"
+    }
+   ]
+  },
+  {
+   "id": "co-01ai",
+   "name": "零一万物",
+   "nameEn": "01.AI",
+   "hq": "中国 北京",
+   "founded": "2023",
+   "website": "https://www.01.ai",
+   "role": "企业多智能体与行业 AI 解决方案商",
+   "strength": "2025 年从通用基座转向企业级应用，聚焦多智能体与行业落地；2026 年 1 月发布“万智 2.5 企业多智能体”平台并预判 2026 为企业多智能体“上岗元年”，营收数倍增长，客户覆盖能源、制造、零售与政务。",
+   "focus": "2026 年围绕万智平台推进多智能体企业规模化交付，强调 TAB（T 任务、A 智能体、B 业务）要素，深耕能源、制造与政务行业。",
+   "products": [
+    "万智 2.5 企业多智能体",
+    "Yi 模型",
+    "行业 Agent 方案"
+   ],
+   "metrics": [
+    {
+     "label": "平台发布",
+     "value": "万智 2.5（2026-01-05）"
+    },
+    {
+     "label": "增长",
+     "value": "2025 营收数倍增长（公司口径，E）"
+    }
+   ],
+   "nodes": [
+    "ai-enterprise",
+    "ai-agent"
+   ],
+   "sources": [
+    {
+     "title": "零一万物发布万智 2.5 企业多智能体",
+     "url": "https://www.leiphone.com/category/iot/Qf2SI9lBCWRQqdDz.html",
+     "asOf": "2026-01"
+    },
+    {
+     "title": "零一万物营收翻倍背后：2026 多智能体规模化",
+     "url": "https://m.nbd.com.cn/articles/2026-01-05/4207937.html",
+     "asOf": "2026-01"
+    }
+   ]
+  },
+  {
+   "id": "co-huawei",
+   "name": "华为",
+   "nameEn": "Huawei",
+   "hq": "中国 深圳",
+   "founded": "1987",
+   "website": "https://www.huawei.com",
+   "role": "中国全栈 AI 与终端/智驾龙头",
+   "strength": "昇腾芯片+昇腾云+盘古大模型全栈自研，覆盖政企、制造、矿山、电力等场景；终端侧鸿蒙 AI 与 Mate 系列、车端乾崑智驾（搭载量约 51.53 万辆、份额约 18.5%）构成多入口；2025 年开源盘古大模型并推出 CloudMatrix 超节点，是国产算力与 AI 应用最大生态。",
+   "focus": "2026 年推进昇腾与 CloudMatrix 超节点扩容，盘古/鸿蒙 AI 深度落地政企，乾崑智驾与鸿蒙座舱规模化上车，终端推进 AI 眼镜与折叠/三折叠产品线。",
+   "products": [
+    "昇腾 910B/950PR/950DT",
+    "盘古大模型",
+    "CloudMatrix 超节点",
+    "乾崑智驾",
+    "鸿蒙 AI"
+   ],
+   "metrics": [
+    {
+     "label": "乾崑智驾",
+     "value": "搭载量约 51.53 万辆、份额约 18.5%（2026）"
+    },
+    {
+     "label": "开源",
+     "value": "盘古大模型 2025 年 6 月开源"
+    }
+   ],
+   "nodes": [
+    "ai-term",
+    "ai-enterprise",
+    "ai-agent",
+    "ai-autonomy"
+   ],
+   "sources": [
+    {
+     "title": "华为 2025 年度报告",
+     "url": "https://www.huawei.com/cn/annual-report/2025",
+     "asOf": "2026"
+    },
+    {
+     "title": "华为开源盘古大模型",
+     "url": "https://www.openhe.net/news/5625.html",
+     "asOf": "2025-06"
+    },
+    {
+     "title": "中国智驾域控报告",
+     "url": "https://www.toutiao.com/a7505452669785571840",
+     "asOf": "2025-06"
+    }
+   ],
+   "ticker": "未上市",
+   "exchange": "—"
+  },
+  {
+   "id": "co-tencent",
+   "name": "腾讯",
+   "nameEn": "Tencent",
+   "ticker": "0700.HK",
+   "exchange": "HKEX",
+   "hq": "中国 深圳",
+   "founded": "1998",
+   "website": "https://www.tencent.com",
+   "role": "社交/游戏场景驱动的模型与应用巨头",
+   "strength": "混元大模型覆盖文本、图像、视频与 3D，混元 3.0 于 2026 年发布并强化视觉理解；元宝 App 依托微信生态月活位居国内前列，腾讯云智能体开发平台与 ADP 服务企业；最独特资产是微信超级入口，正秘密推进可调用小程序的微信 AI 智能体（灰度中）。",
+   "focus": "2026 年推进混元 3.0/3.5 与微信 AI 智能体（时间取决于监管审批），元宝与腾讯云智能体平台商业化，强化游戏与广告 AI 提效。",
+   "products": [
+    "混元 3.0",
+    "元宝 App",
+    "腾讯云智能体开发平台",
+    "微信 AI 智能体（测试）"
+   ],
+   "metrics": [
+    {
+     "label": "元宝月活",
+     "value": "约 1.4 亿（2026Q1，QuestMobile）"
+    },
+    {
+     "label": "微信智能体",
+     "value": "2026 年灰度测试，拟接入数百万小程序"
+    }
+   ],
+   "nodes": [
+    "ai-llm",
+    "ai-consumer",
+    "ai-agent"
+   ],
+   "sources": [
+    {
+     "title": "腾讯混元官网",
+     "url": "https://hy.tencent.com/",
+     "asOf": "2026"
+    },
+    {
+     "title": "腾讯秘密布局微信 AI 智能体",
+     "url": "https://www.ithome.com/0/927/829.htm",
+     "asOf": "2026-03"
+    },
+    {
+     "title": "混元 3.0 计划发布",
+     "url": "https://www.oschina.net/news/411783",
+     "asOf": "2026"
+    }
+   ]
+  },
+  {
+   "id": "co-kuaishou",
+   "name": "快手（可灵 AI）",
+   "nameEn": "Kuaishou (Kling AI)",
+   "ticker": "1024.HK",
+   "exchange": "HKEX",
+   "hq": "中国 北京",
+   "founded": "2011",
+   "website": "https://klingai.kuaishou.com",
+   "role": "AI 视频生成头部平台",
+   "strength": "可灵（Kling）系列是全球第一梯队的 AI 视频生成模型，运动控制与物理一致性突出，P 端订阅与 B 端 API 双轮驱动；2026Q1 可灵收入超 6.5 亿元，年化收入突破 5 亿美元，是国内少数实现规模化付费的 AIGC 产品。",
+   "focus": "2026 年迭代可灵 3.x 视频与图像模型、拓展海外创作者订阅与企业营销/影视管线，强化音画同步与角色一致性。",
+   "products": [
+    "可灵 AI",
+    "可图",
+    "可灵 API"
+   ],
+   "metrics": [
+    {
+     "label": "可灵季度收入",
+     "value": "2026Q1 超 6.5 亿元"
+    },
+    {
+     "label": "年化收入",
+     "value": "突破 5 亿美元（媒体）"
+    }
+   ],
+   "nodes": [
+    "ai-consumer"
+   ],
+   "sources": [
+    {
+     "title": "快手 2026Q1：可灵 AI 收入超 6.5 亿元",
+     "url": "https://www.pai.com.cn/news/01ksm974a6gwajh5swah3fdkz8",
+     "asOf": "2026-05"
+    },
+    {
+     "title": "可灵 AI 年化收入破 5 亿美元",
+     "url": "https://finance.biggo.com.tw/news/4t1VbJ4BYH_ypPqOy_e-",
+     "asOf": "2026"
+    }
+   ]
+  },
+  {
+   "id": "co-perplexity",
+   "name": "Perplexity",
+   "nameEn": "Perplexity AI",
+   "hq": "美国 旧金山",
+   "founded": "2022",
+   "website": "https://www.perplexity.ai",
+   "role": "AI 搜索与答案引擎代表",
+   "strength": "以引用可溯源的 AI 搜索重塑信息检索，推出 Comet 浏览器与 Spaces 协作功能；2025 年估值约 200 亿美元、ARR 增长迅猛（媒体估 2026 约 5-7.5 亿美元，E），并拓展企业版与金融/电商等垂直场景。",
+   "focus": "2026 年推进 Comet 浏览器与 Agent 化搜索（任务型检索），拓展企业搜索与内容合作，提升订阅转化与广告/交易变现。",
+   "products": [
+    "Perplexity Search",
+    "Comet 浏览器",
+    "Spaces",
+    "Enterprise Pro"
+   ],
+   "metrics": [
+    {
+     "label": "估值",
+     "value": "约 200 亿美元（2025-09）"
+    },
+    {
+     "label": "ARR",
+     "value": "1996 年营收约 6.5 亿美元（媒体，E）"
+    }
+   ],
+   "nodes": [
+    "ai-consumer"
+   ],
+   "sources": [
+    {
+     "title": "Perplexity 估值与融资",
+     "url": "https://sacra.com/c/perplexity/",
+     "asOf": "2025-09"
+    },
+    {
+     "title": "Perplexity 2026 营收与估值",
+     "url": "https://getlatka.com/companies/pplx.ai",
+     "asOf": "2026"
+    }
+   ]
+  },
+  {
+   "id": "co-anysphere",
+   "name": "Anysphere（Cursor）",
+   "nameEn": "Anysphere (Cursor)",
+   "hq": "美国 旧金山",
+   "founded": "2022",
+   "website": "https://cursor.com",
+   "role": "AI 原生编程 IDE 龙头",
+   "strength": "Cursor 以 agentic 编程体验成为增长最快的 AI 软件之一，自研 Composer 模型兼顾速度与成本，企业版支持代码库索引与权限治理；2026 年估值与 ARR 跃升（媒体传约 293 亿美元估值、约 20 亿美元 ARR，E），是 AI 编程赛道标杆。",
+   "focus": "2026 年推进 Composer 模型与自研推理、企业/团队版订阅，扩展 Cursor CLI 与 Agent 工作流，同时面对 GitHub Copilot/Claude Code 竞争。",
+   "products": [
+    "Cursor IDE",
+    "Composer 模型",
+    "Cursor CLI",
+    "企业版"
+   ],
+   "metrics": [
+    {
+     "label": "估值",
+     "value": "约 293 亿美元（2026，媒体，E）"
+    },
+    {
+     "label": "ARR",
+     "value": "约 20 亿美元（2026，媒体，E）"
+    }
+   ],
+   "nodes": [
+    "ai-consumer",
+    "ai-enterprise"
+   ],
+   "sources": [
+    {
+     "title": "Cursor（Anysphere）估值与 ARR",
+     "url": "https://valueaddvc.com/blog/cursor-ai-valuation-how-a-code-editor-became-a-9b-company",
+     "asOf": "2026"
+    }
+   ]
+  },
+  {
+   "id": "co-character-ai",
+   "name": "Character.AI",
+   "nameEn": "Character.AI",
+   "hq": "美国 帕洛阿尔托",
+   "founded": "2021",
+   "website": "https://character.ai",
+   "role": "AI 角色陪伴与 UGC 互动平台",
+   "strength": "以用户创建的虚拟角色与个性化对话形成高黏性社区，Z 世代用户占比高，移动端月活数千万、应用内时长领先；2025 年起强化安全与未成年人保护，推出多模态互动与创作者工具；2026 年面临监管与商业化平衡。",
+   "focus": "2026 年推进安全合规（未成年保护、内容分级）与订阅/创作者变现，探索视频化互动与游戏化场景，拓展多模态角色。",
+   "products": [
+    "Character.AI App",
+    "角色创建工具",
+    "创作者计划"
+   ],
+   "metrics": [
+    {
+     "label": "美国移动月活",
+     "value": "约 440 万（2026，第三方，E）"
+    },
+    {
+     "label": "安全调整",
+     "value": "2025-10 起限制 18 岁以下开放式对话"
+    }
+   ],
+   "nodes": [
+    "ai-consumer"
+   ],
+   "sources": [
+    {
+     "title": "Character AI 2026 统计",
+     "url": "https://www.demandsage.com/character-ai-statistics/",
+     "asOf": "2026"
+    },
+    {
+     "title": "Character.AI 未成年人体验调整",
+     "url": "https://blog.character.ai/an-update-on-changes-to-our-under-18-experience/",
+     "asOf": "2025-10"
+    }
+   ]
+  },
+  {
+   "id": "co-suno",
+   "name": "Suno",
+   "nameEn": "Suno",
+   "hq": "美国 剑桥",
+   "founded": "2022",
+   "website": "https://suno.com",
+   "role": "AI 音乐生成头部公司",
+   "strength": "以文本生成完整歌曲（人声+编曲）领先，全球用户超 1 亿；2025 年 11 月与华纳音乐和解并签约，2026 年 6 月融资超 4 亿美元、估值约 54 亿美元，并与 BMG、Believe 等达成授权，转向版权合规的授权训练路线（Suno v6）。",
+   "focus": "2026 年发布基于授权数据的 v6 模型，扩展付费订阅与音乐人/版权方分成生态，探索与唱片公司联合创作与分发闭环。",
+   "products": [
+    "Suno v6",
+    "Suno App",
+    "Suno API"
+   ],
+   "metrics": [
+    {
+     "label": "用户",
+     "value": "超 1 亿（媒体）"
+    },
+    {
+     "label": "估值",
+     "value": "约 54 亿美元（2026-06）"
+    }
+   ],
+   "nodes": [
+    "ai-consumer"
+   ],
+   "sources": [
+    {
+     "title": "华纳与 Suno 和解并签约",
+     "url": "https://www.ithome.com/0/900/245.htm",
+     "asOf": "2025-11"
+    },
+    {
+     "title": "Suno 融资、估值约 54 亿美元",
+     "url": "https://d2233.cms.socastsrm.com/2026/06/03/ai-music-startup-suno-raises-funding-at-5-4-billion-valuation/",
+     "asOf": "2026-06"
+    },
+    {
+     "title": "Suno v6 授权数据训练",
+     "url": "https://ai-pulse-lab.com/articles/2026-09-10/suno-replaces-its-ai-models-with-a-new-one-trained-on-licensed-music-as-copyrigh.html",
+     "asOf": "2026-09"
+    }
+   ]
+  },
+  {
+   "id": "co-ibm",
+   "name": "IBM",
+   "nameEn": "IBM",
+   "ticker": "IBM",
+   "exchange": "NYSE",
+   "hq": "美国 阿蒙克",
+   "founded": "1911",
+   "website": "https://www.ibm.com/quantum",
+   "role": "企业 AI 治理与混合云平台",
+   "strength": "watsonx 平台（watsonx.ai/orchestrate/governance）聚焦混合云部署、模型治理与合规，服务金融、医疗、政府与制造业；以 OpenShift 混合云与咨询业务捆绑，强调数据主权与企业级可解释性，是受监管行业 AI 平台代表。",
+   "focus": "2026 年推进 watsonx Orchestrate 多 Agent 编排与 AI Governance 能力，深化混合云/主权云部署，结合咨询与行业解决方案提升客单价。",
+   "products": [
+    "watsonx.ai",
+    "watsonx Orchestrate",
+    "watsonx.governance",
+    "Granite 开源模型"
+   ],
+   "metrics": [
+    {
+     "label": "平台定位",
+     "value": "混合云 AI 治理平台"
+    },
+    {
+     "label": "模型",
+     "value": "Granite 系列开源企业模型"
+    }
+   ],
+   "nodes": [
+    "ai-enterprise"
+   ],
+   "sources": [
+    {
+     "title": "IBM watsonx 平台",
+     "url": "https://futureagi.com/glossary/watsonx/",
+     "asOf": "2026"
+    }
+   ]
+  },
+  {
+   "id": "co-horizon-robotics",
+   "name": "地平线",
+   "nameEn": "Horizon Robotics",
+   "ticker": "9660.HK",
+   "exchange": "HKEX",
+   "hq": "中国 北京",
+   "founded": "2015",
+   "website": "https://www.horizon.cc",
+   "role": "车端智驾芯片与方案龙头",
+   "strength": "征程系列车端计算方案累计出货超千万套（E），BPU 架构在能效与成本上具优势；2026 年推出城区 L2+ 方案 HSD 与新一代征程芯片，与大众、比亚迪、理想等车企深度绑定，是国内唯一规模化量产的高阶智驾芯片方案商。",
+   "focus": "2026 年推进 HSD 城区智能驾驶方案量产与征程新一代芯片，拓展海外与合资客户，向机器人芯片/方案延伸。",
+   "products": [
+    "征程 6",
+    "HSD 城区智驾",
+    "BPU 架构",
+    "智驾域控方案"
+   ],
+   "metrics": [
+    {
+     "label": "累计出货",
+     "value": "千万套级（2026，E）"
+    },
+    {
+     "label": "产品",
+     "value": "HSD 城区智驾方案（2026）"
+    }
+   ],
+   "nodes": [
+    "ai-autonomy",
+    "ai-robot-core"
+   ],
+   "sources": [
+    {
+     "title": "地平线 2026 业绩与 HSD",
+     "url": "https://longbridge.hk/issue/26820",
+     "asOf": "2026"
+    }
+   ]
+  },
+  {
+   "id": "co-nvidia",
+   "name": "英伟达",
+   "nameEn": "NVIDIA",
+   "ticker": "NVDA",
+   "exchange": "NASDAQ",
+   "hq": "美国 圣克拉拉",
+   "founded": "1993",
+   "website": "https://www.nvidia.com",
+   "role": "具身智能算力与基础模型平台龙头",
+   "strength": "以 Jetson/Isaac 仿真与 GR00T 系列人形基础模型构建“芯片+仿真+模型”全栈，Cosmos 世界模型与 Isaac Lab 合成数据管线支撑机器人训练；算力生态与开发者工具链几乎不可替代，是机器人公司训练与部署的默认底座。",
+   "focus": "2026 年推进 GR00T 新版本与 Cosmos 世界模型迭代，Jetson Thor 量产落地，联合 Figure、宇树、波士顿动力等构建具身生态并在 Isaac Lab 扩大合成数据规模。",
+   "products": [
+    "Isaac GR00T N1",
+    "Jetson Thor / Orin",
+    "Isaac Sim / Isaac Lab",
+    "Cosmos 世界模型"
+   ],
+   "metrics": [
+    {
+     "label": "GR00T N1",
+     "value": "2025-03 GTC 发布，开放人形基础模型"
+    },
+    {
+     "label": "机器人算力",
+     "value": "Jetson Thor 提供机器人端高算力平台（2025-08）"
+    }
+   ],
+   "nodes": [
+    "ai-embodied-model",
+    "ai-ai4science"
+   ],
+   "sources": [
+    {
+     "title": "NVIDIA Isaac GR00T N1 发布",
+     "url": "https://aiwiki.ai/wiki/groot_n1",
+     "asOf": "2025-03"
+    },
+    {
+     "title": "NVIDIA AI 官方页面",
+     "url": "https://www.nvidia.com/en-us/ai/",
+     "asOf": "2026"
+    }
+   ]
+  },
+  {
+   "id": "co-physical-intelligence",
+   "name": "Physical Intelligence",
+   "nameEn": "Physical Intelligence",
+   "hq": "美国 旧金山",
+   "founded": "2024",
+   "website": "https://www.physicalintelligence.company/",
+   "role": "机器人基础模型（VLA）独角兽",
+   "strength": "π0/π0.5 系列 VLA 模型以跨本体泛化与复杂灵巧操作著称，坚持“模型-数据-硬件”端到端路线；2025 年 11 月完成约 6 亿美元融资、估值约 56 亿美元，2026 年报道新一轮估值近 110 亿美元，是“机器人大脑”独立阵营的旗帜。",
+   "focus": "2026 年推进 π0.5 后续模型与大规模真实数据采集，与消费电子、仓储与工业客户合作验证通用策略，并扩展自研数据采集硬件。",
+   "products": [
+    "π0",
+    "π0.5",
+    "π1（预期）",
+    "π 数据采集臂"
+   ],
+   "metrics": [
+    {
+     "label": "估值",
+     "value": "约 56 亿美元（2025-11）；2026 年报道近 110 亿美元（E）"
+    },
+    {
+     "label": "融资",
+     "value": "约 6 亿美元（2025-11）"
+    }
+   ],
+   "nodes": [
+    "ai-embodied-model"
+   ],
+   "sources": [
+    {
+     "title": "Physical Intelligence 融资与 VLA 模型",
+     "url": "https://www.therobotreport.com/physical-intelligence-raises-600m-advance-robot-foundation-models/",
+     "asOf": "2025-11"
+    },
+    {
+     "title": "Physical Intelligence 估值近 110 亿美元",
+     "url": "https://for.you.com/posts/physical-intelligence-valuation-nears-11b-as-robot-brains-58644cad",
+     "asOf": "2026-10"
+    }
+   ]
+  },
+  {
+   "id": "co-skild-ai",
+   "name": "Skild AI",
+   "nameEn": "Skild AI",
+   "hq": "美国 匹兹堡",
+   "founded": "2023",
+   "website": "https://www.skild.ai/",
+   "role": "全本体通用机器人基础模型",
+   "strength": "由卡内基梅隆大学团队创立，主张“Skild Brain”跨本体通用模型（不绑定特定硬件），以仿真+互联网数据+真机数据混合训练；2026 年 1 月完成约 14 亿美元融资、估值 140 亿美元+，是通用机器人基础模型融资规模最大的公司之一。",
+   "focus": "2026 年推进 Skild Brain 在工业、仓储与家庭多本体部署，与 OEM 合作嵌入“通用大脑”，拓展数据采集与仿真基础设施。",
+   "products": [
+    "Skild Brain",
+    "通用机器人模型",
+    "仿真训练平台"
+   ],
+   "metrics": [
+    {
+     "label": "融资",
+     "value": "约 14 亿美元（2026-01，软银领投）"
+    },
+    {
+     "label": "估值",
+     "value": "140 亿美元+（2026-01，E）"
+    }
+   ],
+   "nodes": [
+    "ai-embodied-model"
+   ],
+   "sources": [
+    {
+     "title": "Skild AI 融资约 14 亿美元、估值 140 亿美元+",
+     "url": "https://valueaddvc.com/pulse/skild-ai-1-4b-robot-foundation-model-2026",
+     "asOf": "2026-01"
+    },
+    {
+     "title": "Skild AI 融资与通用机器人软件",
+     "url": "https://pulse24.ai/news/2026/1/14/17/skild-ai-robotics-software-funding",
+     "asOf": "2026-01"
+    }
+   ]
+  },
+  {
+   "id": "co-galbot",
+   "name": "银河通用",
+   "nameEn": "Galbot",
+   "hq": "中国 北京",
+   "founded": "2023",
+   "website": "https://www.galbot.com/",
+   "role": "具身大模型与轮式人形机器人",
+   "strength": "以“合成仿真数据+具身大模型”路线降低真实数据依赖，G1 轮式人形机器人落地零售、工业与医疗文旅；2025 年 12 月完成超 3 亿美元融资、估值约 30 亿美元（超 200 亿元），并成为 2026 年总台春晚指定具身大模型机器人。",
+   "focus": "2026 年推进零售、工业与医疗场景的“机器人服务生”规模化部署，扩大合成数据训练体系并完善 Galbot 大模型能力。",
+   "products": [
+    "Galbot G1",
+    "具身大模型",
+    "合成数据平台"
+   ],
+   "metrics": [
+    {
+     "label": "估值",
+     "value": "约 30 亿美元（超 200 亿元，2025-12）"
+    },
+    {
+     "label": "融资",
+     "value": "超 3 亿美元（中国移动链长基金领投）"
+    }
+   ],
+   "nodes": [
+    "ai-embodied-model",
+    "ai-humanoid"
+   ],
+   "sources": [
+    {
+     "title": "银河通用完成超 3 亿美元融资、估值约 200 亿元",
+     "url": "https://news.pedaily.cn/202512/558851.shtml",
+     "asOf": "2025-12"
+    },
+    {
+     "title": "银河通用成为 2026 春晚指定具身大模型机器人",
+     "url": "https://www.nbd.com.cn/articles/2026-01-25/4234218.html",
+     "asOf": "2026-01"
+    }
+   ]
+  },
+  {
+   "id": "co-agibot",
+   "name": "智元机器人",
+   "nameEn": "AGIBOT",
+   "hq": "中国 上海",
+   "founded": "2023",
+   "website": "https://www.agibot.com/",
+   "role": "全栈具身智能与人形机器人量产商",
+   "strength": "由彭志辉创立，构建远征/精灵/灵犀产品线与 AGIBOT World 数据体系；2026 年 3 月第 10000 台产品下线（此前一季约 5000 台），发布 GO-3 具身基座模型预览与 Worken 生产力评测，G2 在便利店场景完成 24 小时连续任务验证，是中国人形量产节奏最快的公司之一。",
+   "focus": "2026 年推进 G2/A3 Ultra/X2 等产品在商业零售、工业与家庭场景的规模交付，迭代 GO-3 具身基座模型并量化“有效工作时长”，同时拓展海外市场（目标收入占比 30%+，E）。",
+   "products": [
+    "远征 A2",
+    "A3 Ultra",
+    "G2",
+    "X2",
+    "GO-3 具身模型"
+   ],
+   "metrics": [
+    {
+     "label": "累计下线",
+     "value": "第 10000 台（2026-03-30）"
+    },
+    {
+     "label": "场景验证",
+     "value": "6 台 G2 便利店 24 小时完成 1730 个任务（2026-11）"
+    }
+   ],
+   "nodes": [
+    "ai-humanoid",
+    "ai-embodied-model"
+   ],
+   "sources": [
+    {
+     "title": "智元机器人第 10000 台产品下线",
+     "url": "https://m.ithome.com/html/933952.htm",
+     "asOf": "2026-03"
+    },
+    {
+     "title": "AGIBOT 官网新闻：GO-3 Preview 与 G2 便利店试点",
+     "url": "https://www.agibot.com/",
+     "asOf": "2026-11"
+    }
+   ]
+  },
+  {
+   "id": "co-robotera",
+   "name": "星动纪元",
+   "nameEn": "Robot Era",
+   "hq": "中国 北京",
+   "founded": "2023",
+   "website": "https://www.robotera.com/",
+   "role": "具身大模型与灵巧手/人形本体",
+   "strength": "清华交叉信息研究院孵化，ERA-42 具身模型与 STAR1 人形机器人强调全身协调与灵巧手操作；2026 年 3-4 月连续完成 10 亿元战略轮与超 2 亿美元融资（顺丰领投），两个月融资近 25 亿元，并开启千台级交付。",
+   "focus": "2026 年推进 STAR1 在物流、工业等场景千台级交付，强化 ERA 具身模型与灵巧手硬件一体化，拓展顺丰等产业方协同场景。",
+   "products": [
+    "STAR1 人形机器人",
+    "ERA-42 具身模型",
+    "灵巧手"
+   ],
+   "metrics": [
+    {
+     "label": "融资",
+     "value": "两个月近 25 亿元（2026-03/04）"
+    },
+    {
+     "label": "交付",
+     "value": "开启千台级交付（2026，E）"
+    }
+   ],
+   "nodes": [
+    "ai-embodied-model",
+    "ai-humanoid"
+   ],
+   "sources": [
+    {
+     "title": "星动纪元融资与千台级交付",
+     "url": "https://m.nbd.com.cn/articles/2026-04-27/4362363.html",
+     "asOf": "2026-04"
+    },
+    {
+     "title": "星动纪元获顺丰领投超 2 亿美元融资",
+     "url": "https://www.caixin.com/2026-04-27/102438245.html",
+     "asOf": "2026-04"
+    }
+   ]
+  },
+  {
+   "id": "co-leader-drive",
+   "name": "绿的谐波",
+   "nameEn": "LeaderDrive",
+   "ticker": "688017.SH",
+   "exchange": "SSE",
+   "hq": "中国 苏州",
+   "founded": "2003",
+   "website": "https://www.leaderdrive.cn/",
+   "role": "谐波减速器国产龙头",
+   "strength": "国内谐波减速器市占率第一、全球第二，自研柔轮材料与加工工艺，同时布局机电一体化执行器与行星滚柱丝杠；人形机器人关节用小规格谐波减速器已批量出货，是国产替代核心标的与最确定的“卖铲人”之一。",
+   "focus": "2026 年推进人形专用谐波减速器、微型执行器与丝杠产线扩产，拓展海外机器人客户与工业机器人份额。",
+   "products": [
+    "谐波减速器",
+    "机电一体化执行器",
+    "行星滚柱丝杠"
+   ],
+   "metrics": [
+    {
+     "label": "全球份额",
+     "value": "谐波减速器全球第二（E）"
+    },
+    {
+     "label": "人形收入",
+     "value": "机构预计 2025 约 1 亿元→2026 超 3 亿元（E）"
+    }
+   ],
+   "nodes": [
+    "ai-robot-core"
+   ],
+   "sources": [
+    {
+     "title": "绿的谐波 2026 机构调研与产能",
+     "url": "https://www.stcn.com/article/detail/2833463.html",
+     "asOf": "2026"
+    }
+   ]
+  },
+  {
+   "id": "co-shuanghuan",
+   "name": "双环传动",
+   "nameEn": "Shuanghuan Driveline",
+   "ticker": "002472.SZ",
+   "exchange": "SZSE",
+   "hq": "中国 台州",
+   "founded": "1980",
+   "website": "https://www.gearsnet.com/",
+   "role": "齿轮与机器人减速器平台",
+   "strength": "全球新能源汽车齿轮龙头，延伸至 RV 减速器、谐波减速器与行星滚柱丝杠，齿轮加工精度与规模成本优势突出；服务特斯拉等海外客户，并为人形机器人客户提供减速器系统方案，机构将其视为减速器环节核心供应商。",
+   "focus": "2026 年扩大机器人减速器与丝杠产品线，推进人形关节模组配套量产，巩固新能源车齿轮基本盘并提升机器人业务占比。",
+   "products": [
+    "新能源车齿轮",
+    "RV 减速器",
+    "谐波减速器",
+    "行星滚柱丝杠"
+   ],
+   "metrics": [
+    {
+     "label": "主业",
+     "value": "全球新能源车齿轮龙头（E）"
+    },
+    {
+     "label": "机器人",
+     "value": "布局减速器与丝杠系统方案（2026）"
+    }
+   ],
+   "nodes": [
+    "ai-robot-core"
+   ],
+   "sources": [
+    {
+     "title": "双环传动：新能源车齿轮龙头与人形减速器方案商",
+     "url": "https://www.fxbaogao.com/detail/5737208",
+     "asOf": "2026-10"
+    },
+    {
+     "title": "双环传动官网",
+     "url": "https://www.gearsnet.com/",
+     "asOf": "2026"
+    }
+   ]
+  },
+  {
+   "id": "co-sanhua",
+   "name": "三花智控",
+   "nameEn": "Sanhua Intelligent Controls",
+   "ticker": "002050.SZ",
+   "exchange": "SZSE",
+   "hq": "中国 绍兴",
+   "founded": "1984",
+   "website": "https://www.sanhuagroup.com/",
+   "role": "热管理龙头与机器人执行器供应商",
+   "strength": "全球制冷与汽车热管理龙头，机电执行器（无框力矩电机+行星滚柱丝杠+力传感）技术积累深；2025 年市场传其获特斯拉 Optimus 线性执行器订单约 6.85 亿美元（未经证实），并持续扩产，是执行器总成环节最受关注的供应商之一。",
+   "focus": "2026 年推进机器人机电执行器总成与丝杠产线落地量产，扩大特斯拉等海外客户配套，同时保持制冷与汽车热管理主业稳健增长。",
+   "products": [
+    "线性执行器总成",
+    "旋转执行器",
+    "热管理部件"
+   ],
+   "metrics": [
+    {
+     "label": "订单传闻",
+     "value": "特斯拉 Optimus 线控执行器约 6.85 亿美元（未经证实，E）"
+    }
+   ],
+   "nodes": [
+    "ai-robot-core"
+   ],
+   "sources": [
+    {
+     "title": "三花智控与特斯拉 Optimus 执行器订单传闻",
+     "url": "https://www.thepaper.cn/newsDetail_forward_31786202",
+     "asOf": "2025-10"
+    },
+    {
+     "title": "大和：执行器占人形 BOM 约 40-50%",
+     "url": "https://www.zhitongcaijing.com/content/detail/1455486.html",
+     "asOf": "2026"
+    }
+   ]
+  },
+  {
+   "id": "co-tuopu",
+   "name": "拓普集团",
+   "nameEn": "Tuopu Group",
+   "ticker": "601689.SH",
+   "exchange": "SSE",
+   "hq": "中国 宁波",
+   "founded": "1983",
+   "website": "https://www.tuopu.com/",
+   "role": "汽车 Tier1 转型机器人执行器",
+   "strength": "特斯拉核心 Tier1（底盘/内饰/热管理），以汽车级精密制造切入机器人直线/旋转执行器与灵巧手部件；2026Q1 营收约 66.28 亿元同比 +14.9%，机器人、液冷成为新增长曲线，客户与产能协同优势明显。",
+   "focus": "2026 年推进机器人执行器与灵巧手部件产能扩建、北美与海外工厂配套，同时扩大液冷与空气悬架业务。",
+   "products": [
+    "机器人执行器",
+    "灵巧手部件",
+    "底盘/热管理",
+    "液冷部件"
+   ],
+   "metrics": [
+    {
+     "label": "2026Q1 营收",
+     "value": "约 66.28 亿元，同比 +14.92%"
+    }
+   ],
+   "nodes": [
+    "ai-robot-core"
+   ],
+   "sources": [
+    {
+     "title": "拓普集团 2026 年一季报点评",
+     "url": "https://quoteimg.cfi.cn/ybdata.aspx?id=20260514000181",
+     "asOf": "2026-05"
+    },
+    {
+     "title": "拓普集团官网",
+     "url": "https://www.tuopu.com/",
+     "asOf": "2026"
+    }
+   ]
+  },
+  {
+   "id": "co-moons",
+   "name": "鸣志电器",
+   "nameEn": "Moons' Electric",
+   "ticker": "603728.SH",
+   "exchange": "SSE",
+   "hq": "中国 上海",
+   "founded": "1994",
+   "website": "https://www.moons.com.cn/",
+   "role": "步进与空心杯电机运动控制厂商",
+   "strength": "全球混合式步进电机龙头之一，产品覆盖步进、空心杯/无刷电机与一体化运动控制，海外收入占比高；人形机器人灵巧手用空心杯电机与微型驱动模组已进入多家客户送样验证，是灵巧手动力环节国产代表。",
+   "focus": "2026 年推进空心杯电机、微型减速与灵巧手执行模组量产，拓展北美/欧洲机器人客户，并提升高毛利运动控制产品占比。",
+   "products": [
+    "混合式步进电机",
+    "空心杯电机",
+    "无刷电机",
+    "运动控制一体化模组"
+   ],
+   "metrics": [
+    {
+     "label": "市场地位",
+     "value": "全球步进电机龙头之一（E）"
+    },
+    {
+     "label": "机器人布局",
+     "value": "灵巧手空心杯电机与模组送样验证（2026，E）"
+    }
+   ],
+   "nodes": [
+    "ai-robot-core"
+   ],
+   "sources": [
+    {
+     "title": "鸣志电器：运动控制一体化解决方案（2026 世界机器人大会）",
+     "url": "https://worldrobotconference.com/expo/company/520.html",
+     "asOf": "2026-10"
+    }
+   ]
+  },
+  {
+   "id": "co-zhaowei",
+   "name": "兆威机电",
+   "nameEn": "Zhaowei Machinery & Electronics",
+   "ticker": "003021.SZ",
+   "exchange": "SZSE",
+   "hq": "中国 深圳",
+   "founded": "2001",
+   "website": "https://www.zwgear.com",
+   "role": "微型传动与灵巧手供应商",
+   "strength": "微型传动与微型驱动系统龙头，ZWHAND 灵巧手覆盖 B06（高负载）/B20（高灵巧）/B21（高仿生）系列，以 20 余年微型电机与齿轮积累实现“类人手”末端执行器；在手机伸缩镜头等微型传动领域已有规模化出货经验。",
+   "focus": "2026 年推进 ZWHAND 灵巧手多系列量产与整机厂配套，拓展海外客户，并把微型传动延伸至具身智能与医疗/汽车场景。",
+   "products": [
+    "ZWHAND 灵巧手",
+    "微型减速齿轮箱",
+    "微型驱动系统"
+   ],
+   "metrics": [
+    {
+     "label": "产品矩阵",
+     "value": "ZWHAND B06/B20/B21 系列灵巧手（2026）"
+    }
+   ],
+   "nodes": [
+    "ai-robot-core"
+   ],
+   "sources": [
+    {
+     "title": "兆威机电 ZWHAND 灵巧手（2026 世界机器人大会）",
+     "url": "https://wrc.cie.org.cn/expo/company/533.html",
+     "asOf": "2026-10"
+    }
+   ]
+  },
+  {
+   "id": "co-inovance",
+   "name": "汇川技术",
+   "nameEn": "Inovance",
+   "ticker": "300124.SZ",
+   "exchange": "SZSE",
+   "hq": "中国 深圳",
+   "founded": "2003",
+   "website": "https://www.inovance.com/",
+   "role": "工业自动化龙头与机器人关节模组供应商",
+   "strength": "国内通用伺服系统份额第一（E），具备电机、驱动、编码器与运动控制全栈能力，工业机器人本体与汽车电驱业务规模大；2026 年机器人相关零部件从预研转向产品化，开发电机、驱动、执行器模组与上肢臂，客户覆盖整机厂与集成商，规模降本能力最强。",
+   "focus": "2026 年推进人形机器人关节模组/执行器产品化与客户定点，扩大工业自动化与新能源汽车电驱业务，强化海外份额。",
+   "products": [
+    "伺服系统",
+    "机器人关节模组",
+    "执行器模组",
+    "工业机器人"
+   ],
+   "metrics": [
+    {
+     "label": "机器人布局",
+     "value": "电机/驱动/执行器模组由预研转向产品化（2026）"
+    }
+   ],
+   "nodes": [
+    "ai-robot-core"
+   ],
+   "sources": [
+    {
+     "title": "汇川技术：积极开发人形机器人零部件产品",
+     "url": "https://api3.cls.cn/share/article/2108054",
+     "asOf": "2026"
+    }
+   ]
+  },
+  {
+   "id": "co-huichuan",
+   "name": "禾川科技",
+   "nameEn": "HCFA",
+   "ticker": "688320.SH",
+   "exchange": "SSE",
+   "hq": "中国 衢州",
+   "founded": "2011",
+   "website": "https://www.hcfa.cn/",
+   "role": "伺服系统与无框力矩电机/关节厂商",
+   "strength": "国产伺服系统与运动控制厂商，2024 年成立浙江禾川人形机器人公司，自研第三代无框力矩电机、旋转/线性关节模组、五指灵巧手与空心杯电机（φ8-13mm 多规格），推出 YOLO01 人形样机（自研率超 90%）；多款核心零部件已获订单。",
+   "focus": "2026 年推进关节模组、空心杯电机与灵巧手产品化与客户交付，深化与国内头部本体厂商合作，并拓展海外客户。",
+   "products": [
+    "无框力矩电机",
+    "旋转/线性关节模组",
+    "空心杯电机",
+    "五指灵巧手"
+   ],
+   "metrics": [
+    {
+     "label": "机器人布局",
+     "value": "旋转关节/线性执行器/空心杯电机等已获订单（2025-08）"
+    }
+   ],
+   "nodes": [
+    "ai-robot-core"
+   ],
+   "sources": [
+    {
+     "title": "禾川科技：人形机器人核心零部件已获订单",
+     "url": "https://www.cls.cn/detail/2126059",
+     "asOf": "2025-08"
+    },
+    {
+     "title": "禾川科技官网产品线",
+     "url": "https://www.hcfa.cn/",
+     "asOf": "2026"
+    }
+   ]
+  },
+  {
+   "id": "co-orbbec",
+   "name": "奥比中光",
+   "nameEn": "Orbbec",
+   "ticker": "688322.SH",
+   "exchange": "SSE",
+   "hq": "中国 深圳",
+   "founded": "2013",
+   "website": "https://www.orbbec.com.cn",
+   "role": "3D 视觉感知与机器人视觉方案商",
+   "strength": "国内 3D 视觉感知龙头，拥有深度相机、双目相机与 dToF 3D 激光雷达全路线；2025 年发布面向机器人感知的 Pulsar ME450（多模式 dToF）与 Gemini 345Lg 户外双目相机，服务人形、清洁与服务机器人客户，绑定英伟达 Jetson 生态。",
+   "focus": "2026 年推进机器人视觉传感矩阵量产，扩大人形/服务机器人客户份额，强化 AI 视觉算法与国产供应链协同。",
+   "products": [
+    "Gemini 双目相机",
+    "Pulsar dToF 激光雷达",
+    "3D 视觉传感器"
+   ],
+   "metrics": [
+    {
+     "label": "机器人产品",
+     "value": "Pulsar ME450/Gemini 345Lg（2025-08）"
+    }
+   ],
+   "nodes": [
+    "ai-robot-core"
+   ],
+   "sources": [
+    {
+     "title": "奥比中光发布面向机器人领域的感知产品矩阵",
+     "url": "https://www.elecfans.com/d/6954506.html",
+     "asOf": "2025-08"
+    }
+   ]
+  },
+  {
+   "id": "co-hesai",
+   "name": "禾赛科技",
+   "nameEn": "Hesai",
+   "ticker": "HSAI / 2525.HK",
+   "exchange": "NASDAQ / HKEX",
+   "hq": "中国 上海",
+   "founded": "2014",
+   "website": "https://www.hesaitech.com/",
+   "role": "车载与机器人激光雷达龙头",
+   "strength": "全球车载激光雷达出货领先，自研收发芯片与产线自动化带来成本与良率优势；2026 年 1 月宣布规划年产能由 2025 年 200 万台翻倍至 400 万台，覆盖 ADAS 与机器人需求，并发布面向机器人的小型化激光雷达产品线。",
+   "focus": "2026 年推进产能翻番与新一代超远距/纯固态产品量产，扩大机器人激光雷达与海外车企定点，强化盈利改善。",
+   "products": [
+    "ATX/AT128 车载激光雷达",
+    "机器人激光雷达",
+    "JT 系列"
+   ],
+   "metrics": [
+    {
+     "label": "产能",
+     "value": "2026 规划 400 万台/年（2025 为 200 万台）"
+    }
+   ],
+   "nodes": [
+    "ai-robot-core",
+    "ai-autonomy"
+   ],
+   "sources": [
+    {
+     "title": "禾赛科技宣布 2026 年激光雷达规划年产能翻番至 400 万",
+     "url": "https://www.elecfans.com/d/7579525.html",
+     "asOf": "2026-01"
+    }
+   ]
+  },
+  {
+   "id": "co-robosense",
+   "name": "速腾聚创",
+   "nameEn": "RoboSense",
+   "ticker": "2498.HK",
+   "exchange": "HKEX",
+   "hq": "中国 深圳",
+   "founded": "2014",
+   "website": "https://www.robosense.cn/",
+   "role": "激光雷达与机器人感知方案商",
+   "strength": "车载激光雷达头部厂商，ADAS 外加速切入机器人场景取得爆发：2026H1 激光雷达销量约 71.92 万台同比 +170%，机器人及其他业务同比 +510%，以 Helios/Airy 系列与机器人传感器方案形成“车+机器人”双轮。",
+   "focus": "2026 年推进机器人激光雷达与感知套件量产，扩大海外车企定点，提升机器人业务占比与毛利率。",
+   "products": [
+    "车载激光雷达",
+    "机器人激光雷达",
+    "Active Camera 感知方案"
+   ],
+   "metrics": [
+    {
+     "label": "2026H1 销量",
+     "value": "约 71.92 万台，同比 +170%"
+    },
+    {
+     "label": "机器人业务",
+     "value": "同比 +510%（2026H1）"
+    }
+   ],
+   "nodes": [
+    "ai-robot-core",
+    "ai-autonomy"
+   ],
+   "sources": [
+    {
+     "title": "速腾聚创 2026H1 激光雷达销量 71.92 万台",
+     "url": "https://www.ithome.com/0/974/311.htm",
+     "asOf": "2026-08"
+    }
+   ]
+  },
+  {
+   "id": "co-catl",
+   "name": "宁德时代",
+   "nameEn": "CATL",
+   "ticker": "300750.SZ",
+   "exchange": "SZSE",
+   "hq": "中国 宁德",
+   "founded": "2011",
+   "website": "https://www.catl.com",
+   "role": "动力电池龙头延伸机器人电池",
+   "strength": "全球动力与储能电池龙头，具备高能量密度、高倍率与固态电池技术储备，正把车用电池技术延伸至人形机器人与低空经济等新兴场景；其规模制造与成本控制能力有望决定未来人形机器人电池方案的标准。",
+   "focus": "2026 年推进机器人/低空专用电池方案验证与客户合作，加快固态/凝聚态电池产业化，巩固全球动力电池份额。",
+   "products": [
+    "高倍率电池",
+    "固态/凝聚态电池",
+    "动力电池",
+    "储能电池"
+   ],
+   "metrics": [
+    {
+     "label": "市场地位",
+     "value": "全球动力电池份额第一（E）"
+    }
+   ],
+   "nodes": [
+    "ai-robot-core"
+   ],
+   "sources": [
+    {
+     "title": "宁德时代官网",
+     "url": "https://www.catl.com/",
+     "asOf": "2026"
+    }
+   ]
+  },
+  {
+   "id": "co-tesla",
+   "name": "特斯拉",
+   "nameEn": "Tesla",
+   "ticker": "TSLA",
+   "exchange": "NASDAQ",
+   "hq": "美国 奥斯汀",
+   "founded": "2003",
+   "website": "https://www.tesla.com",
+   "role": "人形机器人（Optimus）与端到端自动驾驶引领者",
+   "strength": "以 FSD 视觉端到端、自研 AI 芯片与超算能力复用到 Optimus，V3 设计面向量产、目标单台成本约 2-3 万美元（E）；2026 年 Fremont 产线启动、Optimus 在自家工厂承担物料搬运等任务，车端与机器人共享数据闭环，规模制造与一体化压铸经验是其独特优势。",
+   "focus": "2026 年推进 Optimus V3 量产与产线爬坡，Robotaxi 自 2026-01 奥斯汀无安全员运营扩展至多城，Cybercab 于 2026-09 开始载客，全面转向 AI 与机器人公司定位。",
+   "products": [
+    "Optimus V3",
+    "Cybercab",
+    "Robotaxi",
+    "FSD（监督版）"
+   ],
+   "metrics": [
+    {
+     "label": "Robotaxi",
+     "value": "2026-01 奥斯汀无安全员运营，2026-06 全市覆盖"
+    },
+    {
+     "label": "Optimus",
+     "value": "V3 设计定型、Fremont 产线启动（2026，E）"
+    }
+   ],
+   "nodes": [
+    "ai-humanoid",
+    "ai-autonomy"
+   ],
+   "sources": [
+    {
+     "title": "特斯拉 Robotaxi 奥斯汀全域无安全员运营",
+     "url": "https://chedongxi.com/p/369557.html",
+     "asOf": "2026-06"
+    },
+    {
+     "title": "Tesla Optimus V3 与 Fremont 产线",
+     "url": "https://beginnersinai.org/tesla-optimus-explained",
+     "asOf": "2026-09"
+    },
+    {
+     "title": "特斯拉 Cybercab 定档与 Robotaxi 进展",
+     "url": "https://m.cls.cn/detail/2461419",
+     "asOf": "2026"
+    }
+   ]
+  },
+  {
+   "id": "co-figure",
+   "name": "Figure AI",
+   "nameEn": "Figure AI",
+   "hq": "美国 圣何塞",
+   "founded": "2022",
+   "website": "https://www.figure.ai/",
+   "role": "通用人形机器人头部独角兽",
+   "strength": "Figure 03 面向家庭与仓储，自研 Helix VLA 模型实现“快慢双系统”控制，BotQ 产线 2026 年下线第 1000 台 Figure 03、设计年产能约 1.2 万台；2025 年 9 月 C 轮超 10 亿美元、投后估值约 390 亿美元，是估值最高的人形机器人公司。",
+   "focus": "2026 年推进 BotQ 产能爬坡与 Figure 03 在物流、家庭场景商用部署，迭代 Helix 模型降低远程遥操作依赖并扩大真实数据采集。",
+   "products": [
+    "Figure 03",
+    "Helix VLA",
+    "BotQ 产线"
+   ],
+   "metrics": [
+    {
+     "label": "估值",
+     "value": "约 390 亿美元（2025-09 C 轮）"
+    },
+    {
+     "label": "产能",
+     "value": "BotQ 设计年产能约 1.2 万台；2026 年第 1000 台下线"
+    }
+   ],
+   "nodes": [
+    "ai-humanoid",
+    "ai-embodied-model"
+   ],
+   "sources": [
+    {
+     "title": "Figure 完成 Series C，投后估值 390 亿美元",
+     "url": "https://www.figure.ai/news/series-c",
+     "asOf": "2025-09"
+    },
+    {
+     "title": "Figure BotQ 第 1000 台 Figure 03 下线",
+     "url": "https://www.humanoidsdaily.com/news/figure-claims-production-milestone-as-botq-ramps-up-figure-03-manufacturing",
+     "asOf": "2026-07"
+    },
+    {
+     "title": "Figure 03 产品信息",
+     "url": "https://aiwiki.ai/wiki/figure_03",
+     "asOf": "2025-10"
+    }
+   ]
+  },
+  {
+   "id": "co-unitree",
+   "name": "宇树科技",
+   "nameEn": "Unitree Robotics",
+   "ticker": "688836.SH",
+   "exchange": "SSE",
+   "hq": "中国 杭州",
+   "founded": "2016",
+   "website": "https://www.unitree.com/",
+   "role": "四足与人形机器人量产龙头",
+   "strength": "全球四足机器人销量领先，G1/H2 人形凭高性价比与自研关节电机/驱动一体化快速放量；2025 年营收 16.99 亿元（+332.6%）、扣非净利约 5.9 亿元，2026-08-19 科创板上市（688836）首日高开 629%、市值 4449 亿元，2026H1 营收 11.52 亿元同比 +48.5%。",
+   "focus": "2026 年推进 H2 等新品量产与产能扩张，强化机器人大模型（UnifoLM）与教育、工业、商业场景落地，Q3 单季营收 6.65 亿元同比 +69.9%。",
+   "products": [
+    "G1",
+    "H2",
+    "B2 四足",
+    "UnifoLM 机器人模型"
+   ],
+   "metrics": [
+    {
+     "label": "2025 营收",
+     "value": "16.99 亿元，同比 +332.6%"
+    },
+    {
+     "label": "上市",
+     "value": "2026-08-19 科创板，首日市值 4449 亿元"
+    },
+    {
+     "label": "2026H1 营收",
+     "value": "11.52 亿元，同比 +48.5%"
+    }
+   ],
+   "nodes": [
+    "ai-humanoid",
+    "ai-robot-core"
+   ],
+   "sources": [
+    {
+     "title": "宇树科技上市首日高开 629.44%，市值 4449 亿元",
+     "url": "https://finance.sina.com.cn/tech/roll/2026-08-19/doc-ininvfss8344497.shtml",
+     "asOf": "2026-08"
+    },
+    {
+     "title": "宇树科技招股说明书（2025 营收 16.99 亿元）",
+     "url": "https://static.sse.com.cn/stock/disclosure/announcement/c/202605/002178_20260525_7RVL.pdf",
+     "asOf": "2026-05"
+    },
+    {
+     "title": "宇树科技 2026H1 营收 11.52 亿元",
+     "url": "https://www.sohu.com/a/1094607984_122014422",
+     "asOf": "2026"
+    }
+   ]
+  },
+  {
+   "id": "co-ubtech",
+   "name": "优必选",
+   "nameEn": "UBTECH Robotics",
+   "ticker": "9880.HK",
+   "exchange": "HKEX",
+   "hq": "中国 深圳",
+   "founded": "2012",
+   "website": "https://www.ubtrobot.com/",
+   "role": "人形机器人商业化先行者",
+   "strength": "Walker S 系列进入蔚来、东风柳汽等车厂实训并取得工业场景订单；2025 年营收 20.01 亿元，2026H1 营收 12.69 亿元同比 +104.2%、亏损收窄，2026 年中标广西 1.26 亿元人形机器人订单，是国内人形机器人订单与交付规模领先的整机厂。",
+   "focus": "2026 年推进 Walker S2 工业人形批量交付与产线/仓储/质检场景扩张，拓展车企与物流客户，持续优化毛利与亏损结构。",
+   "products": [
+    "Walker S2",
+    "Walker C",
+    "工业人形方案"
+   ],
+   "metrics": [
+    {
+     "label": "2026H1 营收",
+     "value": "12.69 亿元，同比 +104.2%"
+    },
+    {
+     "label": "订单",
+     "value": "中标广西 1.26 亿元订单（2026）"
+    }
+   ],
+   "nodes": [
+    "ai-humanoid"
+   ],
+   "sources": [
+    {
+     "title": "优必选 2026H1 营收 12.69 亿元",
+     "url": "https://m.36kr.com/p/3960426602658951",
+     "asOf": "2026"
+    }
+   ]
+  },
+  {
+   "id": "co-boston-dynamics",
+   "name": "波士顿动力",
+   "nameEn": "Boston Dynamics",
+   "hq": "美国 沃尔瑟姆",
+   "founded": "1992",
+   "website": "https://boston-dynamics.com/",
+   "role": "人形与足式机器人技术先驱",
+   "strength": "电动版 Atlas 在 CES 2026 发布量产版本，与 Google DeepMind 合作引入 Gemini Robotics 基础模型，首批部署于现代汽车与 DeepMind；现代集团计划将人形机器人年产能扩至 3 万台（E），在运动控制与可靠性上积淀最深。",
+   "focus": "2026 年推进 Atlas 量产与工厂试点，深化与 DeepMind 的具身模型合作，并扩大 Spot/Stretch 在工业巡检与物流场景的部署。",
+   "products": [
+    "Atlas（电动）",
+    "Spot",
+    "Stretch"
+   ],
+   "metrics": [
+    {
+     "label": "量产",
+     "value": "Atlas 量产版 CES 2026 发布"
+    },
+    {
+     "label": "产能规划",
+     "value": "现代计划年产能最高 3 万台（E）"
+    }
+   ],
+   "nodes": [
+    "ai-humanoid"
+   ],
+   "sources": [
+    {
+     "title": "Boston Dynamics 在 CES 2026 发布量产版 Atlas",
+     "url": "https://www.engadget.com/big-tech/boston-dynamics-unveils-production-ready-version-of-atlas-robot-at-ces-2026-234047882.html",
+     "asOf": "2026-01"
+    },
+    {
+     "title": "Boston Dynamics 发布新 Atlas 产品版",
+     "url": "https://humanoidroboticstechnology.com/industry-news/boston-dynamics-announces-new-atlas-robot",
+     "asOf": "2026"
+    },
+    {
+     "title": "现代计划年产 3 万台 Atlas",
+     "url": "https://mikekalil.com/blog/hyundai-boston-dynamics-atlas-production-plans",
+     "asOf": "2026-09"
+    }
+   ]
+  },
+  {
+   "id": "co-1x",
+   "name": "1X Technologies",
+   "nameEn": "1X Technologies",
+   "hq": "挪威 莫斯 / 美国 旧金山",
+   "founded": "2014",
+   "website": "https://www.1x.tech/",
+   "role": "家庭人形机器人 NEO",
+   "strength": "NEO 定位家庭服务，2025 年开放预订、计划 2026 年底开始交付（约 2 万美元或月租 499 美元，E）；硬件上强调低噪音与安全柔性，初期由远程遥操作员补足自主能力，投资者包括软银、OpenAI 等，是家庭场景人形代表路线。",
+   "focus": "2026 年推进 NEO 家庭交付与远程操作服务体系，迭代自主导航/抓取能力并降低遥操作比例，扩大欧美家庭试点。",
+   "products": [
+    "NEO 家庭人形机器人",
+    "1X 遥操作服务"
+   ],
+   "metrics": [
+    {
+     "label": "交付",
+     "value": "计划 2026 年底开始交付（E）"
+    }
+   ],
+   "nodes": [
+    "ai-humanoid"
+   ],
+   "sources": [
+    {
+     "title": "1X NEO 家庭机器人将于 2026 年底推出",
+     "url": "https://www.notebookcheck.net/1X-NEO-Household-robot-set-to-launch-by-the-end-of-2026-but-with-a-controversial-catch.1295772.0.html",
+     "asOf": "2026"
+    }
+   ]
+  },
+  {
+   "id": "co-agility-robotics",
+   "name": "Agility Robotics",
+   "nameEn": "Agility Robotics",
+   "hq": "美国 俄勒冈",
+   "founded": "2015",
+   "website": "https://www.agilityrobotics.com/",
+   "role": "物流仓储人形机器人 Digit",
+   "strength": "Digit 专注物流搬运与分拣，已与 GXO 等物流客户合作并扩展至多座美国仓库（2026-10）；RoboFab 工厂规划年产能约 1 万台，强调高利用率与商业可行，是“物流专用人形”路线代表。",
+   "focus": "2026 年扩大 Digit 在 GXO 等仓库的部署与利用率，提升 RoboFab 产能与远程运维能力，拓展制造业与零售物流客户。",
+   "products": [
+    "Digit",
+    "RoboFab 工厂",
+    "Agility Arc 编排平台"
+   ],
+   "metrics": [
+    {
+     "label": "部署",
+     "value": "GXO 美国仓库扩至多座（2026-10）"
+    }
+   ],
+   "nodes": [
+    "ai-humanoid"
+   ],
+   "sources": [
+    {
+     "title": "GXO 与 Agility 扩大 Digit 部署至两座新仓库",
+     "url": "https://theaiinsider.tech/2026/10/26/gxo-agility-robotics-expand-digit-humanoid-deployments-to-two-more-u-s-warehouses/",
+     "asOf": "2026-10"
+    }
+   ]
+  },
+  {
+   "id": "co-neura-robotics",
+   "name": "NEURA Robotics",
+   "nameEn": "NEURA Robotics",
+   "hq": "德国 梅青根",
+   "founded": "2023",
+   "website": "https://www.neura-robotics.com/",
+   "role": "欧洲人形与认知机器人",
+   "strength": "4NE-1 人形与协作机器人共享“认知机器人”平台，强调物理接触安全与欧洲本土供应，获得 NVIDIA、欧洲产业资本等投资（E）；2026 年推进与 NVIDIA GR00T 生态的深度适配，代表欧洲具身智能自主路线。",
+   "focus": "2026 年推进 4NE-1 与认知机器人平台在制造/服务场景试点，扩大欧洲产线与主权 AI 合作，强化与英伟达生态集成。",
+   "products": [
+    "4NE-1 人形机器人",
+    "MAiRA 协作机器人",
+    "认知机器人平台"
+   ],
+   "metrics": [
+    {
+     "label": "总部",
+     "value": "德国 梅青根（2023 成立）"
+    }
+   ],
+   "nodes": [
+    "ai-humanoid"
+   ],
+   "sources": [
+    {
+     "title": "NEURA Robotics（维基百科）",
+     "url": "https://en.wikipedia.org/wiki/Neura_Robotics",
+     "asOf": "2026-11"
+    }
+   ]
+  },
+  {
+   "id": "co-xpeng",
+   "name": "小鹏汽车",
+   "nameEn": "XPeng",
+   "ticker": "9868.HK / XPEV",
+   "exchange": "HKEX / NYSE",
+   "hq": "中国 广州",
+   "founded": "2014",
+   "website": "https://www.xiaopeng.com/",
+   "role": "车企跨界人形机器人（IRON）与智驾",
+   "strength": "IRON 人形机器人以高度拟人步态与自研 VLA 模型、图灵 AI 芯片受关注，何小鹏提出 2026 年底实现高阶人形机器人规模量产；布局广棠科创城约 11 万平方米量产基地，车端 XNGP 智驾与机器人共享算法与供应链，形成“车+机器人”协同。",
+   "focus": "2026 年推进 IRON 量产基地建设与高阶人形规模量产目标，同时扩大 XNGP 城区智驾与海外市场，Robotaxi 与飞行汽车协同推进。",
+   "products": [
+    "IRON 人形机器人",
+    "XNGP 智驾",
+    "图灵 AI 芯片",
+    "量产基地"
+   ],
+   "metrics": [
+    {
+     "label": "量产目标",
+     "value": "2026 年底实现高阶人形机器人规模量产"
+    },
+    {
+     "label": "基地",
+     "value": "广棠科创城约 11 万平方米量产基地（2026）"
+    }
+   ],
+   "nodes": [
+    "ai-humanoid",
+    "ai-autonomy"
+   ],
+   "sources": [
+    {
+     "title": "小鹏布局行业首个人形机器人全链条量产基地",
+     "url": "https://www.xiaopeng.com/news/company_news/5537.html",
+     "asOf": "2026"
+    },
+    {
+     "title": "何小鹏：2026 年底实现规模量产高阶人形机器人",
+     "url": "https://www.stcn.com/article/detail/3480789.html",
+     "asOf": "2026"
+    }
+   ]
+  },
+  {
+   "id": "co-fourier",
+   "name": "傅利叶智能",
+   "nameEn": "Fourier Intelligence",
+   "hq": "中国 上海",
+   "founded": "2015",
+   "website": "https://www.fftai.com/",
+   "role": "康复机器人与通用人形机器人",
+   "strength": "GR 系列人形机器人主打医疗康复、科研与工业场景，2025 年完成近 8 亿元 E 系列融资（国鑫投资、浦东创投、张江科投等），2026 年发布 GRW/GR Mini/GR Nano 等产品线，以“康复+通用”双轮驱动，与多家医院及科研机构建立合作。",
+   "focus": "2026 年推进 GR 系列在医疗康复与科研场景的商业化，扩展 GRW/GR Mini 等产品矩阵，并探索工业与商业服务落地。",
+   "products": [
+    "GR-2/GR-3",
+    "GRW",
+    "GR Mini",
+    "康复机器人"
+   ],
+   "metrics": [
+    {
+     "label": "融资",
+     "value": "E 系列近 8 亿元（2025）"
+    },
+    {
+     "label": "产品",
+     "value": "2026 年发布 GRW/GR Mini/GR Nano"
+    }
+   ],
+   "nodes": [
+    "ai-humanoid"
+   ],
+   "sources": [
+    {
+     "title": "傅利叶完成近 8 亿元 E 系列融资",
+     "url": "https://i.gasgoo.com/news/70415805.html",
+     "asOf": "2025"
+    }
+   ]
+  },
+  {
+   "id": "co-waymo",
+   "name": "Waymo",
+   "nameEn": "Waymo",
+   "ticker": "",
+   "exchange": "未上市",
+   "hq": "美国 山景城",
+   "founded": "2016",
+   "website": "https://waymo.com",
+   "role": "全球 Robotaxi 规模化运营龙头",
+   "strength": "Alphabet 旗下 L4 自动驾驶公司， Waymo Driver 采用多传感器冗余与端到端世界模型；截至 2026 年已在全美约 14 座城市提供付费无人驾驶 Robotaxi 服务，周付费订单超过 45 万单、全美车队约 2500 辆，是唯一实现大规模全无人商业收费的玩家。",
+   "focus": "2026-2027 年向更多城市扩张并冲刺周订单 100 万单目标，持续降低单车成本与远程协助比例；2026-02 完成约 160 亿美元融资、估值约 1260 亿美元（E），加码车队与仿真/算力投入。",
+   "products": [
+    "Waymo Driver",
+    "Waymo One Robotaxi",
+    "Waymo Via 货运"
+   ],
+   "metrics": [
+    {
+     "label": "周付费订单",
+     "value": "超 45 万单（2026-10）"
+    },
+    {
+     "label": "运营城市",
+     "value": "全美约 14 城付费运营（2026）"
+    },
+    {
+     "label": "融资/估值",
+     "value": "约 160 亿美元 / 约 1260 亿美元（2026-02，E）"
+    }
+   ],
+   "nodes": [
+    "ai-autonomy"
+   ],
+   "sources": [
+    {
+     "title": "Waymo Now Runs Paid Robotaxis in 14 Cities, Chasing 1 Million Rides a Week",
+     "url": "https://startupfortune.com/waymo-now-runs-paid-robotaxis-in-14-cities-chasing-1-million-rides-a-week/",
+     "asOf": "2026-10"
+    },
+    {
+     "title": "Waymo 融资 160 亿美元、年底周订单目标超 100 万",
+     "url": "https://api3.cls.cn/share/article/2288214",
+     "asOf": "2026-02"
+    },
+    {
+     "title": "Waymo 周订单突破 45 万单",
+     "url": "https://test0821.sgpjbg.com/hyshuju/bc7344f62a9a3c536e30d85c0e2e837a.html",
+     "asOf": "2026-10"
+    },
+    {
+     "title": "Waymo 融资与估值报道",
+     "url": "https://wallstreetcn.com/articles/3761041",
+     "asOf": "2026-02"
+    }
+   ]
+  },
+  {
+   "id": "co-pony-ai",
+   "name": "小马智行",
+   "nameEn": "Pony.ai",
+   "ticker": "PONY",
+   "exchange": "NASDAQ / HKEX",
+   "hq": "中国 广州/美国 弗里蒙特",
+   "founded": "2016",
+   "website": "https://www.pony.ai",
+   "role": "中美双地 L4 Robotaxi 与自动驾驶卡车代表",
+   "strength": "自研 PonyWorld 世界模型与第七代 Robotaxi 系统，硬件成本较上一代大幅下降；在北京、广州、深圳等一线城市获全无人商业运营许可，同时布局自动驾驶卡车；2025-11 港股上市后形成美港双重上市平台，2026Q1 Robotaxi 单季收入创新高并上调全年车队目标。",
+   "focus": "2026 年推进第七代 Robotaxi 量产投放与单车经济模型转正，扩大国内一线城市全无人车队规模并加速海外（中东、欧洲）落地；Robotaxi 与 Robotruck 双线并进。",
+   "products": [
+    "第七代 Robotaxi",
+    "PonyWorld 世界模型",
+    "Robotruck 自动驾驶卡车"
+   ],
+   "metrics": [
+    {
+     "label": "上市",
+     "value": "NASDAQ: PONY；HKEX: 2026（2025-11 上市）"
+    },
+    {
+     "label": "Robotaxi 业务",
+     "value": "2026Q1 单季收入创新高，上调全年目标"
+    }
+   ],
+   "nodes": [
+    "ai-autonomy"
+   ],
+   "sources": [
+    {
+     "title": "小马智行 2026 Q1 财报：Robotaxi 单季收入创新高，上调全年收入与车队规模目标",
+     "url": "https://news.pedaily.cn/202605/564446.shtml",
+     "asOf": "2026-05"
+    },
+    {
+     "title": "小马智行、文远知行同日港股上市",
+     "url": "https://m.caixin.com/m/2025-11-06/102379766.html",
+     "asOf": "2025-11"
+    },
+    {
+     "title": "小马智行港股上市报道",
+     "url": "https://www.zhitongcaijing.com/content/detail/1424499.html",
+     "asOf": "2025-11"
+    },
+    {
+     "title": "小马智行财报分析",
+     "url": "https://www.fxbaogao.com/detail/5262208",
+     "asOf": "2026-05"
+    }
+   ]
+  },
+  {
+   "id": "co-weride",
+   "name": "文远知行",
+   "nameEn": "WeRide",
+   "ticker": "WRD",
+   "exchange": "NASDAQ / HKEX",
+   "hq": "中国 广州",
+   "founded": "2017",
+   "website": "https://www.weride.ai",
+   "role": "全球多国落地的 L4 自动驾驶公司",
+   "strength": "WeRide One 通用自动驾驶平台覆盖 Robotaxi、Robobus、Robovan、Robosweeper 与 L2++ 量产方案；截至 2026-07-31 全球 L4 车队约 3400 辆（其中 Robotaxi 超 1800 辆），业务进入 13 国 60+ 城市，并在广州、北京、阿布扎比、迪拜实现纯无人运营；与 Uber 等平台合作出海。",
+   "focus": "2026 年推进中东、东南亚与欧洲的 Robotaxi 规模化运营，扩大纯无人车队与海外合作网络；同时以 Robobus/Robovan 等多元车型摊薄研发成本。",
+   "products": [
+    "WeRide One 平台",
+    "Robotaxi",
+    "Robobus",
+    "Robovan",
+    "Robosweeper"
+   ],
+   "metrics": [
+    {
+     "label": "全球 L4 车队",
+     "value": "约 3400 辆，Robotaxi 超 1800 辆（2026-07-31）"
+    },
+    {
+     "label": "业务覆盖",
+     "value": "13 国 60+ 城市（2026）"
+    },
+    {
+     "label": "上市",
+     "value": "NASDAQ: WRD；HKEX: 0800（2025-11 上市）"
+    }
+   ],
+   "nodes": [
+    "ai-autonomy"
+   ],
+   "sources": [
+    {
+     "title": "2026 WAIC 收官，文远知行交出物理 AI 规模化答卷",
+     "url": "https://www.weride.ai/zh/posts/k50ssbwknw3lj6ni7362zebo",
+     "asOf": "2026-07"
+    },
+    {
+     "title": "文远知行 Robotaxi 业务进展",
+     "url": "https://baike.baidu.com/item/%E6%96%87%E8%BF%9C%E7%9F%A5%E8%A1%8CRobotaxi/68009224",
+     "asOf": "2026"
+    },
+    {
+     "title": "小马智行、文远知行同日港股上市",
+     "url": "https://m.caixin.com/m/2025-11-06/102379766.html",
+     "asOf": "2025-11"
+    },
+    {
+     "title": "文远知行商业化进展报道",
+     "url": "https://www.cbndata.com/information/294658",
+     "asOf": "2026"
+    }
+   ]
+  },
+  {
+   "id": "co-li-auto",
+   "name": "理想汽车",
+   "nameEn": "Li Auto",
+   "ticker": "2015.HK",
+   "exchange": "HKEX / NASDAQ",
+   "hq": "中国 北京",
+   "founded": "2015",
+   "website": "https://www.lixiang.com",
+   "role": "以 VLA 司机大模型押注端到端智驾的车企",
+   "strength": "2026-07-29 发布首款纯电 SUV 理想 i8，VLA（视觉-语言-动作）司机大模型于 2026-08 随 i8 交付并同步升级至所有 AD Max 车型（Thor-U 与 Orin-X 平台），走「大模型直驱智驾」路线；增程与纯电双线产品矩阵提供规模化数据闭环。",
+   "focus": "2026-2027 年推进 VLA 司机大模型全量推送与迭代，评测其对复杂场景的泛化能力；同时自研智驾芯片、布局超充网络，坚持「智驾+家庭场景」差异化。",
+   "products": [
+    "VLA 司机大模型",
+    "理想 i8",
+    "AD Max 智驾",
+    "理想 L 系列"
+   ],
+   "metrics": [
+    {
+     "label": "VLA 上线时间",
+     "value": "2026-08 随理想 i8 交付，同步升级 AD Max 车型"
+    },
+    {
+     "label": "上市",
+     "value": "NASDAQ: LI；HKEX: 2015"
+    }
+   ],
+   "nodes": [
+    "ai-autonomy"
+   ],
+   "sources": [
+    {
+     "title": "理想汽车郎咸朋回应是否自研智驾芯片，VLA 有望迎来 ChatGPT 时刻",
+     "url": "https://m.ithome.com/html/872160.htm",
+     "asOf": "2026-07"
+    }
+   ]
+  },
+  {
+   "id": "co-black-sesame",
+   "name": "黑芝麻智能",
+   "nameEn": "Black Sesame Technologies",
+   "ticker": "2533.HK",
+   "exchange": "HKEX",
+   "hq": "中国 武汉/上海",
+   "founded": "2016",
+   "website": "https://www.blacksesametech.com",
+   "role": "车规级智驾与端侧 AI 芯片国产供应商",
+   "strength": "华山系列车规智驾芯片（A1000/A2000）与武当系列跨域计算芯片双线布局，2026H1 集团芯片出货量超过 600 万颗（含多类端侧 AI 芯片）；提供从芯片、域控到算法的软硬一体方案，客户覆盖多家中国车企。",
+   "focus": "2026 年推进华山 A2000 量产上车与武当跨域芯片放量，通过并购/合作补齐架构与生态；在国产智驾芯片替代潮中争夺中高算力市场份额。",
+   "products": [
+    "华山 A1000",
+    "华山 A2000",
+    "武当 C1200 跨域芯片"
+   ],
+   "metrics": [
+    {
+     "label": "芯片出货",
+     "value": "2026H1 集团芯片出货量超 600 万颗（含多类端侧 AI 芯片）"
+    }
+   ],
+   "nodes": [
+    "ai-autonomy"
+   ],
+   "sources": [
+    {
+     "title": "地平线的芯片库存，能撑到美国的许可证吗？（含黑芝麻 2026H1 芯片出货数据）",
+     "url": "https://m-new.inabr.com/news/23881",
+     "asOf": "2026"
+    }
+   ]
+  },
+  {
+   "id": "co-xiaomi",
+   "name": "小米",
+   "nameEn": "Xiaomi",
+   "ticker": "1810.HK",
+   "exchange": "HKEX",
+   "hq": "中国 北京",
+   "founded": "2010",
+   "website": "https://www.mi.com",
+   "role": "手机-汽车-眼镜全场景 AI 硬件生态厂商",
+   "strength": "以澎湃 OS 与自研大模型打通手机、汽车、IoT 与 AI 眼镜；2025-06 发布小米 AI 眼镜，凭借品牌与渠道迅速成为国内智能眼镜音频拍摄品类主力，与雷鸟等共同带动 2025Q2 中国智能眼镜市场出货同比大幅增长；汽车业务与手机端侧 AI 形成海量数据协同。",
+   "focus": "2026 年迭代 AI 眼镜与端侧小模型，强化「人车家全生态」的 AI 助手体验；借手机与汽车渠道推动 AI 硬件规模化出货。",
+   "products": [
+    "小米 AI 眼镜",
+    "澎湃 OS",
+    "小米汽车 SU7/YU7",
+    "MiLM 端侧模型"
+   ],
+   "metrics": [
+    {
+     "label": "AI 眼镜发布",
+     "value": "2025-06 发布"
+    },
+    {
+     "label": "市场趋势",
+     "value": "2025Q2 中国智能眼镜市场同比 +145.5%（IDC，含小米/雷鸟）"
+    }
+   ],
+   "nodes": [
+    "ai-term"
+   ],
+   "sources": [
+    {
+     "title": "小米 AI 眼镜发布与智能眼镜市场数据",
+     "url": "https://www.ithome.com/0/883/786.htm",
+     "asOf": "2025-06"
+    }
+   ]
+  },
+  {
+   "id": "co-rayneo",
+   "name": "雷鸟创新",
+   "nameEn": "RayNeo",
+   "ticker": "",
+   "exchange": "未上市",
+   "hq": "中国 深圳",
+   "founded": "2021",
+   "website": "https://www.rayneo.com",
+   "role": "消费级 AR 眼镜出货主力品牌",
+   "strength": "TCL 系 AR 品牌，雷鸟 V3/X3 系列覆盖 AI 拍摄眼镜与 AR 观影/办公场景；2026 年完成新一轮超 10 亿元融资，并在 CES 2026 推出全球首款支持 eSIM 技术的 AR 智能眼镜；国内线上渠道份额居前，是消费级 AR 出货量增长的主要拉动者。",
+   "focus": "2026 年以 eSIM 独立通信 AR 眼镜与 AI 大模型融合为主线，迭代轻量化一体机形态并扩大线下渠道与海外市场。",
+   "products": [
+    "雷鸟 X3 Pro",
+    "雷鸟 V3 AI 眼镜",
+    "eSIM AR 眼镜"
+   ],
+   "metrics": [
+    {
+     "label": "融资",
+     "value": "完成新一轮超 10 亿元融资（2026，E）"
+    },
+    {
+     "label": "产品",
+     "value": "CES 2026 推出全球首款 eSIM AR 智能眼镜"
+    }
+   ],
+   "nodes": [
+    "ai-term"
+   ],
+   "sources": [
+    {
+     "title": "雷鸟创新完成超 10 亿元融资",
+     "url": "https://www.ithome.com/0/910/402.htm",
+     "asOf": "2026"
+    },
+    {
+     "title": "雷鸟创新 CES 2026 新品",
+     "url": "https://www.anzhuo.cn/news/p_65908",
+     "asOf": "2026-01"
+    },
+    {
+     "title": "中国智能眼镜市场 2025Q2 出货同比 +145.5%（IDC）",
+     "url": "https://www.ithome.com/0/883/786.htm",
+     "asOf": "2025-09"
+    }
+   ]
+  },
+  {
+   "id": "co-rokid",
+   "name": "Rokid",
+   "nameEn": "Rokid",
+   "ticker": "",
+   "exchange": "未上市",
+   "hq": "中国 杭州",
+   "founded": "2014",
+   "website": "https://www.rokid.com",
+   "role": "AR 空间计算与 AI 眼镜独角兽",
+   "strength": "Rokid Glasses 主打轻量化 AI+AR 眼镜，采用单绿色 Micro-LED 衍射光波导方案，接入多模态大模型实现实时翻译、提词与导航；2026 年完成约 1.12 亿美元融资、估值约 10 亿美元（E），在文旅、工业与消费市场同步铺开。",
+   "focus": "2026 年推进 Rokid Glasses 量产交付与「眼镜+生态」开发者平台，深耕文旅导览与工业巡检场景，并探索海外市场。",
+   "products": [
+    "Rokid Glasses",
+    "Rokid AR Studio",
+    "YodaOS"
+   ],
+   "metrics": [
+    {
+     "label": "融资/估值",
+     "value": "约 1.12 亿美元 / 约 10 亿美元（2026，E）"
+    }
+   ],
+   "nodes": [
+    "ai-term"
+   ],
+   "sources": [
+    {
+     "title": "AR 眼镜企业 Rokid 融资 1.12 亿美元，估值 10 亿美元",
+     "url": "https://www.fromgeek.com/vc/613665.html",
+     "asOf": "2026"
+    }
+   ]
+  },
+  {
+   "id": "co-apple",
+   "name": "苹果",
+   "nameEn": "Apple",
+   "ticker": "AAPL",
+   "exchange": "NASDAQ",
+   "hq": "美国 加州库比蒂诺",
+   "founded": "1976",
+   "website": "https://www.apple.com",
+   "role": "端侧 AI 与空间计算生态龙头",
+   "strength": "Apple Intelligence 依托自研 M/A 系列芯片与私有云计算实现端云协同，Siri 与系统级 AI 能力覆盖 iPhone、Mac、iPad 与 Vision Pro；拥有 App Store 与 visionOS 生态，是高端 AI 终端与空间计算体验的定义者；2026 年 10 月国行 Apple Intelligence 接入阿里千问（据报）。",
+   "focus": "2026 年推动 Apple Intelligence 多语言与中国区落地（接入阿里千问，E），同步迭代 visionOS 与轻量 AI 眼镜/AirPods 等新形态，强化端侧模型与隐私计算壁垒。",
+   "products": [
+    "Apple Intelligence",
+    "Vision Pro / visionOS",
+    "M 系列芯片",
+    "iPhone"
+   ],
+   "metrics": [
+    {
+     "label": "中国区 AI",
+     "value": "国行 Apple Intelligence 接入阿里千问（2026-10，据报）"
+    }
+   ],
+   "nodes": [
+    "ai-term"
+   ],
+   "sources": [
+    {
+     "title": "苹果 Apple 智能国行接入阿里千问",
+     "url": "https://www.ithome.com/1/020/389.htm",
+     "asOf": "2026-10"
+    },
+    {
+     "title": "Apple Intelligence 国行接入阿里千问报道",
+     "url": "https://www.zgeo.com.cn/news/apple-intelligence-china-alibaba-qwen-regulation",
+     "asOf": "2026-10"
+    }
+   ]
+  },
+  {
+   "id": "co-pico",
+   "name": "字节跳动 PICO",
+   "nameEn": "PICO (ByteDance)",
+   "ticker": "",
+   "exchange": "未上市",
+   "hq": "中国 北京",
+   "founded": "2015",
+   "website": "https://www.picoxr.com",
+   "role": "字节系 XR 头显与空间内容平台",
+   "strength": "字节跳动旗下 XR 品牌，PICO 4 Ultra 面向国内市场并进入欧洲，具备 Pancake 光学、自研系统与字节内容生态；据报 2026 年将推出对标 Vision Pro 的新头显，搭载自研显示芯片；同时以 XR 与 AI 大模型/内容生成结合构建「硬件+内容」闭环。",
+   "focus": "2026 年推进新一代 XR 头显与自研显示芯片，聚焦 MR 内容生态与轻量化形态；在字节大模型能力加持下探索 AI 眼镜/头显的多模态交互。",
+   "products": [
+    "PICO 4 Ultra",
+    "PICO OS",
+    "PICO 视频/运动内容生态"
+   ],
+   "metrics": [
+    {
+     "label": "新品节奏",
+     "value": "据报 2026 年推对标 Vision Pro 的新头显（自研显示芯片，E）"
+    }
+   ],
+   "nodes": [
+    "ai-term"
+   ],
+   "sources": [
+    {
+     "title": "PICO official site",
+     "url": "https://www.picoxr.com/global",
+     "asOf": "2026-12"
+    },
+    {
+     "title": "Pico reportedly releasing Vision Pro competitor in 2026",
+     "url": "https://roadtovr.com/pico-vision-pro-competitor-specs-release-date/",
+     "asOf": "2026"
+    }
+   ]
+  },
+  {
+   "id": "co-xreal",
+   "name": "XREAL",
+   "nameEn": "XREAL",
+   "ticker": "",
+   "exchange": "未上市",
+   "hq": "中国 北京/美国",
+   "founded": "2017",
+   "website": "https://www.xreal.com",
+   "role": "全球消费级 AR 眼镜头部厂商",
+   "strength": "主打 Birdbath 光学的 AR 眼镜，自研 X1 空间计算芯片，XREAL One Pro 采用索尼 Micro-OLED（120Hz）；2023-2025 年营收由约 3.90 亿元增至约 5.16 亿元；2026-04-01 递表港交所，冲刺「全球智能眼镜第一股」。",
+   "focus": "2026 年推进港交所 IPO 与 XREAL One 系列迭代，拓展观影、办公与 AI 眼镜形态，强化海外渠道与自研芯片壁垒。",
+   "products": [
+    "XREAL One Pro",
+    "XREAL One",
+    "X1 空间计算芯片",
+    "AR 眼镜"
+   ],
+   "metrics": [
+    {
+     "label": "营收",
+     "value": "约 5.16 亿元（2025，招股书）"
+    },
+    {
+     "label": "IPO",
+     "value": "2026-04-01 递表港交所（中金/花旗保荐）"
+    }
+   ],
+   "nodes": [
+    "ai-term"
+   ],
+   "sources": [
+    {
+     "title": "XREAL 递表港交所，冲刺「全球智能眼镜第一股」",
+     "url": "https://www.ithome.com/0/935/264.htm",
+     "asOf": "2026-04"
+    },
+    {
+     "title": "XREAL 递表港交所",
+     "url": "http://stock.caijing.com.cn/20260402/5151780.shtml",
+     "asOf": "2026-04"
+    },
+    {
+     "title": "XREAL 招股书营收数据",
+     "url": "https://www.c114.net.cn/industry/128513.html",
+     "asOf": "2026-04"
+    },
+    {
+     "title": "XREAL One Pro official store",
+     "url": "https://us.shop.xreal.com/products/xreal-one-pro",
+     "asOf": "2026-12"
+    }
+   ]
+  },
+  {
+   "id": "co-qualcomm",
+   "name": "高通",
+   "nameEn": "Qualcomm",
+   "ticker": "QCOM",
+   "exchange": "NASDAQ",
+   "hq": "美国 加州圣地亚哥",
+   "founded": "1985",
+   "website": "https://www.qualcomm.com",
+   "role": "端侧 AI 与 XR/手机 SoC 平台龙头",
+   "strength": "骁龙 8 系列移动平台与 XR2+ Gen 2 是 Android XR 头显与 AI 眼镜的主流参考平台，集成 NPU 提供端侧大模型推理；同时以骁龙 X 系列切入 AI PC、以 Dragonwing 切入边缘 AI 与机器人，是终端 AI 算力的核心供应商。",
+   "focus": "2026 年推进新一代骁龙移动/XR 平台与端侧生成式 AI 落地，绑定三星 Galaxy XR 与主流 AI 眼镜/手机厂商，拓展机器人与汽车边缘 AI。",
+   "products": [
+    "骁龙 8 系列",
+    "Snapdragon XR2+ Gen 2",
+    "骁龙 X 系列 PC 芯片",
+    "Dragonwing 边缘 AI"
+   ],
+   "metrics": [
+    {
+     "label": "XR 平台",
+     "value": "Snapdragon XR2+ Gen 2 为 Android XR 参考平台"
+    },
+    {
+     "label": "端侧 AI",
+     "value": "集成 Hexagon NPU 支持端侧大模型推理"
+    }
+   ],
+   "nodes": [
+    "ai-term"
+   ],
+   "sources": [
+    {
+     "title": "Qualcomm X85 5G modem with AI processor (MWC 2025)",
+     "url": "https://gigazine.net/gsc_news/en/20250304-qualcomm-x85-5g-modem",
+     "asOf": "2025-03"
+    },
+    {
+     "title": "Qualcomm 官网",
+     "url": "https://www.qualcomm.com",
+     "asOf": "2026-12"
+    }
+   ]
+  },
+  {
+   "id": "co-insilico",
+   "name": "英矽智能",
+   "nameEn": "Insilico Medicine",
+   "ticker": "03696.HK",
+   "exchange": "HKEX",
+   "hq": "中国 上海/香港",
+   "founded": "2014",
+   "website": "https://www.insilico.com/",
+   "role": "生成式 AI 制药领跑者",
+   "strength": "Pharma.AI 平台（PandaOmics、Chemistry42 等）驱动端到端药物发现，自研 rentosertib（TNIK 抑制剂，特发性肺纤维化）进入 III 期，与 Servier 达成至多 8.88 亿美元肿瘤合作；2025-12-30 港交所上市（03696.HK），成为港股「AI 制药第一股」。",
+   "focus": "2026 年推进 rentosertib III 期临床与 AI 管线出海授权，扩大 Pharma.AI 平台对外商业化，并探索 AI 驱动的纤维化/肿瘤/免疫疾病管线。",
+   "products": [
+    "Pharma.AI 平台",
+    "rentosertib（ISM001-055）",
+    "Chemistry42",
+    "PandaOmics"
+   ],
+   "metrics": [
+    {
+     "label": "上市",
+     "value": "03696.HK（2025-12-30 港交所上市）"
+    },
+    {
+     "label": "核心管线",
+     "value": "rentosertib 进入 III 期"
+    },
+    {
+     "label": "对外授权",
+     "value": "Servier 合作至多 8.88 亿美元"
+    }
+   ],
+   "nodes": [
+    "ai-ai4science"
+   ],
+   "sources": [
+    {
+     "title": "英矽智能港交所上市（03696.HK）",
+     "url": "https://news.pedaily.cn/202512/559340.shtml",
+     "asOf": "2025-12"
+    },
+    {
+     "title": "Insilico Medicine advances AI-discovered IPF drug rentosertib into Phase III",
+     "url": "https://www.biopharmaapac.com/news/55/8154/insilico-medicine-advances-ai-discovered-ipf-drug-rentosertib-into-phase-iii-trial.html",
+     "asOf": "2026-12"
+    }
+   ]
+  },
+  {
+   "id": "co-xtalpi",
+   "name": "晶泰科技",
+   "nameEn": "XtalPi",
+   "ticker": "02228.HK",
+   "exchange": "HKEX",
+   "hq": "中国 深圳",
+   "founded": "2014",
+   "website": "https://www.xtalpi.com/",
+   "role": "AI+机器人药物与材料研发平台",
+   "strength": "以量子物理/计算化学与机器人实验室结合的 AI 药物发现平台，2024 年港股上市（02228.HK）；2025 年营收约 8.026 亿元、同比增长约 201.2%，经调整净利约 2.582 亿元，实现扭亏为盈；服务全球药企并拓展 AI 材料/化工与自动化实验室。",
+   "focus": "2026 年推进 AI 制药平台商业化与海外药企订单，扩大 AI 材料/新能源材料等 AI for Science 场景，保持机器人实验室与算法协同壁垒。",
+   "products": [
+    "XtalPi 药物发现平台",
+    "机器人实验室",
+    "AI 材料研发平台"
+   ],
+   "metrics": [
+    {
+     "label": "2025 营收",
+     "value": "约 8.026 亿元，同比 +201.2%"
+    },
+    {
+     "label": "2025 经调整净利",
+     "value": "约 2.582 亿元"
+    },
+    {
+     "label": "上市",
+     "value": "02228.HK（2024）"
+    }
+   ],
+   "nodes": [
+    "ai-ai4science"
+   ],
+   "sources": [
+    {
+     "title": "晶泰科技 2025 年营收 8.026 亿元",
+     "url": "https://wiki.antpedia.com/article-1113198",
+     "asOf": "2026"
+    },
+    {
+     "title": "XtalPi 官网",
+     "url": "https://www.xtalpi.com/",
+     "asOf": "2026-12"
+    }
+   ]
+  },
+  {
+   "id": "co-isomorphic-labs",
+   "name": "Isomorphic Labs",
+   "nameEn": "Isomorphic Labs",
+   "ticker": "未上市",
+   "exchange": "未上市",
+   "hq": "英国 伦敦",
+   "founded": "2021",
+   "website": "https://www.isomorphiclabs.com/",
+   "role": "DeepMind 系 AI 药物设计公司",
+   "strength": "源自 AlphaFold 团队，以 AlphaFold 3 等模型构建 AI 药物设计引擎，与礼来/诺华达成数十亿美元合作并推进内部临床前管线；2025 年融资约 6 亿美元（E），是 AI for Science 走向药物发现商业化的代表性公司。",
+   "focus": "2026 年推进 AlphaFold 3 驱动的药物设计管线进入临床，扩大药企合作与湿实验验证能力，探索「AI 设计+实验闭环」的新范式。",
+   "products": [
+    "AlphaFold 3 药物设计引擎",
+    "AI 药物设计平台",
+    "临床前管线"
+   ],
+   "metrics": [
+    {
+     "label": "融资",
+     "value": "约 6 亿美元（2025，E）"
+    },
+    {
+     "label": "药企合作",
+     "value": "与礼来/诺华合作（E）"
+    }
+   ],
+   "nodes": [
+    "ai-ai4science"
+   ],
+   "sources": [
+    {
+     "title": "Isomorphic Labs 官网",
+     "url": "https://www.isomorphiclabs.com/",
+     "asOf": "2026-12"
+    }
+   ]
+  },
+  {
+   "id": "co-byd",
+   "name": "比亚迪",
+   "nameEn": "BYD",
+   "ticker": "002594.SZ",
+   "exchange": "SZSE",
+   "hq": "中国 深圳",
+   "founded": "1995",
+   "website": "https://www.bydglobal.com",
+   "role": "智能驾驶规模化落地的整车巨头",
+   "strength": "「天神之眼」高阶智驾系统覆盖从 10 万元级到高端车型的全价格带，部分车型搭载华为乾崑智驾；2026-06 天神之眼+华为乾崑智驾保有量超过 333 万辆、日均智驾里程约 2.1 亿公里，形成国内最大的车端智驾数据池之一，同时在电池与储能领域具备垂直整合优势。",
+   "focus": "2026 年推进「天神之眼」算法迭代与全系智驾平权，利用海量车端里程数据加速端到端大模型训练；同步推动海外市场智驾功能落地。",
+   "products": [
+    "天神之眼",
+    "刀片电池",
+    "e 平台 3.0",
+    "云辇"
+   ],
+   "metrics": [
+    {
+     "label": "智驾保有量",
+     "value": "天神之眼+华为乾崑超 333 万辆（2026-06）"
+    },
+    {
+     "label": "日均智驾里程",
+     "value": "约 2.1 亿公里（2026-06）"
+    }
+   ],
+   "nodes": [
+    "ai-autonomy"
+   ],
+   "sources": [
+    {
+     "title": "比亚迪智驾保有量与里程数据",
+     "url": "https://www.qbitai.com/2026/05/419597.html",
+     "asOf": "2026-05"
+    },
+    {
+     "title": "比亚迪官网",
+     "url": "https://www.bydglobal.com",
+     "asOf": "2026-12"
+    }
+   ]
+  }
+ ],
+ "edges": [
+  {
+   "from": "ai-llm",
+   "to": "ai-inference",
+   "label": "模型权重与 API",
+   "rel": "enables",
+   "why": "基座模型是推理服务与 MaaS 的供给源头，模型能力决定推理定价与吞吐需求"
+  },
+  {
+   "from": "ai-llm",
+   "to": "ai-agent",
+   "label": "推理与工具调用能力",
+   "rel": "enables",
+   "why": "Agent 的规划、工具调用与多步执行均以基座模型的推理与代码能力为前提"
+  },
+  {
+   "from": "ai-llm",
+   "to": "ai-consumer",
+   "label": "模型能力供给 C 端",
+   "rel": "feed",
+   "why": "AI 助手、内容生成与编程产品均直接构建在基座模型之上"
+  },
+  {
+   "from": "ai-llm",
+   "to": "ai-enterprise",
+   "label": "企业级模型与行业微调",
+   "rel": "feed",
+   "why": "Copilot、Agent 平台以基座模型为核心引擎，企业软件按 token/席位收费"
+  },
+  {
+   "from": "ai-llm",
+   "to": "ai-embodied-model",
+   "label": "VLM/推理底座",
+   "rel": "enables",
+   "why": "具身 VLA 模型复用大模型的视觉-语言理解与推理能力"
+  },
+  {
+   "from": "ai-llm",
+   "to": "ai-ai4science",
+   "label": "科学推理与生成",
+   "rel": "enables",
+   "why": "大模型与科学基座模型共同驱动分子生成、蛋白质设计与科研智能体"
+  },
+  {
+   "from": "ai-llm",
+   "to": "ai-term",
+   "label": "端侧/云端模型供给",
+   "rel": "enables",
+   "why": "AI 手机、AI PC 与智能眼镜依赖端侧小模型与云端大模型协同"
+  },
+  {
+   "from": "ai-llm",
+   "to": "ai-autonomy",
+   "label": "端到端驾驶大模型",
+   "rel": "enables",
+   "why": "VLA/世界模型范式将语言与视觉推理能力迁移到自动驾驶决策"
+  },
+  {
+   "from": "ai-data",
+   "to": "ai-llm",
+   "label": "预训练语料与 RLHF 数据",
+   "rel": "feed",
+   "why": "高质量语料、专家标注与合成数据是模型迭代与后训练的关键投入"
+  },
+  {
+   "from": "ai-inference",
+   "to": "ai-agent",
+   "label": "低延迟推理与长上下文",
+   "rel": "feed",
+   "why": "Agent 多步调用对推理延迟与 token 成本高度敏感，推理优化决定其经济性"
+  },
+  {
+   "from": "ai-inference",
+   "to": "ai-consumer",
+   "label": "在线推理与内容生成",
+   "rel": "feed",
+   "why": "C 端产品的用户体验与毛利取决于推理成本与峰值吞吐"
+  },
+  {
+   "from": "ai-inference",
+   "to": "ai-autonomy",
+   "label": "车端/云端推理",
+   "rel": "feed",
+   "why": "Robotaxi 车端模型推理与云端仿真训练均依赖推理基础设施"
+  },
+  {
+   "from": "ai-inference",
+   "to": "ai-enterprise",
+   "label": "私有化部署与 MaaS",
+   "rel": "feed",
+   "why": "企业 AI 软件通过 MaaS 与专有云部署模型服务"
+  },
+  {
+   "from": "ai-agent",
+   "to": "ai-enterprise",
+   "label": "数字员工与流程自动化",
+   "rel": "feed",
+   "why": "Agent 平台直接重构 CRM/ERP/ITSM 等企业软件的工作流"
+  },
+  {
+   "from": "ai-agent",
+   "to": "ai-consumer",
+   "label": "智能体与任务自动化",
+   "rel": "feed",
+   "why": "消费级 AI 从对话助手向可执行任务的 Agent 形态演进"
+  },
+  {
+   "from": "ai-agent",
+   "to": "ai-term",
+   "label": "端侧智能体入口",
+   "rel": "feed",
+   "why": "手机与眼镜的系统级助手依赖 Agent 协议与工具生态"
+  },
+  {
+   "from": "ai-embodied-model",
+   "to": "ai-humanoid",
+   "label": "VLA 控制大脑",
+   "rel": "enables",
+   "why": "具身大模型把语言指令映射为全身/手部动作，是人形机器人脱离预编程的核心"
+  },
+  {
+   "from": "ai-embodied-model",
+   "to": "ai-autonomy",
+   "label": "端到端驾驶模型与仿真",
+   "rel": "enables",
+   "why": "世界模型与端到端算法逐步替代模块化智驾栈，驱动 Robotaxi 泛化"
+  },
+  {
+   "from": "ai-robot-core",
+   "to": "ai-humanoid",
+   "label": "执行器/灵巧手/传感器/电池",
+   "rel": "supply",
+   "why": "关节执行器、减速器、丝杠、力传感器与电池占人形 BOM 的主要部分，供给与成本决定量产节奏"
+  },
+  {
+   "from": "ai-robot-core",
+   "to": "ai-autonomy",
+   "label": "激光雷达/智驾芯片/传感器",
+   "rel": "supply",
+   "why": "车规激光雷达与智驾 SoC 是 L4 自动驾驶感知与算力的硬件基础"
+  },
+  {
+   "from": "ai-agent",
+   "to": "ai-embodied-model",
+   "label": "任务规划与工具编排",
+   "rel": "feed",
+   "why": "Agent 框架为具身模型提供长程任务分解与技能调度"
+  },
+  {
+   "from": "ai-datacenter",
+   "to": "ai-llm",
+   "label": "训练与推理算力",
+   "rel": "feed",
+   "why": "大模型预训练与推理集群的规模与稳定性直接决定模型迭代速度与成本"
+  },
+  {
+   "from": "ai-gpu",
+   "to": "ai-llm",
+   "label": "GPU/加速器算力",
+   "rel": "supply",
+   "why": "GPU 与自研 ASIC 是模型训练与推理的核心算力，供给决定算力军备竞赛节奏"
+  },
+  {
+   "from": "ai-gpu",
+   "to": "ai-inference",
+   "label": "推理加速器",
+   "rel": "supply",
+   "why": "推理卡与 Groq/ASIC 等专用芯片决定推理成本与延迟"
+  },
+  {
+   "from": "ai-datacenter",
+   "to": "ai-inference",
+   "label": "云端推理集群",
+   "rel": "feed",
+   "why": "AIDC 与云区域布局决定推理服务的交付时延与合规能力"
+  },
+  {
+   "from": "ai-hbm",
+   "to": "ai-gpu",
+   "label": "HBM 供给",
+   "rel": "supply",
+   "why": "HBM 容量与带宽决定大模型训练与长上下文推理的可行性"
+  },
+  {
+   "from": "ai-server",
+   "to": "ai-datacenter",
+   "label": "AI 服务器与整机柜交付",
+   "rel": "supply",
+   "why": "服务器 ODM 与整机柜方案是数据中心算力扩容的物理载体"
+  }
+ ],
+ "events": [
+  {
+   "date": "2025-08-07",
+   "title": "OpenAI 发布 GPT-5 系列，推理与 Agent 能力成为基座模型标配",
+   "summary": "OpenAI 发布 GPT-5 及 GPT-5 mini/nano，统一推理与多模态对话，面向免费与付费用户开放并同步 API；同期把 Agent SDK、工具调用与长上下文作为核心能力，推动基座模型竞争从参数规模转向长程任务与推理成本，此后 Anthropic、Google、xAI 及中国厂商密集跟进新一代模型。",
+   "tree": "ai",
+   "nodeIds": [
+    "ai-llm",
+    "ai-inference",
+    "ai-agent"
+   ],
+   "companyIds": [
+    "co-openai"
+   ],
+   "importance": 3,
+   "sources": [
+    {
+     "title": "OpenAI 发布 GPT-5",
+     "url": "https://openai.com/index/introducing-gpt-5/",
+     "asOf": "2025-08"
+    }
+   ]
+  },
+  {
+   "date": "2025-11-06",
+   "title": "小马智行与文远知行同日登陆港交所，Robotaxi 双雄形成美港双重上市",
+   "summary": "小马智行（PONY / 2026.HK）与文远知行（WRD / 0800.HK）同日挂牌港交所，合计募资加码全无人 Robotaxi 车队与海外运营；此后两家公司加速在北上广深及中东城市扩张，Robotaxi 从技术验证进入规模化商业运营与单车经济模型验证阶段。",
+   "tree": "ai",
+   "nodeIds": [
+    "ai-autonomy"
+   ],
+   "companyIds": [
+    "co-pony-ai",
+    "co-weride"
+   ],
+   "importance": 2,
+   "sources": [
+    {
+     "title": "小马智行、文远知行同日港股上市",
+     "url": "https://m.caixin.com/m/2025-11-06/102379766.html",
+     "asOf": "2025-11"
+    }
+   ]
+  },
+  {
+   "date": "2025-12",
+   "title": "Anthropic 将 MCP 捐赠给 Linux 基金会并成立 Agentic AI Foundation",
+   "summary": "Anthropic 宣布把 Model Context Protocol（MCP）捐赠给 Linux 基金会旗下新设的 Agentic AI Foundation，OpenAI、Block 等共同参与，OpenAI 同时捐赠 AGENTS.md 规范；Agent 工具/上下文与多 Agent 互通（A2A、AGENTS.md 等）进入标准化阶段，成为企业 Agent 生态的公共底座。",
+   "tree": "ai",
+   "nodeIds": [
+    "ai-agent"
+   ],
+   "companyIds": [
+    "co-anthropic",
+    "co-openai"
+   ],
+   "importance": 3,
+   "sources": [
+    {
+     "title": "Anthropic 将 MCP 捐赠给 Linux 基金会 Agentic AI Foundation",
+     "url": "https://www.anthropic.com/news/donating-the-model-context-protocol-and-establishing-of-the-agentic-ai-foundation",
+     "asOf": "2025-12"
+    },
+    {
+     "title": "OpenAI 共同发起 Agentic AI Foundation 并捐赠 AGENTS.md",
+     "url": "https://openai.com/index/agentic-ai-foundation/",
+     "asOf": "2025-12"
+    }
+   ]
+  },
+  {
+   "date": "2026-02",
+   "title": "Waymo 完成约 160 亿美元融资、估值约 1260 亿美元，Robotaxi 军备竞赛升级",
+   "summary": "Alphabet 旗下 Waymo 完成约 160 亿美元新一轮融资（估值约 1260 亿美元，E），用于车队扩张与 Waymo Driver 迭代；公司目标 2026 年底周付费订单超 100 万单，并已在全美约 14 座城市提供付费无人驾驶服务，远超百度萝卜快跑（周峰值约 35 万单）等竞争对手。",
+   "tree": "ai",
+   "nodeIds": [
+    "ai-autonomy"
+   ],
+   "companyIds": [
+    "co-waymo"
+   ],
+   "importance": 3,
+   "sources": [
+    {
+     "title": "Waymo 融资 160 亿美元、年底周订单目标超 100 万",
+     "url": "https://api3.cls.cn/share/article/2288214",
+     "asOf": "2026-02"
+    }
+   ]
+  },
+  {
+   "date": "2026-03-30",
+   "title": "智元机器人第 10000 台产品下线，人形机器人进入小批量量产验证期",
+   "summary": "智元机器人宣布第 10000 台产品下线（约一个季度前为 5000 台），标志中国人形机器人从样机与小批量交付步入万台级制造；2026 年全球人形出货预期约 5 万台（德银，E），但订单仍以教育科研、政企与工业试点为主，盈利拐点尚未到来。",
+   "tree": "ai",
+   "nodeIds": [
+    "ai-humanoid",
+    "ai-robot-core"
+   ],
+   "companyIds": [
+    "co-agibot"
+   ],
+   "importance": 2,
+   "sources": [
+    {
+     "title": "智元机器人第 10000 台产品下线",
+     "url": "https://m.ithome.com/html/933952.htm",
+     "asOf": "2026-03"
+    }
+   ]
+  },
+  {
+   "date": "2026-08-19",
+   "title": "宇树科技登陆科创板，首日高开约 629% 市值约 4449 亿元",
+   "summary": "宇树科技（688836）于科创板上市，发行价 150.80 元，首日高开约 629%、市值约 4449 亿元；公司 2026H1 营收约 11.52 亿元，四足与人形机器人出货放量，成为具身智能一级市场估值向二级市场传导的标志性事件，也带动减速器、丝杠、电机等零部件链条景气。",
+   "tree": "ai",
+   "nodeIds": [
+    "ai-humanoid",
+    "ai-robot-core"
+   ],
+   "companyIds": [
+    "co-unitree"
+   ],
+   "importance": 3,
+   "sources": [
+    {
+     "title": "宇树科技科创板上市首日",
+     "url": "https://finance.sina.com.cn/tech/roll/2026-08-19/doc-ininvfss8344497.shtml",
+     "asOf": "2026-08"
+    }
+   ]
+  }
+ ]
+}

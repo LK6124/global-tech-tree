@@ -1,0 +1,3206 @@
+{
+  "id": "bci",
+  "name": "脑机接口与生物科技",
+  "nameEn": "BCI & Biotech",
+  "tagline": "读脑与改写生命：从电极到基因的双主线",
+  "summary": "脑机接口与生物科技树覆盖「读脑」与「改写生命」两主线：上游为脑机电极芯片、神外手术机器人、测序、基因编辑、基因递送与 mRNA（L1）；中游为侵入式/非侵入式 BCI、细胞治疗、AI 制药与合成生物（L2）；下游为神经调控康复临床与神经解码大模型（L3）。2025-26 年 Neuralink 推进量产与关键性试验、Synchron 破百例、博睿康 NEO 获全球首个侵入式 BCI 三类证，基因编辑与 AI 制药进入 III 期/上市兑现期；卡点仍在柔性电极芯片、LNP/AAV 递送与支付闭环。",
+  "accent": "#ff5d8f",
+  "layers": [
+    {
+      "id": "L1",
+      "name": "底层工具与器件",
+      "desc": "脑机芯片/电极、神经外科手术机器人、测序与多组学、基因编辑、基因递送、mRNA——决定「读脑」与「改写生命」的底层工具供给，是整棵树的卡点所在。"
+    },
+    {
+      "id": "L2",
+      "name": "系统与平台",
+      "desc": "侵入式/非侵入式脑机系统、细胞治疗、AI 制药与合成生物制造——把底层器件与工具集成为可临床、可量产的平台。"
+    },
+    {
+      "id": "L3",
+      "name": "应用与临床",
+      "desc": "神经调控与康复临床、神经解码算法与 BCI 大模型——直接面向患者与终端场景，决定商业化兑现节奏。"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "bc-bci-chip",
+      "name": "脑机芯片与电极/采集系统",
+      "nameEn": "BCI Chips, Electrodes & Acquisition Systems",
+      "layer": "L1",
+      "status": "core",
+      "chokepoint": 3,
+      "hub": false,
+      "summary": "植入式/非侵入式脑机接口的电极阵列、脑电采集前端与专用芯片，决定信号信噪比、通道数与长期稳定性，是脑机接口最底层的器件卡点。",
+      "why": "电极/芯片是侵入式脑机接口手术效果与临床价值的上限，也是中国在柔性电极与高通量采集上实现追赶的核心环节。",
+      "metrics": [
+        {
+          "label": "全球 BCI 市场规模（2025）",
+          "value": "约 29 亿美元，医疗健康占比约 58%（前瞻产业研究院）"
+        },
+        {
+          "label": "全球 BCI 医疗应用市场（2030E）",
+          "value": "约 400 亿美元（国泰君安预测）"
+        },
+        {
+          "label": "中国 BCI 融资（2025）",
+          "value": "约 24-26 起、总额近 14.5 亿元（《中国脑机接口商业化前瞻报告》）"
+        },
+        {
+          "label": "中国 BCI 融资（2026Q1）",
+          "value": "17 起、约 38.03 亿元，已超 2025 全年（报道）"
+        },
+        {
+          "label": "全球 BCI 市场（2027E）",
+          "value": "约 33 亿美元（IMARC，媒体引述）"
+        }
+      ],
+      "sources": [
+        {
+          "title": "2025 年全球脑机接口行业市场规模约 29 亿美元（前瞻经济学人）",
+          "url": "https://ecoapp.qianzhan.com/detials/260401-81722d0a.html",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "预计 2030 年脑机接口医疗应用市场规模 400 亿美元（中国金融信息网）",
+          "url": "https://m.cnfin.com/yw-lb/zixun/20250113/4172897_1.html",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "2026 年一季度 17 起融资、约 38.03 亿元",
+          "url": "http://www.aihealth-cloud.com/article/251514.html",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "全球脑机接口市场处于关键转折期，5 年后将突破百亿美元（第一财经）",
+          "url": "https://www.yicai.com/news/102786419.html",
+          "asOf": "2026-12"
+        }
+      ]
+    },
+    {
+      "id": "bc-bci-surgery",
+      "name": "神经外科手术机器人与植入装备",
+      "nameEn": "Neurosurgery Robotics & Implantation Equipment",
+      "layer": "L1",
+      "status": "key",
+      "chokepoint": 2,
+      "hub": false,
+      "summary": "神经外科机器人、立体定向导航与微创植入装备，负责把电极/植入体精准送达靶区；手术自动化与植入精度直接决定 BCI 临床安全与可规模化。",
+      "why": "Neuralink 以 R1 手术机器人实现自动化植入，国内阶梯医疗、柏惠维康、华科精准在超柔性电极植入与神外机器人上配套，是侵入式 BCI 落地的工程前提。",
+      "metrics": [
+        {
+          "label": "中国首例侵入式 BCI FIM",
+          "value": "2025-03 华山医院，超柔性电极直径约头发丝 1%"
+        },
+        {
+          "label": "NEO 植入体",
+          "value": "直径约 25mm、厚约 3mm（硬币大小，硬脑膜外）"
+        },
+        {
+          "label": "Neuralink 手术自动化",
+          "value": "2026 年起转向几乎全自动手术（Musk，2026-01）"
+        },
+        {
+          "label": "国产神外机器人",
+          "value": "柏惠维康/华科精准等进入多家三甲医院（E）"
+        }
+      ],
+      "sources": [
+        {
+          "title": "我国开展首例侵入式脑机接口临床试验（北京市科委）",
+          "url": "https://kw.beijing.gov.cn/xwdt/kcyx/xwdtcyfz/202506/t20250616_4114169.html",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "受试者已能用意念玩游戏——上海首例超柔性微创植入（IT之家）",
+          "url": "https://www.ithome.com/0/852/237.htm",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "Musk says Neuralink to start high-volume production in 2026（Reuters）",
+          "url": "https://www.reuters.com/business/healthcare-pharmaceuticals/musk-says-neuralink-start-high-volume-production-interface-devices-by-2026-2026-01-01/",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "柏惠维康机器人辅助 DBS/SEEG 手术案例",
+          "url": "https://remebot.com.cn/casesshow.php?classes=3&id=46",
+          "asOf": "2026-12"
+        }
+      ]
+    },
+    {
+      "id": "bc-seq",
+      "name": "测序与多组学",
+      "nameEn": "Sequencing & Multi-omics",
+      "layer": "L1",
+      "status": "core",
+      "chokepoint": 3,
+      "hub": false,
+      "summary": "短读长/长读长测序、单细胞与空间组学，是「读」生命的底层工具；Illumina 主导短读长，PacBio/ONT 争夺长读长，10x/华大智造拓展单细胞与空间组学。",
+      "why": "测序成本与通量决定基因组数据供给，是基因编辑、基因治疗与 AI 制药的共同上游。",
+      "metrics": [
+        {
+          "label": "华大智造 2025 营收",
+          "value": "27.80 亿元（-7.73%），2026Q1 5.85 亿元（+24.81%）"
+        },
+        {
+          "label": "Twist FY2026 营收",
+          "value": "4.594 亿美元（FY2025 3.766 亿美元）"
+        },
+        {
+          "label": "10x Genomics FY2025 营收",
+          "value": "约 6.42 亿美元"
+        },
+        {
+          "label": "Thermo Fisher 2025 营收",
+          "value": "约 446 亿美元（+3.9%）"
+        },
+        {
+          "label": "全球测序格局",
+          "value": "Illumina 短读长主导，PacBio/ONT 长读长合计份额仍小（E）"
+        }
+      ],
+      "sources": [
+        {
+          "title": "华大智造 2025 年度营收下滑近 8%、净利大幅减亏",
+          "url": "https://www.aigbk.com/article/huada_zhizao_688114_2025_financial_report",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "Twist Bioscience FY2026 全年营收 4.594 亿美元（SEC 8-K）",
+          "url": "https://www.sec.gov/Archives/edgar/data/1581280/000158128026000053/twst-2026930xex991.htm",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "10x Genomics Revenue & Market Share 2026",
+          "url": "https://geo.sig.ai/brands/10x-genomics",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "Thermo Fisher 2025 Revenue $44.6B, up 3.9%",
+          "url": "https://www.stocktitan.net/financials/TMO/revenue",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "Illumina Q2 CY2026 sales beat, full-year outlook slightly exceeds",
+          "url": "https://markets.chroniclejournal.com/chroniclejournal/article/stockstory-2026-7-30-illumina-nasdaqilmn-surprises-with-q2-cy2026-sales-full-year-outlook-slightly-exceeds-expectations",
+          "asOf": "2026-12"
+        }
+      ]
+    },
+    {
+      "id": "bc-gene-edit",
+      "name": "基因编辑（CRISPR/碱基编辑）",
+      "nameEn": "Gene Editing (CRISPR / Base Editing)",
+      "layer": "L1",
+      "status": "core",
+      "chokepoint": 3,
+      "hub": false,
+      "summary": "CRISPR/Cas9、碱基编辑与先导编辑等基因编辑工具及疗法开发；Casgevy 已商业化，体内编辑（Intellia）与个性化编辑（KJ 案例）进入临床验证期。",
+      "why": "编辑工具专利与递送决定「改写生命」的成本与可及性，是细胞治疗与基因治疗的上游。",
+      "metrics": [
+        {
+          "label": "Casgevy 2025Q4 销售",
+          "value": "较 2025Q3 增长 3 倍以上（BioPharma Dive）"
+        },
+        {
+          "label": "Intellia HAELO III 期",
+          "value": "2026-04 积极 topline（HAE）"
+        },
+        {
+          "label": "全球 CRISPR 基因编辑市场（2030E）",
+          "value": "约 213 亿美元（Spherical Insights，2021 年约 20.11 亿美元，CAGR 约 30%）"
+        },
+        {
+          "label": "个性化编辑",
+          "value": "2025-05 首例定制碱基编辑（婴儿 KJ）实施"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Vertex's CRISPR therapy rebounds in latest earnings（BioPharma Dive）",
+          "url": "https://www.biopharmadive.com/news/vertex-earnings-casgevy-q4-2025/812243/",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "Intellia Q1 2026 results: HAELO Phase 3 positive topline",
+          "url": "https://ir.intelliatx.com/news-releases/news-release-details/intellia-therapeutics-announces-first-quarter-2026-financial",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "CRISPR gene editing market worth $21.325B by 2030（Spherical Insights）",
+          "url": "https://www.sphericalinsights.com/zh/reports/crispr-gene-editing-market",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "Baby KJ's CRISPR treatment: family update, researchers' next steps",
+          "url": "https://nucdf.org/news.html/article/2025/12/18/baby-kj-s-crispr-treatment-family-offers-update-researchers-share-next-steps",
+          "asOf": "2026-12"
+        }
+      ]
+    },
+    {
+      "id": "bc-gene-therapy",
+      "name": "基因递送与基因治疗（AAV/LNP）",
+      "nameEn": "Gene Delivery & Gene Therapy (AAV/LNP)",
+      "layer": "L1",
+      "status": "core",
+      "chokepoint": 3,
+      "hub": false,
+      "summary": "AAV、慢病毒与 LNP 等体内基因递送系统与基因治疗产品；Vertex/Sarepta/Novartis 已有获批产品，国内信念医药等推进 AAV 国产化。",
+      "why": "递送系统（尤其 AAV 产能与 LNP 靶向）是基因治疗最昂贵的卡点，决定疗法成本与适应症扩展。",
+      "metrics": [
+        {
+          "label": "已获批 AAV/基因治疗",
+          "value": "Zolgensma、Elevidys、Casgevy 等（E）"
+        },
+        {
+          "label": "全球基因编辑/治疗市场（2025）",
+          "value": "约 98 亿美元（IIM，2030E 超 380 亿美元，E）"
+        },
+        {
+          "label": "中国 AAV 进展",
+          "value": "信念医药 BBM-H901 推进注册/商业化（E）"
+        },
+        {
+          "label": "递送系统",
+          "value": "AAV 与 LNP 为两大主流体内递送路线（E）"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Vertex's CRISPR therapy rebounds in latest earnings（BioPharma Dive）",
+          "url": "https://www.biopharmadive.com/news/vertex-earnings-casgevy-q4-2025/812243/",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "信念医药 Belief Biomed 官网",
+          "url": "https://www.beliefbiomed.com/",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "Sarepta Therapeutics 官网（Elevidys）",
+          "url": "https://www.sarepta.com/",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "Vertex Pharmaceuticals 官网",
+          "url": "https://www.vrtx.com/",
+          "asOf": "2026-12"
+        }
+      ]
+    },
+    {
+      "id": "bc-mrna",
+      "name": "mRNA 平台",
+      "nameEn": "mRNA Platform",
+      "layer": "L1",
+      "status": "key",
+      "chokepoint": 2,
+      "hub": false,
+      "summary": "mRNA 序列设计、修饰与 LNP 递送平台；Moderna/BioNTech 已把 mRNA 从传染病疫苗拓展至肿瘤与罕见病，国内复星医药/沃森/艾博跟进。",
+      "why": "mRNA 平台可复用性高，与 LNP 递送共同构成基因治疗与肿瘤疫苗的底层能力。",
+      "metrics": [
+        {
+          "label": "Moderna 2025 营收",
+          "value": "约 19 亿美元（同比约 -40%，公司预期）"
+        },
+        {
+          "label": "mRNA 流感疫苗",
+          "value": "mFLUSIVA 获 FDA 批准（首个 mRNA 流感疫苗，约 2026-08）"
+        },
+        {
+          "label": "复星医药 2025 营收",
+          "value": "416.62 亿元（+1.45%）"
+        },
+        {
+          "label": "全球 mRNA 癌症疫苗市场（2025）",
+          "value": "约 22 亿美元（Growth Market Reports，E）"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Moderna expects 2025 revenue of $1.9B, above guidance",
+          "url": "https://www.proactiveinvestors.com/companies/news/1085505/moderna-expects-2025-revenue-of-1-9b-above-guidance-1085505.html",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "FDA approves Moderna's mRNA flu vaccine after initial pushback（CBS News）",
+          "url": "https://www.cbsnews.com/news/fda-approves-moderna-mrna-flu-vaccine",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "复星医药 2025 年报：营收 416.62 亿元、归母净利 33.71 亿元",
+          "url": "https://www.aigbk.com/article/fosun_pharma_2025_annual_report_analysis_revenue_41662_billion_profit_up_2169",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "Moderna 2026 at JPM: projects $1.9B revenue",
+          "url": "https://www.geneonline.com/moderna-2026-at-jpm-2026-projects-1-9b-revenue-and-eyes-vaccine-approvals/",
+          "asOf": "2026-12"
+        }
+      ]
+    },
+    {
+      "id": "bc-bci-invasive",
+      "name": "侵入式脑机接口",
+      "nameEn": "Invasive BCI Systems",
+      "layer": "L2",
+      "status": "core",
+      "chokepoint": 3,
+      "hub": false,
+      "summary": "经颅骨植入的侵入式 BCI 系统（Neuralink 1024 通道、Blackrock Utah 阵列、脑虎 256 导柔性、阶梯超柔性电极），面向瘫痪/ALS 运动与语言功能重建。",
+      "why": "侵入式 BCI 信号质量最高、临床价值最明确，2026 年进入关键性试验与首证商业化期。",
+      "metrics": [
+        {
+          "label": "Neuralink 植入患者",
+          "value": "约 21 例（2026-10 报道）"
+        },
+        {
+          "label": "Neuralink 关键性试验",
+          "value": "LINK Pivotal Study 获 FDA 批准（2026-11）"
+        },
+        {
+          "label": "Synchron 患者",
+          "value": "100 例里程碑（2026-06）"
+        },
+        {
+          "label": "全球 BCI 市场（2027E）",
+          "value": "约 33 亿美元（IMARC，媒体引述）"
+        },
+        {
+          "label": "中国 NEO",
+          "value": "2026-03-13 获三类证，全球首个侵入式 BCI 医疗器械"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Neuralink receives FDA approval to launch LINK Pivotal Study",
+          "url": "https://neuralink.com/updates/neuralink-receives-fda-approval-to-launch-link-pivotal-study/",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "Neuralink receives FDA approval to launch pivotal brain implant trial in ALS（MobiHealthNews）",
+          "url": "https://www.mobihealthnews.com/news/neuralink-receives-fda-approval-launch-pivotal-brain-implant-trial-als",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "全球首个侵入式脑机接口第三类医疗器械获批上市",
+          "url": "http://m.it636.com/ahkj/qwfb/202603/t20260316_9158710.html",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "Synchron reaches 100-patient milestone as Stentrode BCI moves toward pivotal trial",
+          "url": "https://neurotech.com/news/2026-06-09-synchron-reaches-100-patient-milestone-as-stentrode-bci-move",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "Neuralink now has 21 patients in its brain implant trials",
+          "url": "https://techgolly.com/neuralink-now-has-21-patients-in-its-brain-implant-trials",
+          "asOf": "2026-12"
+        }
+      ]
+    },
+    {
+      "id": "bc-bci-noninvasive",
+      "name": "非侵入式/半侵入式脑机接口",
+      "nameEn": "Non-invasive & Semi-invasive BCI",
+      "layer": "L2",
+      "status": "key",
+      "chokepoint": 2,
+      "hub": false,
+      "summary": "无需开颅或仅微创的 BCI 路线：血管内（Synchron）、半侵入皮层（Precision）、硬脑膜外（博睿康 NEO）与头皮脑电（强脑/伟思/诺尔康）。",
+      "why": "非侵入/半侵入路线安全性高、可及性广，是 BCI 从罕见病走向康复与消费级的关键。",
+      "metrics": [
+        {
+          "label": "强脑科技融资",
+          "value": "约 20 亿元（2026-01，全球 BCI 第二大单笔融资）"
+        },
+        {
+          "label": "Precision Layer 7",
+          "value": "2025-04 获 FDA 510(k) 许可"
+        },
+        {
+          "label": "脑虎汉语解码（2025-01）",
+          "value": "142 音节 71% 准确率、时延 <100ms"
+        },
+        {
+          "label": "博睿康 NEO",
+          "value": "硬脑膜外半侵入，2026-03 获批，已进医保"
+        }
+      ],
+      "sources": [
+        {
+          "title": "FDA clears Precision Neuroscience's minimally invasive BCI implant（Fierce Biotech）",
+          "url": "https://www.fiercebiotech.com/medtech/fda-clears-precision-neurosciences-minimally-invasive-brain-computer-interface-implant",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "Precision Neuroscience receives FDA approval for temporary implant of Layer 7 interface",
+          "url": "https://www.implantable-device.com/2025/05/14/precision-neuroscience-receives-fda-approval-for-temporary-implant-of-layer-7-interface/",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "Synchron announces publication of BCI clinical trial in JAMA Neurology",
+          "url": "https://medicaex.com/businesswire/synchron-announces-publication-of-brain-computer-interface-clinical-trial-in-jama-neurology/",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "强脑科技完成约 20 亿元融资",
+          "url": "https://news.pedaily.cn/202601/559576.shtml",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "强脑科技被曝秘密递表港交所",
+          "url": "https://api3.cls.cn/share/article/2255255",
+          "asOf": "2026-12"
+        }
+      ]
+    },
+    {
+      "id": "bc-cell-therapy",
+      "name": "细胞治疗（CAR-T/干细胞）",
+      "nameEn": "Cell Therapy (CAR-T / Stem Cells)",
+      "layer": "L2",
+      "status": "core",
+      "chokepoint": 2,
+      "hub": false,
+      "summary": "CAR-T、TCR-T 与干细胞等细胞治疗平台；传奇生物 CARVYKTI 2025 年销售约 19 亿美元，复星凯特/药明康德等构建中国细胞治疗产业链。",
+      "why": "细胞治疗是基因编辑与病毒载体最成熟的临床出口，也是生物科技树中商业化兑现最快的板块。",
+      "metrics": [
+        {
+          "label": "CARVYKTI 2025 销售",
+          "value": "约 19 亿美元（Q4 约 5.55 亿美元）"
+        },
+        {
+          "label": "全球自体细胞治疗市场（2024）",
+          "value": "超 45 亿美元，2037E 约 192 亿美元（CAGR 16.1%，Research Nester，E）"
+        },
+        {
+          "label": "传奇生物 2025 收入",
+          "value": "约 10.3 亿美元，经调整亏损约 0.33 亿美元"
+        },
+        {
+          "label": "复星医药 2025 营收",
+          "value": "416.62 亿元（+1.45%）"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Legend Biotech reports Q4 and full-year 2025 results: CARVYKTI sales $1.9B",
+          "url": "https://www.stocktitan.net/news/LEGN/legend-biotech-reports-fourth-quarter-and-full-year-2025-results-and-2y78tisir6kt.html",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "自体细胞治疗市场规模（Research Nester）",
+          "url": "https://www.researchnester.com/cn/reports/autologous-cell-therapy-market/7739",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "复星医药 2025 年报：营收 416.62 亿元、净利润增长 21.69%",
+          "url": "https://quoteimg.cfi.cn/ybdata.aspx?id=20260527000109",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "金斯瑞 2025 年度业绩发布会管理层致辞（传奇生物 2025 年收入 10.3 亿美元）",
+          "url": "https://www.genscript.com.cn/gsfiles/IPO/2025_Annual_Results_Management_Remarks_CN.pdf?74446431",
+          "asOf": "2026-12"
+        }
+      ]
+    },
+    {
+      "id": "bc-ai-drug",
+      "name": "AI 制药与蛋白设计",
+      "nameEn": "AI Drug Discovery & Protein Design",
+      "layer": "L2",
+      "status": "key",
+      "chokepoint": 2,
+      "hub": false,
+      "summary": "AI 驱动的靶点发现、分子生成、蛋白结构预测与临床开发；Recursion/Schrödinger/Insilico/晶泰/Isomorphic 形成平台梯队，rentosertib 进入 III 期。",
+      "why": "AI 把药物发现从「试错」转向「生成」，是 AI for Science 在生物医药最直接的落地，缩短研发周期与成本。",
+      "metrics": [
+        {
+          "label": "全球 AI 制药市场（2025）",
+          "value": "约 30 亿美元（摩熵医药引述，2030E 约 120 亿美元，E）"
+        },
+        {
+          "label": "全球 AI 制药市场（2035E）",
+          "value": "约 460 亿美元（中信建投，E）"
+        },
+        {
+          "label": "Schrödinger 2025 营收",
+          "value": "2.559 亿美元（+23.3%），软件 ACV 1.98 亿美元"
+        },
+        {
+          "label": "Insilico 上市",
+          "value": "2025 年 03696.HK，2025 港股最大生物科技 IPO"
+        },
+        {
+          "label": "Rentosertib",
+          "value": "AI 发现 TNIK 抑制剂，IPF 进入 III 期"
+        }
+      ],
+      "sources": [
+        {
+          "title": "站在 AI 制药爆发前夜：全球 AI 制药市场 2025 年突破 30 亿美元（摩熵医药）",
+          "url": "https://www.pharnexcloud.com/zixun/shiye/qy_300029",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "中信建投：全球 AI 制药市场规模 2035 年有望突破 460 亿美元",
+          "url": "https://www.itiger.com/hans/news/2675376198",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "Schrödinger reports fourth quarter and full-year 2025 results",
+          "url": "https://ir.schrodinger.com/press-releases/news-details/2026/Schrdinger-Reports-Fourth-Quarter-and-Full-Year-2025-Financial-Results/default.aspx",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "Insilico Medicine advances AI-discovered IPF drug rentosertib into Phase III",
+          "url": "https://www.biopharmaapac.com/news/55/8154/insilico-medicine-advances-ai-discovered-ipf-drug-rentosertib-into-phase-iii-trial.html",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "Insilico Medicine lists on HKEX, 2025's largest HK biotech IPO",
+          "url": "https://www.sennza.com.au/insilico-medicine-lists-on-hong-kong-stock-exchange-showing-ai-drug-discovery-momentum-with-2025s-largest-hong-kong-biotech-ipo/",
+          "asOf": "2026-12"
+        }
+      ]
+    },
+    {
+      "id": "bc-synthbio",
+      "name": "合成生物与生物制造",
+      "nameEn": "Synthetic Biology & Biomanufacturing",
+      "layer": "L2",
+      "status": "key",
+      "chokepoint": 2,
+      "hub": false,
+      "summary": "合成生物学与生物制造：菌株设计、DNA 合成、发酵放大与生物基材料；Ginkgo/凯赛/蓝晶/华恒/凯莱英/药明生物等覆盖工具、材料与 CDMO。",
+      "why": "合成生物为 mRNA/基因治疗提供质粒、酶与原料，并以生物制造替代石化路线，是生物经济的底座。",
+      "metrics": [
+        {
+          "label": "Ginkgo 2025 营收",
+          "value": "约 1.70 亿美元（-25%），2026Q1 0.19 亿美元（-49%）"
+        },
+        {
+          "label": "凯赛生物 2025 营收",
+          "value": "约 32.95 亿元"
+        },
+        {
+          "label": "凯莱英 2025 营收",
+          "value": "66.70 亿元（+14.91%）"
+        },
+        {
+          "label": "药明生物 2026H1 收入",
+          "value": "117.9 亿元（+18.4%，美元 +23.4%）"
+        },
+        {
+          "label": "Twist FY2026 营收",
+          "value": "4.594 亿美元（+22%）"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Ginkgo Bioworks reports Q1 2026 results, revenue $19M（-49%）",
+          "url": "https://www.prnewswire.com/news-releases/ginkgo-bioworks-reports-first-quarter-2026-financial-results-completes-divestiture-of-biosecurity-and-continues-to-scale-autonomous-lab-302766171.html",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "凯莱英 2025 年报：营收 66.70 亿元、归母净利 11.33 亿元",
+          "url": "https://gg.cfi.cn/ybdata.aspx?id=20260422000058",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "药明生物 2026 年上半年收入 117.9 亿元（+18.4%）",
+          "url": "https://www.wuxibiologics.com.cn/press-release/wuxi-biologics-reports-strong-profitable-growth-in-h1-2026/",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "2025 年中国合成生物产业链梳理（中商情报网）",
+          "url": "https://www.askci.com/news/chanye/20250312/084401274174024178485060_3.shtml",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "Twist Bioscience FY2026 revenue $459.4M",
+          "url": "https://investors.twistbioscience.com/static-files/f65818be-0b9c-4200-966e-33e2b106efbc",
+          "asOf": "2026-12"
+        }
+      ]
+    },
+    {
+      "id": "bc-bci-app",
+      "name": "神经调控与康复临床",
+      "nameEn": "Neuromodulation & Rehabilitation Clinics",
+      "layer": "L3",
+      "status": "key",
+      "chokepoint": 2,
+      "hub": false,
+      "summary": "神经调控与康复临床：DBS/SCS/SNM 等植入式神经调控与康复机器人；Medtronic/Boston Scientific/Abbott/Axonics 主导，博睿康 NEO 切入临床。",
+      "why": "应用与临床是 BCI 与神经调控的商业化出口，医保立项与支付政策决定放量节奏。",
+      "metrics": [
+        {
+          "label": "博睿康 2026H1 营收",
+          "value": "0.46 亿元，归母净亏 0.65 亿元"
+        },
+        {
+          "label": "NEO 获批与支付",
+          "value": "2026-03 三类证；医保支付与价格立项推进中（E）"
+        },
+        {
+          "label": "Boston Scientific 收购 Axonics",
+          "value": "约 37 亿美元（2024 完成）"
+        },
+        {
+          "label": "中国 BCI 支付",
+          "value": "国家医保局神经系统医疗服务价格项目立项指南（2025）"
+        }
+      ],
+      "sources": [
+        {
+          "title": "脑机接口“全球首证”花落上海（经济日报）",
+          "url": "https://www.jingjiribao.cn/static/detail.jsp?id=643344",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "脑机接口第一股冲刺科创板：博睿康的四个待解之问（每日经济新闻）",
+          "url": "https://www.nbd.com.cn/articles/2026-06-22/4433547.html",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "Boston Scientific to acquire Axonics for $3.7B",
+          "url": "https://www.medicaldesignsourcing.com/boston-scientific-to-acquire-axonics/",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "国泰海通：政策资本多重共振，脑机产业有望加速（含医保立项指南）",
+          "url": "https://www.zhitongcaijing.com/content/detail/1332062.html",
+          "asOf": "2026-12"
+        }
+      ]
+    },
+    {
+      "id": "bc-bci-ai",
+      "name": "神经解码算法与 BCI 大模型",
+      "nameEn": "Neural Decoding & BCI Foundation Models",
+      "layer": "L3",
+      "status": "key",
+      "chokepoint": 2,
+      "hub": false,
+      "summary": "神经解码算法与大模型：运动/语言解码、意图识别与闭环刺激；脑虎汉语解码 94.7%、Synchron 解码、Meta MEG 研究推动非侵入解码。",
+      "why": "解码算法决定同样电极下能读出多少信息，是 BCI 从「能控」到「好用」的软件卡点。",
+      "metrics": [
+        {
+          "label": "脑虎汉语解码",
+          "value": "142 音节 71%（2025-01）；GCP 试验 94.7%、112 字/分钟"
+        },
+        {
+          "label": "Neuralink 患者",
+          "value": "约 21 例（2026-10 报道）"
+        },
+        {
+          "label": "Synchron 患者",
+          "value": "100 例（2026-06）"
+        },
+        {
+          "label": "中国 BCI 融资（2026Q1）",
+          "value": "17 起、约 38.03 亿元"
+        }
+      ],
+      "sources": [
+        {
+          "title": "上海脑机接口临床试验迎重大突破：汉语“意念对话”成真（科技日报）",
+          "url": "https://www.stdaily.com/web/gdxw/2025-01/04/content_282681.html",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "沪研脑机接口有望三年投入临床：脑虎科技联合华山医院（上海市政府）",
+          "url": "https://www.shanghai.gov.cn/nw4411/20250105/ed3f7f31ad1f4671a6cff5cc5b07a1b7.html",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "汉语解码速率达 112 字/分钟，脑虎科技“三全”言语脑机接口启动 GCP 注册临床",
+          "url": "https://zhuanlan.zhihu.com/p/2113921127231836657",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "Synchron reaches 100-patient milestone",
+          "url": "https://neurotech.com/news/2026-06-09-synchron-reaches-100-patient-milestone-as-stentrode-bci-move",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "Neuralink now has 21 patients in its brain implant trials",
+          "url": "https://techgolly.com/neuralink-now-has-21-patients-in-its-brain-implant-trials",
+          "asOf": "2026-12"
+        }
+      ]
+    }
+  ],
+  "companies": [
+    {
+      "id": "co-neuralink",
+      "name": "Neuralink",
+      "nameEn": "Neuralink",
+      "ticker": "未上市",
+      "exchange": "未上市",
+      "hq": "美国 加州弗里蒙特",
+      "founded": "2016",
+      "website": "https://neuralink.com/",
+      "role": "侵入式 BCI 全球龙头",
+      "strength": "自研 N1 植入体（约 1024 通道柔性电极）与 R1 手术机器人，垂直整合电极、芯片、手术与解码；2026 年累计约 21 例患者，FDA 已批准 LINK Pivotal Study，工程化与临床推进速度全球领先。",
+      "focus": "2026 年启动高量产并转向几乎全自动手术；推进 LINK 关键性试验，适应症从运动重建向 ALS/语言拓展。",
+      "products": [
+        "N1 植入体",
+        "R1 手术机器人",
+        "LINK Pivotal Study"
+      ],
+      "metrics": [
+        {
+          "label": "植入患者",
+          "value": "约 21 例（2026-10 报道）"
+        },
+        {
+          "label": "FDA 关键性试验",
+          "value": "LINK Pivotal Study 获批（2026-11）"
+        },
+        {
+          "label": "量产计划",
+          "value": "2026 年启动高量产（Musk）"
+        }
+      ],
+      "nodes": [
+        "bc-bci-chip",
+        "bc-bci-surgery",
+        "bc-bci-invasive",
+        "bc-bci-ai"
+      ],
+      "sources": [
+        {
+          "title": "Neuralink receives FDA approval to launch LINK Pivotal Study",
+          "url": "https://neuralink.com/updates/neuralink-receives-fda-approval-to-launch-link-pivotal-study/",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "Musk says Neuralink to start high-volume production in 2026（Reuters）",
+          "url": "https://www.reuters.com/business/healthcare-pharmaceuticals/musk-says-neuralink-start-high-volume-production-interface-devices-by-2026-2026-01-01/",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "Neuralink now has 21 patients in its brain implant trials",
+          "url": "https://techgolly.com/neuralink-now-has-21-patients-in-its-brain-implant-trials",
+          "asOf": "2026-12"
+        }
+      ]
+    },
+    {
+      "id": "co-synchron",
+      "name": "Synchron",
+      "nameEn": "Synchron",
+      "ticker": "未上市",
+      "exchange": "未上市",
+      "hq": "美国 纽约",
+      "founded": "2012",
+      "website": "https://synchron.com/",
+      "role": "血管内 BCI 领跑者",
+      "strength": "Stentrode 经颈静脉植入上矢状窦，无需开颅，安全性优势显著；2026-06 达到 100 例患者里程碑，JAMA Neurology 发表临床试验结果，正向关键性试验推进。",
+      "focus": "扩大 Stentrode 临床规模、推进 pivotal trial 与支付路径，巩固血管内 BCI 路线先发优势。",
+      "products": [
+        "Stentrode 血管内电极",
+        "Synchron BCI 系统"
+      ],
+      "metrics": [
+        {
+          "label": "患者里程碑",
+          "value": "100 例（2026-06）"
+        },
+        {
+          "label": "临床发表",
+          "value": "JAMA Neurology（2025）"
+        }
+      ],
+      "nodes": [
+        "bc-bci-chip",
+        "bc-bci-noninvasive",
+        "bc-bci-ai"
+      ],
+      "sources": [
+        {
+          "title": "Synchron reaches 100-patient milestone as Stentrode BCI moves toward pivotal trial",
+          "url": "https://neurotech.com/news/2026-06-09-synchron-reaches-100-patient-milestone-as-stentrode-bci-move",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "Synchron announces publication of BCI clinical trial in JAMA Neurology",
+          "url": "https://medicaex.com/businesswire/synchron-announces-publication-of-brain-computer-interface-clinical-trial-in-jama-neurology/",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "Synchron 官网",
+          "url": "https://synchron.com/",
+          "asOf": "2026-12"
+        }
+      ]
+    },
+    {
+      "id": "co-precision-neuroscience",
+      "name": "Precision Neuroscience",
+      "nameEn": "Precision Neuroscience",
+      "ticker": "未上市",
+      "exchange": "未上市",
+      "hq": "美国 纽约",
+      "founded": "2021",
+      "website": "https://precisionneuro.io/",
+      "role": "微创半侵入式 BCI 创新者",
+      "strength": "Layer 7 皮层表面微电极阵列以约 1024 通道柔性薄膜经微创开颅放置，无需刺入脑组织；2025-04 获 FDA 510(k) 许可用于临时植入，兼具高信号质量与低损伤。",
+      "focus": "推进 Layer 7 长期植入与关键性临床，拓展术中神经监测与运动/语言解码应用。",
+      "products": [
+        "Layer 7 皮层接口",
+        "Layer 7 临时植入系统"
+      ],
+      "metrics": [
+        {
+          "label": "FDA 许可",
+          "value": "Layer 7 510(k)（2025-04）"
+        },
+        {
+          "label": "通道数",
+          "value": "约 1024 通道（公开资料，E）"
+        }
+      ],
+      "nodes": [
+        "bc-bci-chip",
+        "bc-bci-surgery",
+        "bc-bci-noninvasive",
+        "bc-bci-ai"
+      ],
+      "sources": [
+        {
+          "title": "FDA clears Precision Neuroscience's minimally invasive BCI implant（Fierce Biotech）",
+          "url": "https://www.fiercebiotech.com/medtech/fda-clears-precision-neurosciences-minimally-invasive-brain-computer-interface-implant",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "Precision Neuroscience receives FDA approval for temporary implant of Layer 7 interface",
+          "url": "https://www.implantable-device.com/2025/05/14/precision-neuroscience-receives-fda-approval-for-temporary-implant-of-layer-7-interface/",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "Precision Neuroscience 官网",
+          "url": "https://precisionneuro.io/",
+          "asOf": "2026-12"
+        }
+      ]
+    },
+    {
+      "id": "co-blackrock-neurotech",
+      "name": "Blackrock Neurotech",
+      "nameEn": "Blackrock Neurotech",
+      "ticker": "未上市",
+      "exchange": "未上市",
+      "hq": "美国 犹他州盐湖城",
+      "founded": "2008",
+      "website": "https://blackrockneurotech.com/",
+      "role": "Utah 阵列与神经接口老牌供应商",
+      "strength": "Utah 微电极阵列与 NeuroPort 采集系统是全球侵入式 BCI 研究使用最广的硬件平台之一，参与 BrainGate 等长期人体试验，工程成熟度与临床数据积累领先。",
+      "focus": "推进 MoveAgain BCI 系统监管路径与商业合作，扩展语言/运动解码应用。",
+      "products": [
+        "Utah 阵列",
+        "NeuroPort 采集系统",
+        "MoveAgain"
+      ],
+      "metrics": [
+        {
+          "label": "核心产品",
+          "value": "Utah 阵列（约 100 通道）"
+        },
+        {
+          "label": "临床积累",
+          "value": "参与 BrainGate 等长期试验（E）"
+        }
+      ],
+      "nodes": [
+        "bc-bci-chip",
+        "bc-bci-invasive"
+      ],
+      "sources": [
+        {
+          "title": "Blackrock Neurotech 官网",
+          "url": "https://blackrockneurotech.com/",
+          "asOf": "2026-12"
+        }
+      ]
+    },
+    {
+      "id": "co-medtronic",
+      "name": "Medtronic",
+      "nameEn": "Medtronic",
+      "ticker": "MDT",
+      "exchange": "NYSE",
+      "hq": "爱尔兰 都柏林（运营总部美国明尼阿波利斯）",
+      "founded": "1949",
+      "website": "https://www.medtronic.com/",
+      "role": "神经调控与医疗器械巨头",
+      "strength": "DBS（Percept RC 等）、脊髓刺激与神经外科导航全线布局，全球渠道与临床证据体系成熟；通过自研与并购持续补齐闭环神经调控和脑机接口能力。",
+      "focus": "2025-2026 推进 Percept RC 可充电脑深部刺激、闭环 DBS 与神经调控数字化，同时寻求 BCI 相关合作/并购。",
+      "products": [
+        "Percept RC DBS",
+        "脊髓刺激器",
+        "神经外科导航"
+      ],
+      "metrics": [
+        {
+          "label": "全球神经调控装机",
+          "value": "规模领先（E）"
+        },
+        {
+          "label": "重点产品",
+          "value": "Percept RC 可充电脑起搏系统"
+        }
+      ],
+      "nodes": [
+        "bc-bci-surgery",
+        "bc-bci-app"
+      ],
+      "sources": [
+        {
+          "title": "Medtronic 官网",
+          "url": "https://www.medtronic.com/",
+          "asOf": "2026-12"
+        }
+      ]
+    },
+    {
+      "id": "co-boston-scientific",
+      "name": "Boston Scientific",
+      "nameEn": "Boston Scientific",
+      "ticker": "BSX",
+      "exchange": "NYSE",
+      "hq": "美国 马萨诸塞州马尔伯勒",
+      "founded": "1979",
+      "website": "https://www.bostonscientific.com/",
+      "role": "神经调控平台整合者",
+      "strength": "2024 年以约 37 亿美元完成收购 Axonics，补齐骶神经调控；叠加脊髓刺激与 DBS 产品线及全球商业化渠道，形成神经调控矩阵。",
+      "focus": "整合 Axonics 骶神经调控业务，推进脊髓刺激与深部脑刺激适应症扩展及 BCI 相关布局。",
+      "products": [
+        "Axonics 骶神经调控",
+        "脊髓刺激系统",
+        "DBS"
+      ],
+      "metrics": [
+        {
+          "label": "收购 Axonics",
+          "value": "约 37 亿美元（2024 完成）"
+        }
+      ],
+      "nodes": [
+        "bc-bci-app"
+      ],
+      "sources": [
+        {
+          "title": "Boston Scientific to acquire Axonics for $3.7B",
+          "url": "https://www.medicaldesignsourcing.com/boston-scientific-to-acquire-axonics/",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "Boston Scientific 官网",
+          "url": "https://www.bostonscientific.com/",
+          "asOf": "2026-12"
+        }
+      ]
+    },
+    {
+      "id": "co-abbott",
+      "name": "Abbott",
+      "nameEn": "Abbott",
+      "ticker": "ABT",
+      "exchange": "NYSE",
+      "hq": "美国 伊利诺伊州雅培园区",
+      "founded": "1888",
+      "website": "https://www.abbott.com/",
+      "role": "神经调控与神经介入器械巨头",
+      "strength": "脊髓刺激（Proclaim/NeuroSphere 数字平台）、DBS 与神经介入全线产品，数字化程控与远程随访能力强，神经调控装机与医生渠道深厚。",
+      "focus": "2025-2026 推进 NeuroSphere 数字神经调控与闭环刺激，扩展 BCI 相关神经接口布局。",
+      "products": [
+        "Proclaim 脊髓刺激器",
+        "NeuroSphere 数字平台",
+        "DBS 系统"
+      ],
+      "metrics": [
+        {
+          "label": "全球神经调控装机",
+          "value": "规模领先（E）"
+        },
+        {
+          "label": "数字平台",
+          "value": "NeuroSphere 远程程控"
+        }
+      ],
+      "nodes": [
+        "bc-bci-app"
+      ],
+      "sources": [
+        {
+          "title": "Abbott 官网",
+          "url": "https://www.abbott.com/",
+          "asOf": "2026-12"
+        }
+      ]
+    },
+    {
+      "id": "co-axonics",
+      "name": "Axonics",
+      "nameEn": "Axonics",
+      "ticker": "已被并购",
+      "exchange": "—",
+      "hq": "美国 加州尔湾",
+      "founded": "2012",
+      "website": "https://www.axonics.com/",
+      "role": "骶神经调控（SNM）领导者",
+      "strength": "r-SNM 可充电脑神经刺激系统覆盖尿失禁/大便失禁/尿潴留，植入式电池寿命长；2024 年被 Boston Scientific 以约 37 亿美元收购。",
+      "focus": "作为 Boston Scientific 神经调控板块整合，推进 SNM 适应症与全球放量。",
+      "products": [
+        "r-SNM 骶神经刺激器"
+      ],
+      "metrics": [
+        {
+          "label": "被收购",
+          "value": "Boston Scientific 约 37 亿美元（2024 完成）"
+        }
+      ],
+      "nodes": [
+        "bc-bci-app"
+      ],
+      "sources": [
+        {
+          "title": "Boston Scientific to acquire Axonics for $3.7B",
+          "url": "https://www.medicaldesignsourcing.com/boston-scientific-to-acquire-axonics/",
+          "asOf": "2026-12"
+        }
+      ]
+    },
+    {
+      "id": "co-brainco",
+      "name": "强脑科技",
+      "nameEn": "BrainCo",
+      "ticker": "未上市",
+      "exchange": "未上市",
+      "hq": "中国 杭州",
+      "founded": "2015",
+      "website": "https://www.brainco.tech/",
+      "role": "非侵入式脑机接口消费与医疗龙头",
+      "strength": "头皮脑电+算法在假肢控制、专注力训练与睡眠/康复等场景规模化落地，是全球出货量领先的非侵入式 BCI 公司之一；2026-01 获约 20 亿元融资。",
+      "focus": "推进医疗级产品注册与港股上市（媒体称秘密递表），扩大智能仿生手与注意力干预产品商业化。",
+      "products": [
+        "智能仿生手",
+        "Focus 专注力训练",
+        "睡眠干预设备"
+      ],
+      "metrics": [
+        {
+          "label": "融资",
+          "value": "约 20 亿元（2026-01）"
+        },
+        {
+          "label": "资本市场",
+          "value": "媒体称秘密递表港交所（2026）"
+        }
+      ],
+      "nodes": [
+        "bc-bci-chip",
+        "bc-bci-noninvasive",
+        "bc-bci-ai"
+      ],
+      "sources": [
+        {
+          "title": "强脑科技完成约 20 亿元融资",
+          "url": "https://news.pedaily.cn/202601/559576.shtml",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "强脑科技被曝秘密递表港交所",
+          "url": "https://api3.cls.cn/share/article/2255255",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "BrainCo 官网",
+          "url": "https://www.brainco.tech/",
+          "asOf": "2026-12"
+        }
+      ]
+    },
+    {
+      "id": "co-neuroxess",
+      "name": "脑虎科技",
+      "nameEn": "NeuroXess",
+      "ticker": "未上市",
+      "exchange": "未上市",
+      "hq": "中国 上海",
+      "founded": "2021",
+      "website": "https://www.neuroxess.com/",
+      "role": "中国侵入式柔性 BCI 先锋",
+      "strength": "自研约 256 导超柔性皮层电极与高通量采集系统，2025-01 实现汉语实时解码 142 音节准确率约 71%、时延 <100ms；2026 年 GCP 言语 BCI 达 112 字/分钟、准确率 94.7%。",
+      "focus": "推进「三全」言语脑机接口 GCP 注册临床与植入式产品注册，拓展运动/语言功能重建。",
+      "products": [
+        "256 导柔性皮层电极",
+        "汉语解码系统",
+        "三全言语 BCI"
+      ],
+      "metrics": [
+        {
+          "label": "汉语解码",
+          "value": "142 音节 / 约 71%（2025-01）"
+        },
+        {
+          "label": "GCP 言语 BCI",
+          "value": "112 字/分钟、94.7%"
+        }
+      ],
+      "nodes": [
+        "bc-bci-chip",
+        "bc-bci-surgery",
+        "bc-bci-invasive",
+        "bc-bci-ai"
+      ],
+      "sources": [
+        {
+          "title": "上海脑机接口临床试验迎重大突破：汉语“意念对话”成真（科技日报）",
+          "url": "https://www.stdaily.com/web/gdxw/2025-01/04/content_282681.html",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "汉语解码速率达 112 字/分钟，脑虎科技“三全”言语脑机接口启动 GCP 注册临床",
+          "url": "https://zhuanlan.zhihu.com/p/2113921127231836657",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "NeuroXess 官网",
+          "url": "https://www.neuroxess.com/",
+          "asOf": "2026-12"
+        }
+      ]
+    },
+    {
+      "id": "co-stairmed",
+      "name": "阶梯医疗",
+      "nameEn": "Stairmed",
+      "ticker": "未上市",
+      "exchange": "未上市",
+      "hq": "中国 上海",
+      "founded": "2022",
+      "website": "https://www.stairmed.com/",
+      "role": "超柔性微创植入式 BCI 新锐",
+      "strength": "超柔性电极直径约为头发丝 1%，通过微创穿刺植入以降低免疫反应与长期信号衰减；2025-03 与华山医院完成中国首例侵入式 BCI 临床试验（FIM），2025-02 获 3.5 亿元 B 轮。",
+      "focus": "推进 FIM 临床入组与产品注册，建设电极量产与手术配套体系。",
+      "products": [
+        "超柔性电极",
+        "微创植入式 BCI 系统"
+      ],
+      "metrics": [
+        {
+          "label": "中国首例侵入式 FIM",
+          "value": "2025-03"
+        },
+        {
+          "label": "B 轮融资",
+          "value": "3.5 亿元（2025-02）"
+        }
+      ],
+      "nodes": [
+        "bc-bci-chip",
+        "bc-bci-surgery",
+        "bc-bci-invasive"
+      ],
+      "sources": [
+        {
+          "title": "我国开展首例侵入式脑机接口临床试验（北京市科委）",
+          "url": "https://kw.beijing.gov.cn/xwdt/kcyx/xwdtcyfz/202506/t20250616_4114169.html",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "受试者已能用意念玩游戏——上海首例超柔性微创植入（IT之家）",
+          "url": "https://www.ithome.com/0/852/237.htm",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "Stairmed 官网",
+          "url": "https://www.stairmed.com/",
+          "asOf": "2026-12"
+        }
+      ]
+    },
+    {
+      "id": "co-neuracle",
+      "name": "博睿康",
+      "nameEn": "Neuracle",
+      "ticker": "未上市（科创板 IPO 受理）",
+      "exchange": "—",
+      "hq": "中国 江苏常州",
+      "founded": "2011",
+      "website": "https://www.neuracle.cn/",
+      "role": "中国 BCI 临床与脑电设备龙头",
+      "strength": "脑电采集/刺激设备与临床解决方案，NEO 硬脑膜外植入式 BCI 于 2026-03-13 获三类证，为全球首个侵入式 BCI 医疗器械；2025 年国内脑电图机份额领先，2026-06 科创板 IPO 受理拟募 25 亿元。",
+      "focus": "推进 NEO 入院与支付路径、IPO 募资扩产，拓展脑电设备与 BCI 临床管线。",
+      "products": [
+        "NEO 植入式 BCI",
+        "脑电采集系统",
+        "脑电刺激/导航"
+      ],
+      "metrics": [
+        {
+          "label": "NEO 三类证",
+          "value": "2026-03-13"
+        },
+        {
+          "label": "2026H1 营收",
+          "value": "0.46 亿元，归母净亏 0.65 亿元"
+        },
+        {
+          "label": "IPO",
+          "value": "科创板受理，拟募 25 亿元"
+        }
+      ],
+      "nodes": [
+        "bc-bci-chip",
+        "bc-bci-invasive",
+        "bc-bci-noninvasive",
+        "bc-bci-app",
+        "bc-bci-ai"
+      ],
+      "sources": [
+        {
+          "title": "脑机接口“全球首证”花落上海（经济日报）",
+          "url": "https://www.jingjiribao.cn/static/detail.jsp?id=643344",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "脑机接口第一股冲刺科创板：博睿康的四个待解之问（每日经济新闻）",
+          "url": "https://www.nbd.com.cn/articles/2026-06-22/4433547.html",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "Neuracle 官网",
+          "url": "https://www.neuracle.cn/",
+          "asOf": "2026-12"
+        }
+      ]
+    },
+    {
+      "id": "co-nurotron",
+      "name": "诺尔康",
+      "nameEn": "Nurotron",
+      "ticker": "未上市",
+      "exchange": "未上市",
+      "hq": "中国 杭州",
+      "founded": "2006",
+      "website": "https://www.nurotron.com/",
+      "role": "国产人工耳蜗与听觉植入龙头",
+      "strength": "国产人工耳蜗龙头，打破进口垄断并进入医保；2026-10 与上海九院吴皓团队合作听觉脑干植入体（ABI）获批，向听觉脑机接口与神经调控延伸。",
+      "focus": "2025-2026 推进 ABI 商业化与人工耳蜗升级，拓展听觉神经调控适应症。",
+      "products": [
+        "人工耳蜗",
+        "听觉脑干植入体 ABI"
+      ],
+      "metrics": [
+        {
+          "label": "ABI 获批",
+          "value": "2026-10（公开报道）"
+        }
+      ],
+      "nodes": [
+        "bc-bci-noninvasive",
+        "bc-bci-app"
+      ],
+      "sources": [
+        {
+          "title": "Nurotron 官网",
+          "url": "https://www.nurotron.com/",
+          "asOf": "2026-12"
+        }
+      ]
+    },
+    {
+      "id": "co-illumina",
+      "name": "Illumina",
+      "nameEn": "Illumina",
+      "ticker": "ILMN",
+      "exchange": "NASDAQ",
+      "hq": "美国 加州圣迭戈",
+      "founded": "1998",
+      "website": "https://www.illumina.com/",
+      "role": "全球短读长测序龙头",
+      "strength": "NovaSeq X 等高通量测序平台与 SBS 化学主导全球短读长测序，仪器/试剂/耗材闭环与临床合规壁垒高；2026Q2 销售超预期、全年展望略高于预期。",
+      "focus": "2025-2026 推进 NovaSeq X 装机与试剂升级，拓展临床肿瘤/遗传病测序，应对 PacBio/ONT 长读长竞争。",
+      "products": [
+        "NovaSeq X",
+        "NextSeq",
+        "测序试剂"
+      ],
+      "metrics": [
+        {
+          "label": "Q2 CY2026",
+          "value": "销售超预期（媒体）"
+        },
+        {
+          "label": "全球短读长份额",
+          "value": "领先（E）"
+        }
+      ],
+      "nodes": [
+        "bc-seq"
+      ],
+      "sources": [
+        {
+          "title": "Illumina Q2 CY2026 sales beat, full-year outlook slightly exceeds",
+          "url": "https://markets.chroniclejournal.com/chroniclejournal/article/stockstory-2026-7-30-illumina-nasdaqilmn-surprises-with-q2-cy2026-sales-full-year-outlook-slightly-exceeds-expectations",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "Illumina 官网",
+          "url": "https://www.illumina.com/",
+          "asOf": "2026-12"
+        }
+      ]
+    },
+    {
+      "id": "co-pacific-biosciences",
+      "name": "Pacific Biosciences",
+      "nameEn": "Pacific Biosciences",
+      "ticker": "PACB",
+      "exchange": "NASDAQ",
+      "hq": "美国 加州门洛帕克",
+      "founded": "2004",
+      "website": "https://www.pacb.com/",
+      "role": "长读长测序技术领导者",
+      "strength": "HiFi 测序以高准确度长读长著称，Revio/Vega 平台服务科研与临床；2025 年营收承压、亏损扩大，需靠新平台与成本下降破局。",
+      "focus": "2025-2026 推进 Vega 系统商业化与成本优化，聚焦人类基因组/肿瘤/农业等长读长应用。",
+      "products": [
+        "Revio",
+        "Vega",
+        "HiFi 测序"
+      ],
+      "metrics": [
+        {
+          "label": "2025 营收",
+          "value": "承压（媒体，E）"
+        },
+        {
+          "label": "技术定位",
+          "value": "HiFi 高准确度长读长"
+        }
+      ],
+      "nodes": [
+        "bc-seq"
+      ],
+      "sources": [
+        {
+          "title": "Pacific Biosciences 官网",
+          "url": "https://www.pacb.com/",
+          "asOf": "2026-12"
+        }
+      ]
+    },
+    {
+      "id": "co-oxford-nanopore",
+      "name": "Oxford Nanopore",
+      "nameEn": "Oxford Nanopore Technologies",
+      "ticker": "ONT.L",
+      "exchange": "LSE",
+      "hq": "英国 牛津",
+      "founded": "2005",
+      "website": "https://nanoporetech.com/",
+      "role": "纳米孔测序与直接 RNA 测序领导者",
+      "strength": "纳米孔长读长、实时测序与直接 RNA/DNA 甲基化检测差异化，便携 MinION 与高通量 PromethION 覆盖科研与临床；2025 年业绩表现强劲。",
+      "focus": "2025-2026 推进临床诊断与直接 RNA 应用，扩大 PromethION 装机与用户生态。",
+      "products": [
+        "PromethION",
+        "MinION",
+        "直接 RNA 测序"
+      ],
+      "metrics": [
+        {
+          "label": "2025 业绩",
+          "value": "表现强劲（媒体，E）"
+        },
+        {
+          "label": "技术定位",
+          "value": "纳米孔长读长/直接 RNA"
+        }
+      ],
+      "nodes": [
+        "bc-seq"
+      ],
+      "sources": [
+        {
+          "title": "Oxford Nanopore 官网",
+          "url": "https://nanoporetech.com/",
+          "asOf": "2026-12"
+        }
+      ]
+    },
+    {
+      "id": "co-thermo-fisher",
+      "name": "Thermo Fisher",
+      "nameEn": "Thermo Fisher Scientific",
+      "ticker": "TMO",
+      "exchange": "NYSE",
+      "hq": "美国 马萨诸塞州沃尔瑟姆",
+      "founded": "1956",
+      "website": "https://www.thermofisher.com/",
+      "role": "生命科学工具与测序/质谱巨头",
+      "strength": "科学服务全平台（仪器、耗材、试剂、CDMO），Ion Torrent 测序、质谱与生物工艺能力覆盖科研到生产；2025 营收约 446 亿美元（+3.9%）。",
+      "focus": "2025-2026 推进生物工艺与临床诊断，扩大测序/质谱装机与 CDMO 产能。",
+      "products": [
+        "Ion Torrent 测序",
+        "质谱系统",
+        "生物工艺耗材"
+      ],
+      "metrics": [
+        {
+          "label": "2025 营收",
+          "value": "约 446 亿美元（+3.9%）"
+        }
+      ],
+      "nodes": [
+        "bc-seq"
+      ],
+      "sources": [
+        {
+          "title": "Thermo Fisher 2025 Revenue $44.6B, up 3.9%",
+          "url": "https://www.stocktitan.net/financials/TMO/revenue",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "Thermo Fisher 官网",
+          "url": "https://www.thermofisher.com/",
+          "asOf": "2026-12"
+        }
+      ]
+    },
+    {
+      "id": "co-danaher",
+      "name": "Danaher",
+      "nameEn": "Danaher",
+      "ticker": "DHR",
+      "exchange": "NYSE",
+      "hq": "美国 华盛顿",
+      "founded": "1969",
+      "website": "https://www.danaher.com/",
+      "role": "生命科学与诊断平台集团",
+      "strength": "旗下 Cytiva（生物工艺）、Beckman Coulter（诊断/流式）、IDT（寡核苷酸合成）等覆盖测序、生物制造与诊断；并购整合与 Danaher Business System 运营能力强。",
+      "focus": "2025-2026 推进 Cytiva 生物工艺产能与诊断业务，整合并购资产。",
+      "products": [
+        "Cytiva 生物工艺",
+        "Beckman Coulter 诊断",
+        "IDT 寡核苷酸"
+      ],
+      "metrics": [
+        {
+          "label": "行业地位",
+          "value": "全球生命科学工具头部（E）"
+        }
+      ],
+      "nodes": [
+        "bc-seq"
+      ],
+      "sources": [
+        {
+          "title": "Danaher 官网",
+          "url": "https://www.danaher.com/",
+          "asOf": "2026-12"
+        }
+      ]
+    },
+    {
+      "id": "co-10x-genomics",
+      "name": "10x Genomics",
+      "nameEn": "10x Genomics",
+      "ticker": "TXG",
+      "exchange": "NASDAQ",
+      "hq": "美国 加州普莱森顿",
+      "founded": "2012",
+      "website": "https://www.10xgenomics.com/",
+      "role": "单细胞与空间组学龙头",
+      "strength": "Chromium 单细胞、Visium/Xenium 空间组学平台定义行业标准，仪器+耗材商业模式粘性强；2025 营收约 6.42 亿美元，2026 年推进 Xenium 与单细胞新品。",
+      "focus": "2025-2026 推进 Xenium 空间原位分析与 Chromium 单细胞产品线，扩大临床与药物研发客户。",
+      "products": [
+        "Chromium 单细胞",
+        "Visium",
+        "Xenium 原位分析"
+      ],
+      "metrics": [
+        {
+          "label": "FY2025 营收",
+          "value": "约 6.42 亿美元"
+        }
+      ],
+      "nodes": [
+        "bc-seq"
+      ],
+      "sources": [
+        {
+          "title": "10x Genomics Revenue & Market Share 2026",
+          "url": "https://geo.sig.ai/brands/10x-genomics",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "10x Genomics 官网",
+          "url": "https://www.10xgenomics.com/",
+          "asOf": "2026-12"
+        }
+      ]
+    },
+    {
+      "id": "co-twist-bioscience",
+      "name": "Twist Bioscience",
+      "nameEn": "Twist Bioscience",
+      "ticker": "TWST",
+      "exchange": "NASDAQ",
+      "hq": "美国 旧金山",
+      "founded": "2013",
+      "website": "https://www.twistbioscience.com/",
+      "role": "DNA 合成与测序工具供应商",
+      "strength": "硅基高通量 DNA 合成平台，提供寡核苷酸/基因/抗体库与 NGS 靶向捕获探针；FY2026 营收 4.594 亿美元、FY2025 3.766 亿美元，合成生物与基因组学双轮驱动。",
+      "focus": "2025-2026 推进 DNA 合成产能与 NGS 探针业务，拓展抗体发现与合成生物客户。",
+      "products": [
+        "寡核苷酸合成",
+        "基因合成",
+        "NGS 靶向捕获探针"
+      ],
+      "metrics": [
+        {
+          "label": "FY2026 营收",
+          "value": "4.594 亿美元"
+        },
+        {
+          "label": "FY2025 营收",
+          "value": "3.766 亿美元"
+        }
+      ],
+      "nodes": [
+        "bc-seq",
+        "bc-synthbio"
+      ],
+      "sources": [
+        {
+          "title": "Twist Bioscience FY2026 全年营收 4.594 亿美元（SEC 8-K）",
+          "url": "https://www.sec.gov/Archives/edgar/data/1581280/000158128026000053/twst-2026930xex991.htm",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "Twist Bioscience FY2026 revenue $459.4M",
+          "url": "https://investors.twistbioscience.com/static-files/f65818be-0b9c-4200-966e-33e2b106efbc",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "Twist Bioscience 官网",
+          "url": "https://www.twistbioscience.com/",
+          "asOf": "2026-12"
+        }
+      ]
+    },
+    {
+      "id": "co-mgi",
+      "name": "华大智造",
+      "nameEn": "MGI Tech",
+      "ticker": "688114.SH",
+      "exchange": "SSE 科创板",
+      "hq": "中国 深圳",
+      "founded": "2016",
+      "website": "https://www.mgi-tech.com/",
+      "role": "国产测序仪与生命科学工具龙头",
+      "strength": "DNBSEQ 测序平台与实验室自动化全链条，国内测序仪份额领先并出口全球；2025 营收 27.80 亿元（-7.73%）、归母净亏收窄，2026Q1 5.85 亿元（+24.81%）复苏。",
+      "focus": "2025-2026 推进 DNBSEQ 高端机型与实验室自动化，改善盈利并扩大海外装机。",
+      "products": [
+        "DNBSEQ 测序仪",
+        "实验室自动化",
+        "时空组学"
+      ],
+      "metrics": [
+        {
+          "label": "2025 营收",
+          "value": "27.80 亿元（-7.73%）"
+        },
+        {
+          "label": "2026Q1 营收",
+          "value": "5.85 亿元（+24.81%）"
+        }
+      ],
+      "nodes": [
+        "bc-seq"
+      ],
+      "sources": [
+        {
+          "title": "华大智造 2025 年度营收下滑近 8%、净利大幅减亏",
+          "url": "https://www.aigbk.com/article/huada_zhizao_688114_2025_financial_report",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "华大智造官网",
+          "url": "https://www.mgi-tech.com/",
+          "asOf": "2026-12"
+        }
+      ]
+    },
+    {
+      "id": "co-editas",
+      "name": "Editas Medicine",
+      "nameEn": "Editas Medicine",
+      "ticker": "EDIT",
+      "exchange": "NASDAQ",
+      "hq": "美国 马萨诸塞州剑桥",
+      "founded": "2013",
+      "website": "https://www.editasmedicine.com/",
+      "role": "CRISPR 基因编辑疗法先驱",
+      "strength": "体内 CRISPR 编辑（EDIT-101 等）与造血干细胞编辑管线，专利与临床积累深厚；2025 年聚焦体内编辑与候选药物，现金管理趋紧。",
+      "focus": "2025-2026 推进体内基因编辑临床与管线优先级调整，寻求合作/融资。",
+      "products": [
+        "EDIT-101（CEP290）",
+        "体内 CRISPR 编辑管线"
+      ],
+      "metrics": [
+        {
+          "label": "阶段",
+          "value": "临床阶段基因编辑公司（E）"
+        }
+      ],
+      "nodes": [
+        "bc-gene-edit"
+      ],
+      "sources": [
+        {
+          "title": "Editas Medicine 官网",
+          "url": "https://www.editasmedicine.com/",
+          "asOf": "2026-12"
+        }
+      ]
+    },
+    {
+      "id": "co-intellia",
+      "name": "Intellia Therapeutics",
+      "nameEn": "Intellia Therapeutics",
+      "ticker": "NTLA",
+      "exchange": "NASDAQ",
+      "hq": "美国 马萨诸塞州剑桥",
+      "founded": "2014",
+      "website": "https://www.intelliatx.com/",
+      "role": "体内 CRISPR 编辑领导者",
+      "strength": "LNP 递送体内 CRISPR 编辑，NTLA-2002（HAE）与 nexiguran ziclumeran（ATTR）推进临床；2026-04 HAELO III 期积极 topline，2025-11 患者死亡事件后临床暂停解除。",
+      "focus": "2025-2026 推进 HAELO III 期与 ATTR 项目，恢复临床节奏并争取上市申报。",
+      "products": [
+        "NTLA-2002（lonvo-z）",
+        "nexiguran ziclumeran（NTLA-2001）"
+      ],
+      "metrics": [
+        {
+          "label": "HAELO III 期",
+          "value": "积极 topline（2026-04）"
+        },
+        {
+          "label": "临床暂停",
+          "value": "患者死亡事件后解除（2025-11 后）"
+        }
+      ],
+      "nodes": [
+        "bc-gene-edit"
+      ],
+      "sources": [
+        {
+          "title": "Intellia Q1 2026 results: HAELO Phase 3 positive topline",
+          "url": "https://ir.intelliatx.com/news-releases/news-release-details/intellia-therapeutics-announces-first-quarter-2026-financial",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "Intellia Therapeutics 官网",
+          "url": "https://www.intelliatx.com/",
+          "asOf": "2026-12"
+        }
+      ]
+    },
+    {
+      "id": "co-crispr-therapeutics",
+      "name": "CRISPR Therapeutics",
+      "nameEn": "CRISPR Therapeutics",
+      "ticker": "CRSP",
+      "exchange": "NASDAQ",
+      "hq": "瑞士 楚格（美国波士顿运营）",
+      "founded": "2013",
+      "website": "https://www.crisprtx.com/",
+      "role": "CRISPR 基因编辑临床与商业化先驱",
+      "strength": "Casgevy（与 Vertex 合作）已获批商业化，体内与体外编辑管线并行；专利与临床先发优势明显，但面临镰状细胞病商业化放量节奏挑战。",
+      "focus": "2025-2026 推进 Casgevy 放量与体内编辑管线，拓展肿瘤/自身免疫细胞疗法。",
+      "products": [
+        "Casgevy（exa-cel）",
+        "体内基因编辑管线"
+      ],
+      "metrics": [
+        {
+          "label": "核心产品",
+          "value": "Casgevy（2023 获批，E）"
+        }
+      ],
+      "nodes": [
+        "bc-gene-edit"
+      ],
+      "sources": [
+        {
+          "title": "CRISPR Therapeutics 官网",
+          "url": "https://www.crisprtx.com/",
+          "asOf": "2026-12"
+        }
+      ]
+    },
+    {
+      "id": "co-vertex",
+      "name": "Vertex Pharmaceuticals",
+      "nameEn": "Vertex Pharmaceuticals",
+      "ticker": "VRTX",
+      "exchange": "NASDAQ",
+      "hq": "美国 马萨诸塞州波士顿",
+      "founded": "1989",
+      "website": "https://www.vrtx.com/",
+      "role": "囊性纤维化龙头与基因编辑商业化伙伴",
+      "strength": "囊性纤维化三联疗法现金牛，与 CRISPR Therapeutics 合作 Casgevy 已上市；2025Q4 Casgevy 销售较 Q3 增长 3 倍以上，具备强渠道与现金实力。",
+      "focus": "2025-2026 推进 Casgevy 商业化放量、疼痛/肾脏等管线，扩大基因编辑可及性。",
+      "products": [
+        "Trikafta",
+        "Casgevy",
+        "疼痛与肾病管线"
+      ],
+      "metrics": [
+        {
+          "label": "2025Q4 Casgevy",
+          "value": "销售较 Q3 增长 3 倍以上（BioPharma Dive）"
+        }
+      ],
+      "nodes": [
+        "bc-gene-edit",
+        "bc-gene-therapy"
+      ],
+      "sources": [
+        {
+          "title": "Vertex's CRISPR therapy rebounds in latest earnings（BioPharma Dive）",
+          "url": "https://www.biopharmadive.com/news/vertex-earnings-casgevy-q4-2025/812243/",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "Vertex Pharmaceuticals 官网",
+          "url": "https://www.vrtx.com/",
+          "asOf": "2026-12"
+        }
+      ]
+    },
+    {
+      "id": "co-sarepta",
+      "name": "Sarepta Therapeutics",
+      "nameEn": "Sarepta Therapeutics",
+      "ticker": "SRPT",
+      "exchange": "NASDAQ",
+      "hq": "美国 马萨诸塞州剑桥",
+      "founded": "1980",
+      "website": "https://www.sarepta.com/",
+      "role": "DMD 基因治疗与 RNA 疗法领导者",
+      "strength": "Elevidys（AAV 基因治疗）与多款外显子跳跃 RNA 药物，DMD 领域全年龄段布局；2025 年面临 Elevidys 安全事件与商业化挑战。",
+      "focus": "2025-2026 应对 Elevidys 安全性审查、推进下一代 DMD 管线。",
+      "products": [
+        "Elevidys",
+        "外显子跳跃 RNA 疗法"
+      ],
+      "metrics": [
+        {
+          "label": "核心产品",
+          "value": "Elevidys（DMD 基因治疗）"
+        }
+      ],
+      "nodes": [
+        "bc-gene-therapy"
+      ],
+      "sources": [
+        {
+          "title": "Sarepta Therapeutics 官网",
+          "url": "https://www.sarepta.com/",
+          "asOf": "2026-12"
+        }
+      ]
+    },
+    {
+      "id": "co-novartis",
+      "name": "Novartis",
+      "nameEn": "Novartis",
+      "ticker": "NVS",
+      "exchange": "NYSE",
+      "hq": "瑞士 巴塞尔",
+      "founded": "1996",
+      "website": "https://www.novartis.com/",
+      "role": "基因治疗与细胞治疗全球巨头",
+      "strength": "Zolgensma（AAV 基因治疗 SMA）与 Kymriah（CAR-T）两款获批基因/细胞疗法，全球商业化和生产体系完善；2025 年推进基因编辑/基因治疗管线。",
+      "focus": "2025-2026 推进 Zolgensma 新一代载体与基因编辑项目，拓展神经/罕见病适应症。",
+      "products": [
+        "Zolgensma",
+        "Kymriah",
+        "基因编辑管线"
+      ],
+      "metrics": [
+        {
+          "label": "核心产品",
+          "value": "Zolgensma（全球首款 AAV 基因治疗，E）"
+        }
+      ],
+      "nodes": [
+        "bc-gene-therapy"
+      ],
+      "sources": [
+        {
+          "title": "Novartis 官网",
+          "url": "https://www.novartis.com/",
+          "asOf": "2026-12"
+        }
+      ]
+    },
+    {
+      "id": "co-gilead",
+      "name": "Gilead Sciences",
+      "nameEn": "Gilead Sciences",
+      "ticker": "GILD",
+      "exchange": "NASDAQ",
+      "hq": "美国 加州福斯特城",
+      "founded": "1987",
+      "website": "https://www.gilead.com/",
+      "role": "抗病毒与细胞治疗龙头",
+      "strength": "抗病毒现金流支撑 Kite 细胞治疗业务（Yescarta/Tecartus 等），全球商业化渠道与 CMC 能力强；2025 年加大 CAR-T 实体瘤与基因治疗投入。",
+      "focus": "2025-2026 推进 Kite CAR-T 产品线与基因治疗合作，扩充实体瘤管线。",
+      "products": [
+        "Yescarta",
+        "Tecartus",
+        "CAR-T 管线"
+      ],
+      "metrics": [
+        {
+          "label": "细胞治疗平台",
+          "value": "Kite 全球装机领先（E）"
+        }
+      ],
+      "nodes": [
+        "bc-gene-therapy"
+      ],
+      "sources": [
+        {
+          "title": "Gilead Sciences 官网",
+          "url": "https://www.gilead.com/",
+          "asOf": "2026-12"
+        }
+      ]
+    },
+    {
+      "id": "co-belief-biomed",
+      "name": "信念医药",
+      "nameEn": "Belief Biomed",
+      "ticker": "未上市",
+      "exchange": "未上市",
+      "hq": "中国 上海",
+      "founded": "2018",
+      "website": "https://www.beliefbiomed.com/",
+      "role": "国产 AAV 基因治疗领跑者",
+      "strength": "AAV 载体改造与规模化生产平台，核心产品 BBM-H901（血友病 B）推进注册/商业化，与中国 AAV 基因治疗监管路径共同成长。",
+      "focus": "2025-2026 推进 BBM-H901 注册上市与适应症扩展，建设 AAV 商业化产能。",
+      "products": [
+        "BBM-H901（血友病 B）",
+        "AAV 基因治疗管线"
+      ],
+      "metrics": [
+        {
+          "label": "核心产品",
+          "value": "BBM-H901 注册推进（E）"
+        }
+      ],
+      "nodes": [
+        "bc-gene-therapy"
+      ],
+      "sources": [
+        {
+          "title": "信念医药 Belief Biomed 官网",
+          "url": "https://www.beliefbiomed.com/",
+          "asOf": "2026-12"
+        }
+      ]
+    },
+    {
+      "id": "co-moderna",
+      "name": "Moderna",
+      "nameEn": "Moderna",
+      "ticker": "MRNA",
+      "exchange": "NASDAQ",
+      "hq": "美国 马萨诸塞州剑桥",
+      "founded": "2010",
+      "website": "https://www.modernatx.com/",
+      "role": "mRNA 平台全球龙头",
+      "strength": "mRNA 平台覆盖传染病疫苗、肿瘤与罕见病；2025 营收约 19 亿美元（预期），2026-08 首个 mRNA 流感疫苗 mFLUSIVA 获 FDA 批准，产品组合从 COVID 向 RSV/流感/肿瘤扩展。",
+      "focus": "2025-2026 推进 mFLUSIVA 商业化、肿瘤 mRNA 与成本削减，改善现金流。",
+      "products": [
+        "mRNA-1273（COVID）",
+        "mFLUSIVA（mRNA 流感疫苗）",
+        "肿瘤 mRNA 管线"
+      ],
+      "metrics": [
+        {
+          "label": "2025 营收",
+          "value": "约 19 亿美元（公司预期）"
+        },
+        {
+          "label": "mFLUSIVA",
+          "value": "FDA 批准（2026-08）"
+        }
+      ],
+      "nodes": [
+        "bc-mrna",
+        "bc-gene-therapy"
+      ],
+      "sources": [
+        {
+          "title": "Moderna expects 2025 revenue of $1.9B, above guidance",
+          "url": "https://www.proactiveinvestors.com/companies/news/1085505/moderna-expects-2025-revenue-of-1-9b-above-guidance-1085505.html",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "FDA approves Moderna's mRNA flu vaccine after initial pushback（CBS News）",
+          "url": "https://www.cbsnews.com/news/fda-approves-moderna-mrna-flu-vaccine",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "Moderna 2026 at JPM: projects $1.9B revenue",
+          "url": "https://www.geneonline.com/moderna-2026-at-jpm-2026-projects-1-9b-revenue-and-eyes-vaccine-approvals/",
+          "asOf": "2026-12"
+        }
+      ]
+    },
+    {
+      "id": "co-biontech",
+      "name": "BioNTech",
+      "nameEn": "BioNTech",
+      "ticker": "BNTX",
+      "exchange": "NASDAQ",
+      "hq": "德国 美因茨",
+      "founded": "2008",
+      "website": "https://www.biontech.com/",
+      "role": "mRNA 肿瘤疫苗与个体化疗法先锋",
+      "strength": "mRNA 技术平台与个体化新抗原疫苗（BNT122 等）全球领先，与辉瑞合作 COVID 疫苗奠定制造与现金基础；2025 年终止一项中期 mRNA 癌症疫苗试验但持续推进肿瘤管线。",
+      "focus": "2025-2026 推进个体化肿瘤 mRNA 疫苗、CAR-T 与双抗，扩大美/欧/中国临床布局。",
+      "products": [
+        "mRNA COVID 疫苗",
+        "个体化新抗原疫苗",
+        "肿瘤管线"
+      ],
+      "metrics": [
+        {
+          "label": "技术定位",
+          "value": "个体化肿瘤疫苗全球领先（E）"
+        }
+      ],
+      "nodes": [
+        "bc-mrna"
+      ],
+      "sources": [
+        {
+          "title": "BioNTech 官网",
+          "url": "https://www.biontech.com/",
+          "asOf": "2026-12"
+        }
+      ]
+    },
+    {
+      "id": "co-fosun-pharma",
+      "name": "复星医药",
+      "nameEn": "Fosun Pharma",
+      "ticker": "600196.SH / 02196.HK",
+      "exchange": "上交所/港交所",
+      "hq": "中国 上海",
+      "founded": "1994",
+      "website": "https://www.fosunpharma.com/",
+      "role": "中国医药与疫苗/细胞治疗平台",
+      "strength": "医药工业+器械+医疗服务全产业链；与 BioNTech 合作 mRNA 疫苗、复星凯特 CAR-T 商业化，2025 营收 416.62 亿元（+1.45%）、归母净利 33.71 亿元（+21.69%）。",
+      "focus": "2025-2026 推进 CAR-T 放量、mRNA 管线与创新药国际化，优化资产结构。",
+      "products": [
+        "复必泰 mRNA 疫苗",
+        "奕凯达 CAR-T",
+        "创新药管线"
+      ],
+      "metrics": [
+        {
+          "label": "2025 营收",
+          "value": "416.62 亿元（+1.45%）"
+        },
+        {
+          "label": "2025 归母净利",
+          "value": "33.71 亿元（+21.69%）"
+        }
+      ],
+      "nodes": [
+        "bc-mrna",
+        "bc-cell-therapy"
+      ],
+      "sources": [
+        {
+          "title": "复星医药 2025 年报：营收 416.62 亿元、归母净利 33.71 亿元",
+          "url": "https://www.aigbk.com/article/fosun_pharma_2025_annual_report_analysis_revenue_41662_billion_profit_up_2169",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "复星医药 2025 年报：营收 416.62 亿元、净利润增长 21.69%",
+          "url": "https://quoteimg.cfi.cn/ybdata.aspx?id=20260527000109",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "复星医药官网",
+          "url": "https://www.fosunpharma.com/",
+          "asOf": "2026-12"
+        }
+      ]
+    },
+    {
+      "id": "co-walvax",
+      "name": "沃森生物",
+      "nameEn": "Walvax Biotechnology",
+      "ticker": "300142.SZ",
+      "exchange": "SZSE 创业板",
+      "hq": "中国 云南昆明",
+      "founded": "2001",
+      "website": "https://www.walvax.com/",
+      "role": "国产疫苗与 mRNA 布局者",
+      "strength": "国产肺炎球菌/HPV 疫苗平台，mRNA 与腺病毒载体技术布局，与中国 mRNA 疫苗产业链协同；2025 年推进在研疫苗与 mRNA 管线。",
+      "focus": "2025-2026 推进 mRNA 疫苗与新型疫苗临床/商业化，优化产品结构。",
+      "products": [
+        "13 价肺炎结合疫苗",
+        "HPV 疫苗",
+        "mRNA 疫苗管线"
+      ],
+      "metrics": [
+        {
+          "label": "行业地位",
+          "value": "国产疫苗龙头（E）"
+        }
+      ],
+      "nodes": [
+        "bc-mrna"
+      ],
+      "sources": [
+        {
+          "title": "Walvax 官网",
+          "url": "https://www.walvax.com/",
+          "asOf": "2026-12"
+        }
+      ]
+    },
+    {
+      "id": "co-abogen",
+      "name": "艾博生物",
+      "nameEn": "Abogen Biosciences",
+      "ticker": "未上市",
+      "exchange": "未上市",
+      "hq": "中国 苏州",
+      "founded": "2019",
+      "website": "https://www.abogenbio.com/",
+      "role": "国产 mRNA 平台新锐",
+      "strength": "自主 LNP 递送与 mRNA 序列设计平台，与沃森合作带状疱疹 mRNA 疫苗等管线；临床与产业化能力在国内 mRNA 公司中领先。",
+      "focus": "2025-2026 推进 mRNA 疫苗与肿瘤/蛋白替代疗法临床，扩建 GMP 产能。",
+      "products": [
+        "mRNA 疫苗管线",
+        "LNP 递送平台"
+      ],
+      "metrics": [
+        {
+          "label": "行业地位",
+          "value": "国内 mRNA 平台第一梯队（E）"
+        }
+      ],
+      "nodes": [
+        "bc-mrna"
+      ],
+      "sources": [
+        {
+          "title": "Abogen 官网",
+          "url": "https://www.abogenbio.com/",
+          "asOf": "2026-12"
+        }
+      ]
+    },
+    {
+      "id": "co-beigene",
+      "name": "百济神州",
+      "nameEn": "BeiGene",
+      "ticker": "688235.SH / ONC / 06160.HK",
+      "exchange": "上交所科创板/纳斯达克/港交所",
+      "hq": "中国 北京 / 瑞士 巴塞尔",
+      "founded": "2010",
+      "website": "https://www.beigene.com/",
+      "role": "中国肿瘤创新药龙头（血液瘤/实体瘤商业化）",
+      "strength": "泽布替尼（百悦泽）与替雷利珠单抗（百泽安）全球放量，2025 年总收入约 53 亿美元（+40%，约），2026 年营收指引 62-64 亿美元（约）；2026Q1 营收 105.44 亿元（+31.0%）、归母净利 16.08 亿元扭亏。血液瘤与实体瘤临床资源可承接细胞治疗联用与商业化（E）。",
+      "focus": "2026 年推进泽布替尼一线 CLL 与实体瘤组合疗法、BCL-2 抑制剂等新分子；以全球临床与注册能力承接细胞治疗联用与商业化（E）。",
+      "products": [
+        "泽布替尼（百悦泽）",
+        "替雷利珠单抗（百泽安）",
+        "BCL-2 抑制剂管线"
+      ],
+      "metrics": [
+        {
+          "label": "2025 总收入",
+          "value": "约 53 亿美元（+40%，约）"
+        },
+        {
+          "label": "2026 营收指引",
+          "value": "62-64 亿美元（约）"
+        },
+        {
+          "label": "2026Q1 营收",
+          "value": "105.44 亿元（+31.0%）"
+        },
+        {
+          "label": "2026Q1 归母净利",
+          "value": "16.08 亿元（扭亏）"
+        }
+      ],
+      "nodes": [
+        "bc-cell-therapy"
+      ],
+      "sources": [
+        {
+          "title": "百济神州：2025年全年总收入53亿美元，同比增长40%，预计2026年总收入62亿至64亿美元（每日经济新闻）",
+          "url": "https://m.nbd.com.cn/articles/2026-02-26/4270576.html",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "百济神州第三季度营收破百亿 上调全年业绩指引（财联社）",
+          "url": "https://www.cls.cn/detail/2193553",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "百济神州 2026Q1 财报：营收 105.44 亿元、归母净利 16.08 亿元（cfi.cn）",
+          "url": "https://gg.cfi.cn/ybdata.aspx?id=20260514000234",
+          "asOf": "2026-12"
+        }
+      ]
+    },
+    {
+      "id": "co-legend-biotech",
+      "name": "传奇生物",
+      "nameEn": "Legend Biotech",
+      "ticker": "LEGN",
+      "exchange": "NASDAQ",
+      "hq": "美国 新泽西（中国南京研发中心）",
+      "founded": "2014",
+      "website": "https://www.legendbiotech.com/",
+      "role": "BCMA CAR-T 全球商业化标杆",
+      "strength": "CARVYKTI（西达基奥仑赛）2025 年销售约 19 亿美元（Q4 约 5.55 亿美元），全球累计治疗超 1 万例患者；与强生合作全球商业化，是国产 CAR-T 出海标杆。",
+      "focus": "2025-2026 推进 CARVYKTI 向早期多发性骨髓瘤线扩展、产能提升与实体瘤 CAR-T 布局。",
+      "products": [
+        "CARVYKTI（西达基奥仑赛）"
+      ],
+      "metrics": [
+        {
+          "label": "2025 销售",
+          "value": "约 19 亿美元"
+        },
+        {
+          "label": "Q4 销售",
+          "value": "约 5.55 亿美元"
+        },
+        {
+          "label": "2025 收入",
+          "value": "约 10.3 亿美元"
+        }
+      ],
+      "nodes": [
+        "bc-cell-therapy"
+      ],
+      "sources": [
+        {
+          "title": "Legend Biotech reports Q4 and full-year 2025 results: CARVYKTI sales $1.9B",
+          "url": "https://www.stocktitan.net/news/LEGN/legend-biotech-reports-fourth-quarter-and-full-year-2025-results-and-2y78tisir6kt.html",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "金斯瑞 2025 年度业绩发布会管理层致辞（传奇生物 2025 年收入 10.3 亿美元）",
+          "url": "https://www.genscript.com.cn/gsfiles/IPO/2025_Annual_Results_Management_Remarks_CN.pdf?74446431",
+          "asOf": "2026-12"
+        }
+      ]
+    },
+    {
+      "id": "co-carsgen",
+      "name": "科济药业",
+      "nameEn": "CARsgen Therapeutics",
+      "ticker": "02171.HK",
+      "exchange": "HKEX",
+      "hq": "中国 上海",
+      "founded": "2014",
+      "website": "https://www.carsgen.com/",
+      "role": "CAR-T 实体瘤与血液瘤创新者",
+      "strength": "Claudin18.2 CAR-T（舒瑞基奥仑赛）在胃癌等实体瘤临床领先，BCMA 与 GPC3 管线并行；2025 年推进实体瘤 CAR-T 上市申报。",
+      "focus": "2025-2026 推进 Claudin18.2 CAR-T 注册与商业化，拓展实体瘤适应症。",
+      "products": [
+        "舒瑞基奥仑赛（Claudin18.2 CAR-T）",
+        "BCMA CAR-T"
+      ],
+      "metrics": [
+        {
+          "label": "技术定位",
+          "value": "实体瘤 CAR-T 临床领先（E）"
+        }
+      ],
+      "nodes": [
+        "bc-cell-therapy"
+      ],
+      "sources": [
+        {
+          "title": "CARsgen 官网",
+          "url": "https://www.carsgen.com/",
+          "asOf": "2026-12"
+        }
+      ]
+    },
+    {
+      "id": "co-iaso-bio",
+      "name": "驯鹿生物",
+      "nameEn": "IASO Bio",
+      "ticker": "未上市",
+      "exchange": "未上市",
+      "hq": "中国 南京",
+      "founded": "2018",
+      "website": "https://www.iasobio.com/",
+      "role": "BCMA CAR-T 国产商业化企业",
+      "strength": "伊基奥仑赛（Fucaso）获 NMPA 批准用于复发难治多发性骨髓瘤，具备全流程 CAR-T 研发生产与商业化能力；2025 年推进适应症前移与国际化。",
+      "focus": "2025-2026 推进伊基奥仑赛适应症扩展与国际注册，拓展自身免疫等新领域。",
+      "products": [
+        "伊基奥仑赛（Fucaso）"
+      ],
+      "metrics": [
+        {
+          "label": "核心产品",
+          "value": "国产 BCMA CAR-T 获批（E）"
+        }
+      ],
+      "nodes": [
+        "bc-cell-therapy"
+      ],
+      "sources": [
+        {
+          "title": "IASO Bio 官网",
+          "url": "https://www.iasobio.com/",
+          "asOf": "2026-12"
+        }
+      ]
+    },
+    {
+      "id": "co-genscript",
+      "name": "金斯瑞",
+      "nameEn": "GenScript Biotech",
+      "ticker": "01548.HK",
+      "exchange": "HKEX",
+      "hq": "中国 南京",
+      "founded": "2002",
+      "website": "https://www.genscript.com/",
+      "role": "基因合成与生命科学服务龙头",
+      "strength": "基因合成/寡核苷酸/蛋白与抗体服务全球领先，旗下传奇生物（CAR-T）与蓬勃生物（CDMO）构成细胞治疗与生物制造平台；2025 持续经营收入 9.595 亿美元（+61.4%）。",
+      "focus": "2025-2026 推进蓬勃生物 CDMO 产能与传奇生物放量，优化业务组合。",
+      "products": [
+        "基因合成",
+        "抗体/蛋白服务",
+        "蓬勃生物 CDMO"
+      ],
+      "metrics": [
+        {
+          "label": "2025 持续经营收入",
+          "value": "9.595 亿美元（+61.4%）"
+        },
+        {
+          "label": "2025 经调整净利",
+          "value": "2.303 亿美元"
+        }
+      ],
+      "nodes": [
+        "bc-cell-therapy",
+        "bc-synthbio"
+      ],
+      "sources": [
+        {
+          "title": "金斯瑞 2025 年度业绩发布会管理层致辞",
+          "url": "https://www.genscript.com.cn/gsfiles/IPO/2025_Annual_Results_Management_Remarks_CN.pdf?74446431",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "GenScript 官网",
+          "url": "https://www.genscript.com/",
+          "asOf": "2026-12"
+        }
+      ]
+    },
+    {
+      "id": "co-wuxi-apptec",
+      "name": "药明康德",
+      "nameEn": "WuXi AppTec",
+      "ticker": "603259.SH / 02359.HK",
+      "exchange": "上交所/港交所",
+      "hq": "中国 上海",
+      "founded": "2000",
+      "website": "https://www.wuxiapptec.com/",
+      "role": "全球 CRDMO 龙头",
+      "strength": "小分子、TIDES（多肽/寡核苷酸）、细胞与基因治疗 CTDMO 全平台，全球客户与产能网络；2025 营收 454.56 亿元创纪录，2026H1 288.97 亿元（+38.93%）。",
+      "focus": "2025-2026 推进 TIDES 与高端产能扩张，拓展北美/欧洲客户。",
+      "products": [
+        "小分子 CDMO",
+        "TIDES 多肽/寡核苷酸",
+        "细胞与基因治疗 CTDMO"
+      ],
+      "metrics": [
+        {
+          "label": "2025 营收",
+          "value": "454.56 亿元"
+        },
+        {
+          "label": "2026H1 营收",
+          "value": "288.97 亿元（+38.93%）"
+        }
+      ],
+      "nodes": [
+        "bc-cell-therapy",
+        "bc-ai-drug"
+      ],
+      "sources": [
+        {
+          "title": "WuXi AppTec 官网",
+          "url": "https://www.wuxiapptec.com/",
+          "asOf": "2026-12"
+        }
+      ]
+    },
+    {
+      "id": "co-wuxi-biologics",
+      "name": "药明生物",
+      "nameEn": "WuXi Biologics",
+      "ticker": "02269.HK",
+      "exchange": "HKEX",
+      "hq": "中国 无锡/上海",
+      "founded": "2010",
+      "website": "https://www.wuxibiologics.com.cn/",
+      "role": "全球生物药 CDMO 龙头",
+      "strength": "单抗/双抗/ADC 与病毒载体 CDMO 全链条，2025 收入 +16.7%，2026H1 117.9 亿元（+18.4%，美元 +23.4%），全年指引上调至 15-18%。",
+      "focus": "2025-2026 推进 ADC/双抗产能与海外基地，提升订单与产能利用率。",
+      "products": [
+        "生物药 CDMO",
+        "ADC 平台",
+        "病毒载体"
+      ],
+      "metrics": [
+        {
+          "label": "2026H1 收入",
+          "value": "117.9 亿元（+18.4%）"
+        },
+        {
+          "label": "2025 收入",
+          "value": "+16.7%"
+        },
+        {
+          "label": "2026 指引",
+          "value": "收入增长 15-18%"
+        }
+      ],
+      "nodes": [
+        "bc-synthbio",
+        "bc-cell-therapy"
+      ],
+      "sources": [
+        {
+          "title": "药明生物 2026 年上半年收入 117.9 亿元（+18.4%）",
+          "url": "https://www.wuxibiologics.com.cn/press-release/wuxi-biologics-reports-strong-profitable-growth-in-h1-2026/",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "WuXi Biologics 官网",
+          "url": "https://www.wuxibiologics.com.cn/",
+          "asOf": "2026-12"
+        }
+      ]
+    },
+    {
+      "id": "co-recursion",
+      "name": "Recursion",
+      "nameEn": "Recursion Pharmaceuticals",
+      "ticker": "RXRX",
+      "exchange": "NASDAQ",
+      "hq": "美国 犹他州盐湖城",
+      "founded": "2013",
+      "website": "https://www.recursion.com/",
+      "role": "AI 药物发现平台先驱",
+      "strength": "自建超大规模细胞成像/表型组学数据与 AI 平台，2024 年与 Exscientia 合并，管线含 7 项临床读出；2025 年推进肿瘤/罕见病临床与平台合作。",
+      "focus": "2025-2026 推进管线临床读出、TechBio 平台合作与成本优化。",
+      "products": [
+        "Recursion OS 平台",
+        "表型组学数据",
+        "肿瘤/罕见病管线"
+      ],
+      "metrics": [
+        {
+          "label": "并购",
+          "value": "与 Exscientia 合并（2024，E）"
+        },
+        {
+          "label": "临床读出",
+          "value": "7 项（2025）"
+        }
+      ],
+      "nodes": [
+        "bc-ai-drug"
+      ],
+      "sources": [
+        {
+          "title": "Recursion 官网",
+          "url": "https://www.recursion.com/",
+          "asOf": "2026-12"
+        }
+      ]
+    },
+    {
+      "id": "co-schrodinger",
+      "name": "Schrödinger",
+      "nameEn": "Schrödinger",
+      "ticker": "SDGR",
+      "exchange": "NASDAQ",
+      "hq": "美国 纽约",
+      "founded": "1990",
+      "website": "https://www.schrodinger.com/",
+      "role": "计算化学与物理驱动 AI 制药平台",
+      "strength": "基于物理的计算药物设计软件（FEP+ 等）与自研管线双轮驱动；2025 营收 2.559 亿美元（+23.3%），软件 ACV 1.98 亿美元，2026 软件 ACV 指引 2.18-2.28 亿美元。",
+      "focus": "2025-2026 推进软件平台订阅增长与自研管线临床，扩大 AI/计算制药客户。",
+      "products": [
+        "Schrödinger 软件平台",
+        "FEP+",
+        "自研药物管线"
+      ],
+      "metrics": [
+        {
+          "label": "2025 营收",
+          "value": "2.559 亿美元（+23.3%）"
+        },
+        {
+          "label": "软件 ACV",
+          "value": "1.98 亿美元"
+        },
+        {
+          "label": "2026 软件 ACV 指引",
+          "value": "2.18-2.28 亿美元"
+        }
+      ],
+      "nodes": [
+        "bc-ai-drug"
+      ],
+      "sources": [
+        {
+          "title": "Schrödinger reports fourth quarter and full-year 2025 results",
+          "url": "https://ir.schrodinger.com/press-releases/news-details/2026/Schrdinger-Reports-Fourth-Quarter-and-Full-Year-2025-Financial-Results/default.aspx",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "Schrödinger 官网",
+          "url": "https://www.schrodinger.com/",
+          "asOf": "2026-12"
+        }
+      ]
+    },
+    {
+      "id": "co-insilico",
+      "name": "英矽智能",
+      "nameEn": "Insilico Medicine",
+      "ticker": "03696.HK",
+      "exchange": "HKEX",
+      "hq": "中国 上海/香港",
+      "founded": "2014",
+      "website": "https://www.insilico.com/",
+      "role": "生成式 AI 制药领跑者",
+      "strength": "Pharma.AI 平台（PandaOmics、Chemistry42 等）驱动端到端药物发现，rentosertib（TNIK 抑制剂，IPF）进入 III 期，与 Servier 达成至多 8.88 亿美元肿瘤合作；2025 年港股 IPO 为当年最大生物科技 IPO。",
+      "focus": "2025-2026 推进 rentosertib III 期、AI 管线出海授权与平台商业化。",
+      "products": [
+        "Pharma.AI 平台",
+        "rentosertib（ISM001-055）",
+        "AI 药物管线"
+      ],
+      "metrics": [
+        {
+          "label": "港股 IPO",
+          "value": "03696.HK（2025）"
+        },
+        {
+          "label": "核心管线",
+          "value": "rentosertib 进入 III 期"
+        },
+        {
+          "label": "对外授权",
+          "value": "Servier 合作至多 8.88 亿美元"
+        }
+      ],
+      "nodes": [
+        "bc-ai-drug"
+      ],
+      "sources": [
+        {
+          "title": "Insilico Medicine advances AI-discovered IPF drug rentosertib into Phase III",
+          "url": "https://www.biopharmaapac.com/news/55/8154/insilico-medicine-advances-ai-discovered-ipf-drug-rentosertib-into-phase-iii-trial.html",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "Insilico Medicine lists on HKEX, 2025's largest HK biotech IPO",
+          "url": "https://www.sennza.com.au/insilico-medicine-lists-on-hong-kong-stock-exchange-showing-ai-drug-discovery-momentum-with-2025s-largest-hong-kong-biotech-ipo/",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "Insilico Medicine 官网",
+          "url": "https://www.insilico.com/",
+          "asOf": "2026-12"
+        }
+      ]
+    },
+    {
+      "id": "co-xtalpi",
+      "name": "晶泰科技",
+      "nameEn": "XtalPi",
+      "ticker": "02228.HK",
+      "exchange": "HKEX",
+      "hq": "中国 深圳",
+      "founded": "2014",
+      "website": "https://www.xtalpi.com/",
+      "role": "AI+机器人药物发现平台",
+      "strength": "量子物理/计算化学+机器人实验室的 AI 药物发现平台，2024 年港股上市，服务全球药企并自研管线；2025 年拓展材料/化工等 AI for Science 场景。",
+      "focus": "2025-2026 推进 AI 制药/新材料平台商业化与海外客户拓展。",
+      "products": [
+        "XtalPi 药物发现平台",
+        "机器人实验室",
+        "AI 材料"
+      ],
+      "metrics": [
+        {
+          "label": "上市",
+          "value": "02228.HK（2024，E）"
+        }
+      ],
+      "nodes": [
+        "bc-ai-drug"
+      ],
+      "sources": [
+        {
+          "title": "XtalPi 官网",
+          "url": "https://www.xtalpi.com/",
+          "asOf": "2026-12"
+        }
+      ]
+    },
+    {
+      "id": "co-isomorphic-labs",
+      "name": "Isomorphic Labs",
+      "nameEn": "Isomorphic Labs",
+      "ticker": "未上市",
+      "exchange": "未上市",
+      "hq": "英国 伦敦",
+      "founded": "2021",
+      "website": "https://www.isomorphiclabs.com/",
+      "role": "DeepMind 系 AI 药物设计公司",
+      "strength": "源自 AlphaFold 团队，专注 AI 驱动的药物设计；与礼来/诺华达成数十亿美元合作，2025 年推进内部管线与外部合作，是 AI for Science 代表性公司。",
+      "focus": "2025-2026 推进 AI 药物设计管线与药企合作，扩展计算与湿实验能力。",
+      "products": [
+        "AI 药物设计平台",
+        "AlphaFold 相关技术"
+      ],
+      "metrics": [
+        {
+          "label": "药企合作",
+          "value": "与礼来/诺华合作（E）"
+        }
+      ],
+      "nodes": [
+        "bc-ai-drug"
+      ],
+      "sources": [
+        {
+          "title": "Isomorphic Labs 官网",
+          "url": "https://www.isomorphiclabs.com/",
+          "asOf": "2026-12"
+        }
+      ]
+    },
+    {
+      "id": "co-ginkgo",
+      "name": "Ginkgo Bioworks",
+      "nameEn": "Ginkgo Bioworks",
+      "ticker": "DNA",
+      "exchange": "NYSE",
+      "hq": "美国 波士顿",
+      "founded": "2009",
+      "website": "https://www.ginkgo.bio/",
+      "role": "合成生物设计与生物制造平台",
+      "strength": "高通量细胞编程与生物铸造厂平台，服务食品/医药/材料等客户；2025 营收约 1.70 亿美元（-25%），2026Q1 0.19 亿美元（-49%），正剥离生物安全业务并收缩战线。",
+      "focus": "2025-2026 推进自主实验室（Autonomous Lab）与核心生物制造业务，改善亏损。",
+      "products": [
+        "生物铸造厂",
+        "细胞编程平台",
+        "自主实验室"
+      ],
+      "metrics": [
+        {
+          "label": "2025 营收",
+          "value": "约 1.70 亿美元（-25%）"
+        },
+        {
+          "label": "2026Q1 营收",
+          "value": "0.19 亿美元（-49%）"
+        }
+      ],
+      "nodes": [
+        "bc-synthbio"
+      ],
+      "sources": [
+        {
+          "title": "Ginkgo Bioworks reports Q1 2026 results, revenue $19M（-49%）",
+          "url": "https://www.prnewswire.com/news-releases/ginkgo-bioworks-reports-first-quarter-2026-financial-results-completes-divestiture-of-biosecurity-and-continues-to-scale-autonomous-lab-302766171.html",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "Ginkgo Bioworks 官网",
+          "url": "https://www.ginkgo.bio/",
+          "asOf": "2026-12"
+        }
+      ]
+    },
+    {
+      "id": "co-cathay-biotech",
+      "name": "凯赛生物",
+      "nameEn": "Cathay Biotech",
+      "ticker": "688065.SH",
+      "exchange": "SSE 科创板",
+      "hq": "中国 上海/新疆乌苏",
+      "founded": "2000",
+      "website": "https://www.cathaybiotech.com/",
+      "role": "生物基聚酰胺与长链二元酸龙头",
+      "strength": "生物法长链二元酸全球龙头，生物基聚酰胺（戊二胺/聚酰胺）产业化领先；2025 营收约 32.95 亿元，推进生物基材料在纺织/工程塑料的应用。",
+      "focus": "2025-2026 推进生物基聚酰胺产能与客户认证，拓展海外市场。",
+      "products": [
+        "长链二元酸",
+        "生物基聚酰胺",
+        "戊二胺"
+      ],
+      "metrics": [
+        {
+          "label": "2025 营收",
+          "value": "约 32.95 亿元"
+        }
+      ],
+      "nodes": [
+        "bc-synthbio"
+      ],
+      "sources": [
+        {
+          "title": "Cathay Biotech 官网",
+          "url": "https://www.cathaybiotech.com/",
+          "asOf": "2026-12"
+        }
+      ]
+    },
+    {
+      "id": "co-bluepha",
+      "name": "蓝晶微生物",
+      "nameEn": "Bluepha",
+      "ticker": "未上市",
+      "exchange": "未上市",
+      "hq": "中国 北京/上海",
+      "founded": "2016",
+      "website": "https://www.bluepha.com/",
+      "role": "PHA 生物可降解材料与合成生物平台",
+      "strength": "合成生物学平台+ PHA（聚羟基脂肪酸酯）产业化，具备菌株设计、发酵与材料改性能力；与消费/包装客户合作，是国产合成生物材料代表。",
+      "focus": "2025-2026 推进 PHA 产能与商业化落地，拓展生物基材料应用。",
+      "products": [
+        "PHA 生物可降解材料",
+        "合成生物研发平台"
+      ],
+      "metrics": [
+        {
+          "label": "行业地位",
+          "value": "国产 PHA 产业化代表（E）"
+        }
+      ],
+      "nodes": [
+        "bc-synthbio"
+      ],
+      "sources": [
+        {
+          "title": "Bluepha 官网",
+          "url": "https://www.bluepha.com/",
+          "asOf": "2026-12"
+        }
+      ]
+    },
+    {
+      "id": "co-huaheng",
+      "name": "华恒生物",
+      "nameEn": "Huaheng Biotech",
+      "ticker": "688639.SH",
+      "exchange": "SSE 科创板",
+      "hq": "中国 安徽合肥",
+      "founded": "2005",
+      "website": "https://www.huahengbio.com/",
+      "role": "生物基氨基酸与可持续材料企业",
+      "strength": "厌氧发酵等技术制备丙氨酸/缬氨酸等生物基氨基酸，全球市场份额领先，并向生物基丁二酸/1,3-丙二醇等拓展。",
+      "focus": "2025-2026 推进生物基新产品产能与海外客户，优化成本。",
+      "products": [
+        "L-丙氨酸",
+        "缬氨酸",
+        "生物基丁二酸"
+      ],
+      "metrics": [
+        {
+          "label": "行业地位",
+          "value": "全球丙氨酸龙头（E）"
+        }
+      ],
+      "nodes": [
+        "bc-synthbio"
+      ],
+      "sources": [
+        {
+          "title": "Huaheng Biotech 官网",
+          "url": "https://www.huahengbio.com/",
+          "asOf": "2026-12"
+        }
+      ]
+    },
+    {
+      "id": "co-asymchem",
+      "name": "凯莱英",
+      "nameEn": "Asymchem",
+      "ticker": "002821.SZ / 06821.HK",
+      "exchange": "深交所/港交所",
+      "hq": "中国 天津",
+      "founded": "1998",
+      "website": "https://www.asymchem.com/",
+      "role": "小分子 CDMO 与新兴业务平台",
+      "strength": "小分子 CDMO 龙头，连续反应/固相合成等技术，向多肽/寡核苷酸/ADC 等新兴业务拓展；2025 营收 66.70 亿元（+14.91%）、归母净利 11.33 亿元（+19.35%），2026H1 36.07 亿元（+13.1%）。",
+      "focus": "2025-2026 推进新兴业务（多肽/寡核苷酸/ADC）放量与海外产能。",
+      "products": [
+        "小分子 CDMO",
+        "多肽/寡核苷酸 CDMO",
+        "连续反应技术"
+      ],
+      "metrics": [
+        {
+          "label": "2025 营收",
+          "value": "66.70 亿元（+14.91%）"
+        },
+        {
+          "label": "2025 归母净利",
+          "value": "11.33 亿元（+19.35%）"
+        },
+        {
+          "label": "2026H1 营收",
+          "value": "36.07 亿元（+13.1%）"
+        }
+      ],
+      "nodes": [
+        "bc-synthbio"
+      ],
+      "sources": [
+        {
+          "title": "凯莱英 2025 年报：营收 66.70 亿元、归母净利 11.33 亿元",
+          "url": "https://gg.cfi.cn/ybdata.aspx?id=20260422000058",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "Asymchem 官网",
+          "url": "https://www.asymchem.com/",
+          "asOf": "2026-12"
+        }
+      ]
+    },
+    {
+      "id": "co-remebot",
+      "name": "柏惠维康",
+      "nameEn": "Remebot",
+      "ticker": "未上市",
+      "exchange": "未上市",
+      "hq": "中国 北京",
+      "founded": "2010",
+      "website": "https://www.remebot.com.cn/",
+      "role": "国产神经外科手术机器人龙头",
+      "strength": "睿米神经外科手术机器人获 NMPA 三类证，用于立体定向 DBS/SEEG/活检等，定位精度与临床装机领先；是侵入式 BCI 植入手术的国产装备基础。",
+      "focus": "2025-2026 推进神外机器人装机与 BCI 植入配套，拓展功能神经外科。",
+      "products": [
+        "睿米神经外科手术机器人",
+        "立体定向导航"
+      ],
+      "metrics": [
+        {
+          "label": "行业地位",
+          "value": "国产神外机器人装机领先（E）"
+        }
+      ],
+      "nodes": [
+        "bc-bci-surgery"
+      ],
+      "sources": [
+        {
+          "title": "柏惠维康机器人辅助 DBS/SEEG 手术案例",
+          "url": "https://remebot.com.cn/casesshow.php?classes=3&id=46",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "Remebot 官网",
+          "url": "https://www.remebot.com.cn/",
+          "asOf": "2026-12"
+        }
+      ]
+    },
+    {
+      "id": "co-vishee",
+      "name": "伟思医疗",
+      "nameEn": "Vishee Medical",
+      "ticker": "688580.SH",
+      "exchange": "SSE 科创板",
+      "hq": "中国 南京",
+      "founded": "2001",
+      "website": "https://www.vishee.com/",
+      "role": "神经调控与康复医疗器械企业",
+      "strength": "盆底康复、神经调控与磁刺激等康复器械产品线，覆盖医院康复科/精神科；向脑机接口与神经调控新业务延伸。",
+      "focus": "2025-2026 推进康复器械与神经调控产品注册、医院渠道拓展。",
+      "products": [
+        "盆底康复设备",
+        "磁刺激仪",
+        "神经调控设备"
+      ],
+      "metrics": [
+        {
+          "label": "行业地位",
+          "value": "国产康复器械头部（E）"
+        }
+      ],
+      "nodes": [
+        "bc-bci-noninvasive",
+        "bc-bci-app"
+      ],
+      "sources": [
+        {
+          "title": "Vishee 官网",
+          "url": "https://www.vishee.com/",
+          "asOf": "2026-12"
+        }
+      ]
+    },
+    {
+      "id": "co-xiangyu",
+      "name": "翔宇医疗",
+      "nameEn": "Xiangyu Medical",
+      "ticker": "688626.SH",
+      "exchange": "SSE 科创板",
+      "hq": "中国 河南安阳",
+      "founded": "2002",
+      "website": "https://www.xyyl.com/",
+      "role": "康复医疗设备综合供应商",
+      "strength": "康复评定与治疗设备品类齐全，医院康复科渠道覆盖广；布局脑机接口/神经调控康复等新方向，受益康复医疗体系建设。",
+      "focus": "2025-2026 推进脑机接口康复产品与智慧康复解决方案，拓展基层市场。",
+      "products": [
+        "康复评定设备",
+        "理疗/运动康复",
+        "BCI 康复方案"
+      ],
+      "metrics": [
+        {
+          "label": "行业地位",
+          "value": "康复器械品类领先（E）"
+        }
+      ],
+      "nodes": [
+        "bc-bci-noninvasive",
+        "bc-bci-app"
+      ],
+      "sources": [
+        {
+          "title": "Xiangyu Medical 官网",
+          "url": "https://www.xyyl.com/",
+          "asOf": "2026-12"
+        }
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "from": "bc-bci-chip",
+      "to": "bc-bci-invasive",
+      "label": "植入电极/采集芯片",
+      "rel": "supply",
+      "why": "高通道电极与采集前端决定侵入式 BCI 信号质量与通道规模。"
+    },
+    {
+      "from": "bc-bci-chip",
+      "to": "bc-bci-noninvasive",
+      "label": "脑电采集与刺激芯片",
+      "rel": "supply",
+      "why": "头皮/皮层采集与刺激芯片是非侵入与半侵入 BCI 的器件基础。"
+    },
+    {
+      "from": "bc-bci-surgery",
+      "to": "bc-bci-invasive",
+      "label": "精准植入与手术机器人",
+      "rel": "enables",
+      "why": "神外机器人与立体定向导航决定电极植入精度、安全性与手术可规模化。"
+    },
+    {
+      "from": "bc-bci-invasive",
+      "to": "bc-bci-ai",
+      "label": "高带宽神经信号",
+      "rel": "feed",
+      "why": "侵入式电极提供高信噪比神经信号，是解码算法与大模型训练的数据源。"
+    },
+    {
+      "from": "bc-bci-noninvasive",
+      "to": "bc-bci-ai",
+      "label": "脑电/血管内信号",
+      "rel": "feed",
+      "why": "非侵入/半侵入路线产生海量脑电与血管内信号，驱动解码模型迭代。"
+    },
+    {
+      "from": "bc-bci-ai",
+      "to": "bc-bci-app",
+      "label": "解码与闭环控制",
+      "rel": "enables",
+      "why": "解码算法把神经信号转为光标/机械臂/语音等临床功能输出。"
+    },
+    {
+      "from": "bc-bci-invasive",
+      "to": "bc-bci-app",
+      "label": "植入式临床方案",
+      "rel": "enables",
+      "why": "侵入式系统面向瘫痪/ALS 的运动与语言功能重建临床。"
+    },
+    {
+      "from": "bc-bci-noninvasive",
+      "to": "bc-bci-app",
+      "label": "康复与神经调控",
+      "rel": "enables",
+      "why": "非侵入 BCI 与神经调控设备直接进入康复/精神/神经临床。"
+    },
+    {
+      "from": "bc-seq",
+      "to": "bc-gene-edit",
+      "label": "基因组测序与靶点发现",
+      "rel": "feed",
+      "why": "测序数据为基因编辑靶点选择与脱靶评估提供基础。"
+    },
+    {
+      "from": "bc-seq",
+      "to": "bc-gene-therapy",
+      "label": "测序与质控",
+      "rel": "supply",
+      "why": "测序/多组学用于基因治疗载体、编辑产物与患者分层质控。"
+    },
+    {
+      "from": "bc-seq",
+      "to": "bc-ai-drug",
+      "label": "组学数据与靶点发现",
+      "rel": "feed",
+      "why": "基因组/单细胞/空间组学是 AI 靶点发现与生物标志物建模的核心数据。"
+    },
+    {
+      "from": "bc-seq",
+      "to": "bc-synthbio",
+      "label": "测序与菌株筛选",
+      "rel": "feed",
+      "why": "高通量测序用于合成生物菌株筛选与代谢通路验证。"
+    },
+    {
+      "from": "bc-gene-edit",
+      "to": "bc-gene-therapy",
+      "label": "编辑工具与疗法",
+      "rel": "enables",
+      "why": "CRISPR/碱基编辑工具直接构成体内基因治疗产品的活性成分。"
+    },
+    {
+      "from": "bc-gene-edit",
+      "to": "bc-cell-therapy",
+      "label": "细胞工程改造",
+      "rel": "enables",
+      "why": "基因编辑用于 CAR-T/TCR-T 等细胞治疗的定向改造。"
+    },
+    {
+      "from": "bc-gene-edit",
+      "to": "bc-ai-drug",
+      "label": "编辑靶点与脱靶数据",
+      "rel": "feed",
+      "why": "基因编辑实验数据反哺 AI 靶点与安全性预测模型。"
+    },
+    {
+      "from": "bc-gene-therapy",
+      "to": "bc-cell-therapy",
+      "label": "病毒载体与递送",
+      "rel": "supply",
+      "why": "AAV/慢病毒载体是体外细胞治疗与体内基因治疗的关键投入。"
+    },
+    {
+      "from": "bc-mrna",
+      "to": "bc-gene-therapy",
+      "label": "mRNA/LNP 递送平台",
+      "rel": "enables",
+      "why": "mRNA 与 LNP 递送技术可用于基因编辑酶/蛋白替代等基因治疗。"
+    },
+    {
+      "from": "bc-mrna",
+      "to": "bc-cell-therapy",
+      "label": "mRNA 细胞工程",
+      "rel": "enables",
+      "why": "mRNA 转染用于 CAR-T 等细胞治疗的在体/体外工程化。"
+    },
+    {
+      "from": "bc-ai-drug",
+      "to": "bc-cell-therapy",
+      "label": "AI 靶点与分子设计",
+      "rel": "enables",
+      "why": "AI 靶点发现与分子设计赋能细胞治疗新靶点与管线开发。"
+    },
+    {
+      "from": "bc-ai-drug",
+      "to": "bc-bci-ai",
+      "label": "AI/蛋白设计技术外溢",
+      "rel": "enables",
+      "why": "蛋白设计与生成模型能力与神经解码/BCI 大模型技术栈相互外溢。"
+    },
+    {
+      "from": "bc-synthbio",
+      "to": "bc-mrna",
+      "label": "质粒、酶与原料供应",
+      "rel": "supply",
+      "why": "合成生物平台提供质粒、酶、核苷酸等 mRNA 生产关键原料。"
+    },
+    {
+      "from": "bc-synthbio",
+      "to": "bc-gene-therapy",
+      "label": "质粒/病毒载体 CDMO",
+      "rel": "supply",
+      "why": "合成生物与 CDMO 产能支撑 AAV/慢病毒载体的规模化制造。"
+    },
+    {
+      "from": "bc-synthbio",
+      "to": "bc-gene-edit",
+      "label": "gRNA/编辑工具合成",
+      "rel": "supply",
+      "why": "DNA/RNA 合成平台为 CRISPR gRNA 与编辑工具提供原料与筛选。"
+    },
+    {
+      "from": "bc-cell-therapy",
+      "to": "bc-bci-app",
+      "label": "细胞治疗临床延伸",
+      "rel": "other",
+      "why": "细胞治疗与神经调控/康复临床在神经退行性疾病等场景形成交叉。"
+    }
+  ],
+  "events": [
+    {
+      "date": "2025-03",
+      "title": "中国首例侵入式脑机接口临床试验完成，阶梯医疗超柔性电极进入 FIM",
+      "summary": "阶梯医疗联合华山医院完成中国首例侵入式 BCI 临床试验（FIM），采用直径约为头发丝 1% 的超柔性电极微创植入；2025-02 公司完成 3.5 亿元 B 轮融资，国产侵入式 BCI 进入临床验证期。",
+      "sources": [
+        {
+          "title": "我国开展首例侵入式脑机接口临床试验（北京市科委）",
+          "url": "https://kw.beijing.gov.cn/xwdt/kcyx/xwdtcyfz/202506/t20250616_4114169.html",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "受试者已能用意念玩游戏——上海首例超柔性微创植入（IT之家）",
+          "url": "https://www.ithome.com/0/852/237.htm",
+          "asOf": "2026-12"
+        }
+      ]
+    },
+    {
+      "date": "2026-01",
+      "title": "Neuralink 宣布 2026 年启动高量产，并向几乎全自动手术演进",
+      "summary": "马斯克称 Neuralink 将于 2026 年启动高量产并转向几乎全自动手术；至 2026-10 累计约 21 例植入患者，2026-11 FDA 批准 LINK Pivotal Study（含 ALS 适应症），侵入式 BCI 从研究者发起试验迈向关键性注册临床。",
+      "sources": [
+        {
+          "title": "Musk says Neuralink to start high-volume production in 2026（Reuters）",
+          "url": "https://www.reuters.com/business/healthcare-pharmaceuticals/musk-says-neuralink-start-high-volume-production-interface-devices-by-2026-2026-01-01/",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "Neuralink receives FDA approval to launch LINK Pivotal Study",
+          "url": "https://neuralink.com/updates/neuralink-receives-fda-approval-to-launch-link-pivotal-study/",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "Neuralink now has 21 patients in its brain implant trials",
+          "url": "https://techgolly.com/neuralink-now-has-21-patients-in-its-brain-implant-trials",
+          "asOf": "2026-12"
+        }
+      ]
+    },
+    {
+      "date": "2026-03",
+      "title": "博睿康 NEO 获全球首个侵入式 BCI 三类证，6 月科创板 IPO 受理",
+      "summary": "博睿康 NEO 硬脑膜外植入式 BCI 于 2026-03-13 获 NMPA 三类医疗器械注册证，为全球首个获批上市的侵入式 BCI 医疗器械；2026-06 公司科创板 IPO 获受理、拟募资 25 亿元，2026H1 营收 0.46 亿元、归母净亏 0.65 亿元，商业化仍处早期。",
+      "sources": [
+        {
+          "title": "脑机接口“全球首证”花落上海（经济日报）",
+          "url": "https://www.jingjiribao.cn/static/detail.jsp?id=643344",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "脑机接口第一股冲刺科创板：博睿康的四个待解之问（每日经济新闻）",
+          "url": "https://www.nbd.com.cn/articles/2026-06-22/4433547.html",
+          "asOf": "2026-12"
+        }
+      ]
+    },
+    {
+      "date": "2026-04",
+      "title": "Intellia HAELO III 期积极 topline，体内 CRISPR 进入后期临床兑现期",
+      "summary": "Intellia 公布 NTLA-2002（HAE）HAELO III 期积极 topline；此前 2025-11 患者死亡事件后临床暂停已解除。同时 Vertex 2025Q4 Casgevy 销售较 Q3 增长 3 倍以上，基因编辑从首款商业化产品走向多适应症放量。",
+      "sources": [
+        {
+          "title": "Intellia Q1 2026 results: HAELO Phase 3 positive topline",
+          "url": "https://ir.intelliatx.com/news-releases/news-release-details/intellia-therapeutics-announces-first-quarter-2026-financial",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "Vertex's CRISPR therapy rebounds in latest earnings（BioPharma Dive）",
+          "url": "https://www.biopharmadive.com/news/vertex-earnings-casgevy-q4-2025/812243/",
+          "asOf": "2026-12"
+        }
+      ]
+    },
+    {
+      "date": "2026-06",
+      "title": "Synchron 血管内 BCI 达到 100 例患者里程碑",
+      "summary": "Synchron 宣布 Stentrode 血管内 BCI 累计植入/试验患者达到 100 例，JAMA Neurology 已发表其临床试验结果；相较开颅植入，经颈静脉路径安全性更高，公司正向关键性试验推进。",
+      "sources": [
+        {
+          "title": "Synchron reaches 100-patient milestone as Stentrode BCI moves toward pivotal trial",
+          "url": "https://neurotech.com/news/2026-06-09-synchron-reaches-100-patient-milestone-as-stentrode-bci-move",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "Synchron announces publication of BCI clinical trial in JAMA Neurology",
+          "url": "https://medicaex.com/businesswire/synchron-announces-publication-of-brain-computer-interface-clinical-trial-in-jama-neurology/",
+          "asOf": "2026-12"
+        }
+      ]
+    },
+    {
+      "date": "2026-09",
+      "title": "AI 制药进入后期临床：英矽智能 rentosertib 推进 III 期",
+      "summary": "英矽智能 rentosertib（AI 发现 TNIK 抑制剂，用于特发性肺纤维化）进入 III 期；公司 2025 年在港交所上市（03696.HK），为当年最大生物科技 IPO，并与 Servier 达成至多 8.88 亿美元肿瘤合作，AI 制药从平台叙事转向管线兑现。",
+      "sources": [
+        {
+          "title": "Insilico Medicine advances AI-discovered IPF drug rentosertib into Phase III",
+          "url": "https://www.biopharmaapac.com/news/55/8154/insilico-medicine-advances-ai-discovered-ipf-drug-rentosertib-into-phase-iii-trial.html",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "Insilico Medicine lists on HKEX, 2025's largest HK biotech IPO",
+          "url": "https://www.sennza.com.au/insilico-medicine-lists-on-hong-kong-stock-exchange-showing-ai-drug-discovery-momentum-with-2025s-largest-hong-kong-biotech-ipo/",
+          "asOf": "2026-12"
+        }
+      ]
+    }
+  ]
+}
