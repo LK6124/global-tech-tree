@@ -735,6 +735,745 @@
           "asOf": "2026-12"
         }
       ]
+    },
+    {
+      "id": "bc-electrode",
+      "name": "脑机接口电极",
+      "nameEn": "BCI Electrodes (Flexible / Silicon / ECoG)",
+      "layer": "L1",
+      "status": "core",
+      "chokepoint": 3,
+      "hub": false,
+      "summary": "植入式与非侵入式脑机接口的神经电极，涵盖柔性微丝、硅基 Utah 阵列、ECoG 皮层电极、深部电极与神经袖套，直接决定通道密度、信噪比与长期生物相容性，是侵入式 BCI 的信号入口。",
+      "why": "电极决定通道数与植入创伤，是侵入式 BCI 信号质量与长期稳定性的第一卡点；国产超柔性电极正处临床追赶期。",
+      "metrics": [
+        {
+          "label": "全球 BCI 市场（2026E）",
+          "value": "约 14 亿美元，2031E 约 22.6 亿美元（Mordor Intelligence）"
+        },
+        {
+          "label": "Neuralink 植入患者",
+          "value": "约 21 例（2026-10 报道）"
+        },
+        {
+          "label": "国产超柔性电极临床",
+          "value": "阶梯医疗 2025-03 完成中国首例侵入式 BCI 临床试验"
+        },
+        {
+          "label": "单植入体通道数",
+          "value": "Neuralink N1 约 1024 通道；脑虎 256 导柔性电极（公司口径）"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Neuralink receives FDA approval to launch LINK Pivotal Study",
+          "url": "https://neuralink.com/updates/neuralink-receives-fda-approval-to-launch-link-pivotal-study/",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "Blackrock Neurotech Utah Array 产品页",
+          "url": "https://blackrockneurotech.com/products/utah-array/",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "Paradromics Receives FDA Approval for Connect-One Clinical Study",
+          "url": "https://paradromics.com/news/paradromics-receives-fda-approval-for-the-connect-one-clinical-study-with-the-connexus-brain-computer-interface/",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "受试者已能用意念玩游戏——上海首例超柔性微创植入（上海市政府）",
+          "url": "https://www.shanghai.gov.cn/nw4411/20250511/0f79d0d747174361bc3566946a4f7c57.html",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "脑虎科技新闻",
+          "url": "https://www.neuroxess.com/news/",
+          "asOf": "2026-12"
+        }
+      ]
+    },
+    {
+      "id": "bc-afe",
+      "name": "脑电采集模拟前端与低功耗 SoC",
+      "nameEn": "BCI Analog Front-End (AFE) & Low-Power SoC",
+      "layer": "L1",
+      "status": "key",
+      "chokepoint": 3,
+      "hub": false,
+      "summary": "脑电采集模拟前端（AFE）与低功耗无线 SoC，负责微伏级神经信号的放大、滤波、模数转换与无线传输，决定通道数、噪声与功耗上限，是高通道侵入式与非侵入式 BCI 的芯片级卡点。",
+      "why": "AFE 决定通道数、功耗与噪声上限，是高通道 BCI 的芯片级卡点，国产专用 AFE 仍处早期。",
+      "metrics": [
+        {
+          "label": "全球 BCI 芯片市场（2025）",
+          "value": "约 9220 万美元（Fortune Business Insights，媒体引述）"
+        },
+        {
+          "label": "Intan 记录系统",
+          "value": "RHD 系列支持 512/1024 通道记录控制器（公司官网）"
+        },
+        {
+          "label": "暖芯迦视觉 BCI 芯片",
+          "value": "约 320 通道（公司口径，与中国眼谷合作）"
+        },
+        {
+          "label": "全球 BCI 市场（2026E）",
+          "value": "约 14 亿美元（Mordor Intelligence）"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Intan Technologies 官网（RHD Recording System）",
+          "url": "https://www.intantech.com/",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "暖芯迦：联手中国眼谷研发高分辨率视觉脑机接口（电子工程专辑）",
+          "url": "https://www.eet-china.com/mp/a393864.html",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "聚焦脑机接口产业创新，暖芯迦亮相 2026 脑机接口大会",
+          "url": "https://www.publicnow.com/view/99979241CC5244FAC3937C5C1995AB2931130B26",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "Analog Devices 官网",
+          "url": "https://www.analog.com/cn/index.html",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "Texas Instruments 官网",
+          "url": "https://www.ti.com/",
+          "asOf": "2026-12"
+        }
+      ]
+    },
+    {
+      "id": "bc-implant-pkg",
+      "name": "植入体封装与无线供电",
+      "nameEn": "Implant Packaging, Biocompatible Encapsulation & Wireless Power",
+      "layer": "L1",
+      "status": "key",
+      "chokepoint": 3,
+      "hub": false,
+      "summary": "植入体气密封装、生物相容封装与无线供电/通信模块，保护电极、芯片与电池免受体液腐蚀，并实现经皮能量与数据传输，决定植入体寿命、体积与长期安全性。",
+      "why": "气密封装与无线供电决定植入体寿命与安全性，是植入式 BCI 与 IPG 从实验室走向量产的工程卡点。",
+      "metrics": [
+        {
+          "label": "封装工程要求",
+          "value": "有源植入物需达氦漏率级气密与 5-10 年级寿命（工程口径，估）"
+        },
+        {
+          "label": "全球 BCI 市场（2026E）",
+          "value": "约 14 亿美元（Mordor Intelligence）"
+        },
+        {
+          "label": "中国 BCI 融资（2026Q1）",
+          "value": "17 起、约 38.03 亿元（报道）"
+        },
+        {
+          "label": "全球 BCI 市场（2031E）",
+          "value": "约 22.6 亿美元（Mordor Intelligence）"
+        }
+      ],
+      "sources": [
+        {
+          "title": "肖特 SCHOTT：用于植入式设备的定制化封装",
+          "url": "https://www.schott.com/zh-cn/markets/health/implants",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "Heraeus Medical 官网",
+          "url": "https://www.heraeus-medical.com/en-us/",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "Neuralink 官网",
+          "url": "https://neuralink.com/",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "脑虎科技新闻",
+          "url": "https://www.neuroxess.com/news/",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "Brain Computer Interface Market（Mordor Intelligence）",
+          "url": "https://www.mordorintelligence.com/industry-reports/brain-computer-interface-market",
+          "asOf": "2026-12"
+        }
+      ]
+    },
+    {
+      "id": "bc-ipg",
+      "name": "植入式脉冲发生器 IPG",
+      "nameEn": "Implantable Pulse Generator (IPG)",
+      "layer": "L1",
+      "status": "core",
+      "chokepoint": 3,
+      "hub": false,
+      "summary": "植入式脉冲发生器（IPG）是神经调控系统的心脏，集成电池、刺激发生电路、无线程控与感知模块，与电极导线共同组成 DBS、SCS 等植入式刺激系统，决定刺激精度与续航。",
+      "why": "IPG 是神经调控的刺激执行终端，全球由美敦力、波士顿科学、雅培主导，国产替代正由品驰、景昱向多适应症延伸。",
+      "metrics": [
+        {
+          "label": "全球 DBS 器械市场（2025）",
+          "value": "约 14.3 亿美元；2026E 约 15.8 亿美元（Mordor Intelligence）"
+        },
+        {
+          "label": "全球 DBS 器械市场（2031E）",
+          "value": "约 25.6 亿美元，CAGR 约 10.2%（Mordor Intelligence）"
+        },
+        {
+          "label": "景昱医疗双靶点 DBS",
+          "value": "2025-12 获 NMPA 批准上市（成瘾防复发）"
+        },
+        {
+          "label": "品驰医疗",
+          "value": "国产脑起搏器产业化代表，2009 年起获北京市科委持续支持（清华大学）"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Deep Brain Stimulation Devices Market（Mordor Intelligence）",
+          "url": "https://www.mordorintelligence.com/industry-reports/deep-brain-stimulation-devices-market",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "植入式脑深部神经刺激系统获批上市（国家药监局）",
+          "url": "https://www.nmpa.gov.cn/directory/web/nmpa/zhuanti/zt2023/ypgzhlfzh/shypqxgg/ggjzcx/20251215172742101.html",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "填补空白！景昱医疗创新产品获批上市（苏州工业园区）",
+          "url": "https://www.sipac.gov.cn/szgyyqscjgj/gzdt/202512/509a415f1cd54f60a56e811bf262326d.shtml",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "企业样本篇｜品驰医疗：让中国人用上自己的脑起搏器（新华网）",
+          "url": "https://www.news.cn/fortune/20250711/f653a7b3f9014106820deaa3b2959f22/c.html",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "品驰医疗官网",
+          "url": "https://www.pinsmedical.com/",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "Boston Scientific Deep Brain Stimulation System",
+          "url": "https://www.bostonscientific.com/en-US/medical-specialties/neurological-surgery/deep-brain-stimulation-system.html",
+          "asOf": "2026-12"
+        }
+      ]
+    },
+    {
+      "id": "bc-surgery-robot",
+      "name": "神经外科手术机器人与立体定向",
+      "nameEn": "Neurosurgical Robots & Stereotactic Navigation",
+      "layer": "L1",
+      "status": "key",
+      "chokepoint": 2,
+      "hub": false,
+      "summary": "神经外科手术机器人与立体定向导航系统，融合 3D 结构光、光学追踪与术前影像规划，实现深部电极、DBS 电极与 BCI 植入体的亚毫米级精准定位，是侵入式 BCI 手术落地的关键装备。",
+      "why": "电极植入精度直接决定疗效与手术安全，神外手术机器人是侵入式 BCI 与 DBS 规模化的手术入口，国产已实现双认证。",
+      "metrics": [
+        {
+          "label": "华科精准 Sinobot XI",
+          "value": "2023-06 获 FDA 510(k)，首款 NMPA+FDA 双认证国产神外手术机器人"
+        },
+        {
+          "label": "柏惠维康",
+          "value": "4 款手术机器人获 NMPA 认证（公司口径）"
+        },
+        {
+          "label": "全球 BCI 市场（2026E）",
+          "value": "约 14 亿美元（Mordor Intelligence）"
+        }
+      ],
+      "sources": [
+        {
+          "title": "华科精准全球首款 3D 结构光手术机器人获 FDA 批准",
+          "url": "https://sinovationmed.com/news/42.html?lang=zh-cn",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "金字塔上的皇冠，看京籍手术机器人（北京市科委）",
+          "url": "https://www.ncsti.gov.cn/kjdt/xwjj/202506/t20250620_208299.html",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "Brainlab Cranial Navigation",
+          "url": "https://www.brainlab.com/surgery-products/overview-neurosurgery-products/cranial-navigation/",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "柏惠维康官网",
+          "url": "https://www.remebot.com.cn/",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "国产神外手术机器人迎来高光时刻，第一股要来了（36氪）",
+          "url": "https://m.36kr.com/p/3879513905492232",
+          "asOf": "2026-12"
+        }
+      ]
+    },
+    {
+      "id": "bc-seq-instrument",
+      "name": "测序仪与单细胞平台",
+      "nameEn": "Sequencing Instruments & Single-Cell Platforms",
+      "layer": "L1",
+      "status": "core",
+      "chokepoint": 3,
+      "hub": false,
+      "summary": "高通量测序仪与单细胞平台，涵盖边合成边测序仪、单分子实时测序与纳米孔测序，以及单细胞和空间组学平台，是基因组学、细胞治疗与 AI 制药数据生产的核心设备。",
+      "why": "测序仪是生命科学数据生产的入口，Illumina 主导，华大智造与 ONT、PacBio 差异化竞争，装机决定下游试剂与数据生态。",
+      "metrics": [
+        {
+          "label": "全球 DNA 测序市场（2026E）",
+          "value": "约 168.9 亿美元，2035E 约 573.9 亿美元（Precedence Research）"
+        },
+        {
+          "label": "Illumina 2025 营收",
+          "value": "约 43.4 亿美元（公司财报）"
+        },
+        {
+          "label": "华大智造",
+          "value": "2026Q1 营收同比约 +25%（公司投资者开放日）"
+        },
+        {
+          "label": "10x Genomics 2026Q3 营收",
+          "value": "约 1.51 亿美元（公司财报）"
+        }
+      ],
+      "sources": [
+        {
+          "title": "DNA Sequencing Market（Precedence Research）",
+          "url": "https://www.precedenceresearch.com/dna-sequencing-market",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "Illumina 官网",
+          "url": "https://www.illumina.com/",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "华大智造投资者开放日资讯",
+          "url": "https://www.mgi-tech.com/mgi-news/1290.html",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "10x Genomics Reports Third Quarter 2026 Financial Results",
+          "url": "https://investors.10xgenomics.com/news/news-details/2026/10x-Genomics-Reports-Third-Quarter-2026-Financial-Results/default.aspx",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "ONT Interim Results for the Six Months Ended 30 June 2026",
+          "url": "https://nanoporetech.com/api/assets/f/196663/x/98971d7bea/ont-interim-results-for-the-six-months-ended-30-june-2026-rns.pdf",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "Illumina raises 2026 guidance on strong Q1 NovaSeq X demand（GenomeWeb）",
+          "url": "https://www.genomeweb.com/sequencing/illumina-raises-2026-guidance-strong-q1-novaseqx-demand-clinical-consumables-sales/",
+          "asOf": "2026-12"
+        }
+      ]
+    },
+    {
+      "id": "bc-seq-chip",
+      "name": "测序芯片、流动池与酶试剂",
+      "nameEn": "Sequencing Flow Cells, Chips, Enzymes & Reagents",
+      "layer": "L1",
+      "status": "key",
+      "chokepoint": 3,
+      "hub": false,
+      "summary": "测序芯片、流动池、测序酶与荧光试剂、建库试剂等耗材，决定测序边际成本、读长上限与数据质量，是测序仪之外最具持续性的耗材侧卡点，也是国产替代的主战场。",
+      "why": "流动池、测序酶与荧光试剂决定测序边际成本与读长上限，是测序仪之外的耗材侧卡点，国产试剂替代空间大。",
+      "metrics": [
+        {
+          "label": "Illumina 2026Q2 营收",
+          "value": "约 11.59 亿美元，同比约 +9.5%（公司财报）"
+        },
+        {
+          "label": "Illumina NovaSeq X 装机",
+          "value": "2026Q1 约 80 台（公司财报）"
+        },
+        {
+          "label": "华大智造",
+          "value": "2026Q1 营收同比约 +25%，试剂价格企稳回升（公司口径）"
+        },
+        {
+          "label": "全球 DNA 测序市场（2026E）",
+          "value": "约 168.9 亿美元（Precedence Research）"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Illumina raises 2026 guidance on strong Q1 NovaSeq X demand（GenomeWeb）",
+          "url": "https://www.genomeweb.com/sequencing/illumina-raises-2026-guidance-strong-q1-novaseqx-demand-clinical-consumables-sales/",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "华大智造投资者开放日资讯",
+          "url": "https://www.mgi-tech.com/mgi-news/1290.html",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "Twist Bioscience 官网",
+          "url": "https://www.twistbioscience.com/",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "诺唯赞官网",
+          "url": "https://www.vazyme.com/",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "菲鹏生物官网",
+          "url": "https://www.faponbiotech.com/",
+          "asOf": "2026-12"
+        }
+      ]
+    },
+    {
+      "id": "bc-crispr-tool",
+      "name": "CRISPR 编辑工具（Cas 酶/碱基编辑器/先导编辑）",
+      "nameEn": "CRISPR Tools: Cas Enzymes, Base & Prime Editors",
+      "layer": "L1",
+      "status": "core",
+      "chokepoint": 3,
+      "hub": false,
+      "summary": "CRISPR-Cas 核酸酶、碱基编辑器、先导编辑与表观编辑等基因编辑工具，以及配套递送系统，决定编辑精度、脱靶率与体内应用可行性，是基因治疗与细胞治疗管线创新的源头工具层。",
+      "why": "编辑工具决定编辑精度与脱靶风险，是基因疗法与细胞工程的上游卡点，碱基编辑与先导编辑正进入临床验证期。",
+      "metrics": [
+        {
+          "label": "Beam Therapeutics 管线",
+          "value": "碱基编辑管线处于临床阶段，2026Q3 财报披露研发进展（公司公告）"
+        },
+        {
+          "label": "Editas Medicine",
+          "value": "2026Q2 财报披露多中心临床试验推进（公司公告）"
+        },
+        {
+          "label": "辉大基因 HG302",
+          "value": "DMD 首次人体研究结果发表于《Cell》（公司新闻）"
+        },
+        {
+          "label": "本导基因 BD-VLP",
+          "value": "类病毒体瞬时递送 CRISPR 等编辑工具（公司官网）"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Editas Medicine Gene Editing Pipeline",
+          "url": "https://www.editasmedicine.com/gene-editing-pipeline/",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "Beam Therapeutics Reports Third Quarter 2026 Financial Results",
+          "url": "https://investors.beamtx.com/news-releases/news-release-details/beam-therapeutics-reports-third-quarter-2026-financial-results",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "Beam Therapeutics Pipeline",
+          "url": "https://beamtx.com/pipeline/",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "辉大基因就 HG302-01 首次人体研究发布最新情况",
+          "url": "https://cn.huidagene.com/new/news/88",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "本导基因官网（BD-VLP 平台）",
+          "url": "https://www.bdgenetherapeutics.com/",
+          "asOf": "2026-12"
+        }
+      ]
+    },
+    {
+      "id": "bc-vector",
+      "name": "AAV/LNP 递送载体与 CDMO",
+      "nameEn": "AAV/LNP Delivery Vectors & CDMO",
+      "layer": "L1",
+      "status": "core",
+      "chokepoint": 3,
+      "hub": false,
+      "summary": "AAV 病毒载体与 LNP 递送载体的设计、工艺开发与 CDMO 生产，涵盖质粒、病毒包装、纯化与放行检测，决定基因治疗与 mRNA、细胞疗法的递送效率、成本与产能放量。",
+      "why": "AAV/LNP 载体产能与工艺是基因治疗与 mRNA 疗法成本放量的卡点，CDMO 产能稀缺且高度依赖工艺 know-how。",
+      "metrics": [
+        {
+          "label": "全球病毒载体制造市场（2026E）",
+          "value": "约 35.5 亿美元，2031E 约 90.2 亿美元，CAGR 约 20.5%（Mordor Intelligence）"
+        },
+        {
+          "label": "全球病毒载体 CDMO 市场（2025）",
+          "value": "约 11.9 亿美元，2034E 约 58.3 亿美元（DelveInsight）"
+        },
+        {
+          "label": "金斯瑞蓬勃生物 2026H1 收入",
+          "value": "约 6110 万美元，同比约 +34.2%（公司中期业绩）"
+        },
+        {
+          "label": "药明康德",
+          "value": "2025-02 向药明生基增资 5 亿元（媒体报道）"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Viral Vector Manufacturing Market（Mordor Intelligence）",
+          "url": "https://www.mordorintelligence.com/industry-reports/viral-vector-manufacturing-market",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "Viral Vector CDMO Market（DelveInsight）",
+          "url": "https://www.delveinsight.com/report-store/viral-vector-cdmo-market",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "金斯瑞生物科技 2026 年中期业绩",
+          "url": "https://www.genscript.com.cn/genscript-biotech-announces-2026-interim-results.html",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "Taysha Gene Therapies and Catalent Expand Strategic Partnership",
+          "url": "https://www.catalent.com/news/taysha-gene-therapies-and-catalent-expand-strategic-partnership-to-include-future-commercial",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "Lonza Viral Vectors Manufacturing Services (CDMO)",
+          "url": "https://www.lonza.com/specialized-modalities/cell-and-gene/viral-vectors",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "药明康德“回马枪”：5 亿元增资药明生基（21世纪经济报道）",
+          "url": "https://www.21jingji.com/article/20250219/herald/8d8725d785546bfeb41163c6435f07ea.html",
+          "asOf": "2026-12"
+        }
+      ]
+    },
+    {
+      "id": "bc-enzyme",
+      "name": "酶工程与底盘细胞",
+      "nameEn": "Enzyme Engineering & Chassis Cells",
+      "layer": "L2",
+      "status": "key",
+      "chokepoint": 2,
+      "hub": false,
+      "summary": "酶工程、菌株与底盘细胞设计，涵盖工业酶、测序与分子诊断用酶、生物催化酶及合成生物底盘细胞，是合成生物制造与生物医药试剂的上游催化与转化率决定环节。",
+      "why": "酶是合成生物制造的催化剂与成本核心，菌株与底盘细胞决定转化率与发酵经济性，Novonesis 等少数企业掌握核心酶库。",
+      "metrics": [
+        {
+          "label": "全球工业酶市场（2025）",
+          "value": "约 84.2 亿美元，2030E 约 120.1 亿美元，CAGR 约 7.3%（MarketsandMarkets）"
+        },
+        {
+          "label": "Novonesis 酶份额（2025）",
+          "value": "约 19%（Global Market Insights 口径）"
+        },
+        {
+          "label": "Codexis 2026Q2 营收",
+          "value": "约 1490 万美元（公司财报）"
+        },
+        {
+          "label": "蔚蓝生物 2025 前三季度营收",
+          "value": "约 10.16 亿元，同比约 +7.42%（报道）"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Industrial Enzymes Market（MarketsandMarkets）",
+          "url": "https://www.marketsandmarkets.com/Market-Reports/industrial-enzymes-market-237327836.html",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "诺和新元 Novonesis 中国官网",
+          "url": "https://www.novonesis.cn/",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "Codexis Reports Second Quarter 2026 Financial Results",
+          "url": "https://ir.codexis.com/news-events/press-releases/detail/452/codexis-reports-second-quarter-2026-financial-results",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "Novonesis 正式官宣成立（FoodTalks）",
+          "url": "https://www.foodtalks.cn/news/51311",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "蔚蓝生物官网",
+          "url": "http://www.vlandgroup.com/",
+          "asOf": "2026-12"
+        }
+      ]
+    },
+    {
+      "id": "bc-biofoundry",
+      "name": "生物铸造与发酵/生物反应器",
+      "nameEn": "Biofoundry, Fermentation & Bioreactors",
+      "layer": "L2",
+      "status": "core",
+      "chokepoint": 2,
+      "hub": false,
+      "summary": "生物铸造厂（biofoundry）与发酵、生物反应器平台，集成自动化菌株构建、高通量筛选、发酵放大与纯化，是合成生物与生物药从实验室走向吨级量产的制造底座。",
+      "why": "生物铸造与发酵放大决定合成生物产品的成本与良率，是菌株到商业化的制造卡点，生物反应器与 CDMO 产能是关键。",
+      "metrics": [
+        {
+          "label": "全球生物药 CDMO 市场（2025）",
+          "value": "约 253 亿美元，2026E 约 271 亿美元（Mordor Intelligence 口径，媒体引述）"
+        },
+        {
+          "label": "Sartorius 2025 营收",
+          "value": "约 35 亿欧元，同比约 +7.6%（公司口径）"
+        },
+        {
+          "label": "华恒生物",
+          "value": "2026 年推进港股 IPO 募资扩产（媒体报道）"
+        },
+        {
+          "label": "金斯瑞 2025 持续经营收入",
+          "value": "约 9.60 亿美元，同比约 +61.4%（公司业绩）"
+        }
+      ],
+      "sources": [
+        {
+          "title": "药明生物官网",
+          "url": "https://www.wuxibiologics.com.cn/",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "金斯瑞生物科技 2026 年中期业绩",
+          "url": "https://www.genscript.com.cn/genscript-biotech-announces-2026-interim-results.html",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "赛多利斯 Sartorius 中国官网",
+          "url": "https://www.sartorius.com.cn/",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "财说｜华恒生物港股 IPO 背后（界面新闻）",
+          "url": "https://www.jiemian.com/article/14511215.html",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "Thermo Fisher 官网",
+          "url": "https://www.thermofisher.com/",
+          "asOf": "2026-12"
+        }
+      ]
+    },
+    {
+      "id": "bc-dbs",
+      "name": "脑深部电刺激 DBS 与神经调控",
+      "nameEn": "Deep Brain Stimulation (DBS) & Neuromodulation",
+      "layer": "L3",
+      "status": "key",
+      "chokepoint": 2,
+      "hub": false,
+      "summary": "脑深部电刺激（DBS）与神经调控疗法，通过植入电极对丘脑底核等靶点进行高频或自适应电刺激，治疗帕金森病、特发性震颤、癫痫及难治性抑郁与成瘾，是商业化最成熟的植入式神经调控应用。",
+      "why": "DBS 是当前商业化最成熟的植入式神经调控疗法，闭环与感知型 IPG、适应症拓展正在打开新的增长空间。",
+      "metrics": [
+        {
+          "label": "全球 DBS 器械市场（2025）",
+          "value": "约 14.3 亿美元；2026E 约 15.8 亿美元（Mordor Intelligence）"
+        },
+        {
+          "label": "全球 DBS 器械市场（2031E）",
+          "value": "约 25.6 亿美元，CAGR 约 10.2%（Mordor Intelligence）"
+        },
+        {
+          "label": "全球 DBS 市场（2025，GMI 口径）",
+          "value": "约 16.5 亿美元（Global Market Insights）"
+        },
+        {
+          "label": "景昱医疗双靶点 DBS",
+          "value": "2025-12 获 NMPA 批准（成瘾防复发）"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Deep Brain Stimulation Devices Market（Mordor Intelligence）",
+          "url": "https://www.mordorintelligence.com/industry-reports/deep-brain-stimulation-devices-market",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "Deep Brain Stimulation Devices Market Size & Share（Global Market Insights）",
+          "url": "https://www.gminsights.com/industry-analysis/deep-brain-stimulation-devices-market",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "Global Deep Brain Stimulation Market Report 2024-2029（Business Wire）",
+          "url": "https://www.businesswire.com/news/home/20240708635530/en/Global-Deep-Brain-Stimulation-Market-Report-2024-2029---Boston-Scientific-Medtronic-and-Abbott-Continue-their-Market-Dominance---ResearchAndMarkets.com",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "Boston Scientific Deep Brain Stimulation System",
+          "url": "https://www.bostonscientific.com/en-US/medical-specialties/neurological-surgery/deep-brain-stimulation-system.html",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "植入式脑深部神经刺激系统获批上市（国家药监局）",
+          "url": "https://www.nmpa.gov.cn/directory/web/nmpa/zhuanti/zt2023/ypgzhlfzh/shypqxgg/ggjzcx/20251215172742101.html",
+          "asOf": "2026-12"
+        }
+      ]
+    },
+    {
+      "id": "bc-rehab",
+      "name": "康复机器人、外骨骼与 BCI 康复",
+      "nameEn": "Rehabilitation Robots, Exoskeletons & BCI Rehab",
+      "layer": "L3",
+      "status": "key",
+      "chokepoint": 1,
+      "hub": false,
+      "summary": "康复机器人、外骨骼与 BCI 康复训练系统，面向脑卒中、脊髓损伤与神经退行性疾病患者，通过主动或被动训练与神经反馈促进神经可塑性，是 BCI 最快兑现商业化的应用场景之一。",
+      "why": "康复是 BCI 与神经调控较易兑现的场景，外骨骼与康复机器人已形成医院和居家市场，BCI 康复闭环正打开增量。",
+      "metrics": [
+        {
+          "label": "全球康复机器人市场（2025）",
+          "value": "约 4.98 亿美元（Fortune Business Insights 口径，媒体引述）"
+        },
+        {
+          "label": "翔宇医疗 2025Q3 营收",
+          "value": "约 1.78 亿元，同比约 +5.5%（公司三季报）"
+        },
+        {
+          "label": "Ekso Bionics 2025Q3 营收",
+          "value": "约 420 万美元，同比约 +2%（公司财报）"
+        },
+        {
+          "label": "程天科技",
+          "value": "约 600 家合作医院、累计约 62 万人次服务（公司口径）"
+        }
+      ],
+      "sources": [
+        {
+          "title": "翔宇医疗：前三季度营收同比增长 6%，脑机接口布局打开增长新空间（东方财富）",
+          "url": "https://wap.eastmoney.com/a/202510313552073310.html",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "傅利叶智能深度解析：从医疗康复到具身智能的双轮驱动",
+          "url": "https://www.aibangbots.com/a/5720",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "程天科技完成 B 轮近亿元融资，加速具身智能外骨骼的全球布局",
+          "url": "https://www.lanchivc.com/8096/",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "Ekso Bionics Reports Third Quarter 2025 Financial Results",
+          "url": "https://ir.chronoscale.com/press-releases/detail/784/ekso-bionics-reports-third-quarter-2025-financial-results",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "程天科技官网",
+          "url": "https://www.roboct.com/",
+          "asOf": "2026-12"
+        }
+      ]
     }
   ],
   "companies": [
@@ -773,7 +1512,10 @@
         "bc-bci-chip",
         "bc-bci-surgery",
         "bc-bci-invasive",
-        "bc-bci-ai"
+        "bc-bci-ai",
+        "bc-electrode",
+        "bc-afe",
+        "bc-implant-pkg"
       ],
       "sources": [
         {
@@ -921,7 +1663,8 @@
       ],
       "nodes": [
         "bc-bci-chip",
-        "bc-bci-invasive"
+        "bc-bci-invasive",
+        "bc-electrode"
       ],
       "sources": [
         {
@@ -960,7 +1703,10 @@
       ],
       "nodes": [
         "bc-bci-surgery",
-        "bc-bci-app"
+        "bc-bci-app",
+        "bc-ipg",
+        "bc-dbs",
+        "bc-surgery-robot"
       ],
       "sources": [
         {
@@ -994,7 +1740,9 @@
         }
       ],
       "nodes": [
-        "bc-bci-app"
+        "bc-bci-app",
+        "bc-ipg",
+        "bc-dbs"
       ],
       "sources": [
         {
@@ -1037,7 +1785,9 @@
         }
       ],
       "nodes": [
-        "bc-bci-app"
+        "bc-bci-app",
+        "bc-ipg",
+        "bc-dbs"
       ],
       "sources": [
         {
@@ -1160,7 +1910,9 @@
         "bc-bci-chip",
         "bc-bci-surgery",
         "bc-bci-invasive",
-        "bc-bci-ai"
+        "bc-bci-ai",
+        "bc-electrode",
+        "bc-implant-pkg"
       ],
       "sources": [
         {
@@ -1209,7 +1961,9 @@
       "nodes": [
         "bc-bci-chip",
         "bc-bci-surgery",
-        "bc-bci-invasive"
+        "bc-bci-invasive",
+        "bc-electrode",
+        "bc-implant-pkg"
       ],
       "sources": [
         {
@@ -1265,7 +2019,9 @@
         "bc-bci-invasive",
         "bc-bci-noninvasive",
         "bc-bci-app",
-        "bc-bci-ai"
+        "bc-bci-ai",
+        "bc-electrode",
+        "bc-afe"
       ],
       "sources": [
         {
@@ -1347,7 +2103,9 @@
         }
       ],
       "nodes": [
-        "bc-seq"
+        "bc-seq",
+        "bc-seq-instrument",
+        "bc-seq-chip"
       ],
       "sources": [
         {
@@ -1390,7 +2148,9 @@
         }
       ],
       "nodes": [
-        "bc-seq"
+        "bc-seq",
+        "bc-seq-instrument",
+        "bc-seq-chip"
       ],
       "sources": [
         {
@@ -1428,7 +2188,8 @@
         }
       ],
       "nodes": [
-        "bc-seq"
+        "bc-seq",
+        "bc-seq-instrument"
       ],
       "sources": [
         {
@@ -1462,7 +2223,9 @@
         }
       ],
       "nodes": [
-        "bc-seq"
+        "bc-seq",
+        "bc-seq-instrument",
+        "bc-biofoundry"
       ],
       "sources": [
         {
@@ -1535,7 +2298,8 @@
         }
       ],
       "nodes": [
-        "bc-seq"
+        "bc-seq",
+        "bc-seq-instrument"
       ],
       "sources": [
         {
@@ -1579,7 +2343,8 @@
       ],
       "nodes": [
         "bc-seq",
-        "bc-synthbio"
+        "bc-synthbio",
+        "bc-seq-chip"
       ],
       "sources": [
         {
@@ -1627,7 +2392,9 @@
         }
       ],
       "nodes": [
-        "bc-seq"
+        "bc-seq",
+        "bc-seq-instrument",
+        "bc-seq-chip"
       ],
       "sources": [
         {
@@ -1665,7 +2432,8 @@
         }
       ],
       "nodes": [
-        "bc-gene-edit"
+        "bc-gene-edit",
+        "bc-crispr-tool"
       ],
       "sources": [
         {
@@ -1702,7 +2470,8 @@
         }
       ],
       "nodes": [
-        "bc-gene-edit"
+        "bc-gene-edit",
+        "bc-crispr-tool"
       ],
       "sources": [
         {
@@ -1740,7 +2509,8 @@
         }
       ],
       "nodes": [
-        "bc-gene-edit"
+        "bc-gene-edit",
+        "bc-crispr-tool"
       ],
       "sources": [
         {
@@ -2318,7 +3088,8 @@
       ],
       "nodes": [
         "bc-cell-therapy",
-        "bc-synthbio"
+        "bc-synthbio",
+        "bc-vector"
       ],
       "sources": [
         {
@@ -2362,7 +3133,8 @@
       ],
       "nodes": [
         "bc-cell-therapy",
-        "bc-ai-drug"
+        "bc-ai-drug",
+        "bc-vector"
       ],
       "sources": [
         {
@@ -2405,7 +3177,8 @@
       ],
       "nodes": [
         "bc-synthbio",
-        "bc-cell-therapy"
+        "bc-cell-therapy",
+        "bc-biofoundry"
       ],
       "sources": [
         {
@@ -2652,7 +3425,9 @@
         }
       ],
       "nodes": [
-        "bc-synthbio"
+        "bc-synthbio",
+        "bc-enzyme",
+        "bc-biofoundry"
       ],
       "sources": [
         {
@@ -2758,7 +3533,9 @@
         }
       ],
       "nodes": [
-        "bc-synthbio"
+        "bc-synthbio",
+        "bc-enzyme",
+        "bc-biofoundry"
       ],
       "sources": [
         {
@@ -2800,7 +3577,9 @@
         }
       ],
       "nodes": [
-        "bc-synthbio"
+        "bc-synthbio",
+        "bc-enzyme",
+        "bc-biofoundry"
       ],
       "sources": [
         {
@@ -2838,7 +3617,8 @@
         }
       ],
       "nodes": [
-        "bc-bci-surgery"
+        "bc-bci-surgery",
+        "bc-surgery-robot"
       ],
       "sources": [
         {
@@ -2878,7 +3658,8 @@
       ],
       "nodes": [
         "bc-bci-noninvasive",
-        "bc-bci-app"
+        "bc-bci-app",
+        "bc-rehab"
       ],
       "sources": [
         {
@@ -2913,12 +3694,1099 @@
       ],
       "nodes": [
         "bc-bci-noninvasive",
-        "bc-bci-app"
+        "bc-bci-app",
+        "bc-rehab"
       ],
       "sources": [
         {
           "title": "Xiangyu Medical 官网",
           "url": "https://www.xyyl.com/",
+          "asOf": "2026-12"
+        }
+      ]
+    },
+    {
+      "id": "co-paradromics",
+      "name": "Paradromics",
+      "nameEn": "Paradromics",
+      "ticker": "未上市",
+      "exchange": "未上市",
+      "hq": "美国 德州奥斯汀",
+      "founded": "2015",
+      "website": "https://paradromics.com/",
+      "role": "侵入式高带宽 BCI 接口开发商",
+      "strength": "以 Connexus 高带宽脑机接口与 Connect-One 临床研究为核心，主打高通道神经信号记录与语言运动解码，获 FDA IDE 批准扩大受试者招募，走“高数据率”差异化路线。",
+      "focus": "2025-2026 推进 Connect-One 临床研究扩容与 Connexus 植入体工程化，瞄准语言解码与高带宽数据接口商业化。",
+      "products": [
+        "Connexus BCI",
+        "Connect-One 临床研究"
+      ],
+      "metrics": [
+        {
+          "label": "临床进展",
+          "value": "Connect-One 获 FDA IDE 批准（2026 报道）"
+        }
+      ],
+      "nodes": [
+        "bc-electrode",
+        "bc-bci-invasive",
+        "bc-implant-pkg"
+      ],
+      "sources": [
+        {
+          "title": "Paradromics Receives FDA Approval for Connect-One Clinical Study",
+          "url": "https://paradromics.com/news/paradromics-receives-fda-approval-for-the-connect-one-clinical-study-with-the-connexus-brain-computer-interface/",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "Paradromics gets FDA nod to expand brain implant study recruitment（MobiHealthNews）",
+          "url": "https://www.mobihealthnews.com/news/paradromics-gets-fda-nod-expand-brain-implant-study-recruitment",
+          "asOf": "2026-12"
+        }
+      ]
+    },
+    {
+      "id": "co-intan",
+      "name": "Intan Technologies",
+      "nameEn": "Intan Technologies",
+      "ticker": "未上市",
+      "exchange": "未上市",
+      "hq": "美国 加州洛杉矶",
+      "founded": "未披露",
+      "website": "https://www.intantech.com/",
+      "role": "神经电生理芯片与记录系统供应商",
+      "strength": "RHD 系列芯片集成放大、滤波与 ADC，RHS 系列支持刺激，配合 512/1024 通道记录控制器与开源软件，是科研与植入式 BCI 广泛采用的商用 AFE 方案之一。",
+      "focus": "持续迭代 RHD/RHS 芯片与高通道记录系统，服务脑机接口、神经调控与电生理科研客户。",
+      "products": [
+        "RHD Recording System",
+        "RHS Stimulation System",
+        "RHD2000 系列芯片"
+      ],
+      "metrics": [
+        {
+          "label": "记录通道",
+          "value": "支持 512/1024 通道记录控制器（公司官网）"
+        }
+      ],
+      "nodes": [
+        "bc-afe"
+      ],
+      "sources": [
+        {
+          "title": "Intan Technologies 官网",
+          "url": "https://www.intantech.com/",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "Intan Downloads（RHD/RHS 系统文档）",
+          "url": "https://intantech.com/downloads.html",
+          "asOf": "2026-12"
+        }
+      ]
+    },
+    {
+      "id": "co-nanochap",
+      "name": "暖芯迦",
+      "nameEn": "Nanochap",
+      "ticker": "未上市",
+      "exchange": "未上市",
+      "hq": "中国 杭州",
+      "founded": "2014",
+      "website": "https://www.nanochap.cn/",
+      "role": "脑机接口芯片与神经生物芯片",
+      "strength": "国内最早从事视觉脑机接口技术开发的公司之一，自研约 320 通道高分辨率脑机接口芯片并与高密度微电极矩阵结合，获国家级专精特新“小巨人”认定。",
+      "focus": "2025-2026 围绕视觉脑机接口与神经生物芯片推进关键芯片、系统集成与应用验证，联手中国眼谷拓展视觉重建。",
+      "products": [
+        "320 通道 BCI 芯片",
+        "视觉脑机接口系统"
+      ],
+      "metrics": [
+        {
+          "label": "视觉 BCI 芯片通道",
+          "value": "约 320 通道（公司口径）"
+        }
+      ],
+      "nodes": [
+        "bc-afe",
+        "bc-bci-invasive"
+      ],
+      "sources": [
+        {
+          "title": "暖芯迦：联手中国眼谷研发高分辨率视觉脑机接口（电子工程专辑）",
+          "url": "https://www.eet-china.com/mp/a393864.html",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "聚焦脑机接口产业创新，暖芯迦亮相 2026 脑机接口大会",
+          "url": "https://www.publicnow.com/view/99979241CC5244FAC3937C5C1995AB2931130B26",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "暖芯迦官网",
+          "url": "https://www.nanochap.cn/",
+          "asOf": "2026-12"
+        }
+      ]
+    },
+    {
+      "id": "co-heraeus-medical",
+      "name": "贺利氏医疗",
+      "nameEn": "Heraeus Medical",
+      "ticker": "未上市",
+      "exchange": "未上市",
+      "hq": "德国 哈瑙",
+      "founded": "1851",
+      "website": "https://www.heraeus-medical.com/en-us/",
+      "role": "植入级材料与有源植入物封装/供电",
+      "strength": "贺利氏集团医疗业务，提供植入级贵金属、陶瓷与玻璃封装及无线供电、传感器组件，长期服务心脏起搏器与神经刺激器等有源植入物客户。",
+      "focus": "推进更小型化、长寿命的植入体封装与无线供电组件，对接神经调控与 BCI 植入体客户。",
+      "products": [
+        "植入级封装",
+        "无线供电组件",
+        "医疗特种材料"
+      ],
+      "metrics": [
+        {
+          "label": "集团历史",
+          "value": "贺利氏集团成立于 1851 年（公司口径）"
+        }
+      ],
+      "nodes": [
+        "bc-implant-pkg"
+      ],
+      "sources": [
+        {
+          "title": "Heraeus Medical 官网",
+          "url": "https://www.heraeus-medical.com/en-us/",
+          "asOf": "2026-12"
+        }
+      ]
+    },
+    {
+      "id": "co-schott",
+      "name": "肖特",
+      "nameEn": "SCHOTT AG",
+      "ticker": "未上市",
+      "exchange": "未上市",
+      "hq": "德国 美因茨",
+      "founded": "1884",
+      "website": "https://www.schott.com/zh-cn/markets/health/implants",
+      "role": "特种玻璃与有源植入体气密封装",
+      "strength": "为有源医疗植入装置提供定制小型化气密封装与特种玻璃馈通，具备耐体液腐蚀、氦漏率级气密与长期可靠性，是植入体封装核心供应商之一。",
+      "focus": "面向更小、更智能、超微创的有源植入体，推进定制化封装与玻璃-金属密封方案。",
+      "products": [
+        "植入体气密封装",
+        "玻璃馈通",
+        "特种玻璃"
+      ],
+      "metrics": [
+        {
+          "label": "封装定位",
+          "value": "有源植入体定制封装与特种玻璃（公司官网）"
+        }
+      ],
+      "nodes": [
+        "bc-implant-pkg"
+      ],
+      "sources": [
+        {
+          "title": "肖特 SCHOTT：用于植入式设备的定制化封装",
+          "url": "https://www.schott.com/zh-cn/markets/health/implants",
+          "asOf": "2026-12"
+        }
+      ]
+    },
+    {
+      "id": "co-microport-neurotech",
+      "name": "微创脑科学",
+      "nameEn": "MicroPort NeuroTech",
+      "ticker": "02172.HK",
+      "exchange": "HKEX",
+      "hq": "中国 上海",
+      "founded": "未披露",
+      "website": "https://www.medneurotech.com/",
+      "role": "神经介入与植入类神经器械平台",
+      "strength": "微创医疗旗下神经科学平台，覆盖神经介入通路与脑血管病器械，2022 年在港交所上市，并具备植入类神经器械的研发与供应链基础，向神经调控与 BCI 植入器件延伸。",
+      "focus": "2025-2026 推进神经介入主业放量，并探索神经调控与脑机接口相关植入器械协同。",
+      "products": [
+        "神经介入器械",
+        "植入类神经器械"
+      ],
+      "metrics": [
+        {
+          "label": "上市地",
+          "value": "港交所 02172.HK"
+        }
+      ],
+      "nodes": [
+        "bc-implant-pkg"
+      ],
+      "sources": [
+        {
+          "title": "微创脑科学官网",
+          "url": "https://www.medneurotech.com/",
+          "asOf": "2026-12"
+        }
+      ]
+    },
+    {
+      "id": "co-pins-medical",
+      "name": "品驰医疗",
+      "nameEn": "PINS Medical",
+      "ticker": "未上市",
+      "exchange": "未上市",
+      "hq": "中国 北京",
+      "founded": "2008",
+      "website": "https://www.pinsmedical.com/",
+      "role": "国产神经调控（脑起搏器）龙头",
+      "strength": "清华大学产学研孵化，国产脑起搏器（DBS）及迷走神经刺激、骶神经刺激等神经调控产品供应商，打破进口垄断，覆盖 DBS、VNS、SCS 多适应症。",
+      "focus": "2025-2026 推进脑起搏器适应症拓展与国产神经调控装机，向闭环刺激与无线程控方向迭代。",
+      "products": [
+        "脑起搏器 DBS",
+        "迷走神经刺激器 VNS",
+        "骶神经刺激器"
+      ],
+      "metrics": [
+        {
+          "label": "产业化",
+          "value": "2009 年起获北京市科委持续支持（清华大学）"
+        }
+      ],
+      "nodes": [
+        "bc-ipg",
+        "bc-dbs"
+      ],
+      "sources": [
+        {
+          "title": "品驰医疗官网",
+          "url": "https://www.pinsmedical.com/",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "企业样本篇｜品驰医疗：让中国人用上自己的脑起搏器（新华网）",
+          "url": "https://www.news.cn/fortune/20250711/f653a7b3f9014106820deaa3b2959f22/c.html",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "国产脑起搏器的产业化之路（清华大学）",
+          "url": "https://www.tsinghua.edu.cn/info/1175/20314.htm",
+          "asOf": "2026-12"
+        }
+      ]
+    },
+    {
+      "id": "co-sceneray",
+      "name": "景昱医疗",
+      "nameEn": "SceneRay",
+      "ticker": "未上市",
+      "exchange": "未上市",
+      "hq": "中国 江苏苏州",
+      "founded": "2011",
+      "website": "https://www.sceneray.com/",
+      "role": "DBS 与神经调控创新企业",
+      "strength": "聚焦脑科学 DBS，帕金森病治疗 DBS 进入 NMPA 创新医疗器械绿色通道，2025-12 双靶点植入式脑深部神经刺激系统获批用于成瘾防复发，走精神与成瘾适应症差异化路线。",
+      "focus": "2025-2026 推进双靶点 DBS 成瘾防复发产品商业化，并拓展精神疾病与闭环神经调控管线。",
+      "products": [
+        "植入式脑深部神经刺激系统",
+        "双靶点 DBS"
+      ],
+      "metrics": [
+        {
+          "label": "双靶点 DBS",
+          "value": "2025-12 获 NMPA 批准上市"
+        }
+      ],
+      "nodes": [
+        "bc-ipg",
+        "bc-dbs"
+      ],
+      "sources": [
+        {
+          "title": "景昱医疗官网",
+          "url": "https://www.sceneray.com/",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "填补空白！景昱医疗创新产品获批上市（苏州工业园区）",
+          "url": "https://www.sipac.gov.cn/szgyyqscjgj/gzdt/202512/509a415f1cd54f60a56e811bf262326d.shtml",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "植入式脑深部神经刺激系统获批上市（国家药监局）",
+          "url": "https://www.nmpa.gov.cn/directory/web/nmpa/zhuanti/zt2023/ypgzhlfzh/shypqxgg/ggjzcx/20251215172742101.html",
+          "asOf": "2026-12"
+        }
+      ]
+    },
+    {
+      "id": "co-sinovation-medical",
+      "name": "华科精准",
+      "nameEn": "Sinovation Med",
+      "ticker": "未上市",
+      "exchange": "未上市",
+      "hq": "中国 北京",
+      "founded": "未披露",
+      "website": "https://sinovationmed.com/",
+      "role": "神经外科手术机器人与导航",
+      "strength": "国产神外手术机器人代表，SR1 为首款经国家创新医疗器械特别审批上市的神外手术机器人，Sinobot XI 3D 结构光机器人 2023-06 获 FDA 510(k)，实现 NMPA+FDA 双认证。",
+      "focus": "2025-2026 推进神外手术机器人与导航装机及资本市场进程，向 BCI 电极精准植入等场景延伸。",
+      "products": [
+        "神经外科手术机器人 SR1 系列",
+        "Sinobot XI",
+        "神外手术导航 NS1"
+      ],
+      "metrics": [
+        {
+          "label": "FDA 认证",
+          "value": "Sinobot XI 获 510(k)（2023-06）"
+        }
+      ],
+      "nodes": [
+        "bc-surgery-robot",
+        "bc-bci-surgery"
+      ],
+      "sources": [
+        {
+          "title": "华科精准全球首款 3D 结构光手术机器人获 FDA 批准",
+          "url": "https://sinovationmed.com/news/42.html?lang=zh-cn",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "金字塔上的皇冠，看京籍手术机器人（北京市科委）",
+          "url": "https://www.ncsti.gov.cn/kjdt/xwjj/202506/t20250620_208299.html",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "国产神外手术机器人迎来高光时刻，第一股要来了（36氪）",
+          "url": "https://m.36kr.com/p/3879513905492232",
+          "asOf": "2026-12"
+        }
+      ]
+    },
+    {
+      "id": "co-brainlab",
+      "name": "Brainlab",
+      "nameEn": "Brainlab",
+      "ticker": "未上市",
+      "exchange": "未上市",
+      "hq": "德国 慕尼黑",
+      "founded": "1989",
+      "website": "https://www.brainlab.com/",
+      "role": "神经导航与手术机器人",
+      "strength": "全球神经导航龙头，Cranial Navigation 与颅脑手术规划、术中影像及机器人定位系统广泛装机，是神经外科导航与立体定向的全球标准供应商之一。",
+      "focus": "2025-2026 推进图像引导手术与机器人定位、术中影像整合，服务神外精准植入与肿瘤、癫痫手术。",
+      "products": [
+        "Cranial Navigation",
+        "手术机器人",
+        "术中影像"
+      ],
+      "metrics": [
+        {
+          "label": "市场地位",
+          "value": "全球神外导航龙头（行业口径，估）"
+        }
+      ],
+      "nodes": [
+        "bc-surgery-robot",
+        "bc-bci-surgery"
+      ],
+      "sources": [
+        {
+          "title": "Brainlab Cranial Navigation",
+          "url": "https://www.brainlab.com/surgery-products/overview-neurosurgery-products/cranial-navigation/",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "Brainlab 官网",
+          "url": "https://www.brainlab.com/",
+          "asOf": "2026-12"
+        }
+      ]
+    },
+    {
+      "id": "co-vazyme",
+      "name": "诺唯赞",
+      "nameEn": "Vazyme",
+      "ticker": "688105.SH",
+      "exchange": "SSE 科创板",
+      "hq": "中国 江苏南京",
+      "founded": "2012",
+      "website": "https://www.vazyme.com/",
+      "role": "分子酶原料与分子诊断试剂",
+      "strength": "自主酶定向进化与蛋白表达平台，拥有约 1100 余种基因工程重组酶与近 3000 个终端产品，覆盖高通量测序建库、PCR/qPCR 与分子诊断原料，是国产测序试剂酶核心供应商之一。",
+      "focus": "2025-2026 推进 NGS 建库与分子诊断原料国产替代，拓展海外与生命科学服务。",
+      "products": [
+        "NGS 建库试剂",
+        "PCR/qPCR 酶",
+        "分子诊断原料"
+      ],
+      "metrics": [
+        {
+          "label": "重组酶种类",
+          "value": "约 1100 余种（公司口径）"
+        }
+      ],
+      "nodes": [
+        "bc-seq-chip"
+      ],
+      "sources": [
+        {
+          "title": "诺唯赞官网",
+          "url": "https://www.vazyme.com/",
+          "asOf": "2026-12"
+        }
+      ]
+    },
+    {
+      "id": "co-fapon-biotech",
+      "name": "菲鹏生物",
+      "nameEn": "Fapon Biotech",
+      "ticker": "未上市",
+      "exchange": "未上市",
+      "hq": "中国 广东深圳",
+      "founded": "2001",
+      "website": "https://www.faponbiotech.com/",
+      "role": "体外诊断试剂核心原料与 NGS 酶原料",
+      "strength": "国内体外诊断原料龙头，提供抗原抗体、酶与分子诊断原料及试剂解决方案，酶定向进化与规模化发酵能力向高通量测序酶及试剂原料延伸。",
+      "focus": "2025-2026 推进分子诊断与 NGS 原料布局，拓展开放仪器平台与全球客户。",
+      "products": [
+        "诊断酶与抗原抗体",
+        "NGS 试剂原料",
+        "试剂解决方案"
+      ],
+      "metrics": [
+        {
+          "label": "业务定位",
+          "value": "试剂核心原料与开放仪器平台（公司官网）"
+        }
+      ],
+      "nodes": [
+        "bc-seq-chip"
+      ],
+      "sources": [
+        {
+          "title": "菲鹏生物官网",
+          "url": "https://www.faponbiotech.com/",
+          "asOf": "2026-12"
+        }
+      ]
+    },
+    {
+      "id": "co-beam-therapeutics",
+      "name": "Beam Therapeutics",
+      "nameEn": "Beam Therapeutics",
+      "ticker": "BEAM",
+      "exchange": "NASDAQ",
+      "hq": "美国 马萨诸塞州剑桥",
+      "founded": "2017",
+      "website": "https://www.beamtx.com/",
+      "role": "碱基编辑工具与疗法先锋",
+      "strength": "以碱基编辑（CBE/ABE）为核心平台，拥有 BEAM-101、BEAM-102 等镰状细胞病与 β 地贫管线及肝脏、心血管编辑项目，2026Q3 财报披露临床与关键性开发推进。",
+      "focus": "2025-2026 推进 BEAM-101 等碱基编辑管线临床与注册路径，拓展体内编辑适应症。",
+      "products": [
+        "BEAM-101",
+        "碱基编辑器 CBE/ABE"
+      ],
+      "metrics": [
+        {
+          "label": "管线进展",
+          "value": "2026Q3 披露 BEAM-101 等临床数据计划"
+        }
+      ],
+      "nodes": [
+        "bc-crispr-tool",
+        "bc-gene-edit"
+      ],
+      "sources": [
+        {
+          "title": "Beam Therapeutics Reports Third Quarter 2026 Financial Results",
+          "url": "https://investors.beamtx.com/news-releases/news-release-details/beam-therapeutics-reports-third-quarter-2026-financial-results",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "Beam Therapeutics Pipeline",
+          "url": "https://beamtx.com/pipeline/",
+          "asOf": "2026-12"
+        }
+      ]
+    },
+    {
+      "id": "co-huida-gene",
+      "name": "辉大基因",
+      "nameEn": "HuidaGene",
+      "ticker": "未上市",
+      "exchange": "未上市",
+      "hq": "中国 上海",
+      "founded": "2018",
+      "website": "https://www.huidagene.com/",
+      "role": "新型基因编辑工具与体内基因治疗",
+      "strength": "聚焦 RNA 单碱基编辑、Cas12i/Cas13 等自主编辑工具与大 AAV 递送，HG302 杜氏肌营养不良基因编辑首次人体研究结果发表于《Cell》。",
+      "focus": "2025-2026 推进 HG302 等体内基因编辑管线临床与安全性评估，迭代自主编辑工具。",
+      "products": [
+        "HG302",
+        "RNA 单碱基编辑",
+        "大 AAV 递送"
+      ],
+      "metrics": [
+        {
+          "label": "临床进展",
+          "value": "HG302 FIM 结果发表于《Cell》（公司新闻）"
+        }
+      ],
+      "nodes": [
+        "bc-crispr-tool",
+        "bc-gene-edit"
+      ],
+      "sources": [
+        {
+          "title": "辉大基因就 HG302-01 首次人体研究发布最新情况",
+          "url": "https://cn.huidagene.com/new/news/88",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "辉大基因官网",
+          "url": "https://www.huidagene.com/",
+          "asOf": "2026-12"
+        }
+      ]
+    },
+    {
+      "id": "co-bdgene",
+      "name": "本导基因",
+      "nameEn": "Bdgene Therapeutics",
+      "ticker": "未上市",
+      "exchange": "未上市",
+      "hq": "中国 上海",
+      "founded": "2018",
+      "website": "https://www.bdgenetherapeutics.com/",
+      "role": "类病毒体递送 CRISPR 与基因治疗",
+      "strength": "自研 BD-VLP 类病毒体瞬时递送平台，实现 CRISPR 等编辑工具瞬时、安全递送，并布局基因添加（慢病毒/腺相关病毒）与体内基因编辑管线。",
+      "focus": "推进 BD-VLP 递送平台在体外与体内基因编辑的应用及管线临床化。",
+      "products": [
+        "BD-VLP 类病毒体递送",
+        "CRISPR 瞬时编辑"
+      ],
+      "metrics": [
+        {
+          "label": "成立",
+          "value": "2018 年（公司官网）"
+        }
+      ],
+      "nodes": [
+        "bc-crispr-tool",
+        "bc-vector"
+      ],
+      "sources": [
+        {
+          "title": "本导基因官网（BD-VLP 平台）",
+          "url": "https://www.bdgenetherapeutics.com/",
+          "asOf": "2026-12"
+        }
+      ]
+    },
+    {
+      "id": "co-catalent",
+      "name": "Catalent",
+      "nameEn": "Catalent",
+      "ticker": "已被并购",
+      "exchange": "—",
+      "hq": "美国 新泽西州萨默塞特",
+      "founded": "1933",
+      "website": "https://www.catalent.com/",
+      "role": "生物制剂与病毒载体 CDMO",
+      "strength": "全球 CDMO 龙头之一，具备 AAV/慢病毒载体 GMP 生产与商业化供应能力；2026 年与 Taysha 扩大合作，为其 TSHA-102 提供 FDA 许可基地的商业化生产。",
+      "focus": "2025-2026 在基因治疗 CDMO 需求降温下优化产能，聚焦病毒载体商业化生产与高端生物制剂。",
+      "products": [
+        "AAV/慢病毒 CDMO",
+        "生物制剂灌装"
+      ],
+      "metrics": [
+        {
+          "label": "商业化合作",
+          "value": "与 Taysha 扩大 GMP 商业化供应合作"
+        }
+      ],
+      "nodes": [
+        "bc-vector"
+      ],
+      "sources": [
+        {
+          "title": "Taysha Gene Therapies and Catalent Expand Strategic Partnership",
+          "url": "https://www.catalent.com/news/taysha-gene-therapies-and-catalent-expand-strategic-partnership-to-include-future-commercial",
+          "asOf": "2026-12"
+        }
+      ]
+    },
+    {
+      "id": "co-lonza",
+      "name": "Lonza",
+      "nameEn": "Lonza Group",
+      "ticker": "LONN.SW",
+      "exchange": "SIX Swiss",
+      "hq": "瑞士 巴塞尔",
+      "founded": "1897",
+      "website": "https://www.lonza.com/",
+      "role": "细胞与基因治疗 CDMO 龙头",
+      "strength": "病毒载体 CDMO 长期领导者，具备 AAV/慢病毒临床与商业化 GMP 生产及全球网络；2024-2025 年主要 CDMO 宣布逾 80 亿美元产能投资，Lonza 为领头者之一。",
+      "focus": "2025-2026 扩张病毒载体产能应对需求，同时应对行业降温与产能利用率不足。",
+      "products": [
+        "病毒载体 CDMO",
+        "细胞治疗 CDMO"
+      ],
+      "metrics": [
+        {
+          "label": "行业产能",
+          "value": "2024-2025 主要 CDMO 宣布逾 80 亿美元产能投资（Mordor Intelligence）"
+        }
+      ],
+      "nodes": [
+        "bc-vector"
+      ],
+      "sources": [
+        {
+          "title": "Lonza Viral Vectors Manufacturing Services (CDMO)",
+          "url": "https://www.lonza.com/specialized-modalities/cell-and-gene/viral-vectors",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "Viral Vector Manufacturing Market（Mordor Intelligence）",
+          "url": "https://www.mordorintelligence.com/industry-reports/viral-vector-manufacturing-market",
+          "asOf": "2026-12"
+        }
+      ]
+    },
+    {
+      "id": "co-voyager-therapeutics",
+      "name": "Voyager Therapeutics",
+      "nameEn": "Voyager Therapeutics",
+      "ticker": "VYGR",
+      "exchange": "NASDAQ",
+      "hq": "美国 马萨诸塞州列克星敦",
+      "founded": "2014",
+      "website": "https://www.voyagertherapeutics.com/",
+      "role": "AAV 衣壳工程与神经基因治疗",
+      "strength": "以 TRACER 衣壳筛选与 AAV 递送平台为核心，推进神经疾病基因治疗管线，并通过与大型药企的衣壳授权合作获取里程碑收入，在神经遗传病领域具备差异化递送能力。",
+      "focus": "2025-2026 推进 TRACER 衣壳平台授权与神经适应症管线。",
+      "products": [
+        "TRACER 衣壳平台",
+        "AAV 神经基因治疗"
+      ],
+      "metrics": [
+        {
+          "label": "技术平台",
+          "value": "TRACER 衣壳筛选（公司口径）"
+        }
+      ],
+      "nodes": [
+        "bc-vector"
+      ],
+      "sources": [
+        {
+          "title": "Voyager Therapeutics 官网",
+          "url": "https://www.voyagertherapeutics.com/",
+          "asOf": "2026-12"
+        }
+      ]
+    },
+    {
+      "id": "co-novonesis",
+      "name": "诺和新元",
+      "nameEn": "Novonesis",
+      "ticker": "NSIS B",
+      "exchange": "Nasdaq Copenhagen",
+      "hq": "丹麦 哥本哈根",
+      "founded": "1925",
+      "website": "https://www.novonesis.com/",
+      "role": "全球工业酶与生物解决方案龙头",
+      "strength": "由诺维信与科汉森于 2024 年合并成立，全球工业酶市场份额约 19%，酶制剂覆盖洗涤、食品、生物能源与生物制药配料，前 9 月有机销售增长约 7%。",
+      "focus": "2026 年指引有机销售增长 7%-8%，推进酶与微生物解决方案在生物制造与生物医药应用。",
+      "products": [
+        "工业酶制剂",
+        "微生物解决方案",
+        "生物制药配料"
+      ],
+      "metrics": [
+        {
+          "label": "2026 有机销售指引",
+          "value": "约 7%-8%（公司口径）"
+        }
+      ],
+      "nodes": [
+        "bc-enzyme"
+      ],
+      "sources": [
+        {
+          "title": "诺和新元 Novonesis 中国官网",
+          "url": "https://www.novonesis.cn/",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "Novonesis 正式官宣成立（FoodTalks）",
+          "url": "https://www.foodtalks.cn/news/51311",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "Novonesis 官网",
+          "url": "https://www.novonesis.com/",
+          "asOf": "2026-12"
+        }
+      ]
+    },
+    {
+      "id": "co-codexis",
+      "name": "Codexis",
+      "nameEn": "Codexis",
+      "ticker": "CDXS",
+      "exchange": "NASDAQ",
+      "hq": "美国 加州雷德伍德城",
+      "founded": "2002",
+      "website": "https://www.codexis.com/",
+      "role": "酶工程与生物催化",
+      "strength": "以 CodeEvolver 蛋白质工程平台定向进化酶，服务制药、诊断与工业生物催化客户，2026Q1 营收约 1520 万美元、Q2 约 1490 万美元。",
+      "focus": "2025-2026 推进酶工程在制药与生物制造的应用并改善盈利。",
+      "products": [
+        "CodeEvolver 酶工程平台",
+        "生物催化酶"
+      ],
+      "metrics": [
+        {
+          "label": "2026Q2 营收",
+          "value": "约 1490 万美元（公司财报）"
+        }
+      ],
+      "nodes": [
+        "bc-enzyme"
+      ],
+      "sources": [
+        {
+          "title": "Codexis Reports Second Quarter 2026 Financial Results",
+          "url": "https://ir.codexis.com/news-events/press-releases/detail/452/codexis-reports-second-quarter-2026-financial-results",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "Codexis Reports First Quarter 2026 Financial Results（SEC）",
+          "url": "https://www.sec.gov/Archives/edgar/data/1200375/000119312526211956/d112205dex991.htm",
+          "asOf": "2026-12"
+        }
+      ]
+    },
+    {
+      "id": "co-vland",
+      "name": "蔚蓝生物",
+      "nameEn": "Qingdao Vland Biotech",
+      "ticker": "603739.SH",
+      "exchange": "SSE 主板",
+      "hq": "中国 山东青岛",
+      "founded": "2005",
+      "website": "http://www.vlandgroup.com/",
+      "role": "酶制剂与微生态制剂",
+      "strength": "国内酶制剂与微生态制剂骨干企业，拥有国家认定企业技术中心与工业酶菌种选育重点实验室，2025 前三季度营收约 10.16 亿元、同比约 +7.42%。",
+      "focus": "2025-2026 推进工业酶、微生态与动物保健产品结构优化，拓展合成生物制造。",
+      "products": [
+        "工业酶制剂",
+        "微生态制剂",
+        "动物保健"
+      ],
+      "metrics": [
+        {
+          "label": "2025 前三季度营收",
+          "value": "约 10.16 亿元，同比约 +7.42%"
+        }
+      ],
+      "nodes": [
+        "bc-enzyme"
+      ],
+      "sources": [
+        {
+          "title": "蔚蓝生物官网",
+          "url": "http://www.vlandgroup.com/",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "蔚蓝生物 2025 年半年度报告（新浪财经）",
+          "url": "https://money.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?stockid=603739&id=11383477",
+          "asOf": "2026-12"
+        }
+      ]
+    },
+    {
+      "id": "co-sartorius",
+      "name": "赛多利斯",
+      "nameEn": "Sartorius",
+      "ticker": "SRT.DE",
+      "exchange": "XETRA",
+      "hq": "德国 哥廷根",
+      "founded": "1871",
+      "website": "https://www.sartorius.com.cn/",
+      "role": "生物制药与实验室设备供应商",
+      "strength": "全球生物制药工艺设备龙头，提供生物反应器、过滤纯化与实验室称量分析设备，2025 年集团收入约 35 亿欧元、同比约 +7.6%，深度绑定生物制造扩产。",
+      "focus": "2025-2026 推进生物工艺一次性系统与发酵放大解决方案，受益生物制造产能扩张。",
+      "products": [
+        "生物反应器",
+        "过滤与纯化",
+        "实验室分析仪器"
+      ],
+      "metrics": [
+        {
+          "label": "2025 营收",
+          "value": "约 35 亿欧元，同比约 +7.6%（公司口径）"
+        }
+      ],
+      "nodes": [
+        "bc-biofoundry"
+      ],
+      "sources": [
+        {
+          "title": "赛多利斯 Sartorius 中国官网",
+          "url": "https://www.sartorius.com.cn/",
+          "asOf": "2026-12"
+        }
+      ]
+    },
+    {
+      "id": "co-lifeward",
+      "name": "ReWalk Robotics（Lifeward）",
+      "nameEn": "ReWalk Robotics (Lifeward)",
+      "ticker": "LFWD",
+      "exchange": "NASDAQ",
+      "hq": "美国 马萨诸塞州马尔伯勒",
+      "founded": "2001",
+      "website": "https://www.lifeward.com/",
+      "role": "外骨骼与康复机器人",
+      "strength": "ReWalk 品牌外骨骼机器人获 FDA 授权用于脊髓损伤患者居家与康复行走，2024 年更名 Lifeward，产品线覆盖 ReWalk Personal/Rehab 与 AlterG 减重训练系统。",
+      "focus": "2025-2026 推进外骨骼在脊髓损伤居家与康复场景商业化及医保报销覆盖。",
+      "products": [
+        "ReWalk 外骨骼",
+        "AlterG 减重训练"
+      ],
+      "metrics": [
+        {
+          "label": "业务",
+          "value": "ReWalk Personal/Rehab 外骨骼获 FDA 授权"
+        }
+      ],
+      "nodes": [
+        "bc-rehab",
+        "bc-bci-app"
+      ],
+      "sources": [
+        {
+          "title": "Lifeward 官网",
+          "url": "https://www.lifeward.com/",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "ReWalk 官网",
+          "url": "https://www.rewalk.com/",
+          "asOf": "2026-12"
+        }
+      ]
+    },
+    {
+      "id": "co-ekso-bionics",
+      "name": "Ekso Bionics",
+      "nameEn": "Ekso Bionics",
+      "ticker": "EKSO",
+      "exchange": "NASDAQ",
+      "hq": "美国 加州里士满",
+      "founded": "2005",
+      "website": "https://eksobionics.com/",
+      "role": "外骨骼机器人与康复",
+      "strength": "EksoNR 下肢外骨骼获 FDA 用于脑卒中与脊髓损伤等神经康复，Ekso Indego Therapy/Personal 覆盖治疗与居家场景，2025Q3 营收约 420 万美元、同比约 +2%。",
+      "focus": "2025-2026 聚焦 EksoNR 与 Indego 康复及个人外骨骼商业化，改善盈利能力。",
+      "products": [
+        "EksoNR",
+        "Ekso Indego"
+      ],
+      "metrics": [
+        {
+          "label": "2025Q3 营收",
+          "value": "约 420 万美元，同比约 +2%"
+        }
+      ],
+      "nodes": [
+        "bc-rehab",
+        "bc-bci-app"
+      ],
+      "sources": [
+        {
+          "title": "Ekso Bionics Reports Third Quarter 2025 Financial Results",
+          "url": "https://ir.chronoscale.com/press-releases/detail/784/ekso-bionics-reports-third-quarter-2025-financial-results",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "Ekso Bionics 2025 10-K（SEC）",
+          "url": "https://www.sec.gov/Archives/edgar/data/1549084/000143774926005086/ekso20251231_10k.htm",
+          "asOf": "2026-12"
+        }
+      ]
+    },
+    {
+      "id": "co-roboct",
+      "name": "程天科技",
+      "nameEn": "RoboCT",
+      "ticker": "未上市",
+      "exchange": "未上市",
+      "hq": "中国 杭州",
+      "founded": "2017",
+      "website": "https://www.roboct.com/",
+      "role": "外骨骼机器人平台",
+      "strength": "以医疗康复外骨骼起家，产品覆盖医疗康复、个人康养与核心元器件，服务覆盖约 92% 省级行政区、约 600 家合作医院、累计约 62 万人次，2025 年上市易行 EasyGo 助力外骨骼。",
+      "focus": "2025-2026 推进外骨骼从医疗康复向居家社区与户外休闲延伸，完成 B 轮融资加速具身智能布局。",
+      "products": [
+        "医疗康复外骨骼",
+        "EasyGo 助力外骨骼",
+        "外骨骼核心元器件"
+      ],
+      "metrics": [
+        {
+          "label": "合作医院",
+          "value": "约 600 家（公司口径）"
+        },
+        {
+          "label": "累计服务",
+          "value": "约 62 万人次（公司口径）"
+        }
+      ],
+      "nodes": [
+        "bc-rehab"
+      ],
+      "sources": [
+        {
+          "title": "程天科技官网",
+          "url": "https://www.roboct.com/",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "程天科技完成 B 轮近亿元融资",
+          "url": "https://www.lanchivc.com/8096/",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "杭州程天科技发展有限公司展商信息（世界机器人大会）",
+          "url": "https://www.worldrobotconference.com/expo/company/621.html",
+          "asOf": "2026-12"
+        }
+      ]
+    },
+    {
+      "id": "co-adi",
+      "name": "亚德诺",
+      "nameEn": "Analog Devices",
+      "ticker": "ADI",
+      "exchange": "NASDAQ",
+      "hq": "美国 马萨诸塞州威尔明顿",
+      "founded": "1965",
+      "website": "https://www.analog.com",
+      "role": "高性能模拟/混合信号与电源芯片供应商",
+      "strength": "全球高性能模拟与混合信号龙头，电源管理、电池管理、传感器接口与信号链产品广泛用于 XR/可穿戴与通信设备；FY2025 营收约 110 亿美元、同比 +17%，在低功耗电源与高精度模拟 IP 上具备壁垒，低噪声信号链亦用于脑电采集前端。",
+      "focus": "2025-2026 年受益 AI 与通信需求，推进高集成 PMIC、电池管理与传感器接口在 XR/工业/医疗市场的应用。",
+      "products": [
+        "PMIC",
+        "电池管理",
+        "传感器接口",
+        "信号链",
+        "低噪声 AFE"
+      ],
+      "metrics": [
+        {
+          "label": "FY2025 营收",
+          "value": "约 110 亿美元（同比 +17%）"
+        }
+      ],
+      "nodes": [
+        "bc-afe"
+      ],
+      "sources": [
+        {
+          "title": "Analog Devices Reports Q4 and Fiscal 2025 Financial Results",
+          "url": "https://www.analog.com/en/newsroom/press-releases/2025/11-25-2025-adi-reports-4th-qtr-fiscal-2025-financial-results.html",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "Analog Devices 官网",
+          "url": "https://www.analog.com/",
+          "asOf": "2026-12"
+        }
+      ]
+    },
+    {
+      "id": "co-ti",
+      "name": "德州仪器",
+      "nameEn": "Texas Instruments",
+      "ticker": "TXN",
+      "exchange": "NASDAQ",
+      "hq": "美国 德州达拉斯",
+      "founded": "1930",
+      "website": "https://www.ti.com",
+      "role": "模拟与电源管理芯片龙头",
+      "strength": "全球模拟芯片龙头，产品覆盖电源管理（PMIC/DC-DC/充电）、电池管理、信号链与嵌入式 MCU，在可穿戴/XR 低功耗电源与电池计量上具备完整方案；2025 年营收约 176.8 亿美元，12 英寸晶圆自产带来成本优势，低噪声模拟前端亦用于脑电与生物电采集。",
+      "focus": "2025-2026 年扩产 12 英寸模拟产能，推进低静态电流 PMIC、电池管理与信号链芯片在穿戴/XR/医疗与汽车市场。",
+      "products": [
+        "PMIC",
+        "DC-DC/充电芯片",
+        "电池管理/电量计",
+        "MCU",
+        "生物电 AFE"
+      ],
+      "metrics": [
+        {
+          "label": "2025 营收",
+          "value": "约 176.8 亿美元"
+        }
+      ],
+      "nodes": [
+        "bc-afe"
+      ],
+      "sources": [
+        {
+          "title": "TI reports Q4 2025 and 2025 financial results",
+          "url": "https://investor.ti.com/news-releases/news-release-details/ti-reports-q4-2025-and-2025-financial-results-and-shareholder",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "TI 官网",
+          "url": "https://www.ti.com/",
+          "asOf": "2026-12"
+        }
+      ]
+    },
+    {
+      "id": "co-fourier",
+      "name": "傅利叶智能",
+      "nameEn": "Fourier Intelligence",
+      "ticker": "未上市",
+      "exchange": "未上市",
+      "hq": "中国 上海",
+      "founded": "2015",
+      "website": "https://www.fftai.com/",
+      "role": "康复机器人与通用人形机器人",
+      "strength": "以医疗康复机器人起家，开发 ExoMotus 下肢与 ArmMotus 上肢等 30 余款专业康复设备；GR 系列人形机器人主打医疗康复、科研与工业场景，2025 年完成近 8 亿元 E 系列融资，2026 年发布 GRW/GR Mini/GR Nano 产品线。",
+      "focus": "2026 年推进 GR 系列在医疗康复与科研场景商业化，并扩展康复机器人与通用机器人产品矩阵。",
+      "products": [
+        "GR-2/GR-3",
+        "GRW",
+        "ExoMotus",
+        "ArmMotus"
+      ],
+      "metrics": [
+        {
+          "label": "融资",
+          "value": "E 系列近 8 亿元（2025）"
+        }
+      ],
+      "nodes": [
+        "bc-rehab"
+      ],
+      "sources": [
+        {
+          "title": "傅利叶智能深度解析：从医疗康复到具身智能的双轮驱动",
+          "url": "https://www.aibangbots.com/a/5720",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "傅利叶官网",
+          "url": "https://www.fftai.com/",
           "asOf": "2026-12"
         }
       ]
@@ -3092,6 +4960,300 @@
       "label": "细胞治疗临床延伸",
       "rel": "other",
       "why": "细胞治疗与神经调控/康复临床在神经退行性疾病等场景形成交叉。"
+    },
+    {
+      "from": "bc-electrode",
+      "to": "bc-afe",
+      "label": "神经电信号输入",
+      "rel": "feed"
+    },
+    {
+      "from": "bc-electrode",
+      "to": "bc-bci-invasive",
+      "label": "植入电极信号入口",
+      "rel": "supply"
+    },
+    {
+      "from": "bc-electrode",
+      "to": "bc-bci-noninvasive",
+      "label": "非侵入电极与干电极",
+      "rel": "supply"
+    },
+    {
+      "from": "bc-bci-chip",
+      "to": "bc-electrode",
+      "label": "芯片与电极阵列集成配套",
+      "rel": "demand"
+    },
+    {
+      "from": "bc-afe",
+      "to": "bc-bci-chip",
+      "label": "模拟前端与采集 SoC",
+      "rel": "supply"
+    },
+    {
+      "from": "bc-afe",
+      "to": "bc-bci-invasive",
+      "label": "高通道采集前端",
+      "rel": "supply"
+    },
+    {
+      "from": "bc-afe",
+      "to": "bc-bci-noninvasive",
+      "label": "低功耗脑电采集 AFE",
+      "rel": "supply"
+    },
+    {
+      "from": "bc-bci-chip",
+      "to": "bc-afe",
+      "label": "采集芯片集成 AFE 需求",
+      "rel": "demand"
+    },
+    {
+      "from": "bc-implant-pkg",
+      "to": "bc-bci-chip",
+      "label": "植入体气密封装与无线供电",
+      "rel": "supply"
+    },
+    {
+      "from": "bc-implant-pkg",
+      "to": "bc-bci-invasive",
+      "label": "植入体封装与无线供电",
+      "rel": "supply"
+    },
+    {
+      "from": "bc-implant-pkg",
+      "to": "bc-ipg",
+      "label": "IPG 气密封装与无线充电",
+      "rel": "supply"
+    },
+    {
+      "from": "bc-bci-invasive",
+      "to": "bc-implant-pkg",
+      "label": "植入体封装与无线供电需求",
+      "rel": "demand"
+    },
+    {
+      "from": "bc-ipg",
+      "to": "bc-implant-pkg",
+      "label": "封装与无线供电采购",
+      "rel": "demand"
+    },
+    {
+      "from": "bc-ipg",
+      "to": "bc-bci-app",
+      "label": "神经调控临床方案",
+      "rel": "enables"
+    },
+    {
+      "from": "bc-ipg",
+      "to": "bc-dbs",
+      "label": "植入式脉冲发生器",
+      "rel": "supply"
+    },
+    {
+      "from": "bc-dbs",
+      "to": "bc-ipg",
+      "label": "刺激器与电极导线采购",
+      "rel": "demand"
+    },
+    {
+      "from": "bc-dbs",
+      "to": "bc-bci-app",
+      "label": "DBS 神经调控疗法",
+      "rel": "enables"
+    },
+    {
+      "from": "bc-bci-app",
+      "to": "bc-dbs",
+      "label": "适应症拓展与装机需求",
+      "rel": "demand"
+    },
+    {
+      "from": "bc-bci-app",
+      "to": "bc-ipg",
+      "label": "神经调控临床装机需求",
+      "rel": "demand"
+    },
+    {
+      "from": "bc-surgery-robot",
+      "to": "bc-bci-surgery",
+      "label": "手术机器人与导航装备",
+      "rel": "supply"
+    },
+    {
+      "from": "bc-surgery-robot",
+      "to": "bc-bci-invasive",
+      "label": "电极精准植入",
+      "rel": "enables"
+    },
+    {
+      "from": "bc-bci-surgery",
+      "to": "bc-surgery-robot",
+      "label": "立体定向与手术机器人采购",
+      "rel": "demand"
+    },
+    {
+      "from": "bc-bci-invasive",
+      "to": "bc-surgery-robot",
+      "label": "植入手术机器人需求",
+      "rel": "demand"
+    },
+    {
+      "from": "bc-seq-instrument",
+      "to": "bc-seq",
+      "label": "测序仪与单细胞平台",
+      "rel": "supply"
+    },
+    {
+      "from": "bc-seq",
+      "to": "bc-seq-instrument",
+      "label": "测序仪装机与升级需求",
+      "rel": "demand"
+    },
+    {
+      "from": "bc-seq-chip",
+      "to": "bc-seq",
+      "label": "流动池/酶与试剂耗材",
+      "rel": "supply"
+    },
+    {
+      "from": "bc-seq",
+      "to": "bc-seq-chip",
+      "label": "测序耗材采购",
+      "rel": "demand"
+    },
+    {
+      "from": "bc-seq-instrument",
+      "to": "bc-seq-chip",
+      "label": "仪器装机带动耗材",
+      "rel": "demand"
+    },
+    {
+      "from": "bc-crispr-tool",
+      "to": "bc-gene-edit",
+      "label": "Cas 酶/碱基编辑器",
+      "rel": "supply"
+    },
+    {
+      "from": "bc-gene-edit",
+      "to": "bc-crispr-tool",
+      "label": "编辑工具采购与授权",
+      "rel": "demand"
+    },
+    {
+      "from": "bc-crispr-tool",
+      "to": "bc-gene-therapy",
+      "label": "编辑工具与疗法",
+      "rel": "enables"
+    },
+    {
+      "from": "bc-vector",
+      "to": "bc-gene-therapy",
+      "label": "AAV/LNP 递送载体",
+      "rel": "supply"
+    },
+    {
+      "from": "bc-vector",
+      "to": "bc-mrna",
+      "label": "LNP 递送与 CDMO",
+      "rel": "supply"
+    },
+    {
+      "from": "bc-gene-therapy",
+      "to": "bc-vector",
+      "label": "载体 CDMO 需求",
+      "rel": "demand"
+    },
+    {
+      "from": "bc-mrna",
+      "to": "bc-vector",
+      "label": "LNP CDMO 需求",
+      "rel": "demand"
+    },
+    {
+      "from": "bc-enzyme",
+      "to": "bc-synthbio",
+      "label": "酶与底盘细胞",
+      "rel": "supply"
+    },
+    {
+      "from": "bc-synthbio",
+      "to": "bc-enzyme",
+      "label": "菌株与酶工程需求",
+      "rel": "demand"
+    },
+    {
+      "from": "bc-seq-chip",
+      "to": "bc-enzyme",
+      "label": "测序酶与试剂原料需求",
+      "rel": "demand"
+    },
+    {
+      "from": "bc-enzyme",
+      "to": "bc-biofoundry",
+      "label": "工程菌株与催化酶",
+      "rel": "supply"
+    },
+    {
+      "from": "bc-enzyme",
+      "to": "bc-cell-therapy",
+      "label": "细胞治疗用酶与原料",
+      "rel": "supply"
+    },
+    {
+      "from": "bc-biofoundry",
+      "to": "bc-synthbio",
+      "label": "发酵放大与生物制造",
+      "rel": "supply"
+    },
+    {
+      "from": "bc-synthbio",
+      "to": "bc-biofoundry",
+      "label": "发酵与放大需求",
+      "rel": "demand"
+    },
+    {
+      "from": "bc-biofoundry",
+      "to": "bc-cell-therapy",
+      "label": "细胞治疗 GMP 生产",
+      "rel": "supply"
+    },
+    {
+      "from": "bc-cell-therapy",
+      "to": "bc-biofoundry",
+      "label": "GMP 产能需求",
+      "rel": "demand"
+    },
+    {
+      "from": "bc-rehab",
+      "to": "bc-bci-app",
+      "label": "康复训练与神经反馈",
+      "rel": "enables"
+    },
+    {
+      "from": "bc-bci-app",
+      "to": "bc-rehab",
+      "label": "康复临床场景需求",
+      "rel": "demand"
+    },
+    {
+      "from": "bc-rehab",
+      "to": "bc-bci-noninvasive",
+      "label": "脑电康复训练设备需求",
+      "rel": "demand"
+    },
+    {
+      "from": "bc-bci-noninvasive",
+      "to": "bc-rehab",
+      "label": "脑电采集与神经反馈",
+      "rel": "supply"
+    },
+    {
+      "from": "bc-bci-ai",
+      "to": "bc-rehab",
+      "label": "解码与康复评估",
+      "rel": "enables"
     }
   ],
   "events": [

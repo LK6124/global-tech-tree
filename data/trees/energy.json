@@ -561,6 +561,1085 @@
           "asOf": "2026-12"
         }
       ]
+    },
+    {
+      "id": "en-lng",
+      "name": "LNG 液化/运输船/接收站",
+      "nameEn": "LNG Liquefaction, Shipping & Receiving Terminals",
+      "layer": "L1",
+      "status": "key",
+      "chokepoint": 2,
+      "hub": false,
+      "summary": "LNG 液化、运输船与接收站构成天然气跨洋贸易的基础设施：美国与卡塔尔主导液化产能，Cheniere 累计出口超 3.3 亿吨；中国以新奥舟山接收站与中远海能 LNG 船队承接。2025 年 11 月美国液化用气需求创约 180 亿立方英尺/日纪录，LNG 长协锁定 10-20 年，是燃机自备电厂的燃料保障。",
+      "why": "天然气发电的关键不在气田，而在液化、船运与接收站能力，LNG 长协与运力决定燃机电厂能否按期拿到燃料。",
+      "metrics": [
+        {
+          "label": "美国液化用气需求（2025-11）",
+          "value": "约 180 亿立方英尺/日（纪录高位）"
+        },
+        {
+          "label": "Cheniere 累计 LNG 出口（2016-2025）",
+          "value": "超 3.3 亿吨，占美国出口 55% 以上"
+        },
+        {
+          "label": "卡塔尔 LNG 产能目标（2030E）",
+          "value": "约 1.42 亿吨/年"
+        },
+        {
+          "label": "中远海能 2025 归母净利",
+          "value": "约 40 亿元（年报口径）"
+        }
+      ],
+      "sources": [
+        {
+          "title": "实探新奥舟山 LNG 接收站",
+          "url": "https://www.news.cn/energy/20240704/d27c7b33eb854674b1170c0c78f7a2fe/c.html",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "净利润40亿！中远海能发布2025年年度报告",
+          "url": "https://wap.eworldship.com/index.php/eworldship/news/article?id=219573",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "US LNG exports hit record high in November",
+          "url": "https://www.reuters.com/business/energy/us-lng-exports-hit-record-high-november-cooler-weather-strong-output-2025-12-01/",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "Cheniere Highlights 10 Years of LNG Exports in 2025",
+          "url": "https://lngir.cheniere.com/news-events/press-releases/detail/344/cheniere-highlights-10-years-of-lng-exports-in-2025",
+          "asOf": "2026-12"
+        }
+      ]
+    },
+    {
+      "id": "en-turbine-parts",
+      "name": "燃机热端部件与高温合金",
+      "nameEn": "Gas Turbine Hot-Section Parts & Superalloys",
+      "layer": "L1",
+      "status": "key",
+      "chokepoint": 3,
+      "hub": false,
+      "summary": "重型燃机热端部件——涡轮叶片、高温合金、燃烧室与控制系统——是整机国产化的真正卡点。GE Vernova、西门子能源、三菱重工自产热端；国内应流股份、图南股份、钢研高纳分别以高温合金铸件、变形高温合金与粉末冶金切入，F/H 级重型燃机叶片仍处验证与小批量阶段。",
+      "why": "燃机整机交付排期已到 2031 年，叶片与高温合金产能是扩产瓶颈，热端部件国产化决定中国燃机自备电厂能否自主交付。",
+      "metrics": [
+        {
+          "label": "应流股份两机业务收入占比",
+          "value": "约 33%（2023 年报口径）"
+        },
+        {
+          "label": "GE Vernova 燃机在手订单（2026）",
+          "value": "约 116 GW，排至 2031 年交付"
+        },
+        {
+          "label": "全球重型燃机份额（E，2025）",
+          "value": "GE Vernova、西门子能源、三菱重工合计约 70%-80%"
+        },
+        {
+          "label": "国产 F 级燃机热端部件（E，2026）",
+          "value": "叶片/燃烧室处小批量验证阶段"
+        }
+      ],
+      "sources": [
+        {
+          "title": "应流股份两机业务研报",
+          "url": "https://pdf.dfcfw.com/pdf/H3_AP202503181644476948_1.pdf",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "钢研高纳研究报告",
+          "url": "https://zhuanlan.zhihu.com/p/589840736",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "GE Vernova gas turbine backlog climbs to 116 GW",
+          "url": "https://www.utilitydive.com/news/ge-vernova-gas-turbine-backlog-climbs-to-116-gw/826039/",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "中国重型燃气轮机产业2026（21世纪经济报道）",
+          "url": "https://www.21jingji.com/article/20260224/herald/50ad8d6106f31d7a0bc3afb7edafd619.html",
+          "asOf": "2026-12"
+        }
+      ]
+    },
+    {
+      "id": "en-nuclear-fuel",
+      "name": "核燃料/铀浓缩/燃料元件",
+      "nameEn": "Nuclear Fuel, Uranium Enrichment & Fuel Assemblies",
+      "layer": "L1",
+      "status": "key",
+      "chokepoint": 3,
+      "hub": false,
+      "summary": "核燃料是核电与 SMR 的上游卡口：Cameco、Orano、Kazatomprom 控制全球大部分铀矿与浓缩产能，Kazatomprom 2025 年产量指引 2.5-2.65 万吨铀；中核集团通过兰州、陕西、四川红华三家铀浓缩公司实现燃料自主，燃料元件由中核建中、中核北方供应。",
+      "why": "铀矿与浓缩产能高度集中，核电重启与 SMR 放量将推高燃料需求，核燃料自给与长期合同是核电 PPA 的隐性前提。",
+      "metrics": [
+        {
+          "label": "Cameco 2025 权益铀产量",
+          "value": "约 2,100 万磅 U3O8（超上调后指引）"
+        },
+        {
+          "label": "Kazatomprom 2025 产量指引",
+          "value": "约 2.5-2.65 万吨铀（100% 口径）"
+        },
+        {
+          "label": "中国铀浓缩产能（E）",
+          "value": "兰州/陕西/四川红华三家营运"
+        },
+        {
+          "label": "全球铀需求（2030E）",
+          "value": "约 8-9 万吨铀/年（E）"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Cameco 2025 Annual Report",
+          "url": "https://www.cameco.com/invest/financial-information/annual-reports/2025",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "Orano Project IKE enrichment",
+          "url": "https://www.orano.group/usa/en/our-portfolio-expertise/project-ike-enrichment",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "Kazatomprom lowers 2025 uranium production expectations",
+          "url": "https://www.world-nuclear-news.org/articles/kazatomprom-lowers-2025-uranium-production-expecta",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "国家核安全局：核燃料与放射性废物",
+          "url": "https://nnsa.mee.gov.cn/ywdh/hrlff/",
+          "asOf": "2026-12"
+        }
+      ]
+    },
+    {
+      "id": "en-nuclear-equip",
+      "name": "核电主设备",
+      "nameEn": "Nuclear Power Major Equipment",
+      "layer": "L1",
+      "status": "key",
+      "chokepoint": 3,
+      "hub": false,
+      "summary": "核电主设备包括压力容器、蒸汽发生器、主泵、控制棒驱动机构与堆内构件，单台百万千瓦机组价值约 10-15 亿元。国内由东方电气、上海电气、哈电集团、中核集团与一重等成套供应，华龙一号全球核准在建在运已达 41 台；三菱重工与西屋电气在大型机组与 AP1000 主设备上仍具技术优势。",
+      "why": "中国每年核准约 10 台核电机组，主设备产能与大型锻件交付决定建设周期，主设备国产化率是核电 PPA 大规模落地的前提。",
+      "metrics": [
+        {
+          "label": "华龙一号核准在建在运",
+          "value": "共 41 台（2025-08）"
+        },
+        {
+          "label": "中国 2025 年核准核电机组",
+          "value": "10 台"
+        },
+        {
+          "label": "中国在建核电机组",
+          "value": "占全球半数以上（2026-04）"
+        },
+        {
+          "label": "单台百万千瓦机组主设备价值",
+          "value": "约 10-15 亿元（E）"
+        }
+      ],
+      "sources": [
+        {
+          "title": "“华龙一号”全球核准在建、在运共41台",
+          "url": "https://www.nbd.com.cn/articles/2025-08-29/4041002.html",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "中国在运核电2026年底有望达70台，在建机组超全球半数",
+          "url": "https://finance.sina.com.cn/roll/2026-04-10/doc-inhtywcz5196103.shtml",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "China approves 10 new reactors as nuclear power ramps up",
+          "url": "https://www.businesstimes.com.sg/companies-markets/energy-commodities/china-approves-10-new-reactors-nuclear-power-ramp",
+          "asOf": "2026-12"
+        }
+      ]
+    },
+    {
+      "id": "en-superconductor",
+      "name": "高温超导带材（REBCO）",
+      "nameEn": "High-Temperature Superconductor Tape (REBCO)",
+      "layer": "L1",
+      "status": "key",
+      "chokepoint": 3,
+      "hub": false,
+      "summary": "REBCO 高温超导带材是紧凑型聚变磁体、SMR 与超导电缆的核心材料。上海超导二期扩产建成后产能达 4,000 km/年、三期规划总产能 20,000 km/年；西部超导以低温超导线材供应聚变与 MRI，永鼎股份子公司东部超导推出 HF1200 聚变专用带材，SuperPower、AMSC、Bruker 占据海外主要份额。",
+      "why": "聚变与超导磁体的性能与成本取决于带材临界电流与产能，带材产线建设周期 2-3 年，是聚变商业化最硬的瓶颈环节。",
+      "metrics": [
+        {
+          "label": "上海超导二期产能（E，2026）",
+          "value": "建成后 4,000 km/年"
+        },
+        {
+          "label": "上海超导三期规划总产能（E）",
+          "value": "约 20,000 km/年（备案口径）"
+        },
+        {
+          "label": "上海超导带材单根长度",
+          "value": "3 km 级（2026）"
+        },
+        {
+          "label": "全球 REBCO 带材市场（E，2025）",
+          "value": "约 30-50 亿元"
+        }
+      ],
+      "sources": [
+        {
+          "title": "上海超导公司大事记",
+          "url": "https://www.shsctec.com/zh/company/events/",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "上海超导 2025 年上海市重大建设项目",
+          "url": "https://www.shanghai.gov.cn/nw4411/20250721/c53fe0b7a2a74564a6e4c0081bfbf7f6.html",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "上海超导发布3km长带材（人民网上海）",
+          "url": "http://sh.people.com.cn/n2/2026/1019/c138654-41725785.html",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "东部超导发布 HF1200 聚变专用带材",
+          "url": "https://www.eastsuper.com/cn/newsshow.php?id=888",
+          "asOf": "2026-12"
+        }
+      ]
+    },
+    {
+      "id": "en-polysilicon",
+      "name": "多晶硅/硅料",
+      "nameEn": "Polysilicon",
+      "layer": "L1",
+      "status": "key",
+      "chokepoint": 2,
+      "hub": false,
+      "summary": "多晶硅是光伏产业链最上游、周期性最强的环节。中国多晶硅产能 2025 年突破 300 万吨、占全球产量约 75%；通威股份、协鑫科技（颗粒硅）、大全能源、新特能源构成第一梯队，OCI 与瓦克化学是海外主要玩家。2025 年硅料价格长期低位，行业陷入反内卷与减产博弈。",
+      "why": "硅料价格与产能利用率决定组件成本与光伏 PPA 经济性，中国产能过剩下的反内卷与颗粒硅渗透正在重塑供给格局。",
+      "metrics": [
+        {
+          "label": "中国多晶硅产能（2025）",
+          "value": "约 300 万吨以上（E）"
+        },
+        {
+          "label": "中国多晶硅全球产量占比（2025）",
+          "value": "约 75.3%"
+        },
+        {
+          "label": "颗粒硅路线",
+          "value": "协鑫科技 FBR 颗粒硅产能居全球前列（E）"
+        },
+        {
+          "label": "全球多晶硅格局（E，2026）",
+          "value": "中国主导，OCI 与瓦克为海外主力"
+        }
+      ],
+      "sources": [
+        {
+          "title": "中国多晶硅产能2025破300万吨，占全球总产量75.3%",
+          "url": "https://solar.in-en.com/html/solar-2384766.shtml",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "隆基、协鑫牵手“200亿元大单” 硅料产业进入“两种技术”竞争",
+          "url": "https://www.gcltech.com/newsinfo/982.html",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "颗粒硅产业靠创新“出圈”",
+          "url": "https://www.gcl-power.com/newdetail/5570.html",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "一边“反内卷”，一边忙扩产，全球多晶硅格局重塑？",
+          "url": "https://cn.csisolar.com/early/%E4%B8%80%E8%BE%B9%E5%8F%8D%E5%86%85%E5%8D%B7%EF%BC%8C%E4%B8%80%E8%BE%B9%E5%BF%99%E6%89%A9%E4%BA%A7%EF%BC%8C%E5%85%A8%E7%90%83%E5%A4%9A%E6%99%B6%E7%A1%85%E6%A0%BC%E5%B1%80%E9%87%8D/",
+          "asOf": "2026-12"
+        }
+      ]
+    },
+    {
+      "id": "en-wafer-cell",
+      "name": "硅片/电池片",
+      "nameEn": "Silicon Wafers & Solar Cells",
+      "layer": "L1",
+      "status": "key",
+      "chokepoint": 2,
+      "hub": false,
+      "summary": "硅片与电池片是光伏价值链中技术迭代最快的中段。TCL中环与隆基绿能长期占据硅片前二，通威股份、爱旭股份（ABC 技术）、晶科能源（TOPCon）推动电池片向 N 型升级；2025 年组件出货排名中 TCL中环迈向第一梯队，硅片价格战与 BC/TOPCon 路线之争持续。",
+      "why": "硅片尺寸与大尺寸电池片产能决定组件功率与成本，BC、TOPCon、HJT 路线选择影响未来 3 年光伏 PPA 的度电成本。",
+      "metrics": [
+        {
+          "label": "2025 组件出货排名（组件端口径）",
+          "value": "晶科约 86.8 GW、隆基约 86.6 GW"
+        },
+        {
+          "label": "TCL中环组件出货排名（E，2025）",
+          "value": "迈向全球前 6"
+        },
+        {
+          "label": "电池技术路线（E，2026）",
+          "value": "TOPCon 为主流，BC/HJT 加速扩产"
+        },
+        {
+          "label": "爱旭 ABC 电池量产效率（2025，公司口径）",
+          "value": "平均超 27.3%"
+        }
+      ],
+      "sources": [
+        {
+          "title": "TCL中环从硅片龙头迈向组件“第一梯队”（人民日报）",
+          "url": "http://paper.people.com.cn/zgnyb/pc/content/202606/08/content_30162147.html",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "关于爱旭",
+          "url": "https://aikosolar.com/cn/about-us/",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "亏损中的TCL中环为何要接盘同样资不抵债的一道新能源（36氪）",
+          "url": "https://m.36kr.com/p/3747952234099203",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "2025 光伏组件出货排名",
+          "url": "https://msolar.in-en.com/html/solar-2460295.shtml",
+          "asOf": "2026-12"
+        }
+      ]
+    },
+    {
+      "id": "en-pv-material",
+      "name": "光伏辅材（玻璃/胶膜/背板/焊带/边框）",
+      "nameEn": "PV Balance-of-System Materials (Glass, Encapsulant, Ribbon, Frame)",
+      "layer": "L1",
+      "status": "key",
+      "chokepoint": 1,
+      "hub": true,
+      "hubFor": [
+        "ai"
+      ],
+      "summary": "光伏玻璃、胶膜、背板、焊带与边框构成组件封装辅材，合计约占组件成本 20%-25%。福莱特与信义光能主导光伏玻璃，福斯特、海优新材占据胶膜主要份额，宇邦新材在焊带环节领先；2025 年玻璃产能过剩导致价格与盈利承压，福莱特营收约 155.67 亿元。",
+      "why": "辅材占组件成本约四分之一且直接影响组件寿命与发电效率，玻璃冷修与胶膜粒子价格是光伏供需的先行指标。",
+      "metrics": [
+        {
+          "label": "福莱特 2025 营收",
+          "value": "约 155.67 亿元（同比 -16.68%，年报）"
+        },
+        {
+          "label": "福莱特 2025 归母净利",
+          "value": "约 9.81 亿元（年报）"
+        },
+        {
+          "label": "福斯特胶膜出货（2024）",
+          "value": "同比 +25%，全球份额领先（InfoLink）"
+        },
+        {
+          "label": "辅材占组件成本（E）",
+          "value": "约 20%-25%"
+        }
+      ],
+      "sources": [
+        {
+          "title": "福莱特2025年年度报告",
+          "url": "http://file.finance.sina.com.cn/211.154.219.97:9494/MRGG/CNSESH_STOCK/2026/2026-3/2026-03-27/12022409.PDF",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "福莱特官网",
+          "url": "https://www.flatgroup.com.cn/",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "全球光伏胶膜出货排名（InfoLink）",
+          "url": "https://www.infolink-group.com/energy-article/cn/solar-topic-global-solar-pv-encapsulant-shipment-ranking",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "福斯特官网",
+          "url": "https://www.firstpvm.com/",
+          "asOf": "2026-12"
+        }
+      ]
+    },
+    {
+      "id": "en-inverter",
+      "name": "光伏逆变器",
+      "nameEn": "PV Inverters",
+      "layer": "L1",
+      "status": "key",
+      "chokepoint": 2,
+      "hub": true,
+      "hubFor": [
+        "ai"
+      ],
+      "summary": "光伏逆变器是把直流电转换为并网交流电的核心电力电子设备，并延伸至组串式储能 PCS 与光储一体机。阳光电源、华为长期居全球出货前二，锦浪科技、固德威、上能电气、SMA 分列细分市场；锦浪 50-125 kW 工商业混合储能逆变器全球累计出货突破 3 GW。",
+      "why": "逆变器决定光伏并网效率与电网友好性，也是光储一体化的入口，IGBT 与电网认证壁垒使头部效应显著。",
+      "metrics": [
+        {
+          "label": "全球逆变器格局（2025 排名）",
+          "value": "阳光电源与华为蝉联前二"
+        },
+        {
+          "label": "锦浪工商业混合储能逆变器",
+          "value": "全球累计出货突破 3 GW（2026）"
+        },
+        {
+          "label": "中国厂商全球份额（E，2025）",
+          "value": "全球前五中占多数"
+        },
+        {
+          "label": "逆变器价值量（E）",
+          "value": "约占光伏系统 8%-12%"
+        }
+      ],
+      "sources": [
+        {
+          "title": "锦浪50-125kW工商业混合储能逆变器全球累计出货突破3GW",
+          "url": "https://www.ginlong.com/conews/Ginlong-c-i-hybridinverter-shipment-volume-exceeding-3gw.html",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "锦浪科技2025年半年度报告",
+          "url": "http://money.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?stockid=300763&id=11300566",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "全球逆变器企业排名",
+          "url": "https://www.sohu.com/a/1051939962_146940",
+          "asOf": "2026-12"
+        }
+      ]
+    },
+    {
+      "id": "en-wind-blade",
+      "name": "风电叶片与复合材料",
+      "nameEn": "Wind Turbine Blades & Composites",
+      "layer": "L1",
+      "status": "key",
+      "chokepoint": 2,
+      "hub": false,
+      "summary": "叶片是风电整机最长的部件，长度已达 120-150 米级，成本占整机约 20%。中材科技与时代新材为国内叶片双寡头（合计份额约 47%，2024 口径），艾朗科技、TPI Composites 补充供给；碳纤维（中复神鹰）渗透加速，TPI 于 2025 年完成 Chapter 11 重组，显示海外叶片产能出清。",
+      "why": "大机型与海上风电推高叶片长度与碳纤维用量，叶片模具与产能建设周期长，是整机交付与海上风电降本的瓶颈。",
+      "metrics": [
+        {
+          "label": "中材科技叶片份额（2024 口径）",
+          "value": "约 27%-28%"
+        },
+        {
+          "label": "时代新材叶片销量（2024）",
+          "value": "约 15.89 GW，份额约 20.94%"
+        },
+        {
+          "label": "国内叶片双寡头合计（2024）",
+          "value": "约 47%"
+        },
+        {
+          "label": "TPI Composites",
+          "value": "2025 年完成 Chapter 11 重组"
+        }
+      ],
+      "sources": [
+        {
+          "title": "风电叶片行业：碳纤维渗透与双寡头格局",
+          "url": "https://m.chinabaogao.com/detail/746115.html",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "中材叶片公司介绍",
+          "url": "https://yp.sinomatech.com/about/index.html",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "中复神鹰2025年度业绩快报公告",
+          "url": "https://finance.sina.com.cn/roll/2026-02-28/doc-inhphzay0438367.shtml",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "TPI Composites emerges from Chapter 11",
+          "url": "https://ir.tpicomposites.com/news-events/press-releases/tpi-composites-successfully-emerges-from-chapter-11-under-new-ownership-reaffirms-long-term-commitment-to-wind/2a2fa45c-8cd4-4d9e-8d48-621492234f05",
+          "asOf": "2026-12"
+        }
+      ]
+    },
+    {
+      "id": "en-wind-drivetrain",
+      "name": "风电传动链（齿轮箱/轴承/主轴）",
+      "nameEn": "Wind Turbine Drivetrain (Gearbox, Bearings, Main Shaft)",
+      "layer": "L1",
+      "status": "key",
+      "chokepoint": 3,
+      "hub": false,
+      "summary": "传动链是风电机组最核心的机械部件，包括齿轮箱、主轴、主轴承与发电机，占整机成本约 30%。南高齿（中国高速传动）全球每 3 台新增风电主齿轮箱中约 1 台来自其手，中国市场占有率约 60%；洛阳 LYC、SKF、舍弗勒供应主轴与主轴承，金雷股份深耕风电主轴铸锻件。",
+      "why": "主轴承与齿轮箱是风机故障率最高、国产化最难的环节，大兆瓦机型对轴承与铸锻件提出更高要求，交付周期决定装机节奏。",
+      "metrics": [
+        {
+          "label": "南高齿全球份额",
+          "value": "全球每 3 台新增主齿轮箱约 1 台，中国份额约 60%"
+        },
+        {
+          "label": "中国高速传动 2025 营收",
+          "value": "约 197.34 亿元（年报口径）"
+        },
+        {
+          "label": "金雷股份 2025 主营业务收入",
+          "value": "约 24.70 亿元（年报）"
+        },
+        {
+          "label": "洛轴 16 MW 主轴轴承",
+          "value": "2022 年交付国内首套"
+        }
+      ],
+      "sources": [
+        {
+          "title": "交易价53.58亿元！全球最大风电齿轮箱制造商将再度易主",
+          "url": "https://zhuzaotoutiao.com/xw/html/25598.shtml",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "南高齿集团官网",
+          "url": "https://www.ngctransmission.com/zh/210.html",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "中国能源报：风机关键零部件国产化进程提速",
+          "url": "https://paper.people.com.cn/zgnybwap/html/2022-09/26/content_25942253.htm",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "金雷股份2025年年度报告",
+          "url": "https://money.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?stockid=300443&id=12004856",
+          "asOf": "2026-12"
+        }
+      ]
+    },
+    {
+      "id": "en-wind-tower",
+      "name": "塔筒/桩基/海缆",
+      "nameEn": "Wind Towers, Foundations & Submarine Cables",
+      "layer": "L1",
+      "status": "key",
+      "chokepoint": 2,
+      "hub": false,
+      "summary": "塔筒、桩基与海缆是风电的支撑与送出结构，占陆上风电成本约 15%、海上风电约 25%。天顺风能、泰胜风能、大金重工为塔筒/桩基主力，天顺 2025 年海工装备收入约 13.74 亿元并拟定增 19.5 亿元加码深海海工；东方电缆与中天科技主导海缆输送。",
+      "why": "海上风电深远海化使桩基与海缆价值量翻倍，塔筒出口与海缆产能是风电 PPA 项目按期并网的前置条件。",
+      "metrics": [
+        {
+          "label": "天顺风能 2025 海工收入",
+          "value": "约 13.74 亿元（年报）"
+        },
+        {
+          "label": "天顺风能定增",
+          "value": "拟募资不超过 19.5 亿元投海工基地（2025-2026）"
+        },
+        {
+          "label": "泰胜风能 2025H1 营收增速",
+          "value": "约 +38.83%（半年报）"
+        },
+        {
+          "label": "大金重工",
+          "value": "欧洲海风单桩与过渡段核心供应商（E）"
+        }
+      ],
+      "sources": [
+        {
+          "title": "19.5亿押注深海！从“塔筒龙头”到“海工新贵”",
+          "url": "https://mwind.in-en.com/html/wind-2469925.shtml",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "天顺风能2025年年度报告",
+          "url": "https://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?stockid=002531&id=12039524",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "泰胜风能2025年半年度报告解读",
+          "url": "https://www.sygcnews.com.cn/gq/109645.jhtml",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "浙江海上风电大单：中天科技海缆、东方电缆瓜分",
+          "url": "https://webadmin.chinacable.com/news/details/10298",
+          "asOf": "2026-12"
+        }
+      ]
+    },
+    {
+      "id": "en-transformer",
+      "name": "变压器/电抗器/组合电器",
+      "nameEn": "Power Transformers, Reactors & Switchgear Assemblies",
+      "layer": "L2",
+      "status": "core",
+      "chokepoint": 3,
+      "hub": true,
+      "hubFor": [
+        "ai"
+      ],
+      "summary": "变压器是数据中心「拿到电」最紧的物理瓶颈，大型电力变压器交期已拉长至 2-4 年。特变电工、中国西电、保变电气构成国内主力，日立能源、西门子能源、伊顿主导海外高端；2025 年 1-8 月特变电工出口额超 60 亿元、上半年国际订单增长 65.91%。",
+      "why": "数据中心并网容量与升压站都依赖变压器，大型变压器交付周期 2-4 年，产能与硅钢、套管等上游材料共同决定 AI 算力落地速度。",
+      "metrics": [
+        {
+          "label": "特变电工 2025 年 1-8 月出口",
+          "value": "超 60 亿元；上半年国际订单 +65.91%"
+        },
+        {
+          "label": "大型变压器交期（E，2025-2026）",
+          "value": "约 2-4 年"
+        },
+        {
+          "label": "中国变压器出口",
+          "value": "2025 年创新高，2026 年延续增长"
+        },
+        {
+          "label": "日立能源美国制造投资",
+          "value": "约 10 亿美元（2025-09）"
+        }
+      ],
+      "sources": [
+        {
+          "title": "2025年中国变压器出口创新高，2026年将延续",
+          "url": "https://www.ditan.com/industry/elec/10434.html",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "Hitachi announces historic $1 billion USD manufacturing investment",
+          "url": "https://www.hitachienergy.com/us/en/news-and-events/press-releases/2025/09/hitachi-announces-historic-1-billion-usd-manufacturing-investment-to-power-america-s-energy-future-through-production-of-critical-grid-infrastructure",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "特变电工：已为多个重点客户数据中心项目提供变压器、中低压开关",
+          "url": "https://m.nbd.com.cn/articles/2025-09-09/4054789.html",
+          "asOf": "2026-12"
+        }
+      ]
+    },
+    {
+      "id": "en-hvdc-grid",
+      "name": "HVDC 与柔性直流",
+      "nameEn": "HVDC & Flexible DC Transmission",
+      "layer": "L2",
+      "status": "key",
+      "chokepoint": 3,
+      "hub": true,
+      "hubFor": [
+        "ai"
+      ],
+      "summary": "HVDC 与柔性直流是远距离大容量输电与跨区送电的核心技术，换流阀占直流工程投资约 30%。中国西电、许继电气、国电南瑞主导国内换流阀与直流控制保护，日立能源、西门子能源、ABB 占据海外；中国电气装备已研制世界首台 8 吉瓦特高压柔直换流阀。",
+      "why": "跨区送电与数据中心集群并网依赖 HVDC，换流阀与直流控制保护技术门槛极高，交付周期与产能是电网扩容的关键约束。",
+      "metrics": [
+        {
+          "label": "世界首台 8 GW 特高压柔直换流阀",
+          "value": "中国电气装备研制（2025）"
+        },
+        {
+          "label": "许继电气 2026 年特高压中标",
+          "value": "约 12.75 亿元（换流阀与直流控保，E）"
+        },
+        {
+          "label": "直流控制保护份额（2020-2024，E）",
+          "value": "许继约 45%、国电南瑞约 55%"
+        },
+        {
+          "label": "换流阀占直流工程投资（E）",
+          "value": "约 30%"
+        }
+      ],
+      "sources": [
+        {
+          "title": "中国电气装备成功研制世界首台8吉瓦超大容量特高压柔性直流换流阀",
+          "url": "https://app.xinhuanet.com/news/article.html?articleId=fc04e4c9c7bffefe93d0d289b13f3801",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "中泰证券：柔直换流阀：特高压直流“新心脏”",
+          "url": "https://www.fxbaogao.com/detail/4087866",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "特高压建设进入加速期！这两家电网设备龙头订单接到手软",
+          "url": "https://static.weeklyonstock.com/26/0921/zbf145236.html",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "2025年中国柔直换流阀行业报告",
+          "url": "https://pdf.dfcfw.com/pdf/H3_AP202506161692089379_1.pdf",
+          "asOf": "2026-12"
+        }
+      ]
+    },
+    {
+      "id": "en-switchgear",
+      "name": "开关柜/GIS/断路器",
+      "nameEn": "Switchgear, GIS & Circuit Breakers",
+      "layer": "L2",
+      "status": "key",
+      "chokepoint": 2,
+      "hub": false,
+      "summary": "开关柜、GIS 与断路器是变电站的「开关」，中低压开关与数据中心配电柜需求随算力扩张同步高增。国内以中国西电、平高电气（GIS 龙头）、思源电气为主，施耐德电气、ABB、伊顿主导高端与数据中心配电；平高电气受益特高压与 GIL 放量。",
+      "why": "GIS 与断路器决定变电站可靠性，数据中心园区配电级开关柜交期同样拉长，是并网工程与园区供电的必备环节。",
+      "metrics": [
+        {
+          "label": "平高电气 2025 营收",
+          "value": "约 125.17 亿元，归母净利约 11.20 亿元"
+        },
+        {
+          "label": "思源电气 2025 全年新签订单",
+          "value": "约 289 亿元，海外同比增速超 40%"
+        },
+        {
+          "label": "思源电气 2025H1 海外营收",
+          "value": "约 28.62 亿元，同比 +89%"
+        },
+        {
+          "label": "高端数据中心配电（E）",
+          "value": "施耐德、ABB、伊顿主导"
+        }
+      ],
+      "sources": [
+        {
+          "title": "有望受益于特高压和GIL放量，华源证券首予平高电气“买入”评级",
+          "url": "https://www.sohu.com/a/1103180794_121157270",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "思源电气（002028）2025 年中报点评",
+          "url": "https://pdf.dfcfw.com/pdf/H3_AP202508171729288472_1.pdf",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "思源电气海外订单高增，需验证哪些风险点",
+          "url": "https://www.xueqiu.com/7075221467/411784247",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "思源电气产品与服务",
+          "url": "https://www.sieyuan.com/products",
+          "asOf": "2026-12"
+        }
+      ]
+    },
+    {
+      "id": "en-cable",
+      "name": "电缆/海缆",
+      "nameEn": "Power Cables & Submarine Cables",
+      "layer": "L2",
+      "status": "key",
+      "chokepoint": 2,
+      "hub": false,
+      "summary": "电缆与海缆是把电力从发电端送到负荷端的「血管」，海上风电送出与跨区输电推动高压海缆需求。中天科技与东方电缆主导国内海缆（浙江海上风电大单由两家瓜分），亨通光电、宝胜股份补充陆缆与特种缆；耐克森、普睿司曼在海外高压海缆与互联工程领先。",
+      "why": "海上风电与跨区输电依赖高压海缆，海缆产能与敷设船资源有限、交付周期长，是海上风电 PPA 项目的关键约束。",
+      "metrics": [
+        {
+          "label": "2025 浙江海上风电海缆",
+          "value": "中天科技、东方电缆瓜分"
+        },
+        {
+          "label": "中国电线电缆行业（E）",
+          "value": "CR10 集中度低，海缆为高毛利细分"
+        },
+        {
+          "label": "耐克森 2025 战略",
+          "value": "聚焦输电与全球电气化（2025-11）"
+        },
+        {
+          "label": "普睿司曼（E）",
+          "value": "全球最大电缆商，海缆在手订单高位"
+        }
+      ],
+      "sources": [
+        {
+          "title": "浙江海上风电大单，中天科技海缆、东方电缆两大海缆龙头瓜分",
+          "url": "https://webadmin.chinacable.com/news/details/10298",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "中国电线电缆行业竞争格局",
+          "url": "https://bg.qianzhan.com/trends/detail/506/250611-88802286.html",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "Nexans 2025 创新峰会于多伦多顺利举行",
+          "url": "https://www.nexans.cn/zh/newsroom/news/details/2025/11/Nexans-Innovation-Summit-2025-Highlights-Transmission-as-the-Defining-Enabler-of-Global-Electrification-Innovation.html",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "Prysmian 中国官网",
+          "url": "https://cn.prysmian.com/",
+          "asOf": "2026-12"
+        }
+      ]
+    },
+    {
+      "id": "en-lfp-cell",
+      "name": "储能电芯（LFP）",
+      "nameEn": "LFP Energy Storage Cells",
+      "layer": "L3",
+      "status": "core",
+      "chokepoint": 2,
+      "hub": true,
+      "hubFor": [
+        "ai"
+      ],
+      "summary": "LFP 电芯是储能系统的核心，2025 年第一季全球储能电芯出货前五为宁德时代、亿纬锂能、中创新航、海辰储能、比亚迪；瑞浦兰钧位列 2025 年全球户用储能电芯出货第一。宁德时代、比亚迪、亿纬锂能、瑞浦兰钧、海辰储能与 LG 新能源主导供给。",
+      "why": "电芯成本占储能系统约 60%，LFP 电芯产能、循环寿命与安全决定数据中心配储与绿电时移的经济性，是储能 PPA 的基石。",
+      "metrics": [
+        {
+          "label": "2025Q1 全球储能电芯 Top5",
+          "value": "宁德时代、亿纬锂能、中创新航、海辰储能、比亚迪"
+        },
+        {
+          "label": "2025 前三季全球大储电芯出货（E）",
+          "value": "约 372 GWh"
+        },
+        {
+          "label": "瑞浦兰钧户储电芯出货",
+          "value": "2025 年全球第一（公司口径）"
+        },
+        {
+          "label": "瑞浦兰钧 2025H1 储能电池出货",
+          "value": "18.87 GWh（同比 +119.3%）"
+        }
+      ],
+      "sources": [
+        {
+          "title": "2025年第一季全球储能电芯排名（InfoLink）",
+          "url": "https://www.infolink-group.com/energy-article/cn/energy-storage-topic-global-battery-shipment-ranking-1Q25",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "瑞浦兰钧位列2025年全球户用储能电芯出货量榜首",
+          "url": "https://cn.reptbattero.com/news/rui-pu-lan-jun-wei-lie-2025-nian-quan-qiu-hu-yong-chu-neng-dian-xin-chu-huo-liang-bang-shou/",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "瑞浦兰钧H1减亏超八成，锂电池销量翻倍（财联社）",
+          "url": "https://www.cls.cn/detail/2112200",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "挤掉日韩，中国企业全面占领储能电芯Top10榜单（36氪）",
+          "url": "https://m.36kr.com/p/3819805965754632",
+          "asOf": "2026-12"
+        }
+      ]
+    },
+    {
+      "id": "en-battery-material",
+      "name": "电池材料（正极/负极/隔膜/电解液/铜箔）",
+      "nameEn": "Battery Materials (Cathode, Anode, Separator, Electrolyte, Foil)",
+      "layer": "L3",
+      "status": "key",
+      "chokepoint": 2,
+      "hub": false,
+      "summary": "电池材料包括磷酸铁锂正极、负极、隔膜、电解液与铜箔/铝箔，占电芯成本约 70%。湖南裕能连续六年居 LFP 正极出货第一（2025 年全球市占率约 28.2%），璞泰来在负极领先，恩捷股份为隔膜龙头，天赐材料电解液市占率约 32.2%，诺德股份铜箔出货突破 5 万吨。",
+      "why": "材料成本与供给格局决定电芯降本空间，LFP 正极、隔膜与电解液产能过剩与价格战直接影响储能系统度电成本。",
+      "metrics": [
+        {
+          "label": "湖南裕能 LFP 正极（2025）",
+          "value": "全球市占率约 28.2%，连续六年第一"
+        },
+        {
+          "label": "天赐材料电解液",
+          "value": "市占率约 32.2%，连续十年全球第一"
+        },
+        {
+          "label": "恩捷股份隔膜目标",
+          "value": "2025 年全球市占率目标约 50%（公司口径）"
+        },
+        {
+          "label": "诺德股份铜箔出货",
+          "value": "突破 5 万吨"
+        }
+      ],
+      "sources": [
+        {
+          "title": "湖南裕能（301358）深度研究报告",
+          "url": "https://finance.ifeng.com/c/8yIUPSNbOCS",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "净利暴增1019%，市值却缩水310亿，天赐材料怎么了？（36氪）",
+          "url": "https://m.36kr.com/p/3898979320235142",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "磷酸铁锂行业高端突围战打响，德方纳米持续“失血”中仍大手笔扩产（21世纪经济报道）",
+          "url": "https://www.21jingji.com/article/20260620/herald/8d8fbd79293086ed803cb71f8cb450cc.html",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "诺德股份：公司铜箔总出货量突破5万吨",
+          "url": "https://xueqiu.com/8871682425/404417558",
+          "asOf": "2026-12"
+        }
+      ]
+    },
+    {
+      "id": "en-pcs",
+      "name": "储能 PCS/EMS",
+      "nameEn": "Energy Storage PCS & EMS",
+      "layer": "L3",
+      "status": "key",
+      "chokepoint": 2,
+      "hub": true,
+      "hubFor": [
+        "ai"
+      ],
+      "summary": "储能 PCS 与 EMS 负责电芯与电网之间的交直流变换、充放电控制与能量调度，是储能系统的「心脏与大脑」，价值量约占系统 10%-15%。阳光电源、科华数据、上能电气、盛弘股份、特斯拉与 SMA 主导市场；科华数据 2025 年全球储能 PCS（>500kW）出货量第一。",
+      "why": "PCS 决定储能系统效率、响应速度与电网适配能力，构网型与高压直挂技术是数据中心配储与独立储能参与电力市场的前提。",
+      "metrics": [
+        {
+          "label": "盛弘股份组串式储能 PCS",
+          "value": "中国企业全球第三方出货第一（2024 榜单）"
+        },
+        {
+          "label": "科华数据储能 PCS",
+          "value": "全球储能 PCS（>500kW）出货量第一（2025 年报）"
+        },
+        {
+          "label": "PCS 占储能系统价值量（E）",
+          "value": "约 10%-15%"
+        },
+        {
+          "label": "上能电气（E）",
+          "value": "国内集中式逆变器与储能 PCS 主要厂商"
+        }
+      ],
+      "sources": [
+        {
+          "title": "盛弘股份：中国企业全球第三方组串式储能PCS出货量榜单排名第一",
+          "url": "https://www.sinexcel.com/about/detail.php?cid=321&did=500",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "科华数据2025年报：算电领航",
+          "url": "http://www.kehua.com.cn/news/detail_two/2049663695355588609",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "科华数据（002335）数据+数能双星驱动",
+          "url": "https://pdf.dfcfw.com/pdf/H3_AP202502161643145719_1.pdf",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "2024年度全球储能产业链数据及中国储能企业排行榜",
+          "url": "https://cn.solarbe.com/news/20250401/50001467.html",
+          "asOf": "2026-12"
+        }
+      ]
+    },
+    {
+      "id": "en-long-duration",
+      "name": "长时储能（液流/压空/熔盐/重力）",
+      "nameEn": "Long-Duration Energy Storage (Flow, CAES, Molten Salt, Gravity)",
+      "layer": "L3",
+      "status": "key",
+      "chokepoint": 2,
+      "hub": false,
+      "summary": "长时储能指 4 小时以上甚至跨日的储能技术，包括全钒液流、锌铁液流、压缩空气、熔盐储热与重力储能。大连融科主导全钒液流（钒电池装机占全球 60% 以上），纬景储能聚焦锌铁液流，中储国能推进压缩空气储能，Energy Vault 与住友电工在重力/液流路线上布局。",
+      "why": "风光占比提升后 4 小时以上调节需求快速增长，长时储能度电成本与寿命决定 24/7 零碳 PPA 的可行性，是储能下一阶段的竞争焦点。",
+      "metrics": [
+        {
+          "label": "大连融科钒电池装机（2025）",
+          "value": "在建与投运规模占全球 60% 以上"
+        },
+        {
+          "label": "压缩空气储能（2026）",
+          "value": "300 MW 级肥城项目建成并网"
+        },
+        {
+          "label": "中国压缩空气储能（2026-04）",
+          "value": "已构建完整自主技术供应链，核心设备 100% 国产化"
+        },
+        {
+          "label": "长时储能时长（E）",
+          "value": "通常 4 小时以上，可跨日"
+        }
+      ],
+      "sources": [
+        {
+          "title": "我国已构建完整自主的压缩空气储能技术供应链（人民日报）",
+          "url": "https://paper.people.com.cn/zgnyb/pc/content/202604/13/content_30151100.html",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "全钒液流电池电解液生产线项目（一期）投产（科技日报）",
+          "url": "https://www.stdaily.com/web/gdxw/2025-06/20/content_357727.html",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "大连融科储能集团官网",
+          "url": "http://www.rongkepower.com/",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "纬景储能宣布锌铁液流电池电堆智能产线启用",
+          "url": "https://m.bjx.com.cn/mnews/20230116/1283432.shtml",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "Energy Vault 官网",
+          "url": "https://www.energyvault.com/",
+          "asOf": "2026-12"
+        }
+      ]
+    },
+    {
+      "id": "en-sodium",
+      "name": "钠离子电池",
+      "nameEn": "Sodium-Ion Batteries",
+      "layer": "L3",
+      "status": "watch",
+      "chokepoint": 1,
+      "hub": false,
+      "summary": "钠离子电池以钠盐替代锂，具备低温性能好、资源不受锂约束的优势。宁德时代、中科海钠、钠创新能源、比亚迪与 Natron Energy 推进量产；2025 年中科海钠宣布钠电正式迈入商品时代，钠创新能源获行业年度奖项，钠电从示范走向商品化，但成本仍待低于 LFP。",
+      "why": "钠电是与 LFP 并行且互补的储能技术路线，可缓解锂资源与价格波动风险，当前成本与循环寿命仍是规模替代的关键变量。",
+      "metrics": [
+        {
+          "label": "钠电能量密度（E，2025）",
+          "value": "约 120-175 Wh/kg"
+        },
+        {
+          "label": "中科海钠",
+          "value": "建成 GWh 级电芯生产线并推进商品化（2025）"
+        },
+        {
+          "label": "钠电出货（2030E）",
+          "value": "未来 3-5 年有望超百 GWh（机构预测）"
+        },
+        {
+          "label": "钠电成本（E）",
+          "value": "仍高于 LFP，规模效应待释放"
+        }
+      ],
+      "sources": [
+        {
+          "title": "进化与跃迁：钠离子电池正式迈入商品时代！",
+          "url": "https://www.hinabattery.com/index.php?id=256",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "瞄准千亿市场 钠电池技术持续突破（经济参考报）",
+          "url": "http://jjckb.xinhuanet.com/20250429/d74847a72efd4ec6b0c2487416d218dd/c.html",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "钠创新能源斩获MBC 2025中国钠电产业年会杰出成就、年度领袖",
+          "url": "http://www.natrium-energy.cn/view/304.html",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "Natron Energy 官网",
+          "url": "https://www.natron.energy/",
+          "asOf": "2026-12"
+        }
+      ]
     }
   ],
   "companies": [
@@ -588,7 +1667,8 @@
         }
       ],
       "nodes": [
-        "en-gas"
+        "en-gas",
+        "en-lng"
       ],
       "sources": [
         {
@@ -621,7 +1701,8 @@
         }
       ],
       "nodes": [
-        "en-gas"
+        "en-gas",
+        "en-lng"
       ],
       "sources": [
         {
@@ -680,7 +1761,8 @@
         "二叠纪天然气"
       ],
       "nodes": [
-        "en-gas"
+        "en-gas",
+        "en-lng"
       ],
       "sources": [
         {
@@ -707,7 +1789,8 @@
         "海上天然气"
       ],
       "nodes": [
-        "en-gas"
+        "en-gas",
+        "en-lng"
       ],
       "sources": [
         {
@@ -774,7 +1857,8 @@
       ],
       "nodes": [
         "en-gas-turbine",
-        "en-wind"
+        "en-wind",
+        "en-turbine-parts"
       ],
       "sources": [
         {
@@ -809,7 +1893,10 @@
       ],
       "nodes": [
         "en-gas-turbine",
-        "en-wind"
+        "en-wind",
+        "en-turbine-parts",
+        "en-transformer",
+        "en-hvdc-grid"
       ],
       "sources": [
         {
@@ -848,7 +1935,9 @@
       ],
       "nodes": [
         "en-gas-turbine",
-        "en-smr"
+        "en-smr",
+        "en-turbine-parts",
+        "en-nuclear-equip"
       ],
       "sources": [
         {
@@ -876,7 +1965,8 @@
         "风电机组"
       ],
       "nodes": [
-        "en-gas-turbine"
+        "en-gas-turbine",
+        "en-nuclear-equip"
       ],
       "sources": [
         {
@@ -903,7 +1993,8 @@
         "燃机控制系统"
       ],
       "nodes": [
-        "en-gas-turbine"
+        "en-gas-turbine",
+        "en-nuclear-equip"
       ],
       "sources": [
         {
@@ -930,7 +2021,8 @@
         "核电常规岛"
       ],
       "nodes": [
-        "en-gas-turbine"
+        "en-gas-turbine",
+        "en-nuclear-equip"
       ],
       "sources": [
         {
@@ -1131,7 +2223,8 @@
         "批量化建设"
       ],
       "nodes": [
-        "en-nuclear"
+        "en-nuclear",
+        "en-nuclear-fuel"
       ],
       "sources": [
         {
@@ -1254,7 +2347,8 @@
         "AP300 SMR"
       ],
       "nodes": [
-        "en-smr"
+        "en-smr",
+        "en-nuclear-equip"
       ],
       "sources": [
         {
@@ -1375,7 +2469,9 @@
         "华龙一号"
       ],
       "nodes": [
-        "en-smr"
+        "en-smr",
+        "en-nuclear-fuel",
+        "en-nuclear-equip"
       ],
       "sources": [
         {
@@ -1520,7 +2616,8 @@
         "YBCO 超导带材"
       ],
       "nodes": [
-        "en-fusion"
+        "en-fusion",
+        "en-superconductor"
       ],
       "sources": [
         {
@@ -1552,7 +2649,8 @@
         "NbTi 超导线材"
       ],
       "nodes": [
-        "en-fusion"
+        "en-fusion",
+        "en-superconductor"
       ],
       "sources": [
         {
@@ -1612,7 +2710,8 @@
         }
       ],
       "nodes": [
-        "en-solar"
+        "en-solar",
+        "en-wafer-cell"
       ],
       "sources": [
         {
@@ -1650,7 +2749,8 @@
         }
       ],
       "nodes": [
-        "en-solar"
+        "en-solar",
+        "en-wafer-cell"
       ],
       "sources": [
         {
@@ -1683,7 +2783,9 @@
         "TNC 组件"
       ],
       "nodes": [
-        "en-solar"
+        "en-solar",
+        "en-polysilicon",
+        "en-wafer-cell"
       ],
       "sources": [
         {
@@ -2019,7 +3121,8 @@
         "中低压开关"
       ],
       "nodes": [
-        "en-grid"
+        "en-grid",
+        "en-transformer"
       ],
       "sources": [
         {
@@ -2057,7 +3160,10 @@
         }
       ],
       "nodes": [
-        "en-grid"
+        "en-grid",
+        "en-transformer",
+        "en-hvdc-grid",
+        "en-switchgear"
       ],
       "sources": [
         {
@@ -2096,7 +3202,9 @@
         }
       ],
       "nodes": [
-        "en-grid"
+        "en-grid",
+        "en-transformer",
+        "en-hvdc-grid"
       ],
       "sources": [
         {
@@ -2124,7 +3232,9 @@
         "微网方案"
       ],
       "nodes": [
-        "en-grid"
+        "en-grid",
+        "en-hvdc-grid",
+        "en-switchgear"
       ],
       "sources": [
         {
@@ -2152,7 +3262,8 @@
         "EcoStruxure 能效平台"
       ],
       "nodes": [
-        "en-grid"
+        "en-grid",
+        "en-switchgear"
       ],
       "sources": [
         {
@@ -2191,7 +3302,9 @@
         }
       ],
       "nodes": [
-        "en-grid"
+        "en-grid",
+        "en-transformer",
+        "en-switchgear"
       ],
       "sources": [
         {
@@ -2223,7 +3336,9 @@
         "钠离子电池"
       ],
       "nodes": [
-        "en-storage"
+        "en-storage",
+        "en-lfp-cell",
+        "en-sodium"
       ],
       "sources": [
         {
@@ -2255,7 +3370,9 @@
         "刀片电池"
       ],
       "nodes": [
-        "en-storage"
+        "en-storage",
+        "en-lfp-cell",
+        "en-sodium"
       ],
       "sources": [
         {
@@ -2287,7 +3404,8 @@
         "户储电芯"
       ],
       "nodes": [
-        "en-storage"
+        "en-storage",
+        "en-lfp-cell"
       ],
       "sources": [
         {
@@ -2320,7 +3438,9 @@
         }
       ],
       "nodes": [
-        "en-storage"
+        "en-storage",
+        "en-inverter",
+        "en-pcs"
       ],
       "sources": [
         {
@@ -2385,7 +3505,8 @@
         }
       ],
       "nodes": [
-        "en-storage"
+        "en-storage",
+        "en-pcs"
       ],
       "sources": [
         {
@@ -2417,7 +3538,8 @@
         "LFP 储能电芯"
       ],
       "nodes": [
-        "en-storage"
+        "en-storage",
+        "en-lfp-cell"
       ],
       "sources": [
         {
@@ -2578,6 +3700,2653 @@
           "asOf": "2026-12"
         }
       ]
+    },
+    {
+      "id": "co-enn-natural-gas",
+      "name": "新奥股份",
+      "nameEn": "ENN Natural Gas",
+      "ticker": "600803.SH",
+      "exchange": "SSE",
+      "hq": "中国 河北廊坊",
+      "founded": "1992",
+      "website": "https://www.enn-ng.com",
+      "role": "民营燃气与 LNG 接收站运营商",
+      "strength": "运营舟山 LNG 接收站并推进三期扩建，年处理能力居国内民营前列；上游持有海外 LNG 长协与煤层气资源，下游城市燃气覆盖全国 20 余省，形成「海气+接收站+城燃」一体化。",
+      "focus": "2025-2026 年推进舟山接收站三期与 LNG 长协转售，为东部数据中心与工业客户提供气源。",
+      "products": [
+        "舟山 LNG 接收站",
+        "LNG 长协",
+        "城市燃气"
+      ],
+      "metrics": [
+        {
+          "label": "舟山接收站三期",
+          "value": "在建/推进中（2025-2026）"
+        }
+      ],
+      "nodes": [
+        "en-lng"
+      ],
+      "sources": [
+        {
+          "title": "实探新奥舟山 LNG 接收站：构建多能互补体系",
+          "url": "https://www.news.cn/energy/20240704/d27c7b33eb854674b1170c0c78f7a2fe/c.html",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "新奥股份关于控股子公司投资建设舟山接收站三期的公告",
+          "url": "https://static.cninfo.com.cn/finalpage/2022-10-29/1214962344.PDF",
+          "asOf": "2026-12"
+        }
+      ]
+    },
+    {
+      "id": "co-cosco-energy-transport",
+      "name": "中远海能",
+      "nameEn": "COSCO Shipping Energy Transportation",
+      "ticker": "600026.SH",
+      "exchange": "SSE",
+      "hq": "中国 上海",
+      "founded": "1994",
+      "website": "https://energy.coscoshipping.com",
+      "role": "全球最大油轮与 LNG 运输船东之一",
+      "strength": "运营全球领先的油轮与 LNG 运输船队，LNG 运输份额居国内前列，参与中国多个 LNG 接收站项目的运输与代管；2025 年归母净利约 40 亿元，LNG 船运是海外气源落地的关键运力环节，也受益于 LNG 长协贸易量增长。",
+      "focus": "2025-2026 年扩大 LNG 运输船队与长协运力，承接美国/卡塔尔至亚洲的 LNG 运输。",
+      "products": [
+        "LNG 运输",
+        "油轮运输"
+      ],
+      "metrics": [
+        {
+          "label": "2025 归母净利",
+          "value": "约 40 亿元（2025 年报口径）"
+        }
+      ],
+      "nodes": [
+        "en-lng"
+      ],
+      "sources": [
+        {
+          "title": "净利润40亿！中远海能发布2025年年度报告",
+          "url": "https://wap.eworldship.com/index.php/eworldship/news/article?id=219573",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "中远海运能源运输股份有限公司官网",
+          "url": "https://energy.coscoshipping.com",
+          "asOf": "2026-12"
+        }
+      ]
+    },
+    {
+      "id": "co-yingliu",
+      "name": "应流股份",
+      "nameEn": "Anhui Yingliu Electromechanical",
+      "ticker": "603308.SH",
+      "exchange": "SSE",
+      "hq": "中国 安徽合肥",
+      "founded": "1990",
+      "website": "https://www.yingliu.com",
+      "role": "燃机与航发高温合金叶片精密铸造商",
+      "strength": "国内少数掌握单晶/定向凝固高温合金涡轮叶片精密铸造的企业，两机业务（航空发动机与燃气轮机）占收入约三成（2023 年该板块收入占比约 33%），客户覆盖国内燃机主机厂与航发体系。",
+      "focus": "2025-2026 年扩大燃机热端叶片产能，切入 F/H 级燃机国产化与两机专项供应。",
+      "products": [
+        "高温合金涡轮叶片",
+        "燃机热端部件",
+        "航空发动机铸件"
+      ],
+      "metrics": [
+        {
+          "label": "两机业务收入占比",
+          "value": "约 33%（2023 年报口径）"
+        }
+      ],
+      "nodes": [
+        "en-turbine-parts"
+      ],
+      "sources": [
+        {
+          "title": "应流股份两机业务研报",
+          "url": "https://pdf.dfcfw.com/pdf/H3_AP202503181644476948_1.pdf",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "应流股份官网",
+          "url": "https://www.yingliu.com",
+          "asOf": "2026-12"
+        }
+      ]
+    },
+    {
+      "id": "co-tunan",
+      "name": "图南股份",
+      "nameEn": "Jiangsu Tunan Alloy",
+      "ticker": "300855.SZ",
+      "exchange": "SZSE",
+      "hq": "中国 江苏镇江",
+      "founded": "1991",
+      "website": "",
+      "role": "高温合金材料与精密铸件供应商",
+      "strength": "主营变形高温合金、铸造高温合金与精密合金，产品用于燃气轮机、核电、石油化工等民用领域及军品，形成从母合金到精密铸件的完整链条，燃机与核电需求带动营收增长。",
+      "focus": "2025-2026 年扩充高温合金与燃机叶片铸件产能，受益国内燃机国产化与核电建设。",
+      "products": [
+        "变形高温合金",
+        "铸造高温合金",
+        "燃机铸件"
+      ],
+      "metrics": [],
+      "nodes": [
+        "en-turbine-parts"
+      ],
+      "sources": [
+        {
+          "title": "图南股份公司研报",
+          "url": "https://pdf.dfcfw.com/pdf/H3_AP202111211530319291_1.pdf",
+          "asOf": "2026-12"
+        }
+      ]
+    },
+    {
+      "id": "co-gaona",
+      "name": "钢研高纳",
+      "nameEn": "Gaona Aero Material",
+      "ticker": "300034.SZ",
+      "exchange": "SZSE",
+      "hq": "中国 北京",
+      "founded": "2002",
+      "website": "http://www.cisri-gaona.com.cn",
+      "role": "中国高温合金研发与产业化龙头",
+      "strength": "依托中国钢研科技集团，铸造/变形/粉末高温合金全谱系覆盖，2018 年在单晶叶片领域取得突破，2019 年在大型复杂机匣产品实现突破，是国内航发与燃机热端材料核心供应商。",
+      "focus": "2025-2026 年推进单晶叶片与粉末高温合金在燃机与航发领域的批量应用。",
+      "products": [
+        "单晶叶片",
+        "铸造高温合金",
+        "粉末高温合金",
+        "机匣"
+      ],
+      "metrics": [],
+      "nodes": [
+        "en-turbine-parts"
+      ],
+      "sources": [
+        {
+          "title": "钢研高纳研究报告",
+          "url": "https://zhuanlan.zhihu.com/p/589840736",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "钢研高纳官网",
+          "url": "http://www.cisri-gaona.com.cn",
+          "asOf": "2026-12"
+        }
+      ]
+    },
+    {
+      "id": "co-cameco",
+      "name": "Cameco",
+      "nameEn": "Cameco Corporation",
+      "ticker": "CCJ",
+      "exchange": "NYSE",
+      "hq": "加拿大 萨斯卡通",
+      "founded": "1988",
+      "website": "https://www.cameco.com",
+      "role": "全球最大铀矿商之一",
+      "strength": "全球主要天然铀供应商，2025 年权益铀产量约 2,100 万磅、超上调后指引上限；持有 McArthur River/Key Lake 等在产矿山并与 Orano 合资，同时通过 Westinghouse 股权延伸至核电设备与服务，是西方核电燃料链的核心企业。",
+      "focus": "2025-2026 年以产量回升与长协定价受益于铀价上行，配合 Westinghouse 拓展西屋反应堆与燃料服务。",
+      "products": [
+        "天然铀",
+        "铀转化",
+        "Westinghouse 股权"
+      ],
+      "metrics": [
+        {
+          "label": "2025 权益铀产量",
+          "value": "约 2,100 万磅（超上调后指引）"
+        }
+      ],
+      "nodes": [
+        "en-nuclear-fuel"
+      ],
+      "sources": [
+        {
+          "title": "Cameco 2025 Annual Report",
+          "url": "https://www.cameco.com/invest/financial-information/annual-reports/2025",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "Cameco 官网",
+          "url": "https://www.cameco.com",
+          "asOf": "2026-12"
+        }
+      ]
+    },
+    {
+      "id": "co-orano",
+      "name": "Orano",
+      "nameEn": "Orano SA",
+      "ticker": "未上市",
+      "exchange": "—",
+      "hq": "法国 巴黎",
+      "founded": "2017",
+      "website": "https://www.orano.group",
+      "role": "全球铀浓缩与核燃料循环龙头",
+      "strength": "法国核燃料循环集团，业务覆盖铀矿、转化、浓缩（Georges Besse II 离心厂）、燃料元件制造与后处理全链条；2025 年入选美国 DOE 低浓铀供应计划（Project IKE），在欧美浓缩产能扩张中占核心地位。",
+      "focus": "2025-2026 年扩建浓缩产能（Project IKE 等）以满足西方核电与 SMR 燃料需求。",
+      "products": [
+        "铀浓缩",
+        "燃料元件",
+        "后处理"
+      ],
+      "metrics": [],
+      "nodes": [
+        "en-nuclear-fuel"
+      ],
+      "sources": [
+        {
+          "title": "Orano Project IKE enrichment",
+          "url": "https://www.orano.group/usa/en/our-portfolio-expertise/project-ike-enrichment",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "Orano 官网",
+          "url": "https://www.orano.group",
+          "asOf": "2026-12"
+        }
+      ]
+    },
+    {
+      "id": "co-kazatomprom",
+      "name": "哈萨克斯坦原子能工业公司",
+      "nameEn": "NAC Kazatomprom",
+      "ticker": "KAP",
+      "exchange": "NYSE/LSE",
+      "hq": "哈萨克斯坦 阿斯塔纳",
+      "founded": "1997",
+      "website": "https://www.kazatomprom.kz",
+      "role": "全球最大天然铀生产商",
+      "strength": "控制哈萨克斯坦主要铀矿，产量约占全球 40%，2025 年产量指引下调至 2.5-2.65 万吨铀（100% 口径），是全球核电燃料供给的第一大来源，也是铀价与长协谈判的重要变量，并在伦敦与阿斯塔纳两地上市。",
+      "focus": "2025-2026 年应对硫酸短缺与矿石品位下降，维持产量纪律并推进深部矿山开发。",
+      "products": [
+        "天然铀"
+      ],
+      "metrics": [
+        {
+          "label": "2025 产量指引",
+          "value": "2.5-2.65 万吨铀（100% 口径）"
+        }
+      ],
+      "nodes": [
+        "en-nuclear-fuel"
+      ],
+      "sources": [
+        {
+          "title": "Kazatomprom lowers 2025 uranium production expectations",
+          "url": "https://www.world-nuclear-news.org/articles/kazatomprom-lowers-2025-uranium-production-expecta",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "Kazatomprom 官网",
+          "url": "https://www.kazatomprom.kz/en",
+          "asOf": "2026-12"
+        }
+      ]
+    },
+    {
+      "id": "co-yongding",
+      "name": "永鼎股份",
+      "nameEn": "Yongding",
+      "ticker": "600105.SH",
+      "exchange": "SSE",
+      "hq": "中国 江苏苏州",
+      "founded": "1994",
+      "website": "https://www.yongding.com.cn",
+      "role": "光通信与超导材料双主业企业",
+      "strength": "旗下东部超导专注高温超导带材，2025 年 9 月推出 HF1200 核聚变专用高性能超导带材并在欧洲应用超导会议发布，实现关键性能指标突破；同时保留光缆与汽车线束业务。",
+      "focus": "2025-2026 年推进 HF1200 带材在聚变磁体与超导电力设备的量产与客户验证。",
+      "products": [
+        "REBCO 超导带材",
+        "HF1200 聚变带材",
+        "光缆"
+      ],
+      "metrics": [],
+      "nodes": [
+        "en-superconductor"
+      ],
+      "sources": [
+        {
+          "title": "东部超导发布 HF1200 聚变专用带材",
+          "url": "https://www.eastsuper.com/cn/newsshow.php?id=888",
+          "asOf": "2026-12"
+        }
+      ]
+    },
+    {
+      "id": "co-superpower",
+      "name": "SuperPower",
+      "nameEn": "SuperPower Inc.",
+      "ticker": "未上市",
+      "exchange": "—",
+      "hq": "美国 纽约州 斯克内克塔迪",
+      "founded": "1996",
+      "website": "https://www.superpower-inc.com",
+      "role": "REBCO 高温超导带材先驱",
+      "strength": "美国 REBCO 高温超导带材早期商业化企业，采用 MOCVD 路线生产长带材，长期供应聚变磁体与超导电缆示范项目，具备长带材连续化生产与低温柔性基底工艺积累，是海外聚变磁体带材的重要供应商。",
+      "focus": "2025-2026 年扩大 REBCO 带材产能以承接聚变与超导电缆订单。",
+      "products": [
+        "REBCO 带材"
+      ],
+      "metrics": [],
+      "nodes": [
+        "en-superconductor"
+      ],
+      "sources": [
+        {
+          "title": "SuperPower 官网",
+          "url": "https://www.superpower-inc.com/",
+          "asOf": "2026-12"
+        }
+      ]
+    },
+    {
+      "id": "co-amsc",
+      "name": "AMSC",
+      "nameEn": "American Superconductor",
+      "ticker": "AMSC",
+      "exchange": "NASDAQ",
+      "hq": "美国 马萨诸塞州 艾尔",
+      "founded": "1987",
+      "website": "https://www.amsc.com",
+      "role": "超导材料与电网系统供应商",
+      "strength": "美国超导（AMSC）提供高温超导带材、超导电缆与电网系统，并经营风电变流器与电网控制业务，长期参与美国超导电缆与舰船电力项目，在超导电缆系统集成与电网电压控制方面具备工程经验。",
+      "focus": "2025-2026 年聚焦电网系统与超导材料，承接美国电网韧性投资需求。",
+      "products": [
+        "超导带材",
+        "超导电缆",
+        "电网系统"
+      ],
+      "metrics": [],
+      "nodes": [
+        "en-superconductor"
+      ],
+      "sources": [
+        {
+          "title": "AMSC 官网",
+          "url": "https://www.amsc.com/",
+          "asOf": "2026-12"
+        }
+      ]
+    },
+    {
+      "id": "co-bruker",
+      "name": "Bruker",
+      "nameEn": "Bruker Corporation",
+      "ticker": "BRKR",
+      "exchange": "NASDAQ",
+      "hq": "美国 马萨诸塞州 比尔里卡",
+      "founded": "1960",
+      "website": "https://www.bruker.com",
+      "role": "科学仪器与超导材料集团",
+      "strength": "旗下 Bruker Energy & Supercon Technologies（BEST）生产高温超导带材与超导磁体，服务聚变、医疗与科研，同时是全球核磁共振与质谱仪器龙头，具备低温超导与高温超导双线能力，科研客户网络深厚。",
+      "focus": "2025-2026 年扩大超导带材与磁体产能，服务聚变磁体需求。",
+      "products": [
+        "REBCO 带材",
+        "超导磁体",
+        "科学仪器"
+      ],
+      "metrics": [],
+      "nodes": [
+        "en-superconductor"
+      ],
+      "sources": [
+        {
+          "title": "Bruker 官网",
+          "url": "https://www.bruker.com/",
+          "asOf": "2026-12"
+        }
+      ]
+    },
+    {
+      "id": "co-gcl-tech",
+      "name": "协鑫科技",
+      "nameEn": "GCL Technology",
+      "ticker": "3800.HK",
+      "exchange": "HKEX",
+      "hq": "中国 江苏苏州",
+      "founded": "2006",
+      "website": "https://www.gcltech.com",
+      "role": "全球领先的多晶硅与颗粒硅制造商",
+      "strength": "全球最大多晶硅制造商之一，FBR 颗粒硅技术路线先行者，颗粒硅产能居全球前列；2025 年与隆基签署约 200 亿元硅料长单，并推动多晶硅行业「反内卷」与产能整合。",
+      "focus": "2025-2026 年以颗粒硅成本与低碳优势推动产能整合，通过长协锁定下游需求。",
+      "products": [
+        "颗粒硅",
+        "棒状硅",
+        "硅烷"
+      ],
+      "metrics": [
+        {
+          "label": "硅料长单",
+          "value": "与隆基签署约 200 亿元长单（2025）"
+        }
+      ],
+      "nodes": [
+        "en-polysilicon"
+      ],
+      "sources": [
+        {
+          "title": "隆基、协鑫牵手“200亿元大单” 硅料产业进入“两种技术”竞争",
+          "url": "https://www.gcltech.com/newsinfo/982.html",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "颗粒硅产业靠创新“出圈”",
+          "url": "https://www.gcl-power.com/newdetail/5570.html",
+          "asOf": "2026-12"
+        }
+      ]
+    },
+    {
+      "id": "co-daqo",
+      "name": "大全能源",
+      "nameEn": "Daqo New Energy",
+      "ticker": "688303.SH",
+      "exchange": "SSE",
+      "hq": "中国 新疆石河子",
+      "founded": "2008",
+      "website": "https://www.daqoenergy.com",
+      "role": "多晶硅龙头之一",
+      "strength": "专注于高纯多晶硅生产，产能位居国内前列，产品纯度满足 n 型硅片要求；2025 年行业产能过剩与价格低位下，以成本控制与资金实力穿越周期，并推进 n 型硅料产品升级与产能优化。",
+      "focus": "2025-2026 年以检修与产能优化应对硅料价格战，推进 n 型硅料产品升级。",
+      "products": [
+        "多晶硅",
+        "n 型硅料"
+      ],
+      "metrics": [],
+      "nodes": [
+        "en-polysilicon"
+      ],
+      "sources": [
+        {
+          "title": "中国多晶硅产能2025破300万吨，占全球总产量75.3%",
+          "url": "https://solar.in-en.com/html/solar-2384766.shtml",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "大全能源官网",
+          "url": "https://www.daqoenergy.com",
+          "asOf": "2026-12"
+        }
+      ]
+    },
+    {
+      "id": "co-xinte-energy",
+      "name": "新特能源",
+      "nameEn": "Xinte Energy",
+      "ticker": "1799.HK",
+      "exchange": "HKEX",
+      "hq": "中国 新疆乌鲁木齐",
+      "founded": "2008",
+      "website": "",
+      "role": "特变电工旗下多晶硅与新能源企业",
+      "strength": "特变电工控股的多晶硅与风光项目运营商，多晶硅产能居国内前列；依托集团输变电与新能源协同，向下游电站开发延伸，在硅料价格周期中通过产能利用率调整与一体化布局平衡盈利。",
+      "focus": "2025-2026 年在硅料价格低位中优化产能利用率，推进新能源电站并网。",
+      "products": [
+        "多晶硅",
+        "风光电站"
+      ],
+      "metrics": [],
+      "nodes": [
+        "en-polysilicon"
+      ],
+      "sources": [
+        {
+          "title": "中国多晶硅产能2025破300万吨，占全球总产量75.3%",
+          "url": "https://solar.in-en.com/html/solar-2384766.shtml",
+          "asOf": "2026-12"
+        }
+      ]
+    },
+    {
+      "id": "co-oci",
+      "name": "OCI",
+      "nameEn": "OCI N.V.",
+      "ticker": "OCI",
+      "exchange": "NYSE",
+      "hq": "荷兰 阿姆斯特丹",
+      "founded": "2013",
+      "website": "https://www.oci-global.com",
+      "role": "全球氮肥与韩国多晶硅生产商",
+      "strength": "OCI 旗下 OCIM 位于韩国群山，是全球少数海外多晶硅生产商之一，同时经营氮肥与甲醇业务；在美欧对华光伏贸易壁垒下，海外硅料产能具有区域价值，并推进美国电池产能布局（E）。",
+      "focus": "2025-2026 年推进多晶硅业务调整与产能优化，并通过美国子公司布局电池产能（E）。",
+      "products": [
+        "多晶硅（OCIM）",
+        "氮肥",
+        "甲醇"
+      ],
+      "metrics": [],
+      "nodes": [
+        "en-polysilicon"
+      ],
+      "sources": [
+        {
+          "title": "OCI 官网",
+          "url": "https://www.oci-global.com/",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "光伏产能2GW！韩国能源巨头赴美建厂",
+          "url": "https://solar.ofweek.com/2025-03/ART-260018-12000-30659715.html",
+          "asOf": "2026-12"
+        }
+      ]
+    },
+    {
+      "id": "co-wacker",
+      "name": "瓦克化学",
+      "nameEn": "Wacker Chemie",
+      "ticker": "WCH.DE",
+      "exchange": "XETRA",
+      "hq": "德国 慕尼黑",
+      "founded": "1914",
+      "website": "https://www.wacker.com",
+      "role": "德国化工与多晶硅巨头",
+      "strength": "瓦克化学是全球少数高端多晶硅供应商，产品覆盖太阳能级与电子级多晶硅，在美欧布局多晶硅产能；同时生产硅橡胶、建筑聚合物等化工产品，2025 年多晶硅业务受价格与贸易壁垒影响承压。",
+      "focus": "2025-2026 年优化多晶硅资产组合，聚焦电子级与高附加值产品。",
+      "products": [
+        "太阳能级多晶硅",
+        "电子级多晶硅",
+        "有机硅"
+      ],
+      "metrics": [],
+      "nodes": [
+        "en-polysilicon"
+      ],
+      "sources": [
+        {
+          "title": "Wacker 官网",
+          "url": "https://www.wacker.com",
+          "asOf": "2026-12"
+        }
+      ]
+    },
+    {
+      "id": "co-tcl-zhonghuan",
+      "name": "TCL中环",
+      "nameEn": "TCL Zhonghuan",
+      "ticker": "002129.SZ",
+      "exchange": "SZSE",
+      "hq": "中国 天津",
+      "founded": "1999",
+      "website": "https://www.tclzhonghuan.com",
+      "role": "全球硅片双雄之一",
+      "strength": "全球第二大单晶硅片供应商，G12 大尺寸硅片推动者；2025-2026 年通过控股一道新能源切入组件，形成「硅片+组件」一体化，并在 2025 年组件出货排名中迈向第一梯队，硅片产能与海外布局居行业前列。",
+      "focus": "2025-2026 年推进组件一体化与海外产能布局，改善硅片价格战下的盈利。",
+      "products": [
+        "单晶硅片",
+        "G12 硅片",
+        "组件（一道新能源）"
+      ],
+      "metrics": [
+        {
+          "label": "组件出货排名",
+          "value": "2025 年迈向全球第一梯队（E）"
+        }
+      ],
+      "nodes": [
+        "en-wafer-cell"
+      ],
+      "sources": [
+        {
+          "title": "TCL中环从硅片龙头迈向组件“第一梯队”（人民日报）",
+          "url": "http://paper.people.com.cn/zgnyb/pc/content/202606/08/content_30162147.html",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "亏损中的TCL中环为何要接盘同样资不抵债的一道新能源（36氪）",
+          "url": "https://m.36kr.com/p/3747952234099203",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "TCL中环官网",
+          "url": "https://www.tclzhonghuan.com",
+          "asOf": "2026-12"
+        }
+      ]
+    },
+    {
+      "id": "co-aiko",
+      "name": "爱旭股份",
+      "nameEn": "Aiko Solar",
+      "ticker": "600732.SH",
+      "exchange": "SSE",
+      "hq": "中国 上海",
+      "founded": "2009",
+      "website": "https://www.aikosolar.com",
+      "role": "ABC/BC 电池技术领先企业",
+      "strength": "国内领先的高效电池片厂商，主打 ABC（背接触）电池技术，ABC 电池平均量产效率突破 27.3%、组件量产效率 25%，自 2023 年 3 月起持续登榜 TaiyangNews 全球组件量产效率排行榜第一，并推进珠海与海外电池组件产能。",
+      "focus": "2025-2026 年推进 ABC 组件产能与海外市场，构建 BC 技术差异化并改善盈利。",
+      "products": [
+        "ABC 电池",
+        "ABC 组件",
+        "PERC 电池"
+      ],
+      "metrics": [
+        {
+          "label": "ABC 电池量产效率",
+          "value": "平均超 27.3%，组件约 25%（2025，公司口径）"
+        }
+      ],
+      "nodes": [
+        "en-wafer-cell"
+      ],
+      "sources": [
+        {
+          "title": "关于爱旭",
+          "url": "https://aikosolar.com/cn/about-us/",
+          "asOf": "2026-12"
+        }
+      ]
+    },
+    {
+      "id": "co-flat",
+      "name": "福莱特",
+      "nameEn": "Flat Glass Group",
+      "ticker": "601865.SH",
+      "exchange": "SSE",
+      "hq": "中国 浙江嘉兴",
+      "founded": "1998",
+      "website": "https://www.flatgroup.com.cn",
+      "role": "全球光伏玻璃龙头",
+      "strength": "全球光伏玻璃双寡头之一，拥有大型熔窑与石英砂资源一体化优势；2025 年营收约 155.67 亿元、归母净利约 9.81 亿元，营收同比降约 16.68%，受光伏玻璃供需失衡影响提前冷修部分产线。",
+      "focus": "2025-2026 年推进光伏玻璃产线冷修与产能优化，等待价格与利用率修复。",
+      "products": [
+        "光伏玻璃",
+        "浮法玻璃",
+        "工程玻璃"
+      ],
+      "metrics": [
+        {
+          "label": "2025 营收",
+          "value": "约 155.67 亿元（同比 -16.68%）"
+        },
+        {
+          "label": "2025 归母净利",
+          "value": "约 9.81 亿元"
+        }
+      ],
+      "nodes": [
+        "en-pv-material"
+      ],
+      "sources": [
+        {
+          "title": "福莱特2025年年度报告",
+          "url": "http://file.finance.sina.com.cn/211.154.219.97:9494/MRGG/CNSESH_STOCK/2026/2026-3/2026-03-27/12022409.PDF",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "福莱特官网",
+          "url": "https://www.flatgroup.com.cn/",
+          "asOf": "2026-12"
+        }
+      ]
+    },
+    {
+      "id": "co-xinyi-solar",
+      "name": "信义光能",
+      "nameEn": "Xinyi Solar",
+      "ticker": "0968.HK",
+      "exchange": "HKEX",
+      "hq": "中国 香港/安徽芜湖",
+      "founded": "2006",
+      "website": "https://www.xinyisolar.com",
+      "role": "全球最大光伏玻璃制造商",
+      "strength": "全球光伏玻璃产能第一，与福莱特合计占全球大部分产能；上游布局石英砂与硅砂资源，同时经营太阳能电站，具备规模与成本优势，在光伏玻璃价格周期中以冷修与产能投放节奏调节供给。",
+      "focus": "2025-2026 年调整产线冷修与产能投放节奏，应对玻璃价格周期与组件需求波动。",
+      "products": [
+        "光伏玻璃",
+        "光伏电站"
+      ],
+      "metrics": [],
+      "nodes": [
+        "en-pv-material"
+      ],
+      "sources": [
+        {
+          "title": "信义光能官网",
+          "url": "https://www.xinyisolar.com",
+          "asOf": "2026-12"
+        }
+      ]
+    },
+    {
+      "id": "co-first-pvm",
+      "name": "福斯特",
+      "nameEn": "Hangzhou First Applied Material",
+      "ticker": "603806.SH",
+      "exchange": "SSE",
+      "hq": "中国 浙江杭州",
+      "founded": "2003",
+      "website": "https://www.firstpvm.com",
+      "role": "全球光伏封装胶膜龙头",
+      "strength": "全球光伏胶膜出货第一，2024 年出货同比 +25%，产品覆盖 EVA/EPE 胶膜与背板，客户覆盖隆基、晶科等一线组件厂；胶膜行业供给过剩下以价格与份额策略维持龙头地位。",
+      "focus": "2025-2026 年推进 EPE 胶膜与海外产能，巩固胶膜全球份额并拓展电子材料。",
+      "products": [
+        "EVA 胶膜",
+        "EPE 胶膜",
+        "光伏背板"
+      ],
+      "metrics": [
+        {
+          "label": "胶膜出货（2024）",
+          "value": "同比 +25%（InfoLink）"
+        }
+      ],
+      "nodes": [
+        "en-pv-material"
+      ],
+      "sources": [
+        {
+          "title": "福斯特官网",
+          "url": "https://www.firstpvm.com/",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "全球光伏胶膜出货排名（InfoLink）",
+          "url": "https://www.infolink-group.com/energy-article/cn/solar-topic-global-solar-pv-encapsulant-shipment-ranking",
+          "asOf": "2026-12"
+        }
+      ]
+    },
+    {
+      "id": "co-hiuv",
+      "name": "海优新材",
+      "nameEn": "HIUV New Materials",
+      "ticker": "688680.SH",
+      "exchange": "SSE",
+      "hq": "中国 上海",
+      "founded": "2005",
+      "website": "https://www.hiuv.com",
+      "role": "光伏封装胶膜第二梯队龙头",
+      "strength": "国内主要 EVA/EPE 胶膜供应商之一，与福斯特形成双龙头格局，产能布局覆盖华东与东南亚，客户覆盖主流组件厂；受胶膜价格战与粒子价格波动影响盈利波动较大，持续推进海外基地与产品升级。",
+      "focus": "2025-2026 年优化胶膜产能与客户结构，推进海外基地布局。",
+      "products": [
+        "EVA 胶膜",
+        "EPE 胶膜"
+      ],
+      "metrics": [],
+      "nodes": [
+        "en-pv-material"
+      ],
+      "sources": [
+        {
+          "title": "海优新材官网",
+          "url": "https://www.hiuv.com/CompanyProfile/index.aspx",
+          "asOf": "2026-12"
+        }
+      ]
+    },
+    {
+      "id": "co-yourbest",
+      "name": "宇邦新材",
+      "nameEn": "Yourbest New Materials",
+      "ticker": "301266.SZ",
+      "exchange": "SZSE",
+      "hq": "中国 江苏苏州",
+      "founded": "2002",
+      "website": "https://www.yourbest.com.cn",
+      "role": "光伏焊带龙头",
+      "strength": "国内光伏焊带主要供应商，产品包括互连焊带与汇流焊带，随组件 MBB/SMBB 与多主栅技术迭代提升单线价值量，客户覆盖主流组件厂，并推进低温焊带与细线径焊带产能适配 n 型电池工艺。",
+      "focus": "2025-2026 年推进 SMBB 与低温焊带产能，适配 n 型电池低银耗工艺。",
+      "products": [
+        "互连焊带",
+        "汇流焊带"
+      ],
+      "metrics": [],
+      "nodes": [
+        "en-pv-material"
+      ],
+      "sources": [
+        {
+          "title": "宇邦新材官网",
+          "url": "https://www.yourbest.com.cn/",
+          "asOf": "2026-12"
+        }
+      ]
+    },
+    {
+      "id": "co-ginlong",
+      "name": "锦浪科技",
+      "nameEn": "Ginlong Technologies (Solis)",
+      "ticker": "300763.SZ",
+      "exchange": "SZSE",
+      "hq": "中国 浙江宁波",
+      "founded": "2005",
+      "website": "https://www.ginlong.com",
+      "role": "组串式逆变器与储能逆变器出口商",
+      "strength": "以组串式逆变器与混合储能逆变器为主，出口欧洲、南美等市场；2025 年 50-125kW 工商业混合储能逆变器全球累计出货突破 3 GW，海外渠道与 Solis 品牌覆盖百余国家，储能逆变器收入占比持续提升。",
+      "focus": "2025-2026 年扩大工商业储能逆变器与海外渠道，推进欧洲与新兴市场份额。",
+      "products": [
+        "组串式逆变器",
+        "混合储能逆变器",
+        "Solis 品牌"
+      ],
+      "metrics": [
+        {
+          "label": "工商业混合储能逆变器",
+          "value": "全球累计出货突破 3 GW（2026）"
+        }
+      ],
+      "nodes": [
+        "en-inverter"
+      ],
+      "sources": [
+        {
+          "title": "锦浪50-125kW工商业混合储能逆变器全球累计出货突破3GW",
+          "url": "https://www.ginlong.com/conews/Ginlong-c-i-hybridinverter-shipment-volume-exceeding-3gw.html",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "锦浪科技2025年半年度报告",
+          "url": "http://money.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?stockid=300763&id=11300566",
+          "asOf": "2026-12"
+        }
+      ]
+    },
+    {
+      "id": "co-goodwe",
+      "name": "固德威",
+      "nameEn": "GoodWe",
+      "ticker": "688390.SH",
+      "exchange": "SSE",
+      "hq": "中国 江苏苏州",
+      "founded": "2010",
+      "website": "https://www.goodwe.com",
+      "role": "户用与工商业储能逆变器厂商",
+      "strength": "专注户用与工商业逆变器、储能一体机，欧洲户储市场为主要收入来源，2025 年受欧洲户储库存去化影响业绩承压，但产品线覆盖光储充一体与虚拟电厂方案，海外渠道与品牌在户用市场具备较强认知度。",
+      "focus": "2025-2026 年拓展工商储与新兴市场，改善欧洲户储去库存后的盈利。",
+      "products": [
+        "户用逆变器",
+        "储能一体机",
+        "工商业逆变器"
+      ],
+      "metrics": [],
+      "nodes": [
+        "en-inverter"
+      ],
+      "sources": [
+        {
+          "title": "固德威官网",
+          "url": "https://www.goodwe.com/",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "全球逆变器企业排名",
+          "url": "https://www.sohu.com/a/1051939962_146940",
+          "asOf": "2026-12"
+        }
+      ]
+    },
+    {
+      "id": "co-sineng",
+      "name": "上能电气",
+      "nameEn": "Sineng Electric",
+      "ticker": "300827.SZ",
+      "exchange": "SZSE",
+      "hq": "中国 江苏无锡",
+      "founded": "2012",
+      "website": "https://www.sineng.com.cn",
+      "role": "集中式逆变器与储能 PCS 供应商",
+      "strength": "国内集中式光伏逆变器与储能 PCS 主要厂商，产品用于大型地面电站与电网侧储能，2025 年受益国内大储与光伏装机增长，海外订单拓展；在集中式逆变器与箱变一体机领域具备系统集成与电网适配能力。",
+      "focus": "2025-2026 年扩大储能 PCS 与集中式逆变器出货，切入海外大储市场。",
+      "products": [
+        "集中式逆变器",
+        "储能 PCS",
+        "箱变一体机"
+      ],
+      "metrics": [],
+      "nodes": [
+        "en-inverter",
+        "en-pcs"
+      ],
+      "sources": [
+        {
+          "title": "上能电气官网",
+          "url": "https://www.sineng.com.cn/",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "全球逆变器企业排名",
+          "url": "https://www.sohu.com/a/1051939962_146940",
+          "asOf": "2026-12"
+        }
+      ]
+    },
+    {
+      "id": "co-sma",
+      "name": "SMA Solar Technology",
+      "nameEn": "SMA Solar Technology AG",
+      "ticker": "S92.DE",
+      "exchange": "XETRA",
+      "hq": "德国 卡塞尔",
+      "founded": "1981",
+      "website": "https://www.sma.de",
+      "role": "欧洲光伏逆变器与储能系统厂商",
+      "strength": "德国老牌逆变器厂商，覆盖户用、工商业与大型电站逆变器以及储能系统，欧洲市场渠道深厚；2025 年全球逆变器排名第三，面临中国厂商价格竞争与欧洲需求波动，推进重组与成本削减。",
+      "focus": "2025-2026 年推进成本重组，聚焦欧洲工商储与大型储能系统。",
+      "products": [
+        "组串式逆变器",
+        "储能系统",
+        "SMA Sunny"
+      ],
+      "metrics": [
+        {
+          "label": "全球逆变器排名",
+          "value": "2025 年位列第三（行业榜单）"
+        }
+      ],
+      "nodes": [
+        "en-inverter",
+        "en-pcs"
+      ],
+      "sources": [
+        {
+          "title": "SMA 官网",
+          "url": "https://www.sma.de/",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "全球逆变器企业排名",
+          "url": "https://www.sohu.com/a/1051939962_146940",
+          "asOf": "2026-12"
+        }
+      ]
+    },
+    {
+      "id": "co-enphase",
+      "name": "Enphase Energy",
+      "nameEn": "Enphase Energy",
+      "ticker": "ENPH",
+      "exchange": "NASDAQ",
+      "hq": "美国 加州弗里蒙特",
+      "founded": "2006",
+      "website": "https://www.enphase.com",
+      "role": "全球微型逆变器龙头",
+      "strength": "全球微型逆变器与户用储能系统龙头，IQ 系列微逆与 IQ Battery 覆盖北美与欧洲户用市场，美国加州 NEM 3.0 后户储需求上升；2025 年推进美国本土产能与 IQ 储能产品，并拓展欧洲与亚太户储渠道。",
+      "focus": "2025-2026 年推进美国本土制造与 IQ 储能产品，拓展欧洲与亚太户储市场。",
+      "products": [
+        "微型逆变器",
+        "IQ Battery",
+        "户用能源系统"
+      ],
+      "metrics": [],
+      "nodes": [
+        "en-inverter"
+      ],
+      "sources": [
+        {
+          "title": "Enphase 官网",
+          "url": "https://www.enphase.com/",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "全球逆变器企业排名",
+          "url": "https://www.sohu.com/a/1051939962_146940",
+          "asOf": "2026-12"
+        }
+      ]
+    },
+    {
+      "id": "co-times-new-material",
+      "name": "时代新材",
+      "nameEn": "Times New Material",
+      "ticker": "600458.SH",
+      "exchange": "SSE",
+      "hq": "中国 湖南株洲",
+      "founded": "1994",
+      "website": "",
+      "role": "风电叶片与减振降噪材料供应商",
+      "strength": "中车旗下新材料企业，风电叶片国内份额约 20.94%、仅次于中材科技，同时经营轨道交通减振与汽车减振业务；2024 年营收约 200.6 亿元、归母净利约 4.4 亿元，2025Q1 净利同比 +26%，叶片与减振双主业并行。",
+      "focus": "2025-2026 年推进大兆瓦叶片产能与海外叶片布局，拓展轨道交通与汽车减振。",
+      "products": [
+        "风电叶片",
+        "减振降噪",
+        "高分子材料"
+      ],
+      "metrics": [
+        {
+          "label": "2024 营收",
+          "value": "约 200.6 亿元，归母净利约 4.4 亿元"
+        },
+        {
+          "label": "2025Q1 归母净利",
+          "value": "约 1.5 亿元（同比 +26%）"
+        }
+      ],
+      "nodes": [
+        "en-wind-blade"
+      ],
+      "sources": [
+        {
+          "title": "国信证券-时代新材：2024年年报及2025年一季报点评",
+          "url": "https://finance.sina.com.cn/roll/2025-05-10/doc-inewavut7328231.shtml",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "时代新材（600458.SH）研报",
+          "url": "https://pdf.dfcfw.com/pdf/H3_AP202309011597327294_1.pdf",
+          "asOf": "2026-12"
+        }
+      ]
+    },
+    {
+      "id": "co-aeolon",
+      "name": "艾朗科技",
+      "nameEn": "Aeolon",
+      "ticker": "未上市",
+      "exchange": "—",
+      "hq": "中国",
+      "founded": "2010",
+      "website": "https://aeolon.com.cn",
+      "role": "风电叶片专业制造商",
+      "strength": "国内第三方风电叶片制造商，布局陆上与海上大兆瓦叶片，具备碳纤维主梁与拉挤工艺能力，客户覆盖国内外整机厂；2025 年推进海上大叶片与海外叶片基地，承接整机厂外包叶片需求。",
+      "focus": "2025-2026 年拓展海上大叶片与海外产能，承接整机厂外包叶片需求。",
+      "products": [
+        "风电叶片",
+        "碳梁叶片"
+      ],
+      "metrics": [],
+      "nodes": [
+        "en-wind-blade"
+      ],
+      "sources": [
+        {
+          "title": "艾朗科技发展历程",
+          "url": "https://aeolon.com.cn/page-36473.html",
+          "asOf": "2026-12"
+        }
+      ]
+    },
+    {
+      "id": "co-tpi-composites",
+      "name": "TPI Composites",
+      "nameEn": "TPI Composites, Inc.",
+      "ticker": "—",
+      "exchange": "—",
+      "hq": "美国 亚利桑那州 斯科茨代尔",
+      "founded": "1968",
+      "website": "https://www.tpicomposites.com",
+      "role": "美国独立风电叶片制造商",
+      "strength": "美国最大的独立风电叶片制造商，为 GE Vernova 等整机厂代工叶片，在全球多国设有叶片工厂；2025 年完成 Chapter 11 重组并引入新股东，重申对风电叶片、现场服务与运输业务的长期承诺。",
+      "focus": "2025-2026 年完成 Chapter 11 重组后的产能与客户重整，恢复叶片交付并稳定现场服务业务。",
+      "products": [
+        "风电叶片代工",
+        "现场服务"
+      ],
+      "metrics": [],
+      "nodes": [
+        "en-wind-blade"
+      ],
+      "sources": [
+        {
+          "title": "TPI Composites successfully emerges from Chapter 11",
+          "url": "https://ir.tpicomposites.com/news-events/press-releases/tpi-composites-successfully-emerges-from-chapter-11-under-new-ownership-reaffirms-long-term-commitment-to-wind/2a2fa45c-8cd4-4d9e-8d48-621492234f05",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "TPI Composites initiates voluntary Chapter 11 proceedings",
+          "url": "https://www.compositesworld.com/news/tpi-composites-initiates-voluntary-chapter-11-proceedings-",
+          "asOf": "2026-12"
+        }
+      ]
+    },
+    {
+      "id": "co-china-highspeed",
+      "name": "中国高速传动（南高齿）",
+      "nameEn": "China High Speed Transmission",
+      "ticker": "0658.HK",
+      "exchange": "HKEX",
+      "hq": "中国 江苏南京",
+      "founded": "1969",
+      "website": "https://www.china-highspeed.com",
+      "role": "全球最大风电齿轮箱制造商",
+      "strength": "旗下南高齿为全球最大风电主齿轮箱制造商，全球每 3 台新增风电主齿轮箱约有 1 台出自南高齿，中国市场占有率约 60%；2025 年营收约 197.34 亿元，风电齿轮箱业务为核心，2025 年再度易主。",
+      "focus": "2025-2026 年推进大兆瓦海上齿轮箱与传动链一体化，应对整机降价压力。",
+      "products": [
+        "风电主齿轮箱",
+        "工业齿轮箱",
+        "传动链"
+      ],
+      "metrics": [
+        {
+          "label": "2025 营收",
+          "value": "约 197.34 亿元（年报口径）"
+        },
+        {
+          "label": "全球份额",
+          "value": "全球每 3 台新增主齿轮箱约 1 台，中国约 60%（公司口径）"
+        }
+      ],
+      "nodes": [
+        "en-wind-drivetrain"
+      ],
+      "sources": [
+        {
+          "title": "交易价53.58亿元！全球最大风电齿轮箱制造商将再度易主",
+          "url": "https://zhuzaotoutiao.com/xw/html/25598.shtml",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "南高齿集团官网",
+          "url": "https://www.ngctransmission.com/zh/210.html",
+          "asOf": "2026-12"
+        }
+      ]
+    },
+    {
+      "id": "co-lyc",
+      "name": "洛阳LYC轴承",
+      "nameEn": "Luoyang LYC Bearing",
+      "ticker": "未上市",
+      "exchange": "—",
+      "hq": "中国 河南洛阳",
+      "founded": "1954",
+      "website": "",
+      "role": "风电主轴与偏航变桨轴承供应商",
+      "strength": "国内风电轴承主要供应商，产品覆盖主轴、偏航、变桨与齿轮箱轴承，2022 年交付国内首套 16 MW 平台风机主轴轴承，打破大兆瓦主轴轴承进口依赖，现属郑煤机旗下。",
+      "focus": "2025-2026 年推进大兆瓦主轴轴承与海上风机轴承国产化量产。",
+      "products": [
+        "主轴轴承",
+        "偏航/变桨轴承",
+        "齿轮箱轴承"
+      ],
+      "metrics": [
+        {
+          "label": "16 MW 主轴轴承",
+          "value": "2022 年交付国内首套"
+        }
+      ],
+      "nodes": [
+        "en-wind-drivetrain"
+      ],
+      "sources": [
+        {
+          "title": "洛阳LYC轴承有限公司的风电轴承包括主轴、偏航、变桨及变速箱轴承等",
+          "url": "https://wap.eastmoney.com/a/202208182483683194.html",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "中国能源报：风机关键零部件国产化进程提速",
+          "url": "https://paper.people.com.cn/zgnybwap/html/2022-09/26/content_25942253.htm",
+          "asOf": "2026-12"
+        }
+      ]
+    },
+    {
+      "id": "co-skf",
+      "name": "SKF",
+      "nameEn": "SKF AB",
+      "ticker": "SKF-B.ST",
+      "exchange": "NASDAQ Stockholm",
+      "hq": "瑞典 哥德堡",
+      "founded": "1907",
+      "website": "https://www.skf.com",
+      "role": "全球轴承龙头",
+      "strength": "全球最大轴承制造商，风电主轴轴承、偏航变桨轴承与密封件全球领先，在大型风机轴承领域与舍弗勒形成双寡头；2025 年推进工业与风电轴承产能优化。",
+      "focus": "2025-2026 年聚焦风电大兆瓦轴承与再制造服务，优化欧洲产能。",
+      "products": [
+        "风电主轴轴承",
+        "偏航/变桨轴承",
+        "密封"
+      ],
+      "metrics": [],
+      "nodes": [
+        "en-wind-drivetrain"
+      ],
+      "sources": [
+        {
+          "title": "SKF 官网",
+          "url": "https://www.skf.com/group",
+          "asOf": "2026-12"
+        }
+      ]
+    },
+    {
+      "id": "co-schaeffler",
+      "name": "舍弗勒",
+      "nameEn": "Schaeffler",
+      "ticker": "SHA.DE",
+      "exchange": "XETRA",
+      "hq": "德国 黑措根奥拉赫",
+      "founded": "1946",
+      "website": "https://www.schaeffler.com",
+      "role": "全球轴承与传动部件巨头",
+      "strength": "旗下 INA/FAG 品牌覆盖风电主轴轴承、齿轮箱轴承与变桨轴承，与 SKF 并列风电轴承全球第一梯队；2025 年完成 Vitesco 合并后形成动力总成与工业双板块，在电驱动与风电大兆瓦轴承上同步扩产。",
+      "focus": "2025-2026 年推进风电大兆瓦轴承产能与电动化传动产品整合。",
+      "products": [
+        "风电轴承",
+        "直线导轨",
+        "电驱动部件"
+      ],
+      "metrics": [],
+      "nodes": [
+        "en-wind-drivetrain"
+      ],
+      "sources": [
+        {
+          "title": "Schaeffler 官网",
+          "url": "https://www.schaeffler.com/",
+          "asOf": "2026-12"
+        }
+      ]
+    },
+    {
+      "id": "co-jinlei",
+      "name": "金雷股份",
+      "nameEn": "Jinlei Technology",
+      "ticker": "300443.SZ",
+      "exchange": "SZSE",
+      "hq": "中国 山东莱芜",
+      "founded": "2006",
+      "website": "",
+      "role": "风电主轴龙头",
+      "strength": "全球风电主轴主要供应商，2025 年主营业务收入约 24.70 亿元，产品覆盖锻造主轴与铸造主轴，客户为 Vestas、金风、远景等整机厂，并向大型铸锻件与海工铸件延伸，具备大兆瓦主轴产能布局。",
+      "focus": "2025-2026 年扩大铸造主轴与大兆瓦主轴产能，拓展海风与海外市场。",
+      "products": [
+        "锻造主轴",
+        "铸造主轴",
+        "大型铸锻件"
+      ],
+      "metrics": [
+        {
+          "label": "2025 主营业务收入",
+          "value": "约 24.70 亿元"
+        }
+      ],
+      "nodes": [
+        "en-wind-drivetrain"
+      ],
+      "sources": [
+        {
+          "title": "金雷股份2025年年度报告",
+          "url": "https://money.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?stockid=300443&id=12004856",
+          "asOf": "2026-12"
+        }
+      ]
+    },
+    {
+      "id": "co-tianshun",
+      "name": "天顺风能",
+      "nameEn": "Titan Wind Energy",
+      "ticker": "002531.SZ",
+      "exchange": "SZSE",
+      "hq": "中国 江苏太仓",
+      "founded": "2005",
+      "website": "",
+      "role": "风电塔筒与海工装备龙头",
+      "strength": "国内风电塔筒龙头，布局德国等海外塔筒基地，2025 年海工业务收入约 13.74 亿元，从陆塔向海上单桩、导管架与海工基础延伸，并拟募资不超过 19.5 亿元加码深海海工。",
+      "focus": "2025-2026 年以 19.5 亿元定增加码深海海工装备，扩大欧洲与国内海风订单。",
+      "products": [
+        "风电塔筒",
+        "海上单桩",
+        "导管架"
+      ],
+      "metrics": [
+        {
+          "label": "2025 海工收入",
+          "value": "约 13.74 亿元（年报）"
+        },
+        {
+          "label": "定增计划",
+          "value": "拟募资不超过 19.5 亿元投海工基地"
+        }
+      ],
+      "nodes": [
+        "en-wind-tower"
+      ],
+      "sources": [
+        {
+          "title": "19.5亿押注深海！从“塔筒龙头”到“海工新贵”",
+          "url": "https://mwind.in-en.com/html/wind-2469925.shtml",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "天顺风能2025年年度报告",
+          "url": "https://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?stockid=002531&id=12039524",
+          "asOf": "2026-12"
+        }
+      ]
+    },
+    {
+      "id": "co-taisheng",
+      "name": "泰胜风能",
+      "nameEn": "Taisheng Wind Power",
+      "ticker": "300129.SZ",
+      "exchange": "SZSE",
+      "hq": "中国 上海",
+      "founded": "2001",
+      "website": "",
+      "role": "风电塔筒与海工装备制造商",
+      "strength": "国内主要风电塔筒制造商，产品覆盖陆上塔筒、海上塔筒、单桩与导管架，在江苏、广东布局海工基地；2025 年上半年营收同比 +38.83%，海上风电业务收入同比 +226.21%，混凝土塔筒收入同比提升逾 2.5 倍。",
+      "focus": "2025-2026 年扩大海工装备与出口，承接广东、江苏海风项目。",
+      "products": [
+        "陆上塔筒",
+        "海上塔筒",
+        "单桩"
+      ],
+      "metrics": [
+        {
+          "label": "2025H1 营收增速",
+          "value": "约 +38.83%；海上风电业务 +226.21%"
+        }
+      ],
+      "nodes": [
+        "en-wind-tower"
+      ],
+      "sources": [
+        {
+          "title": "泰胜风能2025年半年度报告解读",
+          "url": "https://www.sygcnews.com.cn/gq/109645.jhtml",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "泰胜风能2025年年度报告",
+          "url": "https://money.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?stockid=300129&id=12106475",
+          "asOf": "2026-12"
+        }
+      ]
+    },
+    {
+      "id": "co-dajin",
+      "name": "大金重工",
+      "nameEn": "Dajin Heavy Industry",
+      "ticker": "002487.SZ",
+      "exchange": "SZSE",
+      "hq": "中国 辽宁阜新",
+      "founded": "2000",
+      "website": "https://www.dajin.cn",
+      "role": "海上风电单桩与塔筒出口龙头",
+      "strength": "国内海上风电单桩与塔筒龙头，基于欧洲海工项目交付业绩，出口欧洲单桩与过渡段，2025 年推进海外海工基地；受益海风大型化与海外供给缺口，单桩向更高强度、更大尺寸发展（GWEC 口径 2030 年机组将达 35 MW）。",
+      "focus": "2025-2026 年扩大欧洲海工单桩交付与海外产能布局，提升欧洲海风订单份额。",
+      "products": [
+        "海上单桩",
+        "过渡段",
+        "陆上塔筒"
+      ],
+      "metrics": [],
+      "nodes": [
+        "en-wind-tower"
+      ],
+      "sources": [
+        {
+          "title": "大金重工2025年年度报告",
+          "url": "http://money.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?stockid=002487&id=11983401",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "大金重工投资者关系活动记录表",
+          "url": "https://www.dajin.cn/uploads/20250515/6eb7c998d2446ee1860331ea86a93305.pdf",
+          "asOf": "2026-12"
+        }
+      ]
+    },
+    {
+      "id": "co-orient-cable",
+      "name": "东方电缆",
+      "nameEn": "Orient Cable",
+      "ticker": "603606.SH",
+      "exchange": "SSE",
+      "hq": "中国 浙江宁波",
+      "founded": "1998",
+      "website": "",
+      "role": "高压海缆龙头",
+      "strength": "国内高压海缆龙头，产品覆盖海底电缆、陆缆与海洋脐带缆，在浙江、广东布局海缆基地；与中天科技瓜分浙江海上风电海缆大单，2025 年受益海风招标回暖。",
+      "focus": "2025-2026 年扩大 500kV 高压海缆与海外海缆订单，推进广东海缆基地。",
+      "products": [
+        "海底电缆",
+        "陆缆",
+        "脐带缆"
+      ],
+      "metrics": [],
+      "nodes": [
+        "en-wind-tower",
+        "en-cable"
+      ],
+      "sources": [
+        {
+          "title": "东方电缆（603606.SH）海缆龙头研报",
+          "url": "https://pdf.dfcfw.com/pdf/H3_AP202205251567833211_1.pdf",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "浙江海上风电大单：中天科技海缆、东方电缆瓜分",
+          "url": "https://webadmin.chinacable.com/news/details/10298",
+          "asOf": "2026-12"
+        }
+      ]
+    },
+    {
+      "id": "co-baobian",
+      "name": "保变电气",
+      "nameEn": "Baoding Tianwei Baobian Electric",
+      "ticker": "600550.SH",
+      "exchange": "SSE",
+      "hq": "中国 河北保定",
+      "founded": "1958",
+      "website": "",
+      "role": "特高压变压器与输变电设备供应商",
+      "strength": "国内大型变压器与特高压输变电设备厂商，产品覆盖 110kV-1000kV 全系列电力变压器、电抗器与箱式变电站，变压器贡献公司约 99% 营收；2025 年前三季营收约 45.02 亿元、同比 +41.9%。",
+      "focus": "2025-2026 年推进特高压变压器与海外出口订单落地。",
+      "products": [
+        "电力变压器",
+        "电抗器",
+        "箱式变电站"
+      ],
+      "metrics": [
+        {
+          "label": "2025 前三季营收",
+          "value": "约 45.02 亿元（同比 +41.9%）"
+        }
+      ],
+      "nodes": [
+        "en-transformer"
+      ],
+      "sources": [
+        {
+          "title": "印度“技术反杀”中国特高压？保变电气5495万非经常性收益背后真相",
+          "url": "https://power.ofweek.com/2025-11/ART-35001-8120-30674061.html",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "保变电气，壮士断腕！",
+          "url": "https://zhuanlan.zhihu.com/p/1973111471618679407",
+          "asOf": "2026-12"
+        }
+      ]
+    },
+    {
+      "id": "co-xj-electric",
+      "name": "许继电气",
+      "nameEn": "XJ Electric",
+      "ticker": "000400.SZ",
+      "exchange": "SZSE",
+      "hq": "中国 河南许昌",
+      "founded": "1993",
+      "website": "https://www.xjgc.com",
+      "role": "直流输电控制保护与换流阀供应商",
+      "strength": "国网系直流输电核心设备厂商，换流阀与直流控制保护系统国内份额领先（直流控保份额约 45%），2026 年 5 月中标国网特高压新增第一次设备采购约 12.75 亿元，产品还覆盖智能变电站与配网自动化设备。",
+      "focus": "2025-2026 年承接特高压直流与柔直工程订单，扩大换流阀与控保份额。",
+      "products": [
+        "换流阀",
+        "直流控制保护",
+        "智能变电站设备"
+      ],
+      "metrics": [
+        {
+          "label": "2026 年 5 月中标",
+          "value": "国网特高压新增第一次设备采购约 12.75 亿元（E）"
+        }
+      ],
+      "nodes": [
+        "en-hvdc-grid"
+      ],
+      "sources": [
+        {
+          "title": "特高压建设进入加速期！这两家电网设备龙头订单接到手软",
+          "url": "https://static.weeklyonstock.com/26/0921/zbf145236.html",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "许继电气集团官网",
+          "url": "https://www.xjgc.com",
+          "asOf": "2026-12"
+        }
+      ]
+    },
+    {
+      "id": "co-nari",
+      "name": "国电南瑞",
+      "nameEn": "NARI Technology",
+      "ticker": "600406.SH",
+      "exchange": "SSE",
+      "hq": "中国 江苏南京",
+      "founded": "2001",
+      "website": "https://www.naritech.cn",
+      "role": "电网自动化与直流控制保护龙头",
+      "strength": "国网旗下电网自动化与继电保护龙头，直流控制保护份额约 55%，覆盖调度自动化、配网自动化、柔直控保与储能 PCS，是国内特高压与新型电力系统核心供应商。",
+      "focus": "2025-2026 年承接特高压直流控保与新型电力系统调度订单，拓展柔直与储能业务。",
+      "products": [
+        "直流控制保护",
+        "调度自动化",
+        "柔直控保"
+      ],
+      "metrics": [
+        {
+          "label": "直流控制保护份额",
+          "value": "约 55%（2020-2024，E）"
+        }
+      ],
+      "nodes": [
+        "en-hvdc-grid"
+      ],
+      "sources": [
+        {
+          "title": "国电南瑞研究报告",
+          "url": "https://pdf.dfcfw.com/pdf/H3_AP202412311641493585_1.pdf",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "国电南瑞官网",
+          "url": "https://www.naritech.cn",
+          "asOf": "2026-12"
+        }
+      ]
+    },
+    {
+      "id": "co-pinggao",
+      "name": "平高电气",
+      "nameEn": "Pinggao Electric",
+      "ticker": "600312.SH",
+      "exchange": "SSE",
+      "hq": "中国 河南平顶山",
+      "founded": "1998",
+      "website": "",
+      "role": "高压开关与 GIS 龙头",
+      "strength": "国内高压开关与 GIS 组合电器龙头，特高压 GIS 核心供应商；2025 年营收约 125.17 亿元、归母净利约 11.20 亿元，组合电器中标份额领先，受益特高压与 GIL 放量，并拓展海外高压开关市场。",
+      "focus": "2025-2026 年承接特高压 GIS 与 GIL 订单，拓展海外高压开关与配网设备市场。",
+      "products": [
+        "GIS 组合电器",
+        "断路器",
+        "GIL"
+      ],
+      "metrics": [
+        {
+          "label": "2025 营收",
+          "value": "约 125.17 亿元，归母净利约 11.20 亿元"
+        }
+      ],
+      "nodes": [
+        "en-switchgear"
+      ],
+      "sources": [
+        {
+          "title": "有望受益于特高压和GIL放量，华源证券首予平高电气“买入”评级",
+          "url": "https://www.sohu.com/a/1103180794_121157270",
+          "asOf": "2026-12"
+        }
+      ]
+    },
+    {
+      "id": "co-sieyuan",
+      "name": "思源电气",
+      "nameEn": "Sieyuan Electric",
+      "ticker": "002028.SZ",
+      "exchange": "SZSE",
+      "hq": "中国 上海",
+      "founded": "1993",
+      "website": "https://www.sieyuan.com",
+      "role": "高压开关与电力电子设备供应商",
+      "strength": "国内高压开关与无功补偿设备主要厂商，产品覆盖 GIS、断路器、电容器与 SVG；2025 年新签订单约 289 亿元，海外订单同比增速超 40%，2025H1 海外营收约 28.62 亿元（同比 +89%），海外收入占比升至 34%。",
+      "focus": "2025-2026 年扩大海外高压开关与变压器订单，提升海外收入占比。",
+      "products": [
+        "GIS",
+        "断路器",
+        "SVG/电容器"
+      ],
+      "metrics": [
+        {
+          "label": "2025 新签订单",
+          "value": "约 289 亿元，海外同比 +40% 以上"
+        },
+        {
+          "label": "2025H1 海外营收",
+          "value": "约 28.62 亿元（同比 +89%）"
+        }
+      ],
+      "nodes": [
+        "en-switchgear"
+      ],
+      "sources": [
+        {
+          "title": "思源电气（002028）2025 年中报点评",
+          "url": "https://pdf.dfcfw.com/pdf/H3_AP202508171729288472_1.pdf",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "思源电气海外订单高增，需验证哪些风险点",
+          "url": "https://www.xueqiu.com/7075221467/411784247",
+          "asOf": "2026-12"
+        }
+      ]
+    },
+    {
+      "id": "co-baosheng",
+      "name": "宝胜股份",
+      "nameEn": "Baosheng Science and Technology",
+      "ticker": "600973.SH",
+      "exchange": "SSE",
+      "hq": "中国 江苏扬州",
+      "founded": "1985",
+      "website": "",
+      "role": "电线电缆与航空线缆供应商",
+      "strength": "国内大型电线电缆企业，产品覆盖电力电缆、电气装备电缆、航空线缆与海缆，客户覆盖电网、航空与新能源；2025 年受益特高压与电网投资，推进高压电缆与航空线缆订单及海缆产能建设。",
+      "focus": "2025-2026 年拓展高压电缆与航空线缆订单，推进海缆产能。",
+      "products": [
+        "电力电缆",
+        "航空线缆",
+        "海缆"
+      ],
+      "metrics": [],
+      "nodes": [
+        "en-cable"
+      ],
+      "sources": [
+        {
+          "title": "中国电线电缆行业竞争格局",
+          "url": "https://bg.qianzhan.com/trends/detail/506/250611-88802286.html",
+          "asOf": "2026-12"
+        }
+      ]
+    },
+    {
+      "id": "co-nexans",
+      "name": "耐克森",
+      "nameEn": "Nexans",
+      "ticker": "NEX.PA",
+      "exchange": "Euronext Paris",
+      "hq": "法国 巴黎",
+      "founded": "1897",
+      "website": "https://www.nexans.com",
+      "role": "全球高压电缆与海缆龙头",
+      "strength": "法国电缆集团，聚焦输电与电气化，是全球高压海缆与陆缆主要供应商，2025 年 11 月在多伦多举办创新峰会强调输电作为全球电气化的关键使能者；在欧洲与北美电网投资周期中持续获得海缆与互联订单。",
+      "focus": "2025-2026 年扩大高压海缆与电网互联订单，推进欧洲与北美电网投资周期。",
+      "products": [
+        "高压海缆",
+        "陆缆",
+        "电网互联"
+      ],
+      "metrics": [],
+      "nodes": [
+        "en-cable"
+      ],
+      "sources": [
+        {
+          "title": "Nexans 2025 创新峰会于多伦多顺利举行",
+          "url": "https://www.nexans.cn/zh/newsroom/news/details/2025/11/Nexans-Innovation-Summit-2025-Highlights-Transmission-as-the-Defining-Enabler-of-Global-Electrification-Innovation.html",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "Nexans 官网",
+          "url": "https://www.nexans.com/",
+          "asOf": "2026-12"
+        }
+      ]
+    },
+    {
+      "id": "co-prysmian",
+      "name": "普睿司曼",
+      "nameEn": "Prysmian",
+      "ticker": "PRY.MI",
+      "exchange": "Borsa Italiana",
+      "hq": "意大利 米兰",
+      "founded": "1879",
+      "website": "https://www.prysmian.com",
+      "role": "全球最大电缆制造商",
+      "strength": "全球最大电缆集团，业务覆盖高压海缆、电网与工业电缆，收购 Encore Wire 后强化北美市场，海缆在手订单创新高，受益欧美电网与海风投资；在超高压直流海缆与海上风电送出领域技术领先。",
+      "focus": "2025-2026 年推进海缆与电网互联大单交付，扩大北美与欧洲产能。",
+      "products": [
+        "高压海缆",
+        "电网电缆",
+        "工业电缆"
+      ],
+      "metrics": [],
+      "nodes": [
+        "en-cable"
+      ],
+      "sources": [
+        {
+          "title": "Prysmian 中国官网",
+          "url": "https://cn.prysmian.com/",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "Prysmian 官网",
+          "url": "https://www.prysmian.com/",
+          "asOf": "2026-12"
+        }
+      ]
+    },
+    {
+      "id": "co-rept",
+      "name": "瑞浦兰钧",
+      "nameEn": "REPT BATTERO",
+      "ticker": "0666.HK",
+      "exchange": "HKEX",
+      "hq": "中国 浙江温州",
+      "founded": "2017",
+      "website": "https://www.reptbattero.com",
+      "role": "储能与动力 LFP 电芯厂商（青山系）",
+      "strength": "青山集团旗下锂电池企业，储能电芯与动力电芯并举，2025 年位列全球户用储能电芯出货量榜首，2025H1 储能电池出货 18.87 GWh（同比 +119.3%），锂电池销量翻倍、减亏超八成，大容量电芯产品进入头部客户。",
+      "focus": "2025-2026 年扩大储能电芯出货与产能，推进欧洲与海外大储客户。",
+      "products": [
+        "储能电芯",
+        "动力电芯",
+        "问顶电池"
+      ],
+      "metrics": [
+        {
+          "label": "2025 户用储能电芯出货",
+          "value": "全球第一（公司口径）"
+        },
+        {
+          "label": "2025H1 储能电池出货",
+          "value": "18.87 GWh（同比 +119.3%）"
+        }
+      ],
+      "nodes": [
+        "en-lfp-cell"
+      ],
+      "sources": [
+        {
+          "title": "瑞浦兰钧位列2025年全球户用储能电芯出货量榜首",
+          "url": "https://cn.reptbattero.com/news/rui-pu-lan-jun-wei-lie-2025-nian-quan-qiu-hu-yong-chu-neng-dian-xin-chu-huo-liang-bang-shou/",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "瑞浦兰钧H1减亏超八成，锂电池销量翻倍（财联社）",
+          "url": "https://www.cls.cn/detail/2112200",
+          "asOf": "2026-12"
+        }
+      ]
+    },
+    {
+      "id": "co-hithium",
+      "name": "海辰储能",
+      "nameEn": "Hithium",
+      "ticker": "未上市",
+      "exchange": "—",
+      "hq": "中国 福建厦门",
+      "founded": "2019",
+      "website": "https://www.hithium.com",
+      "role": "储能电芯专业厂商",
+      "strength": "专注储能电芯与系统，2025 年第一季全球储能电芯出货位列第二（InfoLink），主打 314Ah/587Ah 大容量电芯与 6 MWh+ 储能系统，产能与出货快速增长，并推进北美与欧洲等海外市场交付。",
+      "focus": "2025-2026 年推进大容量储能电芯与海外市场（北美、欧洲）交付。",
+      "products": [
+        "储能电芯",
+        "储能系统"
+      ],
+      "metrics": [
+        {
+          "label": "2025Q1 全球储能电芯出货",
+          "value": "位列第二（InfoLink）"
+        }
+      ],
+      "nodes": [
+        "en-lfp-cell"
+      ],
+      "sources": [
+        {
+          "title": "2025年第一季全球储能电芯排名（InfoLink）",
+          "url": "https://www.infolink-group.com/energy-article/cn/energy-storage-topic-global-battery-shipment-ranking-1Q25",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "海辰储能官网",
+          "url": "https://www.hithium.com",
+          "asOf": "2026-12"
+        }
+      ]
+    },
+    {
+      "id": "co-hunan-yuneng",
+      "name": "湖南裕能",
+      "nameEn": "Hunan Yuneng",
+      "ticker": "301358.SZ",
+      "exchange": "SZSE",
+      "hq": "中国 湖南湘潭",
+      "founded": "2016",
+      "website": "",
+      "role": "磷酸铁锂正极龙头",
+      "strength": "国内磷酸铁锂正极材料出货第一的龙头企业，自 2020 年起连续六年蝉联全球磷酸盐正极材料出货量第一，2025 年全球市占率约 28.2%、高端磷酸铁锂市占率约 55.4%，深度绑定宁德时代与比亚迪。",
+      "focus": "2025-2026 年推进一体化降本与高压实密度产品迭代，扩大储能正极份额。",
+      "products": [
+        "磷酸铁锂正极",
+        "磷酸铁"
+      ],
+      "metrics": [
+        {
+          "label": "LFP 正极全球市占率",
+          "value": "2025 年约 28.2%，连续六年第一"
+        }
+      ],
+      "nodes": [
+        "en-battery-material"
+      ],
+      "sources": [
+        {
+          "title": "湖南裕能（301358）深度研究报告",
+          "url": "https://finance.ifeng.com/c/8yIUPSNbOCS",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "磷酸铁锂龙头高成长，一体化布局有望降本",
+          "url": "https://file.iyanbao.com/pdf/0f21b-618b85fb-bb38-41d6-90d8-f5add40c03ad.pdf",
+          "asOf": "2026-12"
+        }
+      ]
+    },
+    {
+      "id": "co-dynanonic",
+      "name": "德方纳米",
+      "nameEn": "Dynanonic",
+      "ticker": "300769.SZ",
+      "exchange": "SZSE",
+      "hq": "中国 广东深圳",
+      "founded": "2007",
+      "website": "https://www.dynanonic.com",
+      "role": "磷酸铁锂正极技术领先企业",
+      "strength": "以液相法磷酸铁锂技术著称，产品用于储能与动力电池，2025 年前三季度营收约 60.36 亿元、归母净利约 -5.44 亿元，亏损同比收窄，出货量持续提升并推进高压实密度扩产。",
+      "focus": "2025-2026 年推进高压实密度与长循环储能正极产品，改善盈利能力。",
+      "products": [
+        "磷酸铁锂正极",
+        "液相法工艺"
+      ],
+      "metrics": [
+        {
+          "label": "2025 前三季营收",
+          "value": "约 60.36 亿元，归母净利约 -5.44 亿元"
+        }
+      ],
+      "nodes": [
+        "en-battery-material"
+      ],
+      "sources": [
+        {
+          "title": "磷酸铁锂行业高端突围战打响，德方纳米持续“失血”中仍大手笔扩产（21世纪经济报道）",
+          "url": "https://www.21jingji.com/article/20260620/herald/8d8fbd79293086ed803cb71f8cb450cc.html",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "德方纳米（300769.SZ）研报",
+          "url": "https://pdf.dfcfw.com/pdf/H3_AP202204261561764184_1.pdf",
+          "asOf": "2026-12"
+        }
+      ]
+    },
+    {
+      "id": "co-putailai",
+      "name": "璞泰来",
+      "nameEn": "Putailai",
+      "ticker": "603659.SH",
+      "exchange": "SSE",
+      "hq": "中国 上海",
+      "founded": "2012",
+      "website": "https://www.putailai.com",
+      "role": "负极材料与锂电设备龙头",
+      "strength": "锂电负极材料主要厂商，同时覆盖涂覆隔膜、锂电设备与铝塑膜，形成「材料+设备」一体化；2025 年负极材料出货 14.3 万吨（同比 +8.1%），并推进港股上市募资投向海外负极产能。",
+      "focus": "2025-2026 年推进海外负极产能与港股上市，改善负极业务盈利。",
+      "products": [
+        "负极材料",
+        "涂覆隔膜",
+        "锂电设备"
+      ],
+      "metrics": [
+        {
+          "label": "2025 负极出货",
+          "value": "约 14.3 万吨（同比 +8.1%）"
+        }
+      ],
+      "nodes": [
+        "en-battery-material"
+      ],
+      "sources": [
+        {
+          "title": "璞泰来赴港上市：负极业务跑输大盘，募资主要投向海外",
+          "url": "https://finance.ifeng.com/c/8yNWPNhxyHe",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "璞泰来官网",
+          "url": "https://www.putailai.com/news/data_91.html",
+          "asOf": "2026-12"
+        }
+      ]
+    },
+    {
+      "id": "co-semcorp",
+      "name": "恩捷股份",
+      "nameEn": "SEMCORP",
+      "ticker": "002812.SZ",
+      "exchange": "SZSE",
+      "hq": "中国 云南玉溪",
+      "founded": "2006",
+      "website": "",
+      "role": "全球锂电隔膜龙头",
+      "strength": "全球锂电池隔膜龙头，湿法隔膜出货与产能规模领先，客户覆盖宁德时代、LG 新能源、特斯拉等，全球市占率目标约 50%（2025 年公司口径），2025 年推进海外隔膜产能与涂覆一体化。",
+      "focus": "2025-2026 年推进海外隔膜基地与高安全涂覆隔膜产品，巩固全球份额。",
+      "products": [
+        "湿法隔膜",
+        "涂覆隔膜",
+        "包装印刷"
+      ],
+      "metrics": [
+        {
+          "label": "全球隔膜市占率目标",
+          "value": "约 50%（2025 年公司口径）"
+        }
+      ],
+      "nodes": [
+        "en-battery-material"
+      ],
+      "sources": [
+        {
+          "title": "恩捷股份：未来3年锂电隔膜都供不应求，2025年全球市占率将达50%（IT之家）",
+          "url": "https://www.ithome.com/0/572/345.htm",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "恩捷股份(002812)公司公告",
+          "url": "https://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?CompanyCode=80187554&gather=1&id=12145665",
+          "asOf": "2026-12"
+        }
+      ]
+    },
+    {
+      "id": "co-tinci",
+      "name": "天赐材料",
+      "nameEn": "Tinci Materials",
+      "ticker": "002709.SZ",
+      "exchange": "SZSE",
+      "hq": "中国 广东广州",
+      "founded": "2000",
+      "website": "https://www.tinci.com",
+      "role": "全球电解液龙头",
+      "strength": "全球电解液龙头，行业市占率约 32.2%、连续十年居全球第一，六氟磷酸锂自供率超 98%，一体化成本优势显著，同时布局磷酸铁与日化材料；2025 年电解液销量突破 72 万吨。",
+      "focus": "2025-2026 年推进六氟磷酸锂与电解液一体化扩产，拓展海外电解液与钠电材料。",
+      "products": [
+        "电解液",
+        "六氟磷酸锂",
+        "磷酸铁"
+      ],
+      "metrics": [
+        {
+          "label": "电解液市占率",
+          "value": "约 32.2%，连续十年全球第一"
+        },
+        {
+          "label": "2025 电解液销量",
+          "value": "突破 72 万吨，六氟自供率超 98%"
+        }
+      ],
+      "nodes": [
+        "en-battery-material"
+      ],
+      "sources": [
+        {
+          "title": "净利暴增1019%，市值却缩水310亿，天赐材料怎么了？（36氪）",
+          "url": "https://m.36kr.com/p/3898979320235142",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "“电解液一哥”营收缩水百亿，天赐材料流动性承压",
+          "url": "https://mp.ofweek.com/libattery/a856714297567",
+          "asOf": "2026-12"
+        }
+      ]
+    },
+    {
+      "id": "co-nuode",
+      "name": "诺德股份",
+      "nameEn": "Nuode",
+      "ticker": "600110.SH",
+      "exchange": "SSE",
+      "hq": "中国 吉林长春",
+      "founded": "1992",
+      "website": "https://www.nuode.com",
+      "role": "锂电铜箔龙头",
+      "strength": "国内锂电铜箔主要厂商，是中国大陆第一家自研自产电解铜箔的企业，铜箔总出货量突破 5 万吨，产品覆盖 4.5-6 μm 极薄铜箔；2025 年 4-6 月 PCB 铜箔营收同比大增 830%，并推进复合铜箔技术。",
+      "focus": "2025-2026 年推进极薄铜箔与复合铜箔技术，拓展高端 PCB 铜箔。",
+      "products": [
+        "锂电铜箔",
+        "PCB 铜箔",
+        "复合铜箔"
+      ],
+      "metrics": [
+        {
+          "label": "铜箔累计出货",
+          "value": "突破 5 万吨（2025）"
+        }
+      ],
+      "nodes": [
+        "en-battery-material"
+      ],
+      "sources": [
+        {
+          "title": "诺德股份：公司铜箔总出货量突破5万吨，4~6月PCB铜箔营收同比狂飙830%",
+          "url": "https://xueqiu.com/8871682425/404417558",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "诺德股份(600110)公司公告",
+          "url": "http://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?stockid=600110&id=12147120",
+          "asOf": "2026-12"
+        }
+      ]
+    },
+    {
+      "id": "co-sinexcel",
+      "name": "盛弘股份",
+      "nameEn": "Sinexcel",
+      "ticker": "300693.SZ",
+      "exchange": "SZSE",
+      "hq": "中国 广东深圳",
+      "founded": "2007",
+      "website": "https://www.sinexcel.com",
+      "role": "储能 PCS 与充电设施厂商",
+      "strength": "储能 PCS 与电动汽车充电设备供应商，2025 年位列中国企业全球第三方组串式储能 PCS 出货量榜单第一，产品覆盖组串式 PCS、EMS 与充电模块，海外收入占比提升，并推进构网型与高压直挂产品。",
+      "focus": "2025-2026 年扩大组串式储能 PCS 与海外大储订单，推进构网型产品。",
+      "products": [
+        "储能 PCS",
+        "EMS",
+        "充电模块"
+      ],
+      "metrics": [
+        {
+          "label": "组串式储能 PCS 出货",
+          "value": "中国企业全球第三方出货量第一（2024 榜单）"
+        }
+      ],
+      "nodes": [
+        "en-pcs"
+      ],
+      "sources": [
+        {
+          "title": "盛弘股份：中国企业全球第三方组串式储能PCS出货量榜单排名第一",
+          "url": "https://www.sinexcel.com/about/detail.php?cid=321&did=500",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "2024年度全球储能产业链数据及中国储能企业排行榜",
+          "url": "https://cn.solarbe.com/news/20250401/50001467.html",
+          "asOf": "2026-12"
+        }
+      ]
+    },
+    {
+      "id": "co-rongke",
+      "name": "大连融科储能",
+      "nameEn": "Rongke Power",
+      "ticker": "未上市",
+      "exchange": "—",
+      "hq": "中国 辽宁大连",
+      "founded": "2008",
+      "website": "http://www.rongkepower.com",
+      "role": "全钒液流电池龙头",
+      "strength": "全球全钒液流电池装机规模领先的企业，依托中科院大连化物所技术，建成全球规模最大的钒电池储能材料和装备制造基地，2024 年产值突破 10 亿元，在建与投运钒电池装机占全球 60% 以上。",
+      "focus": "2025-2026 年推进全钒液流电池大型储能项目与电解液产能扩张。",
+      "products": [
+        "全钒液流电池",
+        "电解液",
+        "电堆"
+      ],
+      "metrics": [
+        {
+          "label": "钒电池装机份额",
+          "value": "在建与投运规模占全球 60% 以上（2025）"
+        },
+        {
+          "label": "2024 产值",
+          "value": "突破 10 亿元"
+        }
+      ],
+      "nodes": [
+        "en-long-duration"
+      ],
+      "sources": [
+        {
+          "title": "全钒液流电池电解液生产线项目（一期）投产（科技日报）",
+          "url": "https://www.stdaily.com/web/gdxw/2025-06/20/content_357727.html",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "大连融科储能集团官网",
+          "url": "http://www.rongkepower.com/",
+          "asOf": "2026-12"
+        }
+      ]
+    },
+    {
+      "id": "co-weijing",
+      "name": "纬景储能",
+      "nameEn": "Weijing Energy Storage",
+      "ticker": "未上市",
+      "exchange": "—",
+      "hq": "中国 上海",
+      "founded": "2018",
+      "website": "",
+      "role": "锌铁液流电池厂商",
+      "strength": "国内锌铁液流电池（Zinc-iron flow）代表企业，2023 年启用液流电池电堆智能产线，2025 年推进锌铁液流在电网侧长时储能与园区备电的场景落地，并获多轮融资建设吉瓦级产能。",
+      "focus": "2025-2026 年推进锌铁液流电池产线产能与长时储能示范项目。",
+      "products": [
+        "锌铁液流电池",
+        "电堆"
+      ],
+      "metrics": [],
+      "nodes": [
+        "en-long-duration"
+      ],
+      "sources": [
+        {
+          "title": "储能电池制造数智化！纬景储能宣布锌铁液流电池电堆智能产线启用",
+          "url": "https://m.bjx.com.cn/mnews/20230116/1283432.shtml",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "纬景储能再获亿元融资（人民日报）",
+          "url": "http://paper.people.com.cn/zgnyb/html/2023-03/27/content_25973644.htm",
+          "asOf": "2026-12"
+        }
+      ]
+    },
+    {
+      "id": "co-zhongchu-guoneng",
+      "name": "中储国能",
+      "nameEn": "Zhongchu Guoneng",
+      "ticker": "未上市",
+      "exchange": "—",
+      "hq": "中国 北京",
+      "founded": "2018",
+      "website": "",
+      "role": "压缩空气储能技术产业化企业",
+      "strength": "中科院工程热物理研究所孵化的压缩空气储能产业化企业，推进 300 MW 级先进压缩空气储能项目，参与中国能建等压缩空气储能示范工程，具备系统集成与核心装备能力。",
+      "focus": "2025-2026 年推进 300 MW 级压缩空气储能项目并网与商业化复制。",
+      "products": [
+        "压缩空气储能",
+        "系统集成"
+      ],
+      "metrics": [],
+      "nodes": [
+        "en-long-duration"
+      ],
+      "sources": [
+        {
+          "title": "我国已构建完整自主的压缩空气储能技术供应链（人民日报）",
+          "url": "https://paper.people.com.cn/zgnyb/pc/content/202604/13/content_30151100.html",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "中国能建攀登压缩空气储能新高地（国资委）",
+          "url": "http://www.sasac.gov.cn/n2588025/n2588119/c33569548/content.html",
+          "asOf": "2026-12"
+        }
+      ]
+    },
+    {
+      "id": "co-energy-vault",
+      "name": "Energy Vault",
+      "nameEn": "Energy Vault Holdings",
+      "ticker": "NRGV",
+      "exchange": "NYSE",
+      "hq": "瑞士 卢加诺",
+      "founded": "2017",
+      "website": "https://www.energyvault.com",
+      "role": "重力储能与长时储能系统供应商",
+      "strength": "以重力储能（EVx）起家，现扩展至电池储能系统集成与绿氢微网，2025 年推进中国如东等重力储能项目与多技术长时储能组合，是全球长时储能代表企业，并在纽约证券交易所上市（NRGV）。",
+      "focus": "2025-2026 年推进重力储能项目商业化与多技术储能系统订单。",
+      "products": [
+        "重力储能 EVx",
+        "BESS 集成",
+        "绿氢"
+      ],
+      "metrics": [],
+      "nodes": [
+        "en-long-duration"
+      ],
+      "sources": [
+        {
+          "title": "Energy Vault 官网",
+          "url": "https://www.energyvault.com/",
+          "asOf": "2026-12"
+        }
+      ]
+    },
+    {
+      "id": "co-sumitomo-electric",
+      "name": "住友电工",
+      "nameEn": "Sumitomo Electric Industries",
+      "ticker": "5802.T",
+      "exchange": "TSE",
+      "hq": "日本 大阪",
+      "founded": "1897",
+      "website": "https://sumitomoelectric.com",
+      "role": "液流电池、高压电缆与光纤综合电工厂商",
+      "strength": "住友电工在氧化还原液流（全钒液流）电池领域全球领先，同时经营高压电缆、超导电缆与电力系统设备，并是光纤预制棒与超低损耗光纤头部供应商（VAD/OVD 工艺），业务横跨电力与通信两大基础设施。",
+      "focus": "2025-2026 年推进液流电池长时储能项目与高压电缆业务，并扩产超低损耗光纤。",
+      "products": [
+        "全钒液流电池",
+        "高压电缆",
+        "超导电缆",
+        "光纤预制棒"
+      ],
+      "metrics": [],
+      "nodes": [
+        "en-long-duration"
+      ],
+      "sources": [
+        {
+          "title": "Sumitomo Electric 官网",
+          "url": "https://sumitomoelectric.com/",
+          "asOf": "2026-12"
+        }
+      ]
+    },
+    {
+      "id": "co-hinabattery",
+      "name": "中科海钠",
+      "nameEn": "HiNa Battery",
+      "ticker": "未上市",
+      "exchange": "—",
+      "hq": "中国 北京",
+      "founded": "2017",
+      "website": "https://www.hinabattery.com",
+      "role": "钠离子电池产业化先行者",
+      "strength": "中科院物理所技术孵化的钠离子电池企业，建成全球首条千/万吨级材料生产线和 GWh 电芯生产线，2025 年宣布钠离子电池正式迈入商品时代，产品用于储能、低速车与启停场景。",
+      "focus": "2025-2026 年扩大钠电电芯产能与储能示范项目，推进商品化交付。",
+      "products": [
+        "钠离子电芯",
+        "钠电正负极材料"
+      ],
+      "metrics": [],
+      "nodes": [
+        "en-sodium"
+      ],
+      "sources": [
+        {
+          "title": "进化与跃迁：钠离子电池正式迈入商品时代！",
+          "url": "https://www.hinabattery.com/index.php?id=256",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "中科海钠官网",
+          "url": "https://www.hinabattery.com/",
+          "asOf": "2026-12"
+        }
+      ]
+    },
+    {
+      "id": "co-natrium",
+      "name": "钠创新能源",
+      "nameEn": "Natrium Energy",
+      "ticker": "未上市",
+      "exchange": "—",
+      "hq": "中国 浙江绍兴",
+      "founded": "2018",
+      "website": "http://www.natrium-energy.cn",
+      "role": "钠离子电池材料与电芯企业",
+      "strength": "国内钠离子电池正极材料与电芯企业，聚焦钠电正极与电解液体系，2025 年获 MBC 2025 中国钠电产业年会杰出成就与年度领袖奖，推进钠电在储能与动力场景应用。",
+      "focus": "2025-2026 年推进钠电正极材料与电芯量产，拓展储能客户。",
+      "products": [
+        "钠电正极",
+        "钠离子电芯"
+      ],
+      "metrics": [],
+      "nodes": [
+        "en-sodium"
+      ],
+      "sources": [
+        {
+          "title": "钠创新能源斩获MBC 2025中国钠电产业年会杰出成就、年度领袖",
+          "url": "http://www.natrium-energy.cn/view/304.html",
+          "asOf": "2026-12"
+        }
+      ]
+    },
+    {
+      "id": "co-natron",
+      "name": "Natron Energy",
+      "nameEn": "Natron Energy",
+      "ticker": "未上市",
+      "exchange": "—",
+      "hq": "美国 加州圣克拉拉",
+      "founded": "2012",
+      "website": "https://www.natron.energy",
+      "role": "美国普鲁士蓝钠离子电池厂商",
+      "strength": "美国钠离子电池企业，采用普鲁士蓝正极路线，主打高功率、长循环与安全性，面向数据中心备电、电网调频与工业场景，2025 年推进美国本土量产产能，并拓展与超大规模数据中心客户的合作。",
+      "focus": "2025-2026 年推进美国本土钠电量产产能，拓展数据中心与电网备电客户。",
+      "products": [
+        "普鲁士蓝钠离子电池",
+        "数据中心备电"
+      ],
+      "metrics": [],
+      "nodes": [
+        "en-sodium"
+      ],
+      "sources": [
+        {
+          "title": "Natron Energy 官网",
+          "url": "https://www.natron.energy/",
+          "asOf": "2026-12"
+        }
+      ]
+    },
+    {
+      "id": "co-huawei",
+      "name": "华为",
+      "nameEn": "Huawei",
+      "ticker": "未上市",
+      "exchange": "—",
+      "hq": "中国 深圳",
+      "founded": "1987",
+      "website": "https://www.huawei.com",
+      "role": "昇腾算力、超节点互联与数据中心能源全栈",
+      "strength": "昇腾 910C/920 与 CloudMatrix 384 超节点构成国产算力闭环，自研高速互联总线与交换机；受先进制程与 HBM 限制单卡性能落后 NVIDIA，但以系统级规模弥补，国内智算份额领先。",
+      "focus": "2025-2026 年 CloudMatrix 384 在芜湖等地规模上线，昇腾 920 规划推出；数字能源以预制模块化、HVDC 与液冷方案配套 AIDC，并推动 800V 直流供电。",
+      "products": [
+        "昇腾 910C",
+        "昇腾 920",
+        "CloudMatrix 384 超节点",
+        "Atlas 900 A3",
+        "数据中心能源方案"
+      ],
+      "metrics": [
+        {
+          "label": "CloudMatrix 384",
+          "value": "384 颗昇腾 NPU 总线互联（2025-04）"
+        },
+        {
+          "label": "昇腾 910C 定位",
+          "value": "对标 H100 级推理系统（E）"
+        }
+      ],
+      "nodes": [
+        "en-inverter",
+        "en-pcs"
+      ],
+      "sources": [
+        {
+          "title": "华为云发布 CloudMatrix 384 超节点",
+          "url": "https://news.qq.com/rain/a/20250410A08T7Z00",
+          "asOf": "2025-04"
+        },
+        {
+          "title": "华为昇腾 384 超节点线下展出",
+          "url": "https://www.c-fol.net/news/2_202507/20250728115753.html",
+          "asOf": "2025-07"
+        },
+        {
+          "title": "华为发布 2025 数据中心能源十大趋势",
+          "url": "https://digitalpower.huawei.com/cn/news/data-center-facility/3059",
+          "asOf": "2025-01"
+        }
+      ]
+    },
+    {
+      "id": "co-kehua",
+      "name": "科华数据",
+      "nameEn": "Kehua Data",
+      "ticker": "002335.SZ",
+      "exchange": "SZSE",
+      "hq": "中国 厦门",
+      "founded": "1988",
+      "website": "https://www.kehua.com",
+      "role": "UPS/HVDC 与数据中心电源",
+      "strength": "国内 UPS 起家，高压直流（HVDC）电源模块与系统出货国内领先，互联网客户销售额居前；2025 年营收 81.6 亿元（+5.2%），数据中心产品需求高增、海外扩张。",
+      "focus": "2025-2026 年从 UPS 向 HVDC 转型，国内高压直流电源模块出货与互联网行业销售额领先；2026Q1 营收 14.3 亿元（+17.6%），海外增长空间广阔。",
+      "products": [
+        "UPS",
+        "HVDC 高压直流",
+        "数据中心配电",
+        "储能变流器",
+        "微模块数据中心"
+      ],
+      "metrics": [
+        {
+          "label": "2025 营收",
+          "value": "81.6 亿元，同比 +5.2%"
+        },
+        {
+          "label": "2025 归母净利",
+          "value": "4.18 亿元，同比 +32.6%"
+        },
+        {
+          "label": "2026Q1 营收",
+          "value": "14.3 亿元，同比 +17.6%"
+        }
+      ],
+      "nodes": [
+        "en-pcs"
+      ],
+      "sources": [
+        {
+          "title": "科华数据 2025 及 2026Q1 业绩",
+          "url": "https://gg.cfi.cn/ybdata.aspx?id=20260428000483",
+          "asOf": "2026-04"
+        },
+        {
+          "title": "从 UPS 王者到 HVDC 先锋——科华数据",
+          "url": "https://news.pedaily.cn/20260803/135461.shtml",
+          "asOf": "2026-08"
+        }
+      ]
+    },
+    {
+      "id": "co-capchem",
+      "name": "新宙邦",
+      "nameEn": "Capchem",
+      "ticker": "300037.SZ",
+      "exchange": "SZSE",
+      "hq": "中国 广东 深圳",
+      "founded": "2002",
+      "website": "https://www.capchem.com",
+      "role": "电子化学品与含氟冷却液",
+      "strength": "国内电子化学品龙头，业务覆盖电池化学品、有机氟化学品与电容器化学品，含氟冷却液可用于数据中心浸没式冷却与半导体冷却；2025 年营收 96.39 亿元（+22.84%）、归母净利 10.97 亿元（+16.48%）。",
+      "focus": "2025-2026 年推进数据中心浸没式含氟冷却液与半导体冷却液放量，借 3M 退出 PFAS 填补国产替代空间。",
+      "products": [
+        "含氟冷却液",
+        "数据中心浸没冷却液",
+        "半导体冷却液",
+        "电池电解液",
+        "有机氟化学品"
+      ],
+      "metrics": [
+        {
+          "label": "2025 营收",
+          "value": "96.39 亿元，同比 +22.84%"
+        },
+        {
+          "label": "2025 归母净利",
+          "value": "10.97 亿元，同比 +16.48%"
+        }
+      ],
+      "nodes": [
+        "en-battery-material"
+      ],
+      "sources": [
+        {
+          "title": "新宙邦：半导体与数据中心含氟冷却液",
+          "url": "https://www.capchem.com/Products_1/32.html",
+          "asOf": "2026-01"
+        },
+        {
+          "title": "新宙邦 2025 年报：营收 96.39 亿元、净利 +16.48%",
+          "url": "https://finance.ifeng.com/c/8rr79SWLXpc",
+          "asOf": "2026-04"
+        }
+      ]
+    },
+    {
+      "id": "co-sinomatech",
+      "name": "中材科技",
+      "nameEn": "Sinoma Science & Technology",
+      "ticker": "002080",
+      "exchange": "SZSE",
+      "hq": "中国 江苏南京",
+      "founded": "2001",
+      "website": "https://www.sinomatech.com",
+      "role": "复合材料平台（风电叶片/玻纤/锂膜/高压气瓶）",
+      "strength": "中国建材旗下新材料平台，业务覆盖风电叶片、玻璃纤维及制品、锂电池隔膜与高压复合气瓶；子公司中材科技（苏州）制造加氢站储氢容器、复合材料移动储运装备与气瓶，大型复合材料缠绕与贮运容器能力可向火箭贮箱、整流罩等航天结构件延伸（E）。",
+      "focus": "特种玻纤布与高端复合材料产能扩张，探索商业航天贮运与结构件应用（E）。",
+      "products": [
+        "风电叶片",
+        "玻璃纤维",
+        "锂电隔膜",
+        "复合材料气瓶"
+      ],
+      "metrics": [
+        {
+          "label": "氢能储运产品",
+          "value": "加氢站固定式储氢容器、复合材料移动储运装备、储氢瓶组（子公司口径）"
+        },
+        {
+          "label": "特种玻纤布收入（券商预测）",
+          "value": "预计 2025-2027 年 8.5 / 16.6 / 24.5 亿元（E，券商测算）"
+        }
+      ],
+      "nodes": [
+        "en-wind-blade"
+      ],
+      "sources": [
+        {
+          "title": "中材科技（苏州）有限公司：氢能储运与复合材料",
+          "url": "https://suzhou.sinomatech.com/",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "中材科技：新材料业务测算（券商研报）",
+          "url": "https://pdf.dfcfw.com/pdf/H3_AP202506061685867807_1.pdf",
+          "asOf": "2026-12"
+        }
+      ]
+    },
+    {
+      "id": "co-zhongfu-shenying",
+      "name": "中复神鹰",
+      "nameEn": "Zhongfu Shenying Carbon Fiber",
+      "ticker": "688295",
+      "exchange": "SSE",
+      "hq": "中国 江苏连云港",
+      "founded": "2006",
+      "website": "https://www.zfsycf.com.cn",
+      "role": "高性能碳纤维（干喷湿纺）",
+      "strength": "中建材系碳纤维企业，掌握干喷湿纺 T700/T800/T1000 及高模量系列碳纤维技术，高性能碳纤维产能国内第一、居世界前列；2025 年归母净利润约 9620 万元实现扭亏，产品用于航空航天、风电、压力容器与体育器材。",
+      "focus": "2025 年扭亏为盈，扩产航空航天级碳纤维并切入商业航天（E）。",
+      "products": [
+        "T700 级碳纤维",
+        "T800 级碳纤维",
+        "高模量碳纤维"
+      ],
+      "metrics": [
+        {
+          "label": "2025 年归母净利",
+          "value": "约 9620 万元（96,184,096.91 元），同比扭亏为盈"
+        },
+        {
+          "label": "产能地位",
+          "value": "高性能碳纤维产能国内第一、居世界前列（2025 年报）"
+        }
+      ],
+      "nodes": [
+        "en-wind-blade"
+      ],
+      "sources": [
+        {
+          "title": "中复神鹰 2025 年年度报告",
+          "url": "http://static.cninfo.com.cn/finalpage/2026-03-26/1225032175.PDF",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "中复神鹰碳纤维股份有限公司官网",
+          "url": "https://www.zfsycf.com.cn/",
+          "asOf": "2026-12"
+        }
+      ]
+    },
+    {
+      "id": "co-ztt",
+      "name": "中天科技",
+      "nameEn": "ZTT (Zhongtian Technology)",
+      "ticker": "600522.SH",
+      "exchange": "SSE",
+      "hq": "中国 南通",
+      "founded": "1992",
+      "website": "https://www.zttcn.com",
+      "role": "光纤光缆、光模块与海缆/电网综合供应商",
+      "strength": "具备光纤光缆、海缆、电力电缆与光模块多元化能力；采用 VCSEL、EML、硅光三种技术路线的 400G 光模块已规模量产交付，并在 6G 相关技术上有储备。",
+      "focus": "2025 年营收约 525.0 亿元（+9.25%）、归母净利约 29.0 亿元（+2.27%）；2026Q1 营收约 131.4 亿元（+34.71%），光纤与数据中心光互联产品放量。",
+      "products": [
+        "400G 光模块",
+        "光纤光缆",
+        "海缆",
+        "6G 承载产品"
+      ],
+      "metrics": [
+        {
+          "label": "2025 营收",
+          "value": "约 525.00 亿元（同比 +9.25%）"
+        },
+        {
+          "label": "2026Q1 营收",
+          "value": "约 131.42 亿元（同比 +34.71%）"
+        }
+      ],
+      "nodes": [
+        "en-wind-tower",
+        "en-cable"
+      ],
+      "sources": [
+        {
+          "title": "中天科技：全系列400G光模块均已规模量产交付（每日经济新闻）",
+          "url": "https://m.nbd.com.cn/articles/2025-11-17/4145977.html",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "中天科技2025年业绩（中财网）",
+          "url": "https://gg.cfi.cn/ybdata.aspx?id=20260429000438",
+          "asOf": "2026-12"
+        }
+      ]
+    },
+    {
+      "id": "co-hengtong",
+      "name": "亨通光电",
+      "nameEn": "Hengtong Optic-Electric",
+      "ticker": "600487.SH",
+      "exchange": "SSE",
+      "hq": "中国 苏州",
+      "founded": "1991",
+      "website": "https://www.hengtonggroup.com",
+      "role": "光纤光缆与海缆、光模块综合供应商",
+      "strength": "光纤光缆、海底电缆与电力传输多元布局，拥有预制棒到光缆的全链条能力，海缆业务切入海外市场；在硅光模块与数据中心互联方向持续投入。",
+      "focus": "2025 年营收约 668.6 亿元、归母净利约 26.8 亿元（同比 -3.2%）；2026Q1 光纤光缆与海风需求改善，加速 800G 光模块与硅光布局。",
+      "products": [
+        "光纤光缆",
+        "海底电缆",
+        "硅光模块",
+        "数据中心布线"
+      ],
+      "metrics": [
+        {
+          "label": "2025 营收",
+          "value": "约 668.55 亿元"
+        },
+        {
+          "label": "2025 归母净利",
+          "value": "约 26.80 亿元（同比 -3.20%）"
+        }
+      ],
+      "nodes": [
+        "en-cable"
+      ],
+      "sources": [
+        {
+          "title": "亨通光电2025年营收668.55亿元（腾讯新闻）",
+          "url": "https://news.qq.com/rain/a/20260427A06MM800",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "亨通光电2026年一季度业绩（中财网）",
+          "url": "https://gg.cfi.cn/ybdata.aspx?id=20260616000213",
+          "asOf": "2026-12"
+        }
+      ]
     }
   ],
   "edges": [
@@ -2685,6 +6454,384 @@
       "label": "SMR 长期购电",
       "rel": "supply",
       "why": "Google-Kairos、Amazon-X-energy 等协议把 SMR 纳入长期购电结构"
+    },
+    {
+      "from": "en-lng",
+      "to": "en-gas",
+      "label": "LNG 液化与接收站",
+      "rel": "supply",
+      "why": "液化、船运与接收站把海外气源变成可交付的天然气"
+    },
+    {
+      "from": "en-lng",
+      "to": "en-gas-turbine",
+      "label": "LNG 燃料直供",
+      "rel": "feed",
+      "why": "LNG 长协与接收站直供燃机自备电厂燃料"
+    },
+    {
+      "from": "en-gas",
+      "to": "en-lng",
+      "label": "LNG 基础设施需求",
+      "rel": "demand",
+      "why": "天然气进口与调峰需求拉动液化产能、船队与接收站建设"
+    },
+    {
+      "from": "en-turbine-parts",
+      "to": "en-gas-turbine",
+      "label": "热端部件与叶片",
+      "rel": "supply",
+      "why": "涡轮叶片、高温合金与控制系统决定燃机交付与国产化"
+    },
+    {
+      "from": "en-gas-turbine",
+      "to": "en-turbine-parts",
+      "label": "热端部件采购",
+      "rel": "demand",
+      "why": "燃机扩产排至 2031 年，叶片与高温合金产能是瓶颈"
+    },
+    {
+      "from": "en-nuclear-fuel",
+      "to": "en-nuclear",
+      "label": "核燃料供应",
+      "rel": "feed",
+      "why": "铀矿、浓缩与燃料元件是大型核电运行的前提"
+    },
+    {
+      "from": "en-nuclear-fuel",
+      "to": "en-smr",
+      "label": "SMR 燃料供应",
+      "rel": "feed",
+      "why": "SMR 放量依赖长期燃料合同与浓缩产能"
+    },
+    {
+      "from": "en-nuclear",
+      "to": "en-nuclear-fuel",
+      "label": "核燃料采购",
+      "rel": "demand",
+      "why": "在运机组换料与新建机组首炉燃料拉动铀与浓缩需求"
+    },
+    {
+      "from": "en-smr",
+      "to": "en-nuclear-fuel",
+      "label": "SMR 燃料采购",
+      "rel": "demand",
+      "why": "SMR 批量部署需要稳定的低浓铀与高丰度低浓铀供应"
+    },
+    {
+      "from": "en-nuclear-equip",
+      "to": "en-nuclear",
+      "label": "核电主设备",
+      "rel": "supply",
+      "why": "压力容器、蒸汽发生器与主泵决定机组建设周期"
+    },
+    {
+      "from": "en-nuclear-equip",
+      "to": "en-smr",
+      "label": "SMR 主设备",
+      "rel": "supply",
+      "why": "模块化反应堆仍需压力容器、主泵与控制系统成套供应"
+    },
+    {
+      "from": "en-nuclear",
+      "to": "en-nuclear-equip",
+      "label": "主设备采购",
+      "rel": "demand",
+      "why": "每年约 10 台核准机组拉动主设备与大型锻件订单"
+    },
+    {
+      "from": "en-smr",
+      "to": "en-nuclear-equip",
+      "label": "SMR 主设备采购",
+      "rel": "demand",
+      "why": "SMR 批量化制造需要主设备标准化与产能配套"
+    },
+    {
+      "from": "en-superconductor",
+      "to": "en-fusion",
+      "label": "聚变磁体带材",
+      "rel": "supply",
+      "why": "REBCO 带材是紧凑型聚变磁体的核心材料"
+    },
+    {
+      "from": "en-superconductor",
+      "to": "en-smr",
+      "label": "超导磁体与电缆",
+      "rel": "supply",
+      "why": "超导带材用于 SMR 磁体与超导输电示范"
+    },
+    {
+      "from": "en-fusion",
+      "to": "en-superconductor",
+      "label": "聚变带材需求",
+      "rel": "demand",
+      "why": "聚变磁体对高性能 REBCO 带材需求随工程堆放量"
+    },
+    {
+      "from": "en-smr",
+      "to": "en-superconductor",
+      "label": "超导材料需求",
+      "rel": "demand",
+      "why": "SMR 与超导电力设备拉动高温超导带材验证与采购"
+    },
+    {
+      "from": "en-polysilicon",
+      "to": "en-wafer-cell",
+      "label": "多晶硅/硅料",
+      "rel": "supply",
+      "why": "硅料纯度与成本决定硅片与电池片价格"
+    },
+    {
+      "from": "en-wafer-cell",
+      "to": "en-polysilicon",
+      "label": "硅料采购",
+      "rel": "demand",
+      "why": "硅片扩产与 N 型升级拉动高纯多晶硅需求"
+    },
+    {
+      "from": "en-wafer-cell",
+      "to": "en-solar",
+      "label": "硅片/电池片",
+      "rel": "supply",
+      "why": "硅片与电池片是组件成本与功率的核心"
+    },
+    {
+      "from": "en-solar",
+      "to": "en-wafer-cell",
+      "label": "硅片与电池片采购",
+      "rel": "demand",
+      "why": "组件出货拉动 N 型电池片与大尺寸硅片需求"
+    },
+    {
+      "from": "en-pv-material",
+      "to": "en-solar",
+      "label": "封装辅材",
+      "rel": "supply",
+      "why": "玻璃、胶膜、背板与焊带占组件成本约四分之一"
+    },
+    {
+      "from": "en-solar",
+      "to": "en-pv-material",
+      "label": "辅材采购",
+      "rel": "demand",
+      "why": "组件排产直接拉动光伏玻璃与胶膜出货"
+    },
+    {
+      "from": "en-inverter",
+      "to": "en-solar",
+      "label": "逆变器",
+      "rel": "supply",
+      "why": "逆变器是光伏系统并网发电的必备设备"
+    },
+    {
+      "from": "en-inverter",
+      "to": "en-storage",
+      "label": "光储 PCS",
+      "rel": "supply",
+      "why": "组串式与集中式逆变器技术延伸至储能 PCS 与 EMS"
+    },
+    {
+      "from": "en-solar",
+      "to": "en-inverter",
+      "label": "逆变器采购",
+      "rel": "demand",
+      "why": "光伏装机拉动组串式逆变器与光储一体机需求"
+    },
+    {
+      "from": "en-wind-blade",
+      "to": "en-wind",
+      "label": "风电叶片",
+      "rel": "supply",
+      "why": "叶片长度与碳纤维用量决定整机功率与成本"
+    },
+    {
+      "from": "en-wind",
+      "to": "en-wind-blade",
+      "label": "叶片采购",
+      "rel": "demand",
+      "why": "大兆瓦与海上机型拉动 120-150 米级叶片需求"
+    },
+    {
+      "from": "en-wind-drivetrain",
+      "to": "en-wind",
+      "label": "齿轮箱/轴承/主轴",
+      "rel": "supply",
+      "why": "传动链是风机最核心机械部件、占整机成本约 30%"
+    },
+    {
+      "from": "en-wind",
+      "to": "en-wind-drivetrain",
+      "label": "传动链采购",
+      "rel": "demand",
+      "why": "大兆瓦机型对主轴承与齿轮箱提出更高要求"
+    },
+    {
+      "from": "en-wind-tower",
+      "to": "en-wind",
+      "label": "塔筒/桩基/海缆",
+      "rel": "supply",
+      "why": "支撑结构与送出海缆是风电场并网的前置条件"
+    },
+    {
+      "from": "en-wind",
+      "to": "en-wind-tower",
+      "label": "塔筒与海缆采购",
+      "rel": "demand",
+      "why": "海上风电深远海化拉动单桩、导管架与海缆需求"
+    },
+    {
+      "from": "en-transformer",
+      "to": "en-grid",
+      "label": "变压器/电抗器",
+      "rel": "supply",
+      "why": "大型变压器是变电站并网与升压的核心设备"
+    },
+    {
+      "from": "en-grid",
+      "to": "en-transformer",
+      "label": "变压器采购",
+      "rel": "demand",
+      "why": "数据中心并网与特高压建设拉动变压器需求，交期 2-4 年"
+    },
+    {
+      "from": "en-hvdc-grid",
+      "to": "en-grid",
+      "label": "HVDC 与换流阀",
+      "rel": "supply",
+      "why": "远距离大容量输电依赖 HVDC 与直流控制保护"
+    },
+    {
+      "from": "en-grid",
+      "to": "en-hvdc-grid",
+      "label": "HVDC 工程采购",
+      "rel": "demand",
+      "why": "跨区送电与柔直工程拉动换流阀与控保设备订单"
+    },
+    {
+      "from": "en-switchgear",
+      "to": "en-grid",
+      "label": "GIS/开关柜/断路器",
+      "rel": "supply",
+      "why": "GIS 与断路器决定变电站可靠性与配电能力"
+    },
+    {
+      "from": "en-grid",
+      "to": "en-switchgear",
+      "label": "开关设备采购",
+      "rel": "demand",
+      "why": "特高压与数据中心园区配电拉动 GIS 与开关柜"
+    },
+    {
+      "from": "en-cable",
+      "to": "en-grid",
+      "label": "电缆与海缆",
+      "rel": "supply",
+      "why": "高压电缆与海缆是输电通道的物理载体"
+    },
+    {
+      "from": "en-cable",
+      "to": "en-wind",
+      "label": "海缆送出",
+      "rel": "supply",
+      "why": "海上风电并网依赖高压海缆与敷设能力"
+    },
+    {
+      "from": "en-grid",
+      "to": "en-cable",
+      "label": "电缆采购",
+      "rel": "demand",
+      "why": "跨区输电与电网投资拉动高压电缆需求"
+    },
+    {
+      "from": "en-wind",
+      "to": "en-cable",
+      "label": "海缆需求",
+      "rel": "demand",
+      "why": "海上风电送出工程拉动海缆与陆缆采购"
+    },
+    {
+      "from": "en-lfp-cell",
+      "to": "en-storage",
+      "label": "LFP 储能电芯",
+      "rel": "supply",
+      "why": "LFP 电芯成本占储能系统约 60%"
+    },
+    {
+      "from": "en-lfp-cell",
+      "to": "en-battery-material",
+      "label": "电池材料采购",
+      "rel": "demand",
+      "why": "电芯扩产拉动正极、负极、隔膜、电解液与铜箔需求"
+    },
+    {
+      "from": "en-battery-material",
+      "to": "en-lfp-cell",
+      "label": "电池材料",
+      "rel": "supply",
+      "why": "材料成本与一致性决定电芯降本与循环寿命"
+    },
+    {
+      "from": "en-storage",
+      "to": "en-lfp-cell",
+      "label": "储能电芯采购",
+      "rel": "demand",
+      "why": "大储与户储出货拉动 LFP 电芯订单"
+    },
+    {
+      "from": "en-pcs",
+      "to": "en-storage",
+      "label": "储能 PCS/EMS",
+      "rel": "supply",
+      "why": "PCS 是电芯与电网之间的交直流变换与调度核心"
+    },
+    {
+      "from": "en-storage",
+      "to": "en-pcs",
+      "label": "PCS 采购",
+      "rel": "demand",
+      "why": "储能系统集成拉动组串式 PCS 与 EMS 需求"
+    },
+    {
+      "from": "en-lfp-cell",
+      "to": "en-pcs",
+      "label": "电芯与 PCS 配套",
+      "rel": "demand",
+      "why": "电芯规格与 PCS 拓扑需协同匹配系统效率与安全"
+    },
+    {
+      "from": "en-long-duration",
+      "to": "en-storage",
+      "label": "长时储能技术",
+      "rel": "supply",
+      "why": "液流/压空/重力提供 4 小时以上长时调节能力"
+    },
+    {
+      "from": "en-storage",
+      "to": "en-long-duration",
+      "label": "长时储能采购",
+      "rel": "demand",
+      "why": "风光占比提升拉动长时储能示范与商业化项目"
+    },
+    {
+      "from": "en-sodium",
+      "to": "en-storage",
+      "label": "钠离子电池",
+      "rel": "supply",
+      "why": "钠电以钠替代锂，适用于储能与低温场景"
+    },
+    {
+      "from": "en-sodium",
+      "to": "en-lfp-cell",
+      "label": "钠电与 LFP 路线竞争",
+      "rel": "compete",
+      "why": "钠电与 LFP 在储能电芯成本与循环寿命上正面竞争"
+    },
+    {
+      "from": "en-storage",
+      "to": "en-sodium",
+      "label": "钠电示范采购",
+      "rel": "demand",
+      "why": "储能示范项目为钠电提供早期订单与验证场景"
     }
   ],
   "events": [

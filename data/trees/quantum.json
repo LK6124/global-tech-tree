@@ -39,16 +39,44 @@
       "summary": "量子计算机的“厂房与神经系统”：稀释制冷机提供 mK 级低温环境，测控系统完成微波/激光脉冲的任意波形发生与采集，低温电子学把部分放大与读出搬进低温腔。超导、离子阱、中性原子、退火等路线均依赖，是当前扩链最刚性、交付周期最长的环节之一。",
       "why": "所有量子计算路线的共同上游。测控通道数与比特数同步增长，Bluefors/Oxford Instruments 的制冷机与 Keysight/Quantum Machines 的测控系统是扩产瓶颈，直接决定 QPU 交付节奏。",
       "metrics": [
-        { "label": "稀释制冷机最低温", "value": "约 10 mK 级（2025E）" },
-        { "label": "单机测控通道", "value": "100 → 1,000+ 通道（2025-2026E）" },
-        { "label": "全球稀释制冷机格局", "value": "CR4 约 80%+（估）" },
-        { "label": "2025 全球量子计算市场", "value": "约 61 亿美元（E）" }
+        {
+          "label": "稀释制冷机最低温",
+          "value": "约 10 mK 级（2025E）"
+        },
+        {
+          "label": "单机测控通道",
+          "value": "100 → 1,000+ 通道（2025-2026E）"
+        },
+        {
+          "label": "全球稀释制冷机格局",
+          "value": "CR4 约 80%+（估）"
+        },
+        {
+          "label": "2025 全球量子计算市场",
+          "value": "约 61 亿美元（E）"
+        }
       ],
       "sources": [
-        { "title": "Bluefors 量子技术产品线", "url": "https://bluefors.com/bf_theme/quantum-technology/page/2/", "asOf": "2025-12" },
-        { "title": "Oxford Instruments 交付 ProteoxQX 大冷量稀释制冷机", "url": "https://www.oxinst.com/news/oxford-instruments-nanoscience-installs-two-of-its-largest-modular-dilution-refrigerators/", "asOf": "2025-12" },
-        { "title": "Keysight 在 AIST 部署 1,000+ 比特商用量子测控系统", "url": "https://www.keysight.com/us/en/about/newsroom/news-releases/2025/0729-pr25-keysight-installs-worlds-largest-commercial-quantum-control-system-at-aists-leading-edge-g-quat-center.html", "asOf": "2025-07" },
-        { "title": "Quantum Machines 完成 1.7 亿美元 C 轮", "url": "https://www.quantum-machines.co/press-release/quantum-machines-raises-170-million-in-series-c-funding/", "asOf": "2025-02" }
+        {
+          "title": "Bluefors 量子技术产品线",
+          "url": "https://bluefors.com/bf_theme/quantum-technology/page/2/",
+          "asOf": "2025-12"
+        },
+        {
+          "title": "Oxford Instruments 交付 ProteoxQX 大冷量稀释制冷机",
+          "url": "https://www.oxinst.com/news/oxford-instruments-nanoscience-installs-two-of-its-largest-modular-dilution-refrigerators/",
+          "asOf": "2025-12"
+        },
+        {
+          "title": "Keysight 在 AIST 部署 1,000+ 比特商用量子测控系统",
+          "url": "https://www.keysight.com/us/en/about/newsroom/news-releases/2025/0729-pr25-keysight-installs-worlds-largest-commercial-quantum-control-system-at-aists-leading-edge-g-quat-center.html",
+          "asOf": "2025-07"
+        },
+        {
+          "title": "Quantum Machines 完成 1.7 亿美元 C 轮",
+          "url": "https://www.quantum-machines.co/press-release/quantum-machines-raises-170-million-in-series-c-funding/",
+          "asOf": "2025-02"
+        }
       ]
     },
     {
@@ -62,17 +90,49 @@
       "summary": "以超导约瑟夫森结电路为比特，微波脉冲操控、稀释制冷机运行；比特数最多、门速度最快，是 IBM、Google 等主路线。2025-2026 重心从“堆比特”转向纠错与逻辑比特：Willow 表面码低于阈值、IBM Nighthawk/Loon 与 2029 Starling 规划、中国天衍-504 与本源悟空推进云化交付。",
       "why": "超导是当前比特规模与工程成熟度最高的通用量子计算路线，也是低温/测控上游的最大需求方；其纠错进展决定整个量子计算产业的时间表。",
       "metrics": [
-        { "label": "单芯片物理比特", "value": "100-504 比特（2025-2026）" },
-        { "label": "两比特门保真度", "value": "约 99.5%-99.9%（2025E）" },
-        { "label": "IBM 2029 Starling 目标", "value": "约 200 逻辑比特（公司规划）" },
-        { "label": "中国天衍-504", "value": "504 比特（2024-12 发布）" }
+        {
+          "label": "单芯片物理比特",
+          "value": "100-504 比特（2025-2026）"
+        },
+        {
+          "label": "两比特门保真度",
+          "value": "约 99.5%-99.9%（2025E）"
+        },
+        {
+          "label": "IBM 2029 Starling 目标",
+          "value": "约 200 逻辑比特（公司规划）"
+        },
+        {
+          "label": "中国天衍-504",
+          "value": "504 比特（2024-12 发布）"
+        }
       ],
       "sources": [
-        { "title": "IBM 发布 Nighthawk/Loon 处理器与算法进展", "url": "https://newsroom.ibm.com/2025-11-12-ibm-delivers-new-quantum-processors,-software,-and-algorithm-breakthroughs-on-path-to-advantage-and-fault-tolerance", "asOf": "2025-11" },
-        { "title": "IBM Quantum 2026 路线图", "url": "https://www.ibm.com/roadmaps/quantum/2026/", "asOf": "2026-12" },
-        { "title": "Google Quantum AI 可验证量子优势", "url": "https://research.google/blog/a-verifiable-quantum-advantage/", "asOf": "2025-10" },
-        { "title": "中国电信发布“天衍-504”超导量子计算机", "url": "https://www.ithome.com/0/815/253.htm", "asOf": "2024-12" },
-        { "title": "本源量子启动 A 股 IPO 辅导（估值约 69 亿元）", "url": "https://news.mydrivers.com/1/1074/1074904.htm", "asOf": "2025-09" }
+        {
+          "title": "IBM 发布 Nighthawk/Loon 处理器与算法进展",
+          "url": "https://newsroom.ibm.com/2025-11-12-ibm-delivers-new-quantum-processors,-software,-and-algorithm-breakthroughs-on-path-to-advantage-and-fault-tolerance",
+          "asOf": "2025-11"
+        },
+        {
+          "title": "IBM Quantum 2026 路线图",
+          "url": "https://www.ibm.com/roadmaps/quantum/2026/",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "Google Quantum AI 可验证量子优势",
+          "url": "https://research.google/blog/a-verifiable-quantum-advantage/",
+          "asOf": "2025-10"
+        },
+        {
+          "title": "中国电信发布“天衍-504”超导量子计算机",
+          "url": "https://www.ithome.com/0/815/253.htm",
+          "asOf": "2024-12"
+        },
+        {
+          "title": "本源量子启动 A 股 IPO 辅导（估值约 69 亿元）",
+          "url": "https://news.mydrivers.com/1/1074/1074904.htm",
+          "asOf": "2025-09"
+        }
       ]
     },
     {
@@ -86,16 +146,44 @@
       "summary": "离子阱用电磁场囚禁离子、激光操控，保真度高、相干时间长（IonQ、Quantinuum、华翊量子）；中性原子用光镊阵列排布原子，易扩展到千比特并支持模拟计算（Pasqal、QuEra）。两条路线共同向高保真、可重构、容错逻辑比特演进。",
       "why": "保真度与连通性优于超导，是容错路线的重要竞争者；中性原子在量子模拟与优化场景已开始整机交付，且技术可外溢至量子传感。",
       "metrics": [
-        { "label": "Quantinuum Helios", "value": "98 比特 QCCD（2025）" },
-        { "label": "IonQ Superion", "value": "256 比特（2026-09）" },
-        { "label": "中性原子目标规模", "value": "1,000 比特级交付（2026E）" },
-        { "label": "离子阱两比特门保真度", "value": "约 99.9% 级（2025E）" }
+        {
+          "label": "Quantinuum Helios",
+          "value": "98 比特 QCCD（2025）"
+        },
+        {
+          "label": "IonQ Superion",
+          "value": "256 比特（2026-09）"
+        },
+        {
+          "label": "中性原子目标规模",
+          "value": "1,000 比特级交付（2026E）"
+        },
+        {
+          "label": "离子阱两比特门保真度",
+          "value": "约 99.9% 级（2025E）"
+        }
       ],
       "sources": [
-        { "title": "Quantinuum Helios：98 比特离子阱处理器（arXiv）", "url": "https://arxiv.org/abs/2511.05465", "asOf": "2025-11" },
-        { "title": "IonQ 发布 256 比特 Superion", "url": "https://siliconangle.com/2026/09/08/ionq-launches-superion-256-a-quantum-computer-built-for-volume-production", "asOf": "2026-09" },
-        { "title": "QuEra 完成 2.3 亿美元融资", "url": "https://www.globenewswire.com/news-release/2025/02/11/3024244/0/en/QuEra-Computing-Completes-230M-Financing-to-Accelerate-Development-of-Large-Scale-Fault-Tolerant-Quantum-Computers.html", "asOf": "2025-02" },
-        { "title": "Pasqal 在意大利启用欧洲第三套中性原子系统", "url": "https://investor.wedbush.com/wedbush/article/gnwcq-2026-6-11-pasqal-inaugurates-italys-first-neutral-atom-quantum-computer-third-pasqal-system-in-europe", "asOf": "2026-06" }
+        {
+          "title": "Quantinuum Helios：98 比特离子阱处理器（arXiv）",
+          "url": "https://arxiv.org/abs/2511.05465",
+          "asOf": "2025-11"
+        },
+        {
+          "title": "IonQ 发布 256 比特 Superion",
+          "url": "https://siliconangle.com/2026/09/08/ionq-launches-superion-256-a-quantum-computer-built-for-volume-production",
+          "asOf": "2026-09"
+        },
+        {
+          "title": "QuEra 完成 2.3 亿美元融资",
+          "url": "https://www.globenewswire.com/news-release/2025/02/11/3024244/0/en/QuEra-Computing-Completes-230M-Financing-to-Accelerate-Development-of-Large-Scale-Fault-Tolerant-Quantum-Computers.html",
+          "asOf": "2025-02"
+        },
+        {
+          "title": "Pasqal 在意大利启用欧洲第三套中性原子系统",
+          "url": "https://investor.wedbush.com/wedbush/article/gnwcq-2026-6-11-pasqal-inaugurates-italys-first-neutral-atom-quantum-computer-third-pasqal-system-in-europe",
+          "asOf": "2026-06"
+        }
       ]
     },
     {
@@ -109,16 +197,44 @@
       "summary": "以光子为比特，室温可运行、易用硅光/薄膜铌酸锂芯片集成。PsiQuantum 走百万比特容错路线（Omega 芯片组、布里斯班项目），Xanadu 做模块化光量子，中国“九章四号”与图灵量子、玻色量子走专用/芯片化。挑战在单光子源、探测效率与光损耗。",
       "why": "光量子可复用成熟半导体/光通信产业链，是芯片化与大规模扩展的差异化路线；中国在光量子优越性与光量子芯片产业化上形成独立生态。",
       "metrics": [
-        { "label": "九章四号", "value": "1024 压缩态输入、8176 模式（2026-05）" },
-        { "label": "PsiQuantum 融资", "value": "约 10 亿美元（2025-09）" },
-        { "label": "玻色量子相干光量子", "value": "1000 计算比特（2025），最高 3000 比特（E）" },
-        { "label": "单光子探测效率", "value": "约 90%+（E）" }
+        {
+          "label": "九章四号",
+          "value": "1024 压缩态输入、8176 模式（2026-05）"
+        },
+        {
+          "label": "PsiQuantum 融资",
+          "value": "约 10 亿美元（2025-09）"
+        },
+        {
+          "label": "玻色量子相干光量子",
+          "value": "1000 计算比特（2025），最高 3000 比特（E）"
+        },
+        {
+          "label": "单光子探测效率",
+          "value": "约 90%+（E）"
+        }
       ],
       "sources": [
-        { "title": "“九章四号”问世，刷新光量子计算优越性", "url": "http://www.xinhuanet.com/tech/20260514/15f45732f6b54fa580e11cda2fda6204/c.html", "asOf": "2026-05" },
-        { "title": "PsiQuantum 完成 10 亿美元融资", "url": "https://www.optica-opn.org/Home/Industry/2025/September/PsiQuantum_Raises_US$1_Billion", "asOf": "2025-09" },
-        { "title": "玻色量子“驭量·山海1000”产品参数", "url": "https://qboson.com/product", "asOf": "2026-12" },
-        { "title": "图灵量子发布 TuringQ Gen3 光量子计算机", "url": "https://api3.cls.cn/share/article/2481436", "asOf": "2026-09" }
+        {
+          "title": "“九章四号”问世，刷新光量子计算优越性",
+          "url": "http://www.xinhuanet.com/tech/20260514/15f45732f6b54fa580e11cda2fda6204/c.html",
+          "asOf": "2026-05"
+        },
+        {
+          "title": "PsiQuantum 完成 10 亿美元融资",
+          "url": "https://www.optica-opn.org/Home/Industry/2025/September/PsiQuantum_Raises_US$1_Billion",
+          "asOf": "2025-09"
+        },
+        {
+          "title": "玻色量子“驭量·山海1000”产品参数",
+          "url": "https://qboson.com/product",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "图灵量子发布 TuringQ Gen3 光量子计算机",
+          "url": "https://api3.cls.cn/share/article/2481436",
+          "asOf": "2026-09"
+        }
       ]
     },
     {
@@ -132,16 +248,44 @@
       "summary": "利用量子隧穿与自旋玻璃模型求解组合优化，非通用门模型，主打物流、排产、金融组合等专用场景。D-Wave Advantage2 4,400+ 比特已商业化；2026 年收购 Quantum Circuits 补门模型与纠错能力；Fujitsu Digital Annealer 以量子启发 CMOS 方案切入。",
       "why": "是量子计算中最早商业化的路线，但市场天花板与“量子优势”证明存在争议；适合作为专用优化器观察，而非通用算力主线。",
       "metrics": [
-        { "label": "D-Wave Advantage2 物理比特", "value": "4,400+（2025）" },
-        { "label": "Advantage2 商用", "value": "2025-06" },
-        { "label": "收购 Quantum Circuits 对价", "value": "约 5.5 亿美元（2026-01）" },
-        { "label": "典型优化问题规模", "value": "约 100+ 变量/约束（E）" }
+        {
+          "label": "D-Wave Advantage2 物理比特",
+          "value": "4,400+（2025）"
+        },
+        {
+          "label": "Advantage2 商用",
+          "value": "2025-06"
+        },
+        {
+          "label": "收购 Quantum Circuits 对价",
+          "value": "约 5.5 亿美元（2026-01）"
+        },
+        {
+          "label": "典型优化问题规模",
+          "value": "约 100+ 变量/约束（E）"
+        }
       ],
       "sources": [
-        { "title": "D-Wave Advantage2 商业可用", "url": "https://financewire.com/2025/06/03/d-wave-nyse-qbts-launches-commercial-availability-of-advantage2tm-quantum-system/", "asOf": "2025-06" },
-        { "title": "D-Wave 校准 4,400+ 比特 Advantage2 处理器", "url": "https://www.businesswire.com/news/home/20241106884711/en/", "asOf": "2024-11" },
-        { "title": "D-Wave 完成收购 Quantum Circuits", "url": "https://www.dwavequantum.com/company/newsroom/press-release/d-wave-completes-acquisition-of-quantum-circuits/", "asOf": "2026-01" },
-        { "title": "Qilimanjaro 数字-模拟量子计算平台", "url": "https://qilimanjaro.tech/digital-analog-quantum-computing/", "asOf": "2025-12" }
+        {
+          "title": "D-Wave Advantage2 商业可用",
+          "url": "https://financewire.com/2025/06/03/d-wave-nyse-qbts-launches-commercial-availability-of-advantage2tm-quantum-system/",
+          "asOf": "2025-06"
+        },
+        {
+          "title": "D-Wave 校准 4,400+ 比特 Advantage2 处理器",
+          "url": "https://www.businesswire.com/news/home/20241106884711/en/",
+          "asOf": "2024-11"
+        },
+        {
+          "title": "D-Wave 完成收购 Quantum Circuits",
+          "url": "https://www.dwavequantum.com/company/newsroom/press-release/d-wave-completes-acquisition-of-quantum-circuits/",
+          "asOf": "2026-01"
+        },
+        {
+          "title": "Qilimanjaro 数字-模拟量子计算平台",
+          "url": "https://qilimanjaro.tech/digital-analog-quantum-computing/",
+          "asOf": "2025-12"
+        }
       ]
     },
     {
@@ -155,16 +299,44 @@
       "summary": "位于 QPU 与应用之间，涵盖量子编译器、电路综合、纠错解码（Decoder）、量子-经典混合算法与云平台。主线是“降低使用门槛+提升有效算力”：Riverlane 的 Deltaflow 纠错解码、Q-CTRL 的控制优化、Classiq 的电路综合、本源司南与天衍云构成代表。",
       "why": "硬件路线未收敛时，软件层决定同一 QPU 的有效比特数与可用性；纠错解码是容错时代的刚性软件环节，云平台则是算力变现入口。",
       "metrics": [
-        { "label": "Classiq C 轮融资", "value": "约 1.1 亿美元（2025）" },
-        { "label": "Riverlane 融资与目标", "value": "约 7,500 万美元；2026 年百万级操作纠错（规划）" },
-        { "label": "中国代表云平台", "value": "天衍云、本源悟空云、量旋教育云" },
-        { "label": "量子纠错解码时延", "value": "约 μs 级（E，2025-2026）" }
+        {
+          "label": "Classiq C 轮融资",
+          "value": "约 1.1 亿美元（2025）"
+        },
+        {
+          "label": "Riverlane 融资与目标",
+          "value": "约 7,500 万美元；2026 年百万级操作纠错（规划）"
+        },
+        {
+          "label": "中国代表云平台",
+          "value": "天衍云、本源悟空云、量旋教育云"
+        },
+        {
+          "label": "量子纠错解码时延",
+          "value": "约 μs 级（E，2025-2026）"
+        }
       ],
       "sources": [
-        { "title": "Classiq 完成 1.1 亿美元 C 轮", "url": "https://www.classiq.io/insights/classiq-raises-110m-in-largest-ever-quantum-software-funding-round", "asOf": "2025-06" },
-        { "title": "Riverlane 融资 7,500 万美元推进量子纠错", "url": "https://www.biopharmatrend.com/post/889-riverlane-secures-75m-for-quantum-error-correction-technology/", "asOf": "2025-12" },
-        { "title": "Q-CTRL 获 DARPA 量子传感合同", "url": "https://q-ctrl.com/blog/darpa-selects-q-ctrl-to-develop-next-generation-quantum-sensors-for-navigation-on-advanced-defense-platforms", "asOf": "2025-12" },
-        { "title": "本源量子云平台", "url": "https://qcloud.originqc.com.cn/zh", "asOf": "2026-12" }
+        {
+          "title": "Classiq 完成 1.1 亿美元 C 轮",
+          "url": "https://www.classiq.io/insights/classiq-raises-110m-in-largest-ever-quantum-software-funding-round",
+          "asOf": "2025-06"
+        },
+        {
+          "title": "Riverlane 融资 7,500 万美元推进量子纠错",
+          "url": "https://www.biopharmatrend.com/post/889-riverlane-secures-75m-for-quantum-error-correction-technology/",
+          "asOf": "2025-12"
+        },
+        {
+          "title": "Q-CTRL 获 DARPA 量子传感合同",
+          "url": "https://q-ctrl.com/blog/darpa-selects-q-ctrl-to-develop-next-generation-quantum-sensors-for-navigation-on-advanced-defense-platforms",
+          "asOf": "2025-12"
+        },
+        {
+          "title": "本源量子云平台",
+          "url": "https://qcloud.originqc.com.cn/zh",
+          "asOf": "2026-12"
+        }
       ]
     },
     {
@@ -178,16 +350,44 @@
       "summary": "以量子密钥分发（QKD）和量子随机数（QRNG）提供信息论安全的密钥分发，含光纤 QKD、星地 QKD 与量子网络。中国已建京沪干线、“墨子号”与微纳卫星；2025 年实现微纳卫星与可移动地面站实时星地 QKD、中南非约 12,900 公里密钥共享；国盾量子、ID Quantique、东芝等推动政企与运营商落地。",
       "why": "量子通信是中国最具产业化先发优势的量子方向，具备明确的国家安全与金融/政务需求；同时为 PQC 与量子网络提供互补路径。",
       "metrics": [
-        { "label": "星地 QKD 密钥", "value": "单次过轨 100 万比特（2025-03）" },
-        { "label": "中南非密钥距离", "value": "约 12,900 公里（2025-03）" },
-        { "label": "国盾量子 2025 营收", "value": "3.10 亿元（+22.53%）" },
-        { "label": "全球量子通信市场", "value": "约 9.8 亿美元（2025E）" }
+        {
+          "label": "星地 QKD 密钥",
+          "value": "单次过轨 100 万比特（2025-03）"
+        },
+        {
+          "label": "中南非密钥距离",
+          "value": "约 12,900 公里（2025-03）"
+        },
+        {
+          "label": "国盾量子 2025 营收",
+          "value": "3.10 亿元（+22.53%）"
+        },
+        {
+          "label": "全球量子通信市场",
+          "value": "约 9.8 亿美元（2025E）"
+        }
       ],
       "sources": [
-        { "title": "我国实现微纳卫星与可移动地面站实时星地 QKD", "url": "http://www.ccia.org.cn/news_show.php?id=10215", "asOf": "2025-03" },
-        { "title": "中科大首次实现实用化实时星地量子密钥分发", "url": "https://www.cas.cn/cm/202503/t20250320_5059399.shtml", "asOf": "2025-03" },
-        { "title": "国盾量子 2025 年营收 3.10 亿元，量子计算业务大涨", "url": "https://m.c114.com.cn/w5285-1307466.html", "asOf": "2026-03" },
-        { "title": "2025 全球量子通信市场规模约 9.8 亿美元", "url": "https://www.fortunebusinessinsights.com/zh/quantum-communication-market-112578", "asOf": "2026-12" }
+        {
+          "title": "我国实现微纳卫星与可移动地面站实时星地 QKD",
+          "url": "http://www.ccia.org.cn/news_show.php?id=10215",
+          "asOf": "2025-03"
+        },
+        {
+          "title": "中科大首次实现实用化实时星地量子密钥分发",
+          "url": "https://www.cas.cn/cm/202503/t20250320_5059399.shtml",
+          "asOf": "2025-03"
+        },
+        {
+          "title": "国盾量子 2025 年营收 3.10 亿元，量子计算业务大涨",
+          "url": "https://m.c114.com.cn/w5285-1307466.html",
+          "asOf": "2026-03"
+        },
+        {
+          "title": "2025 全球量子通信市场规模约 9.8 亿美元",
+          "url": "https://www.fortunebusinessinsights.com/zh/quantum-communication-market-112578",
+          "asOf": "2026-12"
+        }
       ]
     },
     {
@@ -201,16 +401,44 @@
       "summary": "以格/哈希/编码等抗量子算法替代 RSA/ECC，是量子计算对现有 PKI、TLS、金融支付体系威胁的“软件解”。NIST 已于 2024 年发布 FIPS 203/204/205；2025-2026 金融、政企进入密码资产发现、试点与迁移阶段。PQC 与 QKD 互补而非替代。",
       "why": "迁移窗口由“先存后解”威胁驱动，与量子计算进度赛跑；软件迁移市场大、确定性高，是量子安全领域最现实的商业机会。",
       "metrics": [
-        { "label": "NIST 标准", "value": "FIPS 203/204/205（2024-08）" },
-        { "label": "典型迁移周期", "value": "约 5-10 年（机构估）" },
-        { "label": "国内金融试点", "value": "三未信安 SecQuan（2026-06）；格尔软件 PQC+SSL VPN（2025E）" },
-        { "label": "全球 PQC 市场增速", "value": "2030 年前 CAGR 约 20%+（E）" }
+        {
+          "label": "NIST 标准",
+          "value": "FIPS 203/204/205（2024-08）"
+        },
+        {
+          "label": "典型迁移周期",
+          "value": "约 5-10 年（机构估）"
+        },
+        {
+          "label": "国内金融试点",
+          "value": "三未信安 SecQuan（2026-06）；格尔软件 PQC+SSL VPN（2025E）"
+        },
+        {
+          "label": "全球 PQC 市场增速",
+          "value": "2030 年前 CAGR 约 20%+（E）"
+        }
       ],
       "sources": [
-        { "title": "抗量子密码走向产业化：一场被时间表驱动的体系迁移", "url": "https://www.stcn.com/article/detail/4372205.html", "asOf": "2026-12" },
-        { "title": "三未信安发布 SecQuan 抗量子密码平台", "url": "https://quoteimg.cfi.cn/ybdata.aspx?id=20260626000116", "asOf": "2026-06" },
-        { "title": "格尔软件后量子 PKI 与混合传输试点", "url": "https://www.koal.com/news?id=6811848a73ef53042686a3bb", "asOf": "2025-12" },
-        { "title": "Thales TCT PQC 分阶段实施说明", "url": "https://www.thalestct.com/wp-content/uploads/2025/05/thales-tct-pqc-implementation-sb-5-27-25.pdf", "asOf": "2025-05" }
+        {
+          "title": "抗量子密码走向产业化：一场被时间表驱动的体系迁移",
+          "url": "https://www.stcn.com/article/detail/4372205.html",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "三未信安发布 SecQuan 抗量子密码平台",
+          "url": "https://quoteimg.cfi.cn/ybdata.aspx?id=20260626000116",
+          "asOf": "2026-06"
+        },
+        {
+          "title": "格尔软件后量子 PKI 与混合传输试点",
+          "url": "https://www.koal.com/news?id=6811848a73ef53042686a3bb",
+          "asOf": "2025-12"
+        },
+        {
+          "title": "Thales TCT PQC 分阶段实施说明",
+          "url": "https://www.thalestct.com/wp-content/uploads/2025/05/thales-tct-pqc-implementation-sb-5-27-25.pdf",
+          "asOf": "2025-05"
+        }
       ]
     },
     {
@@ -224,16 +452,746 @@
       "summary": "利用原子、自旋、超导等量子体系做精密测量，含原子钟、原子/量子重力仪、磁力仪、陀螺仪与钻石 NV 传感。相较量子计算商业落地更早，国防、导航、资源勘探、时间同步是主战场；国仪量子 2026 年科创板上市，国内量子精密测量 2025 年市场规模约 4.35 亿美元。",
       "why": "量子技术中最早形成稳定营收的方向，技术溢出至国防 PNT（定位/导航/授时）与高端科学仪器国产替代；中国在量子测量仪器与原子钟形成本土供应链。",
       "metrics": [
-        { "label": "中国量子精密测量市场", "value": "约 4.35 亿美元（2025），2026E 5.2 亿美元" },
-        { "label": "国仪量子上市首日市值", "value": "约 440 亿元（2026-08）" },
-        { "label": "全球量子传感增速", "value": "2030 年前 CAGR 约 15%-20%（E）" },
-        { "label": "原子钟稳定度", "value": "约 10^-15 量级（E）" }
+        {
+          "label": "中国量子精密测量市场",
+          "value": "约 4.35 亿美元（2025），2026E 5.2 亿美元"
+        },
+        {
+          "label": "国仪量子上市首日市值",
+          "value": "约 440 亿元（2026-08）"
+        },
+        {
+          "label": "全球量子传感增速",
+          "value": "2030 年前 CAGR 约 15%-20%（E）"
+        },
+        {
+          "label": "原子钟稳定度",
+          "value": "约 10^-15 量级（E）"
+        }
       ],
       "sources": [
-        { "title": "中国量子精密测量市场规模 2025 约 4.35 亿美元", "url": "https://finance.sina.com.cn/stock/relnews/cn/2026-02-05/doc-inhktwvm5940897.shtml", "asOf": "2026-02" },
-        { "title": "国仪量子登陆科创板", "url": "https://www.laoyaoba.com/n/1080480", "asOf": "2026-08" },
-        { "title": "天奥电子：原子钟与量子精密测量布局", "url": "https://www.beidou.org/exhibitordetail_205.html", "asOf": "2025-12" },
-        { "title": "Exail 冷原子量子传感", "url": "https://www.exail.com/photonics/quantum", "asOf": "2026-12" }
+        {
+          "title": "中国量子精密测量市场规模 2025 约 4.35 亿美元",
+          "url": "https://finance.sina.com.cn/stock/relnews/cn/2026-02-05/doc-inhktwvm5940897.shtml",
+          "asOf": "2026-02"
+        },
+        {
+          "title": "国仪量子登陆科创板",
+          "url": "https://www.laoyaoba.com/n/1080480",
+          "asOf": "2026-08"
+        },
+        {
+          "title": "天奥电子：原子钟与量子精密测量布局",
+          "url": "https://www.beidou.org/exhibitordetail_205.html",
+          "asOf": "2025-12"
+        },
+        {
+          "title": "Exail 冷原子量子传感",
+          "url": "https://www.exail.com/photonics/quantum",
+          "asOf": "2026-12"
+        }
+      ]
+    },
+    {
+      "id": "qt-cryo",
+      "name": "稀释制冷机/低温恒温器",
+      "nameEn": "Dilution Refrigerators & Cryostats",
+      "layer": "L1",
+      "status": "core",
+      "chokepoint": 3,
+      "hub": false,
+      "summary": "低温地基：稀释制冷机用氦-3/氦-4 混合实现 mK 温区，含恒温器、磁屏蔽与低噪声布线；Bluefors、Cryomech、Oxford Instruments 主导，中科富海、国盾量子推进国产替代，交付周期是扩链瓶颈。",
+      "why": "所有超导/离子阱/退火 QPU 的共同上游；10 mK 温区与大冷量决定比特规模，单台交付周期约 1-2 年，是扩链最刚性环节。",
+      "metrics": [
+        {
+          "label": "最低温区",
+          "value": "约 10 mK 级（2025E）"
+        },
+        {
+          "label": "国产大冷量",
+          "value": "20 mK 下约 40 μW 制冷量原型（2025，国盾量子）"
+        },
+        {
+          "label": "全球格局",
+          "value": "Bluefors 份额约 50%+，CR4 约 80%+（估）"
+        },
+        {
+          "label": "单台交付周期",
+          "value": "约 1-2 年（E，2025-2026）"
+        }
+      ],
+      "sources": [
+        {
+          "title": "中科富海官网：大型低温装备与量子低温设备",
+          "url": "https://www.fullcryo.com/",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "新华社：中科富海在-271℃赛道上跑出中国加速度",
+          "url": "http://www.news.cn/liangzi/20250626/a817d345e5844255a674a4446be517bf/c.html",
+          "asOf": "2025-06"
+        },
+        {
+          "title": "中国科学报：首台国产稀释制冷机下线",
+          "url": "https://www.cas.cn/cm/202607/t20260701_5114061.shtml",
+          "asOf": "2026-07"
+        },
+        {
+          "title": "泉州市政府：我国首款量子计算机用稀释制冷机问世（ez-Q Fridge）",
+          "url": "https://www.quanzhou.gov.cn/zfb/xxgk/zfxxgkzl/ztzl/kpzl/kxts/202403/t20240312_3013548.htm",
+          "asOf": "2024-03"
+        },
+        {
+          "title": "Bluefors 完成收购 Cryomech",
+          "url": "https://bluefors.com/press-releases/bluefors-closes-the-acquisition-of-cryomech/",
+          "asOf": "2026-12"
+        }
+      ]
+    },
+    {
+      "id": "qt-control",
+      "name": "测控系统/微波/任意波形/FPGA 读出",
+      "nameEn": "Quantum Control Systems & Readout Electronics",
+      "layer": "L1",
+      "status": "core",
+      "chokepoint": 3,
+      "hub": false,
+      "summary": "量子计算机神经系统：任意波形发生器、微波源、FPGA 实时读出与脉冲编排完成比特操控与测量；Keysight、Zurich Instruments、Qblox、Quantum Machines 主导高端，国盾量子与国仪量子实现国产测控供给。",
+      "why": "测控通道数与比特数同步增长，通道一致性、时序抖动与交付周期直接制约 QPU 扩链；高端微波仪器与实时 FPGA 读出仍以海外厂商为主。",
+      "metrics": [
+        {
+          "label": "单机测控通道",
+          "value": "100 → 1,000+ 通道（2025-2026E）"
+        },
+        {
+          "label": "Keysight 商用系统",
+          "value": "1,000+ 比特（2025-07，日本 AIST）"
+        },
+        {
+          "label": "Zurich Instruments",
+          "value": "SHFQC+ 8.5 GHz 比特控制器（2025）"
+        },
+        {
+          "label": "国盾量子千比特测控",
+          "value": "2025-08 完成出货（公司发布）"
+        }
+      ],
+      "sources": [
+        {
+          "title": "国盾量子千比特超导量子测控系统完成出货",
+          "url": "https://www.quantum-info.com/News/qy/2025nian/2025/0801/918.html",
+          "asOf": "2025-08"
+        },
+        {
+          "title": "Zurich Instruments SHFQC+ 比特控制器",
+          "url": "https://www.zhinst.com/others/en/products/shfqc-qubit-controller/",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "Qblox 完成 A 轮融资，推进量子测控栈",
+          "url": "https://qblox.com/newsroom/qblox-secures-series-a-funding-quantum-control-stack-development",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "国仪量子离子阱量子计算测控系统",
+          "url": "https://www.ciqtek.com/products/detail/lon.html?id=d69452ff-a785-4ce2-aa8e-f74c3f6bee62",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "Keysight 在 AIST 部署 1,000+ 比特商用量子测控系统",
+          "url": "https://www.keysight.com/us/en/about/newsroom/news-releases/2025/0729-pr25-keysight-installs-worlds-largest-commercial-quantum-control-system-at-aists-leading-edge-g-quat-center.html",
+          "asOf": "2025-07"
+        }
+      ]
+    },
+    {
+      "id": "qt-cryo-elec",
+      "name": "低温电子学/SFQ/低温 CMOS 控制芯片",
+      "nameEn": "Cryo-Electronics, SFQ & Cryo-CMOS Control Chips",
+      "layer": "L1",
+      "status": "key",
+      "chokepoint": 2,
+      "hub": false,
+      "summary": "把控制与读出电路搬进 mK 温区：低温 CMOS 芯片、单磁通量子（SFQ）逻辑与低温多路复用读出，以少量高速链路替代数千根同轴线缆；Intel Horse Ridge、SeeQC、imec、Diraq 推进原型，仍处工程验证早期。",
+      "why": "比特数上万后，室温测控与 mK 腔之间的线缆数量与热负载不可持续；低温电子学是万比特扩链的关键使能技术，也是半导体与量子计算交叉卡点。",
+      "metrics": [
+        {
+          "label": "低温 CMOS 集成度",
+          "value": "单芯片 10 万+ 晶体管（Nature 2025）"
+        },
+        {
+          "label": "Intel Horse Ridge II",
+          "value": "第二代低温量子控制芯片（2020 发布，持续迭代）"
+        },
+        {
+          "label": "SeeQC SFQ 方案",
+          "value": "2026-03 演示 mK 温区集成比特控制芯片（公司发布）"
+        },
+        {
+          "label": "工程化阶段",
+          "value": "原型验证，约 2026-2028E 走向系统集成"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Intel 发布第二代 Horse Ridge 低温量子控制芯片",
+          "url": "https://www.intc.com/news-events/press-releases/detail/1429/intel-debuts-2nd-gen-horse-ridge-cryogenic-quantum-control",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "Nature：Spin-qubit control with a milli-kelvin CMOS chip",
+          "url": "https://www.nature.com/articles/s41586-025-09157-x",
+          "asOf": "2025"
+        },
+        {
+          "title": "SeeQC：SFQ 单磁通量子控制与量子电路同平台集成",
+          "url": "https://seeqc.com/technology",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "imec：300mm CMOS 硅自旋与超导量子技术进展",
+          "url": "https://www.imec-int.com/en/articles/progress-upscaling-si-spin-and-superconducting-based-quantum-technologies",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "Diraq 与 Emergence Quantum 低温 CMOS 控制进展",
+          "url": "https://thequantuminsider.com/2025/06/25/quantum-partnership-yields-scalable-control-for-future-computers/",
+          "asOf": "2025-06"
+        }
+      ]
+    },
+    {
+      "id": "qt-qubit-chip",
+      "name": "超导量子芯片/约瑟夫森结/布线",
+      "nameEn": "Superconducting Qubit Chips, Josephson Junctions & Routing",
+      "layer": "L1",
+      "status": "core",
+      "chokepoint": 3,
+      "hub": false,
+      "summary": "超导量子计算算力芯片：在蓝宝石或硅衬底上以约瑟夫森结、电容与共面波导构成 transmon 比特与可调耦合器，依赖电子束光刻与布线；IBM Nighthawk 120 比特、Google Willow 105 比特与祖冲之三号代表水平。",
+      "why": "比特数、门保真度与良率取决于芯片设计与超导微纳工艺；高频布线拥挤与倒装互连是千比特扩链的结构性卡点，也是中国自主量子芯片产线的核心目标。",
+      "metrics": [
+        {
+          "label": "IBM Nighthawk",
+          "value": "120 比特、218 个可调耦合器（2025-11，公司发布）"
+        },
+        {
+          "label": "Google Willow",
+          "value": "105 比特超导芯片（2024-12 发布）"
+        },
+        {
+          "label": "中国代表芯片",
+          "value": "本源悟空-180（180 比特，2026-05）；祖冲之三号 105 比特（2025-03）"
+        },
+        {
+          "label": "两比特门保真度",
+          "value": "约 99.5%-99.9%（2025E）"
+        }
+      ],
+      "sources": [
+        {
+          "title": "IBM 发布 Nighthawk/Loon 处理器",
+          "url": "https://newsroom.ibm.com/2025-11-12-ibm-delivers-new-quantum-processors,-software,-and-algorithm-breakthroughs-on-path-to-advantage-and-fault-tolerance",
+          "asOf": "2025-11"
+        },
+        {
+          "title": "中科院：“祖冲之三号”创造新纪录",
+          "url": "https://www.cas.cn/yw/202503/t20250304_5048593.shtml",
+          "asOf": "2025-03"
+        },
+        {
+          "title": "本源量子官网：本源悟空-180 超导量子计算机",
+          "url": "https://originqc.com.cn/",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "富士通与理研开发 256 比特超导量子计算机",
+          "url": "https://info.archives.global.fujitsu/tw/about/resources/news/press-releases/2025/0422-01.html",
+          "asOf": "2025-04"
+        }
+      ]
+    },
+    {
+      "id": "qt-laser",
+      "name": "量子激光器/光频梳/光调制/光学系统",
+      "nameEn": "Quantum Lasers, Frequency Combs & Optical Systems",
+      "layer": "L2",
+      "status": "key",
+      "chokepoint": 2,
+      "hub": false,
+      "summary": "离子阱、中性原子与光量子路线的光引擎：窄线宽稳频激光器、光频梳、AOM/EOM 调制器与高稳光学腔决定冷却、寻址与门保真度；TOPTICA、Coherent、IPG 与国盾量子、光库科技覆盖激光源到光纤器件，窄线宽与调制器国产化提速。",
+      "why": "激光频率与相位噪声直接限制离子阱/中性原子门保真度，单台整机常需数十至上百路激光；高端窄线宽激光与光频梳仍是进口依赖较高的环节。",
+      "metrics": [
+        {
+          "label": "窄线宽激光线宽",
+          "value": "约 Hz-KHz 级（E，2025-2026）"
+        },
+        {
+          "label": "单台离子阱激光路数",
+          "value": "约 10-100 路（E）"
+        },
+        {
+          "label": "TOPTICA 时钟激光",
+          "value": "超稳时钟激光系统（量子计算/光钟，2025-2026）"
+        },
+        {
+          "label": "光库科技 2025 营收",
+          "value": "约 14.7 亿元（+47.6%，年报口径）"
+        }
+      ],
+      "sources": [
+        {
+          "title": "TOPTICA 官网：窄线宽激光器与量子应用",
+          "url": "https://www.toptica.com/",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "Coherent：量子技术激光与光子学方案",
+          "url": "https://www.coherent.com/datacenter-communications-applications/quantum",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "IPG Photonics 在 Photonics West 2025 展示量子计算用光纤激光器",
+          "url": "https://investor.ipgphotonics.com/news/news-details/2025/IPG-Photonics-to-Showcase-Innovative-Fiber-Laser-Solutions-for-Micro-Machining-Cleaning-Scientific-and-Advanced-Applications-at-Photonics-West-2025/default.aspx",
+          "asOf": "2025-01"
+        },
+        {
+          "title": "光库科技官网：公司简介",
+          "url": "https://www.afrlaser.com/about.html",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "国盾量子：光源产品（脉冲光纤放大器/激光器）",
+          "url": "https://www.quantum-info.com/product/coredevice/",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "TOPTICA 量子计算用时钟激光系统",
+          "url": "https://www.photonics.com/Products/Clock-Laser-for-Quantum-Computing/pr70796",
+          "asOf": "2026-12"
+        }
+      ]
+    },
+    {
+      "id": "qt-ion-trap",
+      "name": "离子阱芯片/真空系统/微加工电极",
+      "nameEn": "Ion Trap Chips, Vacuum Systems & Microfabricated Electrodes",
+      "layer": "L2",
+      "status": "key",
+      "chokepoint": 3,
+      "hub": false,
+      "summary": "离子阱路线的囚禁与寻址平台：以微加工表面电极或 QCCD 分段阱、超高真空腔与低温封装囚禁离子链；Quantinuum Helios、IonQ Superion、AQT 与华翊量子、启科量子推进模块化，真空寿命与电极工艺是壁垒。",
+      "why": "陷阱芯片与真空/光学系统决定离子数目、相干时间与保真度；QCCD 架构需在阱间输运离子，微加工电极与真空封装是离子阱能否规模化的卡点。",
+      "metrics": [
+        {
+          "label": "Quantinuum Helios",
+          "value": "98 比特 QCCD（2025）"
+        },
+        {
+          "label": "IonQ Superion",
+          "value": "256 比特（2026-09 发布）"
+        },
+        {
+          "label": "AQT 欧洲整机订单",
+          "value": "约 1,228 万欧元（2025-08 安装）"
+        },
+        {
+          "label": "华翊量子",
+          "value": "百比特离子阱原型机（2025，清华段路明团队）"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Quantinuum Helios：98 比特离子阱处理器（arXiv）",
+          "url": "https://arxiv.org/abs/2511.05465",
+          "asOf": "2025-11"
+        },
+        {
+          "title": "IonQ 发布 256 比特 Superion",
+          "url": "https://siliconangle.com/2026/09/08/ionq-launches-superion-256-a-quantum-computer-built-for-volume-production",
+          "asOf": "2026-09"
+        },
+        {
+          "title": "AQT 新闻：获欧洲离子阱量子计算机招标（约 1,228 万欧元）",
+          "url": "https://www.aqt.eu/press/",
+          "asOf": "2025-08"
+        },
+        {
+          "title": "清华：段路明院士谈百比特离子阱量子计算原型机",
+          "url": "https://www.tsinghua.edu.cn/info/1182/117909.htm",
+          "asOf": "2025-12"
+        },
+        {
+          "title": "启科量子发布国内首台模块化离子阱量子计算工程机",
+          "url": "https://kw.beijing.gov.cn/xwdt/kcyx/xwdtyqqy/202304/t20230414_3821192.html",
+          "asOf": "2023-04"
+        },
+        {
+          "title": "启科量子公司介绍",
+          "url": "https://www.qudoor.com/index.php?c=category&id=21",
+          "asOf": "2026-12"
+        }
+      ]
+    },
+    {
+      "id": "qt-photonic-chip",
+      "name": "光量子芯片/薄膜铌酸锂/硅光/波导",
+      "nameEn": "Photonic Quantum Chips, TFLN, Silicon Photonics & Waveguides",
+      "layer": "L2",
+      "status": "key",
+      "chokepoint": 2,
+      "hub": false,
+      "summary": "把光路印在晶圆上：以薄膜铌酸锂、硅光与氮化硅波导集成压缩态光源、分束、干涉与可重构网络，是光量子计算从桌面光路走向晶圆级量产的关键；PsiQuantum、Xanadu、图灵量子与国盾量子、光库科技推进流片，损耗仍是瓶颈。",
+      "why": "光量子路线的可扩展性取决于芯片集成度与损耗；TFLN/硅光工艺可复用成熟光通信产业链，是中国与欧美差距相对较小的量子硬件赛道。",
+      "metrics": [
+        {
+          "label": "九章四号",
+          "value": "1024 压缩态输入、8176 模式（2026-05）"
+        },
+        {
+          "label": "TFLN 光量子芯片",
+          "value": "光库科技联合中山大学等研制（2025-12 报道）"
+        },
+        {
+          "label": "PsiQuantum 融资",
+          "value": "约 10 亿美元（2025-09）"
+        },
+        {
+          "label": "光量子芯片集成规模",
+          "value": "约百-千级光学元件/芯片（E）"
+        }
+      ],
+      "sources": [
+        {
+          "title": "新华网：“九章四号”光量子原型机发布",
+          "url": "http://www.xinhuanet.com/tech/20260514/15f45732f6b54fa580e11cda2fda6204/c.html",
+          "asOf": "2026-05"
+        },
+        {
+          "title": "光库科技协同突破光量子芯片（薄膜铌酸锂）",
+          "url": "https://caifuhao.eastmoney.com/news/20251208101928461270630",
+          "asOf": "2025-12"
+        },
+        {
+          "title": "PsiQuantum 完成 10 亿美元融资",
+          "url": "https://www.optica-opn.org/Home/Industry/2025/September/PsiQuantum_Raises_US$1_Billion",
+          "asOf": "2025-09"
+        },
+        {
+          "title": "玻色量子“驭量·山海1000”产品参数",
+          "url": "https://qboson.com/product",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "图灵量子官网",
+          "url": "https://www.turingq.com/",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "国盾量子官网",
+          "url": "https://www.quantum-info.com/",
+          "asOf": "2026-12"
+        }
+      ]
+    },
+    {
+      "id": "qt-detector",
+      "name": "单光子探测器/SNSPD/SPAD",
+      "nameEn": "Single-Photon Detectors, SNSPD & SPAD",
+      "layer": "L2",
+      "status": "key",
+      "chokepoint": 2,
+      "hub": false,
+      "summary": "把单个光子变成电信号：SNSPD、SPAD/MPPC 阵列与低温读出构成光量子计算与 QKD 的眼睛；探测效率、暗计数与时间抖动决定采样规模与成码率，ID Quantique、Photon Spot、滨松与国盾量子、赋同量子是供给方。",
+      "why": "单光子探测效率与暗噪声直接约束光量子采样规模与 QKD 距离；高端 SNSPD 需低温制冷与高速读出，是光量子与量子通信共同的器件卡点。",
+      "metrics": [
+        {
+          "label": "SNSPD 探测效率",
+          "value": "约 90%+（E，2025-2026）"
+        },
+        {
+          "label": "Photon Spot SNSPD",
+          "value": "抖动 <100 ps、效率 >90%（公司产品页）"
+        },
+        {
+          "label": "ID230 红外单光子探测器",
+          "value": "25% 量子效率、50 Hz 暗计数（产品口径）"
+        },
+        {
+          "label": "国盾量子单光子探测器",
+          "value": "四通道超低噪声半导体单光子探测器量产（2025-11）"
+        }
+      ],
+      "sources": [
+        {
+          "title": "国盾量子：国产高性能单光子探测器量产落地",
+          "url": "https://www.quantum-info.com/News/qy/2025nian/2025/1110/933.html",
+          "asOf": "2025-11"
+        },
+        {
+          "title": "科学网：全球首款，我国单光子探测器获重要突破",
+          "url": "https://news.sciencenet.cn/sbhtmlnews/2025/10/386716.shtm",
+          "asOf": "2025-10"
+        },
+        {
+          "title": "Photon Spot：SNSPD 产品与指标",
+          "url": "https://www.photonspot.com/",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "ID Quantique 量子探测产品",
+          "url": "https://www.idquantique.com/quantum-detection-systems/products/",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "滨松光子：SiPM (MPPC) / SPAD 单光子探测",
+          "url": "https://www.hamamatsu.com.cn/cn/zh-cn/product/optical-sensors/mppc.html",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "赋同量子：超导纳米线单光子探测器",
+          "url": "https://www.cnphotec.com/",
+          "asOf": "2026-12"
+        }
+      ]
+    },
+    {
+      "id": "qt-qec",
+      "name": "量子纠错/容错架构/解码器",
+      "nameEn": "Quantum Error Correction, Fault Tolerance & Decoders",
+      "layer": "L3",
+      "status": "key",
+      "chokepoint": 2,
+      "hub": false,
+      "summary": "容错量子计算软硬协同层：以表面码、qLDPC 等编码把物理比特组合为逻辑比特，配实时解码与魔态蒸馏实现容错门；Google Willow 低于阈值、Quantinuum 逻辑保真度 99.9995%、Riverlane 解码器构成主线。",
+      "why": "逻辑比特数量与错误率决定量子计算能否进入实用；纠错解码需微秒级实时性与低开销，是软件层最具确定性的刚性增量。",
+      "metrics": [
+        {
+          "label": "Quantinuum 逻辑保真度",
+          "value": "99.9995%（Helios，2025，公司发布）"
+        },
+        {
+          "label": "Google Willow 纠错",
+          "value": "表面码低于阈值（2025-02 发布）"
+        },
+        {
+          "label": "Riverlane Deltaflow 2",
+          "value": "最多 250 物理比特实时纠错（产品口径）"
+        },
+        {
+          "label": "逻辑比特目标",
+          "value": "IBM 2029 约 200 逻辑比特（公司规划）"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Quantinuum 量子纠错世界纪录：逻辑保真度 99.9995%",
+          "url": "https://www.quantinuum.com/press-releases/quantinuum-breaks-error-correction-world-record-by-10x-validating-its-leading-path-to-fault-tolerant-quantum-computing-by-2029",
+          "asOf": "2025"
+        },
+        {
+          "title": "Microsoft Majorana 1 拓扑量子芯片",
+          "url": "https://news.microsoft.com/source/features/innovation/microsofts-majorana-1-chip-carves-new-path-for-quantum-computing/",
+          "asOf": "2025-02"
+        },
+        {
+          "title": "IBM：走向大规模容错量子计算路线",
+          "url": "https://www.ibm.com/quantum/blog/large-scale-ftqc",
+          "asOf": "2025-11"
+        },
+        {
+          "title": "Riverlane Deltaflow 量子纠错栈",
+          "url": "https://www.riverlane.com/quantum-error-correction-stack",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "国家自然科学基金委：我国学者在量子纠错领域取得进展",
+          "url": "https://www.nsfc.gov.cn/p1/3381/2825/99391.html",
+          "asOf": "2025-12"
+        }
+      ]
+    },
+    {
+      "id": "qt-qkd-device",
+      "name": "QKD 设备/量子密钥分发终端/量子路由器/量子安全网关",
+      "nameEn": "QKD Equipment, Terminals, Routers & Quantum Security Gateways",
+      "layer": "L4",
+      "status": "core",
+      "chokepoint": 2,
+      "hub": false,
+      "summary": "QKD 网络的终端与组网设备：光纤 QKD 发射/接收机、量子路由器、量子安全网关与星地地面站构成京沪干线、城域量子网与运营商量子安全专线；国盾量子、问天量子、ID Quantique、东芝与中国电信提供整机与组网方案。",
+      "why": "QKD 设备是量子通信产业化的直接载体，中国已形成设备—网络—运营完整链条；设备成本、成码率与经典网络兼容性决定规模化部署速度。",
+      "metrics": [
+        {
+          "label": "中国 QKD 网络",
+          "value": "京沪干线 + 城域网 + 星地（墨子号/微纳卫星）"
+        },
+        {
+          "label": "星地 QKD 密钥",
+          "value": "单次过轨 100 万比特（2025-03）"
+        },
+        {
+          "label": "国盾量子 2025 营收",
+          "value": "3.10 亿元（+22.53%）"
+        },
+        {
+          "label": "QKD+PQC 融合",
+          "value": "全球首例分布式密码体系（2025-05，中电信量子/国盾量子）"
+        }
+      ],
+      "sources": [
+        {
+          "title": "国盾量子：QKD 模块集成 OTN 设备",
+          "url": "https://www.quantum-info.com/News/xw/",
+          "asOf": "2026-03"
+        },
+        {
+          "title": "中科大：首次实现实用化实时星地量子密钥分发",
+          "url": "https://www.cas.cn/cm/202503/t20250320_5059399.shtml",
+          "asOf": "2025-03"
+        },
+        {
+          "title": "问天量子官网",
+          "url": "http://www.qasky.com/",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "中国电信：量子密话（与国盾量子联合打造）",
+          "url": "https://www.chinatelecom.com.cn/ct/news/jtxw/165211.html",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "东芝：QKD 技术",
+          "url": "http://www.toshiba.com.cn/tech/200714cyber.html",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "后量子密码技术：应对量子计算威胁的关键防线（QKD+PQC 融合案例）",
+          "url": "https://pdf.dfcfw.com/pdf/H3_AP202509161744654771_1.pdf",
+          "asOf": "2025-09"
+        }
+      ]
+    },
+    {
+      "id": "qt-atomic",
+      "name": "原子钟/量子陀螺/量子磁力计/金刚石 NV",
+      "nameEn": "Atomic Clocks, Quantum Gyroscopes, Magnetometers & Diamond NV",
+      "layer": "L4",
+      "status": "key",
+      "chokepoint": 2,
+      "hub": false,
+      "summary": "把原子量子态做成测量标尺：铷/铯原子钟与芯片级原子钟、冷原子陀螺与重力仪、原子磁力计及金刚石 NV 色心传感，服务 PNT 授时、导航与地磁勘探；国仪量子、天奥电子、Infleqtion、Exail、Teledyne 覆盖仪器到材料。",
+      "why": "量子传感是最早商业化的量子方向，原子钟与惯导关系 PNT 自主可控；金刚石 NV 与芯片级原子钟把设备从机柜做小到芯片，打开车载/国防与工业测量空间。",
+      "metrics": [
+        {
+          "label": "原子钟稳定度",
+          "value": "约 10^-15 量级（E）"
+        },
+        {
+          "label": "中国量子精密测量市场",
+          "value": "约 4.35 亿美元（2025），2026E 5.2 亿美元"
+        },
+        {
+          "label": "国仪量子上市",
+          "value": "2026-08 科创板，首日市值约 440 亿元"
+        },
+        {
+          "label": "芯片级原子钟",
+          "value": "商业化代表含 Teledyne 等（E）"
+        }
+      ],
+      "sources": [
+        {
+          "title": "国仪量子官网",
+          "url": "https://www.ciqtek.com/",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "科技日报：量子测量向产业“深水区”迈进",
+          "url": "http://www.sasac.gov.cn/n2588025/n2588139/c33826811/content.html",
+          "asOf": "2025-12"
+        },
+        {
+          "title": "中国量子精密测量市场规模 2025 约 4.35 亿美元",
+          "url": "https://finance.sina.com.cn/stock/relnews/cn/2026-02-05/doc-inhktwvm5940897.shtml",
+          "asOf": "2026-02"
+        },
+        {
+          "title": "清华：让量子“住”进芯片（芯片级量子传感器）",
+          "url": "https://www.tsinghua.edu.cn/info/1182/126896.htm",
+          "asOf": "2025-12"
+        },
+        {
+          "title": "中科院精密测量科学与技术创新研究院",
+          "url": "http://www.apm.cas.cn/",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "天奥电子：原子钟与量子精密测量布局",
+          "url": "https://www.beidou.org/exhibitordetail_205.html",
+          "asOf": "2025-12"
+        }
+      ]
+    },
+    {
+      "id": "qt-pqc-chip",
+      "name": "后量子密码芯片/HSM/安全模块",
+      "nameEn": "Post-Quantum Cryptography Chips, HSMs & Security Modules",
+      "layer": "L4",
+      "status": "key",
+      "chokepoint": 2,
+      "hub": false,
+      "summary": "PQC 迁移硬件落点：把 ML-KEM/ML-DSA 等抗量子算法做成密码卡、HSM、安全模块与 TLS/IPsec 网关，嵌入金融、政务与电信系统；国盾量子、三未信安、格尔软件、数字认证与 Thales、Entrust 提供方案。",
+      "why": "算法标准已定、迁移进入工程化阶段；PQC 性能开销大，需要硬件加速与安全模块承载，是未来 3-5 年确定性最高的量子安全投资环节。",
+      "metrics": [
+        {
+          "label": "NIST 标准",
+          "value": "FIPS 203/204/205（2024-08）"
+        },
+        {
+          "label": "国内 PQC 平台",
+          "value": "三未信安 SecQuan 抗量子密码迁移平台（2026）"
+        },
+        {
+          "label": "融合体系",
+          "value": "全球首例 QKD+PQC 分布式密码体系（2025-05，中电信量子/国盾量子）"
+        },
+        {
+          "label": "市场增速",
+          "value": "2025-2030 年 CAGR 约 49.9%（研报估），2030 年超 150 亿美元（E）"
+        }
+      ],
+      "sources": [
+        {
+          "title": "三未信安：SecQuan 抗量子密码迁移平台动态",
+          "url": "https://www.sansec.com.cn/news_centre.html",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "格尔软件：后量子 PKI 与混合传输试点",
+          "url": "https://www.koal.com/news?id=6811848a73ef53042686a3bb",
+          "asOf": "2025-12"
+        },
+        {
+          "title": "Thales TCT：PQC 分阶段实施说明",
+          "url": "https://www.thalestct.com/wp-content/uploads/2025/05/thales-tct-pqc-implementation-sb-5-27-25.pdf",
+          "asOf": "2025-05"
+        },
+        {
+          "title": "Entrust：后量子密码解决方案",
+          "url": "https://www.entrust.com/solutions/post-quantum-cryptography",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "证券时报：抗量子密码走向产业化",
+          "url": "https://www.stcn.com/article/detail/4372205.html",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "后量子密码技术：应对量子计算威胁的关键防线",
+          "url": "https://pdf.dfcfw.com/pdf/H3_AP202509161744654771_1.pdf",
+          "asOf": "2025-09"
+        }
       ]
     }
   ],
@@ -250,14 +1208,31 @@
       "role": "稀释制冷机全球龙头",
       "strength": "芬兰起家的无液氦稀释制冷机龙头，LD/XLD 系列交付量与装机量全球领先，低温噪声与长期可靠性构成准入门槛；客户覆盖超导量子计算、量子退火与凝聚态物理实验室，是 QPU 扩链最直接的产能瓶颈。",
       "focus": "2025-2026 扩产大冷量 XLD 机型并推进 KIDE 低温平台，绑定 IBM、Google 等超导量子计算扩链需求。",
-      "products": ["LD400", "XLD1000", "KIDE 低温平台"],
-      "metrics": [
-        { "label": "最低温", "value": "约 10 mK 级（E）" },
-        { "label": "全球份额", "value": "约 50%+（估）" }
+      "products": [
+        "LD400",
+        "XLD1000",
+        "KIDE 低温平台"
       ],
-      "nodes": ["qt-hardware"],
+      "metrics": [
+        {
+          "label": "最低温",
+          "value": "约 10 mK 级（E）"
+        },
+        {
+          "label": "全球份额",
+          "value": "约 50%+（估）"
+        }
+      ],
+      "nodes": [
+        "qt-hardware",
+        "qt-cryo"
+      ],
       "sources": [
-        { "title": "Bluefors 量子技术产品线", "url": "https://bluefors.com/bf_theme/quantum-technology/page/2/", "asOf": "2025-12" }
+        {
+          "title": "Bluefors 量子技术产品线",
+          "url": "https://bluefors.com/bf_theme/quantum-technology/page/2/",
+          "asOf": "2025-12"
+        }
       ]
     },
     {
@@ -272,14 +1247,32 @@
       "role": "稀释制冷机与超导磁体老牌厂商",
       "strength": "NanoScience 部门以 Proteox 系列无液氦稀释制冷机切入量子计算，强在超导磁体与低温系统集成，ProteoxQX 为超大冷量模块化机型，与 Bluefors 形成双寡头，客户含欧洲与亚洲量子计算研究机构。",
       "focus": "2025-2026 交付 ProteoxQX 大冷量机型，抢占超导 QPU 多芯片扩展与低温测试需求。",
-      "products": ["ProteoxMX", "ProteoxQX", "超导磁体"],
-      "metrics": [
-        { "label": "最低温", "value": "约 10 mK 级（E）" },
-        { "label": "大冷量机型", "value": "ProteoxQX（2025）" }
+      "products": [
+        "ProteoxMX",
+        "ProteoxQX",
+        "超导磁体"
       ],
-      "nodes": ["qt-hardware"],
+      "metrics": [
+        {
+          "label": "最低温",
+          "value": "约 10 mK 级（E）"
+        },
+        {
+          "label": "大冷量机型",
+          "value": "ProteoxQX（2025）"
+        }
+      ],
+      "nodes": [
+        "qt-hardware",
+        "qt-cryo",
+        "qt-laser"
+      ],
       "sources": [
-        { "title": "Oxford Instruments 安装两台 ProteoxQX 稀释制冷机", "url": "https://www.oxinst.com/news/oxford-instruments-nanoscience-installs-two-of-its-largest-modular-dilution-refrigerators/", "asOf": "2025-12" }
+        {
+          "title": "Oxford Instruments 安装两台 ProteoxQX 稀释制冷机",
+          "url": "https://www.oxinst.com/news/oxford-instruments-nanoscience-installs-two-of-its-largest-modular-dilution-refrigerators/",
+          "asOf": "2025-12"
+        }
       ]
     },
     {
@@ -294,14 +1287,32 @@
       "role": "量子测控与测试测量龙头",
       "strength": "从电子测试测量延伸至量子测控，2025 年在日本 AIST 部署 1,000+ 比特商用测控系统，强在微波信号链、低噪声与大规模通道一致性，是超导/离子阱 QPU 扩链的核心仪表供应商，具备从器件测试到系统集成的全链能力。",
       "focus": "2025-07 交付全球最大商用量子测控系统（1,000+ 比特），并推进量子控制与低温测试一体化方案。",
-      "products": ["量子测控系统", "M5300A 任意波形发生器", "量子测试方案"],
-      "metrics": [
-        { "label": "商用测控规模", "value": "1,000+ 比特（2025-07）" },
-        { "label": "测控通道", "value": "高密度多通道（2025E）" }
+      "products": [
+        "量子测控系统",
+        "M5300A 任意波形发生器",
+        "量子测试方案"
       ],
-      "nodes": ["qt-hardware"],
+      "metrics": [
+        {
+          "label": "商用测控规模",
+          "value": "1,000+ 比特（2025-07）"
+        },
+        {
+          "label": "测控通道",
+          "value": "高密度多通道（2025E）"
+        }
+      ],
+      "nodes": [
+        "qt-hardware",
+        "qt-control",
+        "qt-atomic"
+      ],
       "sources": [
-        { "title": "Keysight 在 AIST 部署 1,000+ 比特商用量子测控系统", "url": "https://www.keysight.com/us/en/about/newsroom/news-releases/2025/0729-pr25-keysight-installs-worlds-largest-commercial-quantum-control-system-at-aists-leading-edge-g-quat-center.html", "asOf": "2025-07" }
+        {
+          "title": "Keysight 在 AIST 部署 1,000+ 比特商用量子测控系统",
+          "url": "https://www.keysight.com/us/en/about/newsroom/news-releases/2025/0729-pr25-keysight-installs-worlds-largest-commercial-quantum-control-system-at-aists-leading-edge-g-quat-center.html",
+          "asOf": "2025-07"
+        }
       ]
     },
     {
@@ -316,15 +1327,36 @@
       "role": "量子测控系统与脉冲控制平台",
       "strength": "以 OPX/QDAC II/Octave 构建软硬一体测控栈，强调任意脉冲实时编排与多 QPU 扩展，客户覆盖超导、离子阱、中性原子；2025 年完成 1.7 亿美元 C 轮，是测控层融资规模最大的独立公司，与 Keysight 在高端市场正面竞争。",
       "focus": "2025-02 完成 1.7 亿美元 C 轮，扩大 QDAC/Octave 产能并推进千比特级测控架构。",
-      "products": ["OPX", "QDAC II", "Octave"],
-      "metrics": [
-        { "label": "C 轮融资", "value": "约 1.7 亿美元（2025-02）" },
-        { "label": "单机测控", "value": "支持 100+ 比特级（E）" }
+      "products": [
+        "OPX",
+        "QDAC II",
+        "Octave"
       ],
-      "nodes": ["qt-hardware"],
+      "metrics": [
+        {
+          "label": "C 轮融资",
+          "value": "约 1.7 亿美元（2025-02）"
+        },
+        {
+          "label": "单机测控",
+          "value": "支持 100+ 比特级（E）"
+        }
+      ],
+      "nodes": [
+        "qt-hardware",
+        "qt-control"
+      ],
       "sources": [
-        { "title": "Quantum Machines 完成 1.7 亿美元 C 轮", "url": "https://www.quantum-machines.co/press-release/quantum-machines-raises-170-million-in-series-c-funding/", "asOf": "2025-02" },
-        { "title": "Quantum Machines 融资 1.7 亿美元用于大规模测控", "url": "https://quantumcomputingreport.com/quantum-machines-raises-170m-to-scale-quantum-control-systems-for-large-scale-quantum-computing/", "asOf": "2025-02" }
+        {
+          "title": "Quantum Machines 完成 1.7 亿美元 C 轮",
+          "url": "https://www.quantum-machines.co/press-release/quantum-machines-raises-170-million-in-series-c-funding/",
+          "asOf": "2025-02"
+        },
+        {
+          "title": "Quantum Machines 融资 1.7 亿美元用于大规模测控",
+          "url": "https://quantumcomputingreport.com/quantum-machines-raises-170m-to-scale-quantum-control-systems-for-large-scale-quantum-computing/",
+          "asOf": "2025-02"
+        }
       ]
     },
     {
@@ -339,14 +1371,30 @@
       "role": "低温探针与晶圆级测试",
       "strength": "半导体探针卡龙头，把高频/低温探针技术延伸至量子芯片测试，HPD IQ3000 支持 4K 自动化低温晶圆级探针，卡位量子芯片从实验室走向晶圆级量产测试的环节，客户覆盖超导与自旋量子芯片研发线。",
       "focus": "2025-2026 推广 IQ3000 低温晶圆探针系统与磁学探测方案，服务量子芯片扩链与量产测试。",
-      "products": ["HPD IQ3000", "低温探针台", "高频探针卡"],
-      "metrics": [
-        { "label": "测试温度", "value": "约 4K 级（2025）" },
-        { "label": "定位", "value": "量子芯片晶圆级测试（E）" }
+      "products": [
+        "HPD IQ3000",
+        "低温探针台",
+        "高频探针卡"
       ],
-      "nodes": ["qt-hardware"],
+      "metrics": [
+        {
+          "label": "测试温度",
+          "value": "约 4K 级（2025）"
+        },
+        {
+          "label": "定位",
+          "value": "量子芯片晶圆级测试（E）"
+        }
+      ],
+      "nodes": [
+        "qt-hardware"
+      ],
       "sources": [
-        { "title": "FormFactor 推进低温测试与磁学探测", "url": "https://magneticsmag.com/formfactor-advances-cryogenic-testing-magnetic-probing-for-quantum-developers/", "asOf": "2025-12" }
+        {
+          "title": "FormFactor 推进低温测试与磁学探测",
+          "url": "https://magneticsmag.com/formfactor-advances-cryogenic-testing-magnetic-probing-for-quantum-developers/",
+          "asOf": "2025-12"
+        }
       ]
     },
     {
@@ -361,16 +1409,43 @@
       "role": "超导量子计算与容错路线图龙头",
       "strength": "超导量子计算全栈龙头，2025 年推出 120 比特 Nighthawk（218 个可调耦合器）与 Loon 纠错验证芯片，公布 2029 年 Starling 约 200 逻辑比特/百万物理比特级容错路线，强在工程化、Qiskit 软件生态与全球云接入客户基础。",
       "focus": "2025-11 发布 Nighthawk/Loon 与算法进展；2026 年目标把 Nighthawk 扩展到 3 模块 360 比特、约 7,500 门电路。",
-      "products": ["Nighthawk 120Q", "Loon", "Starling（2029 规划）", "Qiskit"],
-      "metrics": [
-        { "label": "Nighthawk 比特", "value": "120（2025-11）" },
-        { "label": "2026 路线", "value": "3 模块 360 比特、约 7,500 门（规划）" },
-        { "label": "Starling 目标", "value": "约 200 逻辑比特（2029 规划）" }
+      "products": [
+        "Nighthawk 120Q",
+        "Loon",
+        "Starling（2029 规划）",
+        "Qiskit"
       ],
-      "nodes": ["qt-compute"],
+      "metrics": [
+        {
+          "label": "Nighthawk 比特",
+          "value": "120（2025-11）"
+        },
+        {
+          "label": "2026 路线",
+          "value": "3 模块 360 比特、约 7,500 门（规划）"
+        },
+        {
+          "label": "Starling 目标",
+          "value": "约 200 逻辑比特（2029 规划）"
+        }
+      ],
+      "nodes": [
+        "qt-compute",
+        "qt-cryo-elec",
+        "qt-qubit-chip",
+        "qt-qec"
+      ],
       "sources": [
-        { "title": "IBM 发布 Nighthawk、Loon 与算法突破", "url": "https://newsroom.ibm.com/2025-11-12-ibm-delivers-new-quantum-processors,-software,-and-algorithm-breakthroughs-on-path-to-advantage-and-fault-tolerance", "asOf": "2025-11" },
-        { "title": "IBM Quantum 2026 路线图", "url": "https://www.ibm.com/roadmaps/quantum/2026/", "asOf": "2026-12" }
+        {
+          "title": "IBM 发布 Nighthawk、Loon 与算法突破",
+          "url": "https://newsroom.ibm.com/2025-11-12-ibm-delivers-new-quantum-processors,-software,-and-algorithm-breakthroughs-on-path-to-advantage-and-fault-tolerance",
+          "asOf": "2025-11"
+        },
+        {
+          "title": "IBM Quantum 2026 路线图",
+          "url": "https://www.ibm.com/roadmaps/quantum/2026/",
+          "asOf": "2026-12"
+        }
       ]
     },
     {
@@ -385,17 +1460,46 @@
       "role": "超导量子计算与量子纠错先锋",
       "strength": "以 Willow 105 比特芯片首次证明表面码纠错低于阈值，2025 年用 Willow 完成可验证量子优势任务 Quantum Echoes（OTOC），并宣布 2026 年扩展中性原子路线；强在实验物理、纠错工程与 Nature 级成果输出。",
       "focus": "2025-10 在 Nature 发表可验证量子优势；2026-03 宣布研究扩展到中性原子计算，形成超导+中性原子双路线。",
-      "products": ["Willow 105Q", "量子回声 OTOC 算法", "Cirq"],
-      "metrics": [
-        { "label": "Willow 比特", "value": "105（2024/2025）" },
-        { "label": "纠错", "value": "表面码低于阈值（2025）" },
-        { "label": "量子优势", "value": "OTOC 任务可验证（2025-10）" }
+      "products": [
+        "Willow 105Q",
+        "量子回声 OTOC 算法",
+        "Cirq"
       ],
-      "nodes": ["qt-compute"],
+      "metrics": [
+        {
+          "label": "Willow 比特",
+          "value": "105（2024/2025）"
+        },
+        {
+          "label": "纠错",
+          "value": "表面码低于阈值（2025）"
+        },
+        {
+          "label": "量子优势",
+          "value": "OTOC 任务可验证（2025-10）"
+        }
+      ],
+      "nodes": [
+        "qt-compute",
+        "qt-qubit-chip",
+        "qt-qec"
+      ],
       "sources": [
-        { "title": "Google 可验证量子优势研究博客", "url": "https://research.google/blog/a-verifiable-quantum-advantage/", "asOf": "2025-10" },
-        { "title": "Google Quantum AI 扩展到中性原子计算", "url": "https://blog.google/innovation-and-ai/technology/research/neutral-atom-quantum-computers/", "asOf": "2026-03" },
-        { "title": "Nature：Google 再次宣称量子优势，学界存疑", "url": "https://www.nature.com/articles/d41586-025-03300-4", "asOf": "2025-10" }
+        {
+          "title": "Google 可验证量子优势研究博客",
+          "url": "https://research.google/blog/a-verifiable-quantum-advantage/",
+          "asOf": "2025-10"
+        },
+        {
+          "title": "Google Quantum AI 扩展到中性原子计算",
+          "url": "https://blog.google/innovation-and-ai/technology/research/neutral-atom-quantum-computers/",
+          "asOf": "2026-03"
+        },
+        {
+          "title": "Nature：Google 再次宣称量子优势，学界存疑",
+          "url": "https://www.nature.com/articles/d41586-025-03300-4",
+          "asOf": "2025-10"
+        }
       ]
     },
     {
@@ -410,15 +1514,36 @@
       "role": "超导量子计算全栈厂商",
       "strength": "自建 Fab-1 超导芯片产线，主推多芯片拼接扩展路线；2025 年 36 比特多芯片系统 GA，Cepheus-1-108Q 108 比特系统通过 Amazon Braket 上线，是除 IBM/Google 外少有的超导全栈上市公司。",
       "focus": "2025-08 36 比特多芯片系统 GA；2025-2026 推进 108 比特 Cepheus 与 336 比特多芯片路线。",
-      "products": ["Cepheus-1-108Q", "36Q 多芯片系统", "Ankaa 芯片"],
-      "metrics": [
-        { "label": "108Q 系统", "value": "2025 GA" },
-        { "label": "36Q 多芯片", "value": "2025-08 GA" }
+      "products": [
+        "Cepheus-1-108Q",
+        "36Q 多芯片系统",
+        "Ankaa 芯片"
       ],
-      "nodes": ["qt-compute"],
+      "metrics": [
+        {
+          "label": "108Q 系统",
+          "value": "2025 GA"
+        },
+        {
+          "label": "36Q 多芯片",
+          "value": "2025-08 GA"
+        }
+      ],
+      "nodes": [
+        "qt-compute",
+        "qt-qubit-chip"
+      ],
       "sources": [
-        { "title": "Rigetti 宣布 108 比特系统全面可用", "url": "https://investors.rigetti.com/news-releases/news-release-details/rigetti-announces-general-availability-108-qubit-system", "asOf": "2025-12" },
-        { "title": "Rigetti 2025 二季度：36 比特多芯片系统 GA", "url": "https://www.sahmcapital.com/news/content/rigetti-computing-reports-second-quarter-2025-financial-results-announces-general-availability-of-its-36-qubit-multi-chip-quantum-computer-2025-08-12", "asOf": "2025-08" }
+        {
+          "title": "Rigetti 宣布 108 比特系统全面可用",
+          "url": "https://investors.rigetti.com/news-releases/news-release-details/rigetti-announces-general-availability-108-qubit-system",
+          "asOf": "2025-12"
+        },
+        {
+          "title": "Rigetti 2025 二季度：36 比特多芯片系统 GA",
+          "url": "https://www.sahmcapital.com/news/content/rigetti-computing-reports-second-quarter-2025-financial-results-announces-general-availability-of-its-36-qubit-multi-chip-quantum-computer-2025-08-12",
+          "asOf": "2025-08"
+        }
       ]
     },
     {
@@ -433,15 +1558,35 @@
       "role": "欧洲超导量子计算龙头",
       "strength": "欧洲超导量子计算代表，主打整机交付与“量子计算机即服务”，向芬兰交付 300 比特级系统，强调模块化与低温集成；2025 年 9 月完成超 3 亿欧元 B 轮，估值与订单在欧洲领先。",
       "focus": "2025-09 完成超 3 亿欧元 B 轮；推进 300 比特系统交付芬兰并扩展欧洲国家量子中心市场。",
-      "products": ["Radiance 超导 QPU", "300 比特整机", "IQM Resonance 云"],
-      "metrics": [
-        { "label": "B 轮", "value": "约 3 亿欧元（2025-09）" },
-        { "label": "交付", "value": "300 比特级（2025）" }
+      "products": [
+        "Radiance 超导 QPU",
+        "300 比特整机",
+        "IQM Resonance 云"
       ],
-      "nodes": ["qt-compute"],
+      "metrics": [
+        {
+          "label": "B 轮",
+          "value": "约 3 亿欧元（2025-09）"
+        },
+        {
+          "label": "交付",
+          "value": "300 比特级（2025）"
+        }
+      ],
+      "nodes": [
+        "qt-compute"
+      ],
       "sources": [
-        { "title": "IQM 完成超 3 亿欧元 B 轮融资", "url": "https://www.tmcnet.com/usubmit/2025/09/03/10248053.htm", "asOf": "2025-09" },
-        { "title": "IQM 将向芬兰交付 300 比特量子计算机", "url": "https://aetoswire.com/en/news/2005202546736", "asOf": "2025-05" }
+        {
+          "title": "IQM 完成超 3 亿欧元 B 轮融资",
+          "url": "https://www.tmcnet.com/usubmit/2025/09/03/10248053.htm",
+          "asOf": "2025-09"
+        },
+        {
+          "title": "IQM 将向芬兰交付 300 比特量子计算机",
+          "url": "https://aetoswire.com/en/news/2005202546736",
+          "asOf": "2025-05"
+        }
       ]
     },
     {
@@ -456,18 +1601,53 @@
       "role": "中国超导量子计算全栈龙头",
       "strength": "中科院量子信息重点实验室孵化，覆盖超导 QPU、量子芯片、测控、操作系统“本源司南”与云平台；2024 年上线 72 比特“本源悟空”，是中国首个面向全球开放的超导量子云，访问量已突破百万量级。",
       "focus": "2025-09 启动 A 股 IPO 辅导（估值约 69 亿元）；2025-2026 推进新一代超导芯片与悟空云国际化。",
-      "products": ["本源悟空 72Q", "悟空芯", "本源司南", "本源量子云"],
-      "metrics": [
-        { "label": "悟空比特", "value": "72（2024 起）" },
-        { "label": "IPO 估值", "value": "约 69 亿元（2025E）" },
-        { "label": "云访问", "value": "全球访问量超 100 万次（2025）" }
+      "products": [
+        "本源悟空 72Q",
+        "悟空芯",
+        "本源司南",
+        "本源量子云"
       ],
-      "nodes": ["qt-compute", "qt-software"],
+      "metrics": [
+        {
+          "label": "悟空比特",
+          "value": "72（2024 起）"
+        },
+        {
+          "label": "IPO 估值",
+          "value": "约 69 亿元（2025E）"
+        },
+        {
+          "label": "云访问",
+          "value": "全球访问量超 100 万次（2025）"
+        }
+      ],
+      "nodes": [
+        "qt-compute",
+        "qt-software",
+        "qt-qubit-chip",
+        "qt-qec"
+      ],
       "sources": [
-        { "title": "本源量子启动 IPO 辅导，估值约 69 亿元", "url": "https://news.mydrivers.com/1/1074/1074904.htm", "asOf": "2025-09" },
-        { "title": "本源量子官网", "url": "https://originqc.com.cn/", "asOf": "2026-12" },
-        { "title": "“本源悟空”全球访问量突破 100 万", "url": "https://www.ithome.com/0/748/459.htm", "asOf": "2025-02" },
-        { "title": "本源量子云平台", "url": "https://qcloud.originqc.com.cn/zh", "asOf": "2026-12" }
+        {
+          "title": "本源量子启动 IPO 辅导，估值约 69 亿元",
+          "url": "https://news.mydrivers.com/1/1074/1074904.htm",
+          "asOf": "2025-09"
+        },
+        {
+          "title": "本源量子官网",
+          "url": "https://originqc.com.cn/",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "“本源悟空”全球访问量突破 100 万",
+          "url": "https://www.ithome.com/0/748/459.htm",
+          "asOf": "2025-02"
+        },
+        {
+          "title": "本源量子云平台",
+          "url": "https://qcloud.originqc.com.cn/zh",
+          "asOf": "2026-12"
+        }
       ]
     },
     {
@@ -482,15 +1662,37 @@
       "role": "量子计算云与量子安全运营国家队",
       "strength": "中国电信全资子公司、注册资本 30 亿元，整合运营商网络与渠道资源；2024 年发布 504 比特“天衍-504”并接入天衍量子计算云，同时推进量子密话/量子安全专线，是“量子+运营商”产业化主平台。",
       "focus": "2025-2026 将天衍-504 等真机接入云对外服务，推进量子安全通话/专线与政法、政务场景。",
-      "products": ["天衍-504", "天衍量子云平台", "量子密话"],
-      "metrics": [
-        { "label": "天衍-504", "value": "504 比特（2024-12）" },
-        { "label": "注册资本", "value": "30 亿元" }
+      "products": [
+        "天衍-504",
+        "天衍量子云平台",
+        "量子密话"
       ],
-      "nodes": ["qt-compute", "qt-comm"],
+      "metrics": [
+        {
+          "label": "天衍-504",
+          "value": "504 比特（2024-12）"
+        },
+        {
+          "label": "注册资本",
+          "value": "30 亿元"
+        }
+      ],
+      "nodes": [
+        "qt-compute",
+        "qt-comm",
+        "qt-qkd-device"
+      ],
       "sources": [
-        { "title": "中国电信发布“天衍-504”超导量子计算机", "url": "https://www.ithome.com/0/815/253.htm", "asOf": "2024-12" },
-        { "title": "国资委：中国电信正式发布“天衍-504”", "url": "https://wap.sasac.gov.cn/n2588025/n2588124/c32295158/content.html", "asOf": "2024-12" }
+        {
+          "title": "中国电信发布“天衍-504”超导量子计算机",
+          "url": "https://www.ithome.com/0/815/253.htm",
+          "asOf": "2024-12"
+        },
+        {
+          "title": "国资委：中国电信正式发布“天衍-504”",
+          "url": "https://wap.sasac.gov.cn/n2588025/n2588124/c32295158/content.html",
+          "asOf": "2024-12"
+        }
       ]
     },
     {
@@ -505,15 +1707,35 @@
       "role": "超导量子计算与双轨测量芯片",
       "strength": "耶鲁系超导团队创立，主打高保真双轨（dual-rail）超导比特与模块化纠错架构；2026-01 被 D-Wave 以约 5.5 亿美元收购，成为退火+门模型双路线整合的一部分，补齐 D-Wave 门模型与纠错能力。",
       "focus": "2026-01 完成被 D-Wave 收购，技术并入 D-Wave 门模型与纠错研发体系。",
-      "products": ["超导双轨 QPU", "纠错架构"],
-      "metrics": [
-        { "label": "收购对价", "value": "约 5.5 亿美元（2026-01）" }
+      "products": [
+        "超导双轨 QPU",
+        "纠错架构"
       ],
-      "nodes": ["qt-compute"],
+      "metrics": [
+        {
+          "label": "收购对价",
+          "value": "约 5.5 亿美元（2026-01）"
+        }
+      ],
+      "nodes": [
+        "qt-compute"
+      ],
       "sources": [
-        { "title": "D-Wave 完成收购 Quantum Circuits", "url": "https://www.dwavequantum.com/company/newsroom/press-release/d-wave-completes-acquisition-of-quantum-circuits/", "asOf": "2026-01" },
-        { "title": "D-Wave 拟以 5.5 亿美元收购 Quantum Circuits", "url": "https://thequantuminsider.com/2026/01/07/d-wave-announces-agreement-to-acquire-quantum-circuits-inc/", "asOf": "2026-01" },
-        { "title": "Quantum Circuits 公司介绍", "url": "http://quantumcircuits.com/about-qci/", "asOf": "2026-01" }
+        {
+          "title": "D-Wave 完成收购 Quantum Circuits",
+          "url": "https://www.dwavequantum.com/company/newsroom/press-release/d-wave-completes-acquisition-of-quantum-circuits/",
+          "asOf": "2026-01"
+        },
+        {
+          "title": "D-Wave 拟以 5.5 亿美元收购 Quantum Circuits",
+          "url": "https://thequantuminsider.com/2026/01/07/d-wave-announces-agreement-to-acquire-quantum-circuits-inc/",
+          "asOf": "2026-01"
+        },
+        {
+          "title": "Quantum Circuits 公司介绍",
+          "url": "http://quantumcircuits.com/about-qci/",
+          "asOf": "2026-01"
+        }
       ]
     },
     {
@@ -528,17 +1750,46 @@
       "role": "离子阱量子计算龙头",
       "strength": "离子阱路线龙头，Forte/Tempo 系统以高保真、全连通见长，2026 年推出 256 比特机架式 Superion；2025 年连续收购 Oxford Ionics 与 ID Quantique，补齐离子阱芯片化、量子网络与 QKD 能力，形成“计算+网络+安全”平台。",
       "focus": "2025 年完成 Oxford Ionics、ID Quantique 收购；2026-09 发布 256 比特 Superion 并推进量产化。",
-      "products": ["Tempo 100Q", "Superion 256", "Forte"],
-      "metrics": [
-        { "label": "Tempo", "value": "100 比特（2025）" },
-        { "label": "Superion", "value": "256 比特（2026-09）" }
+      "products": [
+        "Tempo 100Q",
+        "Superion 256",
+        "Forte"
       ],
-      "nodes": ["qt-ion"],
+      "metrics": [
+        {
+          "label": "Tempo",
+          "value": "100 比特（2025）"
+        },
+        {
+          "label": "Superion",
+          "value": "256 比特（2026-09）"
+        }
+      ],
+      "nodes": [
+        "qt-ion",
+        "qt-ion-trap"
+      ],
       "sources": [
-        { "title": "IonQ Tempo 100 比特系统", "url": "https://www.ionq.com/quantum-systems/tempo", "asOf": "2025-12" },
-        { "title": "IonQ 发布 256 比特 Superion", "url": "https://siliconangle.com/2026/09/08/ionq-launches-superion-256-a-quantum-computer-built-for-volume-production", "asOf": "2026-09" },
-        { "title": "IonQ 完成收购 Oxford Ionics", "url": "https://www.ionq.com/news/ionq-completes-acquisition-of-oxford-ionics-rapidly-accelerating-its-quantum", "asOf": "2025-12" },
-        { "title": "IonQ 完成收购 ID Quantique", "url": "https://investors.ionq.com/news/news-details/2025/IonQ-Completes-Acquisition-of-ID-Quantique-Cementing-Leadership-in-Quantum-Networking-and-Secure-Communications/default.aspx", "asOf": "2025-12" }
+        {
+          "title": "IonQ Tempo 100 比特系统",
+          "url": "https://www.ionq.com/quantum-systems/tempo",
+          "asOf": "2025-12"
+        },
+        {
+          "title": "IonQ 发布 256 比特 Superion",
+          "url": "https://siliconangle.com/2026/09/08/ionq-launches-superion-256-a-quantum-computer-built-for-volume-production",
+          "asOf": "2026-09"
+        },
+        {
+          "title": "IonQ 完成收购 Oxford Ionics",
+          "url": "https://www.ionq.com/news/ionq-completes-acquisition-of-oxford-ionics-rapidly-accelerating-its-quantum",
+          "asOf": "2025-12"
+        },
+        {
+          "title": "IonQ 完成收购 ID Quantique",
+          "url": "https://investors.ionq.com/news/news-details/2025/IonQ-Completes-Acquisition-of-ID-Quantique-Cementing-Leadership-in-Quantum-Networking-and-Secure-Communications/default.aspx",
+          "asOf": "2025-12"
+        }
       ]
     },
     {
@@ -553,17 +1804,47 @@
       "role": "离子阱 QCCD 与量子软件龙头",
       "strength": "Honeywell Quantum Solutions 与 Cambridge Quantum 合并，QCCD 离子阱路线两比特门保真度行业最高；2025 年推出 98 比特 Helios，并以约 6 亿美元融资、约 100 亿美元 pre-money 估值推进通用容错，软件侧有 TKET/InQuanto。",
       "focus": "2025 年 Helios 98 比特发布并落地新加坡合作；2025-08 完成约 6 亿美元融资，冲刺 2026+ 容错路线。",
-      "products": ["Helios 98Q", "H2 系统", "TKET", "InQuanto"],
-      "metrics": [
-        { "label": "Helios", "value": "98 比特（2025）" },
-        { "label": "融资", "value": "约 6 亿美元（2025）" },
-        { "label": "估值", "value": "约 100 亿美元 pre-money（2025E）" }
+      "products": [
+        "Helios 98Q",
+        "H2 系统",
+        "TKET",
+        "InQuanto"
       ],
-      "nodes": ["qt-ion"],
+      "metrics": [
+        {
+          "label": "Helios",
+          "value": "98 比特（2025）"
+        },
+        {
+          "label": "融资",
+          "value": "约 6 亿美元（2025）"
+        },
+        {
+          "label": "估值",
+          "value": "约 100 亿美元 pre-money（2025E）"
+        }
+      ],
+      "nodes": [
+        "qt-ion",
+        "qt-ion-trap",
+        "qt-qec"
+      ],
       "sources": [
-        { "title": "Helios：98 比特离子阱量子计算机（arXiv）", "url": "https://arxiv.org/abs/2511.05465", "asOf": "2025-11" },
-        { "title": "Quantinuum 推出 Helios 并达成新加坡合作", "url": "https://quantumcomputingreport.com/quantinuum-launches-helios-quantum-computer-with-industry-leading-fidelity-and-singapore-partnership/", "asOf": "2025-11" },
-        { "title": "Quantinuum 完成约 6 亿美元融资", "url": "https://eprnews.com/quantinuum-secures-600m-funding-round-at-10b-pre-money-valuation-687059/", "asOf": "2025-08" }
+        {
+          "title": "Helios：98 比特离子阱量子计算机（arXiv）",
+          "url": "https://arxiv.org/abs/2511.05465",
+          "asOf": "2025-11"
+        },
+        {
+          "title": "Quantinuum 推出 Helios 并达成新加坡合作",
+          "url": "https://quantumcomputingreport.com/quantinuum-launches-helios-quantum-computer-with-industry-leading-fidelity-and-singapore-partnership/",
+          "asOf": "2025-11"
+        },
+        {
+          "title": "Quantinuum 完成约 6 亿美元融资",
+          "url": "https://eprnews.com/quantinuum-secures-600m-funding-round-at-10b-pre-money-valuation-687059/",
+          "asOf": "2025-08"
+        }
       ]
     },
     {
@@ -578,15 +1859,35 @@
       "role": "中性原子量子计算欧洲龙头",
       "strength": "光镊中性原子阵列路线代表，强在量子模拟与组合优化，主打整机交付与云端接入；2026 年在意大利落成其欧洲第三套系统，走“国家队+工业客户”交付模式，目标千比特级，是欧洲中性原子商业化最领先的公司。",
       "focus": "2025-2026 推进 1,000 比特级中性原子系统交付，2026-06 在意大利启用欧洲第三套系统。",
-      "products": ["中性原子 QPU", "Orion 平台", "量子模拟/优化云"],
-      "metrics": [
-        { "label": "系统交付", "value": "欧洲 3 套（2026）" },
-        { "label": "目标规模", "value": "1,000 比特级（2026E）" }
+      "products": [
+        "中性原子 QPU",
+        "Orion 平台",
+        "量子模拟/优化云"
       ],
-      "nodes": ["qt-ion"],
+      "metrics": [
+        {
+          "label": "系统交付",
+          "value": "欧洲 3 套（2026）"
+        },
+        {
+          "label": "目标规模",
+          "value": "1,000 比特级（2026E）"
+        }
+      ],
+      "nodes": [
+        "qt-ion"
+      ],
       "sources": [
-        { "title": "Pasqal 在意大利启用欧洲第三套中性原子系统", "url": "https://investor.wedbush.com/wedbush/article/gnwcq-2026-6-11-pasqal-inaugurates-italys-first-neutral-atom-quantum-computer-third-pasqal-system-in-europe", "asOf": "2026-06" },
-        { "title": "Pasqal 融资推进 1,000 比特目标", "url": "https://www.quantaneo.com/100-M-for-Pasqal-to-reach-the-1000-qbits-goal_a719.html", "asOf": "2025-12" }
+        {
+          "title": "Pasqal 在意大利启用欧洲第三套中性原子系统",
+          "url": "https://investor.wedbush.com/wedbush/article/gnwcq-2026-6-11-pasqal-inaugurates-italys-first-neutral-atom-quantum-computer-third-pasqal-system-in-europe",
+          "asOf": "2026-06"
+        },
+        {
+          "title": "Pasqal 融资推进 1,000 比特目标",
+          "url": "https://www.quantaneo.com/100-M-for-Pasqal-to-reach-the-1000-qbits-goal_a719.html",
+          "asOf": "2025-12"
+        }
       ]
     },
     {
@@ -601,16 +1902,40 @@
       "role": "中性原子容错量子计算先锋",
       "strength": "哈佛/MIT 系中性原子团队，主打可重构中性原子阵列与容错架构（横向门、逻辑比特），2025 年融资 2.3 亿美元并获英国 NQCC 采购；强在科研级量子模拟与容错路线图，客户以政府与国家级实验室为主。",
       "focus": "2025-02 完成 2.3 亿美元融资；2025-2026 向英国 NQCC 交付中性原子系统并推进逻辑比特演示。",
-      "products": ["中性原子 QPU", "Aquila 模拟机", "逻辑比特架构"],
-      "metrics": [
-        { "label": "融资", "value": "2.3 亿美元（2025-02）" },
-        { "label": "客户", "value": "英国 NQCC（2025）" }
+      "products": [
+        "中性原子 QPU",
+        "Aquila 模拟机",
+        "逻辑比特架构"
       ],
-      "nodes": ["qt-ion"],
+      "metrics": [
+        {
+          "label": "融资",
+          "value": "2.3 亿美元（2025-02）"
+        },
+        {
+          "label": "客户",
+          "value": "英国 NQCC（2025）"
+        }
+      ],
+      "nodes": [
+        "qt-ion"
+      ],
       "sources": [
-        { "title": "QuEra 完成 2.3 亿美元融资", "url": "https://www.globenewswire.com/news-release/2025/02/11/3024244/0/en/QuEra-Computing-Completes-230M-Financing-to-Accelerate-Development-of-Large-Scale-Fault-Tolerant-Quantum-Computers.html", "asOf": "2025-02" },
-        { "title": "QuEra 2025：容错之年与 2.3 亿美元新资本", "url": "https://www.quera.com/press-releases/quera-computing-marks-record-2025-as-the-year-of-fault-tolerance-and-over-230m-of-new-capital-to-accelerate-industrial-deployment", "asOf": "2025-12" },
-        { "title": "QuEra 向英国 NQCC 提供中性原子量子计算机", "url": "https://www.eenewseurope.com/en/neutral-atom-quantum-computer-for-uk-testbed/", "asOf": "2025-12" }
+        {
+          "title": "QuEra 完成 2.3 亿美元融资",
+          "url": "https://www.globenewswire.com/news-release/2025/02/11/3024244/0/en/QuEra-Computing-Completes-230M-Financing-to-Accelerate-Development-of-Large-Scale-Fault-Tolerant-Quantum-Computers.html",
+          "asOf": "2025-02"
+        },
+        {
+          "title": "QuEra 2025：容错之年与 2.3 亿美元新资本",
+          "url": "https://www.quera.com/press-releases/quera-computing-marks-record-2025-as-the-year-of-fault-tolerance-and-over-230m-of-new-capital-to-accelerate-industrial-deployment",
+          "asOf": "2025-12"
+        },
+        {
+          "title": "QuEra 向英国 NQCC 提供中性原子量子计算机",
+          "url": "https://www.eenewseurope.com/en/neutral-atom-quantum-computer-for-uk-testbed/",
+          "asOf": "2025-12"
+        }
       ]
     },
     {
@@ -625,16 +1950,40 @@
       "role": "国内离子阱量子计算代表",
       "strength": "清华大学段路明院士团队创立，专注离子阱量子计算整机与芯片化，天使轮起获高榕、红杉中国、百度风投等多轮加持；2025-2026 完成 A/A+ 轮，是国内离子阱路线融资最活跃的公司。",
       "focus": "2025 年完成 A 轮、2026 年完成 A+ 轮（建投投资领投），加速离子阱整机商业化与行业场景落地。",
-      "products": ["离子阱 QPU", "离子阱整机"],
-      "metrics": [
-        { "label": "融资", "value": "A+ 轮（2026）" },
-        { "label": "路线", "value": "离子阱（E）" }
+      "products": [
+        "离子阱 QPU",
+        "离子阱整机"
       ],
-      "nodes": ["qt-ion"],
+      "metrics": [
+        {
+          "label": "融资",
+          "value": "A+ 轮（2026）"
+        },
+        {
+          "label": "路线",
+          "value": "离子阱（E）"
+        }
+      ],
+      "nodes": [
+        "qt-ion",
+        "qt-ion-trap"
+      ],
       "sources": [
-        { "title": "华翊量子完成 A+ 轮融资", "url": "https://www.pharnexcloud.com/zixun/shiye/yytrz_320788", "asOf": "2026-10" },
-        { "title": "华翊量子完成过亿元融资", "url": "https://www.zhitongcaijing.com/content/detail/707233.html", "asOf": "2025-12" },
-        { "title": "华翊量子完成过亿元 Pre-A 轮", "url": "https://www.laoyaoba.com/html/share/news/903332", "asOf": "2025-12" }
+        {
+          "title": "华翊量子完成 A+ 轮融资",
+          "url": "https://www.pharnexcloud.com/zixun/shiye/yytrz_320788",
+          "asOf": "2026-10"
+        },
+        {
+          "title": "华翊量子完成过亿元融资",
+          "url": "https://www.zhitongcaijing.com/content/detail/707233.html",
+          "asOf": "2025-12"
+        },
+        {
+          "title": "华翊量子完成过亿元 Pre-A 轮",
+          "url": "https://www.laoyaoba.com/html/share/news/903332",
+          "asOf": "2025-12"
+        }
       ]
     },
     {
@@ -649,15 +1998,36 @@
       "role": "光量子容错计算龙头",
       "strength": "目标百万比特级容错光量子计算机，押注电信级硅光工艺与单光子源/探测器集成；2025-02 发布可制造的 Omega 芯片组，2025-09 完成约 10 亿美元 E 轮，并在澳大利亚布里斯班推进整机项目，是光量子路线融资与工程化最强选手。",
       "focus": "2025-02 发布 Omega 芯片组，2025-09 完成约 10 亿美元融资，推进布里斯班容错光量子系统。",
-      "products": ["Omega 芯片组", "硅光量子芯片", "单光子源/探测器"],
-      "metrics": [
-        { "label": "融资", "value": "约 10 亿美元（2025-09）" },
-        { "label": "目标", "value": "百万比特级容错（E）" }
+      "products": [
+        "Omega 芯片组",
+        "硅光量子芯片",
+        "单光子源/探测器"
       ],
-      "nodes": ["qt-photonic"],
+      "metrics": [
+        {
+          "label": "融资",
+          "value": "约 10 亿美元（2025-09）"
+        },
+        {
+          "label": "目标",
+          "value": "百万比特级容错（E）"
+        }
+      ],
+      "nodes": [
+        "qt-photonic",
+        "qt-photonic-chip"
+      ],
       "sources": [
-        { "title": "PsiQuantum 完成 10 亿美元融资", "url": "https://www.optica-opn.org/Home/Industry/2025/September/PsiQuantum_Raises_US$1_Billion", "asOf": "2025-09" },
-        { "title": "PsiQuantum 发布可制造光量子芯片组 Omega", "url": "https://thequantuminsider.com/2025/02/26/psiquantum-announces-omega-a-manufacturable-photonic-quantum-computing-chipset/", "asOf": "2025-02" }
+        {
+          "title": "PsiQuantum 完成 10 亿美元融资",
+          "url": "https://www.optica-opn.org/Home/Industry/2025/September/PsiQuantum_Raises_US$1_Billion",
+          "asOf": "2025-09"
+        },
+        {
+          "title": "PsiQuantum 发布可制造光量子芯片组 Omega",
+          "url": "https://thequantuminsider.com/2025/02/26/psiquantum-announces-omega-a-manufacturable-photonic-quantum-computing-chipset/",
+          "asOf": "2025-02"
+        }
       ]
     },
     {
@@ -672,15 +2042,36 @@
       "role": "光量子计算与软件（PennyLane）",
       "strength": "光量子计算代表，2025 年 Aurora 实现联网模块化光量子系统；软件 PennyLane 是量子机器学习生态主流框架；2025-11 宣布与 Crane Harbor SPAC 合并，交易估值约 30 亿美元，拟成为首家纯光量子上市公司。",
       "focus": "2025 年 Aurora 系统落地；2025-11 宣布 SPAC 上市（估值约 30 亿美元）。",
-      "products": ["Aurora 光量子系统", "PennyLane", "Borealis"],
-      "metrics": [
-        { "label": "SPAC 估值", "value": "约 30 亿美元（2025-11）" },
-        { "label": "软件生态", "value": "PennyLane（E）" }
+      "products": [
+        "Aurora 光量子系统",
+        "PennyLane",
+        "Borealis"
       ],
-      "nodes": ["qt-photonic"],
+      "metrics": [
+        {
+          "label": "SPAC 估值",
+          "value": "约 30 亿美元（2025-11）"
+        },
+        {
+          "label": "软件生态",
+          "value": "PennyLane（E）"
+        }
+      ],
+      "nodes": [
+        "qt-photonic",
+        "qt-photonic-chip"
+      ],
       "sources": [
-        { "title": "Xanadu 宣布与 Crane Harbor 合并上市", "url": "https://www.xanadu.ai/press/xanadu-expected-to-become-the-first-and-only-publicly-traded-pure-play-photonic-quantum-computing-company-via-business-combination-with-crane-harbor-acquisition-corp", "asOf": "2025-11" },
-        { "title": "Xanadu 拟以 30 亿美元 SPAC 上市", "url": "https://postquantum.com/industry-news/xanadu-public/", "asOf": "2025-11" }
+        {
+          "title": "Xanadu 宣布与 Crane Harbor 合并上市",
+          "url": "https://www.xanadu.ai/press/xanadu-expected-to-become-the-first-and-only-publicly-traded-pure-play-photonic-quantum-computing-company-via-business-combination-with-crane-harbor-acquisition-corp",
+          "asOf": "2025-11"
+        },
+        {
+          "title": "Xanadu 拟以 30 亿美元 SPAC 上市",
+          "url": "https://postquantum.com/industry-news/xanadu-public/",
+          "asOf": "2025-11"
+        }
       ]
     },
     {
@@ -695,16 +2086,41 @@
       "role": "光量子芯片与光量子计算全栈",
       "strength": "上海交大金贤敏团队创立，主打薄膜铌酸锂（LNOI）光子芯片与飞秒激光直写三维光子芯片，建设国内首条光子芯片中试线；2025-07 完成亿元战略轮，2026-09 发布机柜化芯片级可扩展光量子计算机 TuringQ Gen3。",
       "focus": "2025-07 亿元战略轮；2026-09 发布 TuringQ Gen3，推进 LNOI 光量子芯片量产与 AI 算力融合。",
-      "products": ["TuringQ Gen3", "薄膜铌酸锂光量子芯片", "光子芯片中试线"],
-      "metrics": [
-        { "label": "芯片规模", "value": "160×160 光子矩阵（官网）" },
-        { "label": "融资", "value": "亿元战略轮（2025-07）" }
+      "products": [
+        "TuringQ Gen3",
+        "薄膜铌酸锂光量子芯片",
+        "光子芯片中试线"
       ],
-      "nodes": ["qt-photonic"],
+      "metrics": [
+        {
+          "label": "芯片规模",
+          "value": "160×160 光子矩阵（官网）"
+        },
+        {
+          "label": "融资",
+          "value": "亿元战略轮（2025-07）"
+        }
+      ],
+      "nodes": [
+        "qt-photonic",
+        "qt-photonic-chip"
+      ],
       "sources": [
-        { "title": "图灵量子官网", "url": "https://www.turingq.com/", "asOf": "2026-12" },
-        { "title": "图灵量子完成亿元战略轮融资", "url": "http://www.c-fol.net/news/4_202507/20250721153717.html", "asOf": "2025-07" },
-        { "title": "图灵量子发布 TuringQ Gen3", "url": "https://api3.cls.cn/share/article/2481436", "asOf": "2026-09" }
+        {
+          "title": "图灵量子官网",
+          "url": "https://www.turingq.com/",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "图灵量子完成亿元战略轮融资",
+          "url": "http://www.c-fol.net/news/4_202507/20250721153717.html",
+          "asOf": "2025-07"
+        },
+        {
+          "title": "图灵量子发布 TuringQ Gen3",
+          "url": "https://api3.cls.cn/share/article/2481436",
+          "asOf": "2026-09"
+        }
       ]
     },
     {
@@ -719,16 +2135,40 @@
       "role": "相干光量子计算专用机",
       "strength": "走“专用光量子计算先行”路线，2025 年发布 1000 计算比特相干光量子计算机“驭量·山海1000”，最高支持 3000 计算比特，主打 AI/生物医药/金融优化场景；2025-10 完成数亿元 A++ 轮，并在深圳落地专用量子计算机制造工厂。",
       "focus": "2025 年发布山海1000；2025-10 完成数亿元 A++ 轮，推进“量子+AI”场景与产线建设。",
-      "products": ["驭量·山海1000", "相干光量子计算机", "通用光量子芯片"],
-      "metrics": [
-        { "label": "计算比特", "value": "1000（2025），最高 3000（E）" },
-        { "label": "融资", "value": "数亿元 A++ 轮（2025-10）" }
+      "products": [
+        "驭量·山海1000",
+        "相干光量子计算机",
+        "通用光量子芯片"
       ],
-      "nodes": ["qt-photonic"],
+      "metrics": [
+        {
+          "label": "计算比特",
+          "value": "1000（2025），最高 3000（E）"
+        },
+        {
+          "label": "融资",
+          "value": "数亿元 A++ 轮（2025-10）"
+        }
+      ],
+      "nodes": [
+        "qt-photonic"
+      ],
       "sources": [
-        { "title": "玻色量子官网", "url": "https://qboson.com/", "asOf": "2026-12" },
-        { "title": "驭量·山海1000 产品页", "url": "https://qboson.com/product", "asOf": "2026-12" },
-        { "title": "玻色量子完成数亿元 A++ 轮融资", "url": "https://www.21jingji.com/article/20251111/herald/dda2f6429d06814c7e784c8f779d2f23.html", "asOf": "2025-11" }
+        {
+          "title": "玻色量子官网",
+          "url": "https://qboson.com/",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "驭量·山海1000 产品页",
+          "url": "https://qboson.com/product",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "玻色量子完成数亿元 A++ 轮融资",
+          "url": "https://www.21jingji.com/article/20251111/herald/dda2f6429d06814c7e784c8f779d2f23.html",
+          "asOf": "2025-11"
+        }
       ]
     },
     {
@@ -743,14 +2183,30 @@
       "role": "薄膜铌酸锂光量子芯片与代工",
       "strength": "以薄膜铌酸锂（TFLN）光子芯片与“找到即用”光量子求解器为特色，自建芯片代工产线并对外提供光子芯片制造服务；规模与客户仍处早期，属光量子路线观察级标的，估值波动大。",
       "focus": "2025-2026 扩大 TFLN 代工与光量子求解器订单，推动 foundry 产能与商业化落地。",
-      "products": ["TFLN 光子芯片", "Foundry 服务", "光量子求解器"],
-      "metrics": [
-        { "label": "路线", "value": "TFLN 光量子（E）" },
-        { "label": "阶段", "value": "早期商业化（2025）" }
+      "products": [
+        "TFLN 光子芯片",
+        "Foundry 服务",
+        "光量子求解器"
       ],
-      "nodes": ["qt-photonic"],
+      "metrics": [
+        {
+          "label": "路线",
+          "value": "TFLN 光量子（E）"
+        },
+        {
+          "label": "阶段",
+          "value": "早期商业化（2025）"
+        }
+      ],
+      "nodes": [
+        "qt-photonic"
+      ],
       "sources": [
-        { "title": "QCi 2025 年三季度业绩与进展", "url": "https://quantumcomputingreport.com/quantum-computing-inc-qci-reports-on-its-third-quarter-2025-financial-results/", "asOf": "2025-11" }
+        {
+          "title": "QCi 2025 年三季度业绩与进展",
+          "url": "https://quantumcomputingreport.com/quantum-computing-inc-qci-reports-on-its-third-quarter-2025-financial-results/",
+          "asOf": "2025-11"
+        }
       ]
     },
     {
@@ -765,16 +2221,40 @@
       "role": "量子退火全球龙头",
       "strength": "量子退火商业化龙头，Advantage2 超 4,400 比特于 2025-06 商用，客户含政府、物流与金融；强在退火系统交付、Leap 云与混合求解器；2026-01 以约 5.5 亿美元收购 Quantum Circuits，补门模型与纠错路线。",
       "focus": "2025-06 Advantage2 商用；2026-01 完成收购 Quantum Circuits，转向“退火+门模型”双路线。",
-      "products": ["Advantage2（4,400+ 比特）", "Leap 云", "Ocean SDK"],
-      "metrics": [
-        { "label": "Advantage2 比特", "value": "4,400+（2025）" },
-        { "label": "收购", "value": "Quantum Circuits 约 5.5 亿美元（2026）" }
+      "products": [
+        "Advantage2（4,400+ 比特）",
+        "Leap 云",
+        "Ocean SDK"
       ],
-      "nodes": ["qt-anneal"],
+      "metrics": [
+        {
+          "label": "Advantage2 比特",
+          "value": "4,400+（2025）"
+        },
+        {
+          "label": "收购",
+          "value": "Quantum Circuits 约 5.5 亿美元（2026）"
+        }
+      ],
+      "nodes": [
+        "qt-anneal"
+      ],
       "sources": [
-        { "title": "D-Wave Advantage2 商业可用", "url": "https://financewire.com/2025/06/03/d-wave-nyse-qbts-launches-commercial-availability-of-advantage2tm-quantum-system/", "asOf": "2025-06" },
-        { "title": "D-Wave 校准 4,400+ 比特 Advantage2", "url": "https://www.businesswire.com/news/home/20241106884711/en/", "asOf": "2024-11" },
-        { "title": "D-Wave 完成收购 Quantum Circuits", "url": "https://www.dwavequantum.com/company/newsroom/press-release/d-wave-completes-acquisition-of-quantum-circuits/", "asOf": "2026-01" }
+        {
+          "title": "D-Wave Advantage2 商业可用",
+          "url": "https://financewire.com/2025/06/03/d-wave-nyse-qbts-launches-commercial-availability-of-advantage2tm-quantum-system/",
+          "asOf": "2025-06"
+        },
+        {
+          "title": "D-Wave 校准 4,400+ 比特 Advantage2",
+          "url": "https://www.businesswire.com/news/home/20241106884711/en/",
+          "asOf": "2024-11"
+        },
+        {
+          "title": "D-Wave 完成收购 Quantum Circuits",
+          "url": "https://www.dwavequantum.com/company/newsroom/press-release/d-wave-completes-acquisition-of-quantum-circuits/",
+          "asOf": "2026-01"
+        }
       ]
     },
     {
@@ -789,14 +2269,29 @@
       "role": "数字-模拟量子计算与退火",
       "strength": "欧洲数字-模拟量子计算（DAQC）路线代表，主打超导模拟/退火量子处理器与 SpeQtrum 混合平台，面向组合优化与量子模拟；体量较小，属欧洲区域观察标的，与 D-Wave 纯退火形成路线差异。",
       "focus": "2025-2026 推进 SpeQtrum 平台与模拟 QPU 商业化，聚焦能源、物流优化场景。",
-      "products": ["SpeQtrum 平台", "模拟/退火 QPU"],
-      "metrics": [
-        { "label": "路线", "value": "数字-模拟量子计算（DAQC）" },
-        { "label": "区域", "value": "欧洲（E）" }
+      "products": [
+        "SpeQtrum 平台",
+        "模拟/退火 QPU"
       ],
-      "nodes": ["qt-anneal"],
+      "metrics": [
+        {
+          "label": "路线",
+          "value": "数字-模拟量子计算（DAQC）"
+        },
+        {
+          "label": "区域",
+          "value": "欧洲（E）"
+        }
+      ],
+      "nodes": [
+        "qt-anneal"
+      ],
       "sources": [
-        { "title": "Qilimanjaro 数字-模拟量子计算平台", "url": "https://qilimanjaro.tech/digital-analog-quantum-computing/", "asOf": "2025-12" }
+        {
+          "title": "Qilimanjaro 数字-模拟量子计算平台",
+          "url": "https://qilimanjaro.tech/digital-analog-quantum-computing/",
+          "asOf": "2025-12"
+        }
       ]
     },
     {
@@ -811,14 +2306,30 @@
       "role": "量子启发退火（Digital Annealer）",
       "strength": "以 CMOS 数字电路实现“量子启发”退火器 Digital Annealer，面向组合优化与排产，易与现有 HPC/云集成；同时参与日本超导量子计算研发，是日本量子计算国家队核心厂商之一，走“经典硬件+量子启发算法”差异化路线。",
       "focus": "2025-2026 推广 Digital Annealer 行业方案并参与日本超导量子计算研发。",
-      "products": ["Digital Annealer", "量子启发优化方案"],
-      "metrics": [
-        { "label": "路线", "value": "量子启发 CMOS 退火（E）" },
-        { "label": "定位", "value": "日本国家队（E）" }
+      "products": [
+        "Digital Annealer",
+        "量子启发优化方案"
       ],
-      "nodes": ["qt-anneal"],
+      "metrics": [
+        {
+          "label": "路线",
+          "value": "量子启发 CMOS 退火（E）"
+        },
+        {
+          "label": "定位",
+          "value": "日本国家队（E）"
+        }
+      ],
+      "nodes": [
+        "qt-anneal",
+        "qt-qubit-chip"
+      ],
       "sources": [
-        { "title": "Fujitsu Digital Annealer 官方页", "url": "https://www.fujitsu.com/global/services/technology/digital-annealer/", "asOf": "2026-12" }
+        {
+          "title": "Fujitsu Digital Annealer 官方页",
+          "url": "https://www.fujitsu.com/global/services/technology/digital-annealer/",
+          "asOf": "2026-12"
+        }
       ]
     },
     {
@@ -833,13 +2344,25 @@
       "role": "量子电路合成与设计软件",
       "strength": "以高层功能描述自动合成优化量子电路为核心，降低算法设计门槛；2025 年完成 1.1 亿美元 C 轮，为量子软件领域最大单笔融资，客户覆盖金融、化工、国防研发团队，强在电路综合引擎与跨平台适配。",
       "focus": "2025 年 1.1 亿美元 C 轮扩张，推进面向容错时代的电路合成与量子-经典混合工作流。",
-      "products": ["Classiq 平台", "电路综合引擎"],
-      "metrics": [
-        { "label": "C 轮", "value": "约 1.1 亿美元（2025）" }
+      "products": [
+        "Classiq 平台",
+        "电路综合引擎"
       ],
-      "nodes": ["qt-software"],
+      "metrics": [
+        {
+          "label": "C 轮",
+          "value": "约 1.1 亿美元（2025）"
+        }
+      ],
+      "nodes": [
+        "qt-software"
+      ],
       "sources": [
-        { "title": "Classiq 完成 1.1 亿美元 C 轮", "url": "https://www.classiq.io/insights/classiq-raises-110m-in-largest-ever-quantum-software-funding-round", "asOf": "2025-06" }
+        {
+          "title": "Classiq 完成 1.1 亿美元 C 轮",
+          "url": "https://www.classiq.io/insights/classiq-raises-110m-in-largest-ever-quantum-software-funding-round",
+          "asOf": "2025-06"
+        }
       ]
     },
     {
@@ -854,15 +2377,35 @@
       "role": "量子纠错解码与运行时",
       "strength": "专注量子纠错（QEC）实时解码，Deltaflow 平台把解码器与 QPU 运行时结合，目标 2026 年实现百万级量子操作纠错；是纠错“软件层”最专业的独立厂商，2024 年获 7,500 万美元融资，客户覆盖多家 QPU 厂商。",
       "focus": "2025-2026 推进 Deltaflow 解码器与百万级量子操作纠错目标，绑定多家 QPU 厂商。",
-      "products": ["Deltaflow", "QEC 解码器"],
-      "metrics": [
-        { "label": "融资", "value": "约 7,500 万美元（2024）" },
-        { "label": "目标", "value": "2026 年百万级量子操作纠错（规划）" }
+      "products": [
+        "Deltaflow",
+        "QEC 解码器"
       ],
-      "nodes": ["qt-software"],
+      "metrics": [
+        {
+          "label": "融资",
+          "value": "约 7,500 万美元（2024）"
+        },
+        {
+          "label": "目标",
+          "value": "2026 年百万级量子操作纠错（规划）"
+        }
+      ],
+      "nodes": [
+        "qt-software",
+        "qt-qec"
+      ],
       "sources": [
-        { "title": "Riverlane 融资 7,500 万美元推进量子纠错", "url": "https://www.biopharmatrend.com/post/889-riverlane-secures-75m-for-quantum-error-correction-technology/", "asOf": "2025-12" },
-        { "title": "Riverlane 计划 2026 年实现百万级量子操作纠错", "url": "https://www.nextbigfuture.com/2024/10/riverlane-plan-million-quantum-operation-error-correction-by-2026-and-gets-75-million-in-funding.html", "asOf": "2024-10" }
+        {
+          "title": "Riverlane 融资 7,500 万美元推进量子纠错",
+          "url": "https://www.biopharmatrend.com/post/889-riverlane-secures-75m-for-quantum-error-correction-technology/",
+          "asOf": "2025-12"
+        },
+        {
+          "title": "Riverlane 计划 2026 年实现百万级量子操作纠错",
+          "url": "https://www.nextbigfuture.com/2024/10/riverlane-plan-million-quantum-operation-error-correction-by-2026-and-gets-75-million-in-funding.html",
+          "asOf": "2024-10"
+        }
       ]
     },
     {
@@ -877,13 +2420,27 @@
       "role": "量子控制优化与量子传感软件",
       "strength": "以量子控制工程（脉冲优化、噪声抑制、自动校准）切入，产品 Fire Opal 提升 QPU 性能；同时把控制技术用于量子惯性传感，2025 年获 DARPA 约 3,800 万澳元合同，是“控制+软件+传感”多栖选手。",
       "focus": "2025 年获 DARPA 传感合同（约 A$38M），并扩展 Fire Opal 在超导/离子阱/中性原子平台的控制优化。",
-      "products": ["Fire Opal", "量子控制软件", "量子导航传感"],
-      "metrics": [
-        { "label": "DARPA 合同", "value": "约 3,800 万澳元（2025）" }
+      "products": [
+        "Fire Opal",
+        "量子控制软件",
+        "量子导航传感"
       ],
-      "nodes": ["qt-software", "qt-sensor"],
+      "metrics": [
+        {
+          "label": "DARPA 合同",
+          "value": "约 3,800 万澳元（2025）"
+        }
+      ],
+      "nodes": [
+        "qt-software",
+        "qt-sensor"
+      ],
       "sources": [
-        { "title": "DARPA 选择 Q-CTRL 开发下一代量子导航传感", "url": "https://q-ctrl.com/blog/darpa-selects-q-ctrl-to-develop-next-generation-quantum-sensors-for-navigation-on-advanced-defense-platforms", "asOf": "2025-12" }
+        {
+          "title": "DARPA 选择 Q-CTRL 开发下一代量子导航传感",
+          "url": "https://q-ctrl.com/blog/darpa-selects-q-ctrl-to-develop-next-generation-quantum-sensors-for-navigation-on-advanced-defense-platforms",
+          "asOf": "2025-12"
+        }
       ]
     },
     {
@@ -898,14 +2455,29 @@
       "role": "量子启发算法与企业 AI 压缩",
       "strength": "从量子启发张量网络算法切入企业与金融场景，推出 CompactifAI 大模型压缩技术，面向 AI 推理降本；是“量子启发软件”商业化的代表，客户覆盖金融、制造与国防，欧洲多地及北美设点。",
       "focus": "2025-2026 主推 CompactifAI 与量子启发优化/金融建模，扩大欧洲及北美企业客户。",
-      "products": ["CompactifAI", "Singularity 平台"],
-      "metrics": [
-        { "label": "定位", "value": "量子启发 AI 软件（E）" },
-        { "label": "区域", "value": "欧洲/北美（2025）" }
+      "products": [
+        "CompactifAI",
+        "Singularity 平台"
       ],
-      "nodes": ["qt-software"],
+      "metrics": [
+        {
+          "label": "定位",
+          "value": "量子启发 AI 软件（E）"
+        },
+        {
+          "label": "区域",
+          "value": "欧洲/北美（2025）"
+        }
+      ],
+      "nodes": [
+        "qt-software"
+      ],
       "sources": [
-        { "title": "Multiverse Computing 公司介绍", "url": "https://en.wikipedia.org/wiki/Multiverse_Computing", "asOf": "2026-11" }
+        {
+          "title": "Multiverse Computing 公司介绍",
+          "url": "https://en.wikipedia.org/wiki/Multiverse_Computing",
+          "asOf": "2026-11"
+        }
       ]
     },
     {
@@ -920,15 +2492,35 @@
       "role": "桌面核磁量子计算与教育云",
       "strength": "以核磁共振（NMR）桌面量子计算机和教育套件差异化切入，提供从教学机、云平台到行业应用的一站式方案；2025-07 完成数亿元 B 轮，是国内量子计算教育与国际高校市场的代表，走普惠化路线。",
       "focus": "2025-07 完成数亿元 B 系列融资，扩大量子教育、桌面机与行业应用部署。",
-      "products": ["SpinQ 桌面量子计算机", "Triangulum", "量子教育云"],
-      "metrics": [
-        { "label": "B 轮", "value": "数亿元（2025-07）" },
-        { "label": "路线", "value": "核磁共振（E）" }
+      "products": [
+        "SpinQ 桌面量子计算机",
+        "Triangulum",
+        "量子教育云"
       ],
-      "nodes": ["qt-software"],
+      "metrics": [
+        {
+          "label": "B 轮",
+          "value": "数亿元（2025-07）"
+        },
+        {
+          "label": "路线",
+          "value": "核磁共振（E）"
+        }
+      ],
+      "nodes": [
+        "qt-software"
+      ],
       "sources": [
-        { "title": "量旋科技官网", "url": "https://www.spinq.com/", "asOf": "2026-12" },
-        { "title": "量旋科技完成数亿元 B 系列轮融资", "url": "https://www.sznews.com/news/content/2025-07/21/content_31636133.htm", "asOf": "2025-07" }
+        {
+          "title": "量旋科技官网",
+          "url": "https://www.spinq.com/",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "量旋科技完成数亿元 B 系列轮融资",
+          "url": "https://www.sznews.com/news/content/2025-07/21/content_31636133.htm",
+          "asOf": "2025-07"
+        }
       ]
     },
     {
@@ -943,17 +2535,51 @@
       "role": "量子通信产业化龙头",
       "strength": "中科大系量子通信龙头，覆盖 QKD 设备、量子安全网络、量子计算整机与测控；中国电信控股后协同运营商渠道，2025 年营收 3.10 亿元（+22.53%），其中量子计算业务 1.20 亿元（+111.82%），净利扭亏。",
       "focus": "2025 年报营收 3.10 亿元、净利约 539 万元扭亏；2025-2026 拓展超导量子计算整机、云平台与量子安全行业方案。",
-      "products": ["QKD 设备", "量子安全网络", "超导量子计算整机", "504 比特芯片相关测控"],
-      "metrics": [
-        { "label": "2025 营收", "value": "3.10 亿元（+22.53%）" },
-        { "label": "量子计算业务", "value": "1.20 亿元（+111.82%）" },
-        { "label": "2025 净利", "value": "约 539 万元（扭亏）" }
+      "products": [
+        "QKD 设备",
+        "量子安全网络",
+        "超导量子计算整机",
+        "504 比特芯片相关测控"
       ],
-      "nodes": ["qt-comm"],
+      "metrics": [
+        {
+          "label": "2025 营收",
+          "value": "3.10 亿元（+22.53%）"
+        },
+        {
+          "label": "量子计算业务",
+          "value": "1.20 亿元（+111.82%）"
+        },
+        {
+          "label": "2025 净利",
+          "value": "约 539 万元（扭亏）"
+        }
+      ],
+      "nodes": [
+        "qt-comm",
+        "qt-cryo",
+        "qt-control",
+        "qt-photonic-chip",
+        "qt-detector",
+        "qt-qkd-device",
+        "qt-pqc-chip"
+      ],
       "sources": [
-        { "title": "国盾量子 2025 年营收 3.10 亿元", "url": "https://m.c114.com.cn/w5285-1307466.html", "asOf": "2026-03" },
-        { "title": "国盾量子 2025 年净利润同比扭亏为盈", "url": "http://www.cenr.com.cn/cyjj/tx/2026/03/25/224432.html", "asOf": "2026-03" },
-        { "title": "国盾量子公司简介", "url": "https://www.sensorexpert.com.cn/brand/24056_22628.html", "asOf": "2026-10" }
+        {
+          "title": "国盾量子 2025 年营收 3.10 亿元",
+          "url": "https://m.c114.com.cn/w5285-1307466.html",
+          "asOf": "2026-03"
+        },
+        {
+          "title": "国盾量子 2025 年净利润同比扭亏为盈",
+          "url": "http://www.cenr.com.cn/cyjj/tx/2026/03/25/224432.html",
+          "asOf": "2026-03"
+        },
+        {
+          "title": "国盾量子公司简介",
+          "url": "https://www.sensorexpert.com.cn/brand/24056_22628.html",
+          "asOf": "2026-10"
+        }
       ]
     },
     {
@@ -968,15 +2594,37 @@
       "role": "QKD/QRNG 先驱",
       "strength": "日内瓦大学分拆，QKD、量子安全网络加密、单光子探测器与硬件随机数（QRNG）全栈，是欧洲量子通信商业化先驱；2025 年被 IonQ 收购，并入其量子网络与安全通信板块，补 IonQ 的网络与 QKD 版图。",
       "focus": "2025 年并入 IonQ，整合 QKD/QRNG 与离子阱量子网络能力，拓展政企与数据中心量子安全。",
-      "products": ["QKD 系统", "QRNG", "单光子探测器"],
-      "metrics": [
-        { "label": "成立", "value": "2001" },
-        { "label": "归属", "value": "IonQ（2025）" }
+      "products": [
+        "QKD 系统",
+        "QRNG",
+        "单光子探测器"
       ],
-      "nodes": ["qt-comm"],
+      "metrics": [
+        {
+          "label": "成立",
+          "value": "2001"
+        },
+        {
+          "label": "归属",
+          "value": "IonQ（2025）"
+        }
+      ],
+      "nodes": [
+        "qt-comm",
+        "qt-detector",
+        "qt-qkd-device"
+      ],
       "sources": [
-        { "title": "IonQ 完成收购 ID Quantique", "url": "https://investors.ionq.com/news/news-details/2025/IonQ-Completes-Acquisition-of-ID-Quantique-Cementing-Leadership-in-Quantum-Networking-and-Secure-Communications/default.aspx", "asOf": "2025-12" },
-        { "title": "ID Quantique 公司介绍", "url": "https://en.wikipedia.org/wiki/ID_Quantique", "asOf": "2026-11" }
+        {
+          "title": "IonQ 完成收购 ID Quantique",
+          "url": "https://investors.ionq.com/news/news-details/2025/IonQ-Completes-Acquisition-of-ID-Quantique-Cementing-Leadership-in-Quantum-Networking-and-Secure-Communications/default.aspx",
+          "asOf": "2025-12"
+        },
+        {
+          "title": "ID Quantique 公司介绍",
+          "url": "https://en.wikipedia.org/wiki/ID_Quantique",
+          "asOf": "2026-11"
+        }
       ]
     },
     {
@@ -991,15 +2639,35 @@
       "role": "QKD 系统与量子网络",
       "strength": "以 QKD 系统与量子密钥管理平台切入欧美运营商与政府网络，英国设有 QKD 产线，参与伦敦/欧洲量子网络试验；是日本在量子通信商用化的代表厂商，强在系统工程与运营商客户资源。",
       "focus": "2025-2026 推进 QKD 平台在英欧的部署与量子安全网络集成，配合 NIST PQC 混合方案。",
-      "products": ["QKD 系统", "密钥管理平台"],
-      "metrics": [
-        { "label": "QKD 产线", "value": "英国（E）" },
-        { "label": "市场", "value": "欧洲 QKD 商用（E）" }
+      "products": [
+        "QKD 系统",
+        "密钥管理平台"
       ],
-      "nodes": ["qt-comm"],
+      "metrics": [
+        {
+          "label": "QKD 产线",
+          "value": "英国（E）"
+        },
+        {
+          "label": "市场",
+          "value": "欧洲 QKD 商用（E）"
+        }
+      ],
+      "nodes": [
+        "qt-comm",
+        "qt-qkd-device"
+      ],
       "sources": [
-        { "title": "东芝推出 QKD 平台业务", "url": "https://innovationhongkong.com/gallery/toshiba-launches-quantum-key-distribution-qkd-platforms-business/", "asOf": "2025-12" },
-        { "title": "东芝在英设厂推出全球 QKD 业务", "url": "https://www.eenewseurope.com/en/toshiba-launches-global-quantum-key-distribution-qkd-business-with-uk-factory/", "asOf": "2025-12" }
+        {
+          "title": "东芝推出 QKD 平台业务",
+          "url": "https://innovationhongkong.com/gallery/toshiba-launches-quantum-key-distribution-qkd-platforms-business/",
+          "asOf": "2025-12"
+        },
+        {
+          "title": "东芝在英设厂推出全球 QKD 业务",
+          "url": "https://www.eenewseurope.com/en/toshiba-launches-global-quantum-key-distribution-qkd-business-with-uk-factory/",
+          "asOf": "2025-12"
+        }
       ]
     },
     {
@@ -1014,14 +2682,31 @@
       "role": "量子通信设备与行业方案",
       "strength": "安徽量子通信产业带代表企业，提供 QKD 设备、量子安全应用与行业标准方案，参与国内量子通信网络与标准建设；2025-2026 参与世界标准日、运营商大会等生态活动，定位细分行业落地，强在标准与区域渠道。",
       "focus": "2025-2026 推进量子通信标准与运营商/行业客户合作，扩展量子安全应用。",
-      "products": ["QKD 设备", "量子安全应用"],
-      "metrics": [
-        { "label": "区域", "value": "中国安徽（E）" },
-        { "label": "定位", "value": "行业方案商（E）" }
+      "products": [
+        "QKD 设备",
+        "量子安全应用"
       ],
-      "nodes": ["qt-comm"],
+      "metrics": [
+        {
+          "label": "区域",
+          "value": "中国安徽（E）"
+        },
+        {
+          "label": "定位",
+          "value": "行业方案商（E）"
+        }
+      ],
+      "nodes": [
+        "qt-comm",
+        "qt-photonic-chip",
+        "qt-qkd-device"
+      ],
       "sources": [
-        { "title": "问天量子新闻动态", "url": "http://www.qasky.com/wentianliangzi/vip_doc/26917973_0_0_2.html", "asOf": "2026-05" }
+        {
+          "title": "问天量子新闻动态",
+          "url": "http://www.qasky.com/wentianliangzi/vip_doc/26917973_0_0_2.html",
+          "asOf": "2026-05"
+        }
       ]
     },
     {
@@ -1036,14 +2721,29 @@
       "role": "量子通信应用与金融 SaaS",
       "strength": "金融 IT 服务商，推出分布式量子 SaaS 平台与量子增强安全服务平台，将 QKD/量子加密嵌入银行与行业系统；偏应用与集成层，受益于金融量子安全试点，强在金融客户覆盖与系统集成能力。",
       "focus": "2025-2026 推广量子增强安全服务平台与分布式量子 SaaS，绑定金融/政务量子安全改造。",
-      "products": ["分布式量子 SaaS", "量子增强安全服务平台"],
-      "metrics": [
-        { "label": "定位", "value": "应用集成层（E）" },
-        { "label": "客户", "value": "金融/政务（E）" }
+      "products": [
+        "分布式量子 SaaS",
+        "量子增强安全服务平台"
       ],
-      "nodes": ["qt-comm"],
+      "metrics": [
+        {
+          "label": "定位",
+          "value": "应用集成层（E）"
+        },
+        {
+          "label": "客户",
+          "value": "金融/政务（E）"
+        }
+      ],
+      "nodes": [
+        "qt-comm"
+      ],
       "sources": [
-        { "title": "神州信息量子通信解决方案", "url": "https://www.dcits.com/product-and-solution/Quantum-Communication", "asOf": "2026-12" }
+        {
+          "title": "神州信息量子通信解决方案",
+          "url": "https://www.dcits.com/product-and-solution/Quantum-Communication",
+          "asOf": "2026-12"
+        }
       ]
     },
     {
@@ -1058,16 +2758,40 @@
       "role": "AI+量子安全与 PQC 平台",
       "strength": "Alphabet 分拆的量子技术公司，主打 AI 驱动的密码资产发现、PQC 迁移与量子传感，获美国空军等政府合同；2025 年融资/估值居 PQC 赛道前列（约 53 亿美元估值，E），强在“AI+密码敏捷性”软件平台。",
       "focus": "2025-2026 推进 AQ 安全平台（密码资产发现与 PQC 迁移）在政府、金融与关键基础设施落地。",
-      "products": ["AQ 安全平台", "PQC 迁移评估", "量子传感"],
-      "metrics": [
-        { "label": "估值", "value": "约 53 亿美元（2025E）" },
-        { "label": "客户", "value": "美国政府/国防（E）" }
+      "products": [
+        "AQ 安全平台",
+        "PQC 迁移评估",
+        "量子传感"
       ],
-      "nodes": ["qt-pqc"],
+      "metrics": [
+        {
+          "label": "估值",
+          "value": "约 53 亿美元（2025E）"
+        },
+        {
+          "label": "客户",
+          "value": "美国政府/国防（E）"
+        }
+      ],
+      "nodes": [
+        "qt-pqc"
+      ],
       "sources": [
-        { "title": "SandboxAQ 融资 3 亿美元、估值约 53 亿美元", "url": "https://aibusinessweekly.net/p/sandboxaq-300-million-quantum-ai-drug-discovery", "asOf": "2025-12" },
-        { "title": "SandboxAQ 获美国空军 PQC 合同", "url": "https://executivebiz.com/2022/11/sandboxaq-secures-air-force-post-quantum-cryptography-research-contract/", "asOf": "2022-11" },
-        { "title": "抗量子密码走向产业化", "url": "https://www.stcn.com/article/detail/4372205.html", "asOf": "2026-12" }
+        {
+          "title": "SandboxAQ 融资 3 亿美元、估值约 53 亿美元",
+          "url": "https://aibusinessweekly.net/p/sandboxaq-300-million-quantum-ai-drug-discovery",
+          "asOf": "2025-12"
+        },
+        {
+          "title": "SandboxAQ 获美国空军 PQC 合同",
+          "url": "https://executivebiz.com/2022/11/sandboxaq-secures-air-force-post-quantum-cryptography-research-contract/",
+          "asOf": "2022-11"
+        },
+        {
+          "title": "抗量子密码走向产业化",
+          "url": "https://www.stcn.com/article/detail/4372205.html",
+          "asOf": "2026-12"
+        }
       ]
     },
     {
@@ -1082,15 +2806,35 @@
       "role": "PQC 算法 IP 与迁移软件",
       "strength": "专注后量子密码 IP 与软件，提供 PQC 算法库、硬件安全 IP 与迁移工具，参与 NIST/欧盟标准与支付、物联网终端适配；2024-2025 完成 3,700 万美元 B 轮，是欧洲 PQC 独立代表，强在芯片 IP 与标准话语权。",
       "focus": "2025-2026 推进 PQC IP 在安全芯片、支付终端与通信设备的导入，配合 PCI PTS v7.0 等迁移节点。",
-      "products": ["PQC IP", "密码库", "迁移工具"],
-      "metrics": [
-        { "label": "B 轮", "value": "约 3,700 万美元（2024/2025）" },
-        { "label": "区域", "value": "欧洲（E）" }
+      "products": [
+        "PQC IP",
+        "密码库",
+        "迁移工具"
       ],
-      "nodes": ["qt-pqc"],
+      "metrics": [
+        {
+          "label": "B 轮",
+          "value": "约 3,700 万美元（2024/2025）"
+        },
+        {
+          "label": "区域",
+          "value": "欧洲（E）"
+        }
+      ],
+      "nodes": [
+        "qt-pqc"
+      ],
       "sources": [
-        { "title": "PQShield 完成 3,700 万美元 B 轮", "url": "https://www.pulse2.com/pqshield-cybersecurity-company-closes-37-million-in-series-b-funding/", "asOf": "2025-12" },
-        { "title": "PQShield 融资 3,700 万美元", "url": "https://www.verdict.co.uk/cryptography-solutions-company-pqshield-funding/", "asOf": "2025-12" }
+        {
+          "title": "PQShield 完成 3,700 万美元 B 轮",
+          "url": "https://www.pulse2.com/pqshield-cybersecurity-company-closes-37-million-in-series-b-funding/",
+          "asOf": "2025-12"
+        },
+        {
+          "title": "PQShield 融资 3,700 万美元",
+          "url": "https://www.verdict.co.uk/cryptography-solutions-company-pqshield-funding/",
+          "asOf": "2025-12"
+        }
       ]
     },
     {
@@ -1105,16 +2849,42 @@
       "role": "密码基础设施与 PQC 迁移",
       "strength": "欧洲防务与数字安全巨头，旗下 Thales TCT 把 NIST PQC 算法分阶段导入 HSM、PKI、加密平台与支付安全产品，2025-2026 扩展全产品线 PQC 支持；强在政企与国防客户基础、全球合规资质。",
       "focus": "2025-2026 按阶段在加密平台与 HSM 全线支持 NIST PQC 算法，服务金融、政府与关键基础设施迁移。",
-      "products": ["HSM", "加密平台", "PKI", "量子安全方案"],
-      "metrics": [
-        { "label": "PQC 计划", "value": "2025-2026 全产品线导入（公司）" },
-        { "label": "客户", "value": "政企/国防（E）" }
+      "products": [
+        "HSM",
+        "加密平台",
+        "PKI",
+        "量子安全方案"
       ],
-      "nodes": ["qt-pqc"],
+      "metrics": [
+        {
+          "label": "PQC 计划",
+          "value": "2025-2026 全产品线导入（公司）"
+        },
+        {
+          "label": "客户",
+          "value": "政企/国防（E）"
+        }
+      ],
+      "nodes": [
+        "qt-pqc",
+        "qt-pqc-chip"
+      ],
       "sources": [
-        { "title": "Thales TCT PQC 分阶段实施说明", "url": "https://www.thalestct.com/wp-content/uploads/2025/05/thales-tct-pqc-implementation-sb-5-27-25.pdf", "asOf": "2025-05" },
-        { "title": "Thales 后量子密码敏捷性", "url": "https://cpl.thalesgroup.com/encryption/post-quantum-crypto-agility", "asOf": "2025-12" },
-        { "title": "Thales 构建 AI 与后量子时代的密码安全", "url": "https://www.afp.com/en/external-communications/thales-builds-cryptographic-security-age-ai-and-post-quantum-computing", "asOf": "2025-12" }
+        {
+          "title": "Thales TCT PQC 分阶段实施说明",
+          "url": "https://www.thalestct.com/wp-content/uploads/2025/05/thales-tct-pqc-implementation-sb-5-27-25.pdf",
+          "asOf": "2025-05"
+        },
+        {
+          "title": "Thales 后量子密码敏捷性",
+          "url": "https://cpl.thalesgroup.com/encryption/post-quantum-crypto-agility",
+          "asOf": "2025-12"
+        },
+        {
+          "title": "Thales 构建 AI 与后量子时代的密码安全",
+          "url": "https://www.afp.com/en/external-communications/thales-builds-cryptographic-security-age-ai-and-post-quantum-computing",
+          "asOf": "2025-12"
+        }
       ]
     },
     {
@@ -1129,15 +2899,36 @@
       "role": "商用密码基础设施与 PQC 迁移平台",
       "strength": "国内密码基础设施厂商，2026-06 发布抗量子密码资产治理与迁移平台 SecQuan，构建“发现-评估-规划-执行-验证”闭环，金融试点加速；强在商用密码产品线（HSM/密码机）与合规客户。",
       "focus": "2026-06 在中国国际金融展发布 SecQuan 抗量子密码资产治理与迁移平台，推进金融机构试点。",
-      "products": ["SecQuan 抗量子迁移平台", "密码机", "HSM"],
-      "metrics": [
-        { "label": "PQC 平台", "value": "SecQuan（2026-06）" },
-        { "label": "客户", "value": "金融机构试点（E）" }
+      "products": [
+        "SecQuan 抗量子迁移平台",
+        "密码机",
+        "HSM"
       ],
-      "nodes": ["qt-pqc"],
+      "metrics": [
+        {
+          "label": "PQC 平台",
+          "value": "SecQuan（2026-06）"
+        },
+        {
+          "label": "客户",
+          "value": "金融机构试点（E）"
+        }
+      ],
+      "nodes": [
+        "qt-pqc",
+        "qt-pqc-chip"
+      ],
       "sources": [
-        { "title": "三未信安发布 SECQUAN 抗量子密码平台", "url": "https://quoteimg.cfi.cn/ybdata.aspx?id=20260626000116", "asOf": "2026-06" },
-        { "title": "三未信安公司介绍", "url": "https://www.sisdistribution.com.hk/en/products.php?id=142&pid=57", "asOf": "2026-09" }
+        {
+          "title": "三未信安发布 SECQUAN 抗量子密码平台",
+          "url": "https://quoteimg.cfi.cn/ybdata.aspx?id=20260626000116",
+          "asOf": "2026-06"
+        },
+        {
+          "title": "三未信安公司介绍",
+          "url": "https://www.sisdistribution.com.hk/en/products.php?id=142&pid=57",
+          "asOf": "2026-09"
+        }
       ]
     },
     {
@@ -1152,15 +2943,35 @@
       "role": "PKI 与应用安全，PQC 迁移",
       "strength": "国内早期 PKI 技术厂商，应用安全产品覆盖金融、政务；公司明确产品不涉量子通信，但积极推进后量子密码算法研究、迁移与行业试点，是 PQC 软件迁移层受益者，强在 PKI 体系与金融客户。",
       "focus": "2025-2026 推进后量子密码算法研究、迁移与金融/政务试点，结合 PKI 体系升级。",
-      "products": ["PKI", "应用安全网关", "PQC 迁移方案"],
-      "metrics": [
-        { "label": "成立", "value": "1998" },
-        { "label": "PQC 定位", "value": "算法研究/迁移（公司口径）" }
+      "products": [
+        "PKI",
+        "应用安全网关",
+        "PQC 迁移方案"
       ],
-      "nodes": ["qt-pqc"],
+      "metrics": [
+        {
+          "label": "成立",
+          "value": "1998"
+        },
+        {
+          "label": "PQC 定位",
+          "value": "算法研究/迁移（公司口径）"
+        }
+      ],
+      "nodes": [
+        "qt-pqc"
+      ],
       "sources": [
-        { "title": "信安世纪官网", "url": "https://www.infosec.com.cn/", "asOf": "2026-12" },
-        { "title": "信安世纪：积极推进后量子密码算法研究、迁移", "url": "http://stock.stockstar.com/QA/companyto_1402356.html", "asOf": "2025-12" }
+        {
+          "title": "信安世纪官网",
+          "url": "https://www.infosec.com.cn/",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "信安世纪：积极推进后量子密码算法研究、迁移",
+          "url": "http://stock.stockstar.com/QA/companyto_1402356.html",
+          "asOf": "2025-12"
+        }
       ]
     },
     {
@@ -1175,15 +2986,36 @@
       "role": "PKI 与抗量子密码迁移",
       "strength": "国内 PKI/数字证书厂商，在银河证券抗量子试点中部署“PQC+SSL VPN”混合安全传输，构建后量子 PKI 体系，实现传统密码平滑迁移；强在金融、政务证书与密码应用改造，走“混合过渡”路线。",
       "focus": "2025-2026 以“PQC+SSL VPN”混合模式推进证券、金融后量子 PKI 与安全传输试点。",
-      "products": ["后量子 PKI", "PQC+SSL VPN", "数字证书系统"],
-      "metrics": [
-        { "label": "试点", "value": "银河证券抗量子试点（2025E）" },
-        { "label": "路线", "value": "PQC+SSL VPN 混合（E）" }
+      "products": [
+        "后量子 PKI",
+        "PQC+SSL VPN",
+        "数字证书系统"
       ],
-      "nodes": ["qt-pqc"],
+      "metrics": [
+        {
+          "label": "试点",
+          "value": "银河证券抗量子试点（2025E）"
+        },
+        {
+          "label": "路线",
+          "value": "PQC+SSL VPN 混合（E）"
+        }
+      ],
+      "nodes": [
+        "qt-pqc",
+        "qt-pqc-chip"
+      ],
       "sources": [
-        { "title": "格尔软件后量子 PKI 与混合传输试点", "url": "https://www.koal.com/news?id=6811848a73ef53042686a3bb", "asOf": "2025-12" },
-        { "title": "抗量子密码走向产业化", "url": "https://www.stcn.com/article/detail/4372205.html", "asOf": "2026-12" }
+        {
+          "title": "格尔软件后量子 PKI 与混合传输试点",
+          "url": "https://www.koal.com/news?id=6811848a73ef53042686a3bb",
+          "asOf": "2025-12"
+        },
+        {
+          "title": "抗量子密码走向产业化",
+          "url": "https://www.stcn.com/article/detail/4372205.html",
+          "asOf": "2026-12"
+        }
       ]
     },
     {
@@ -1198,15 +3030,38 @@
       "role": "量子精密测量与高端科学仪器",
       "strength": "中科大系量子精密测量企业，覆盖电子顺磁共振、钻石 NV、量子传感与高端科学仪器，具备量子传感器全链条自研能力；2026-08-11 科创板上市（688828），首日市值一度约 440 亿元，是国产量子测量仪器龙头。",
       "focus": "2026-08 科创板上市；2025-2026 扩大量子精密测量仪器、量子传感与高端科学仪器国产替代。",
-      "products": ["电子顺磁共振谱仪", "量子传感/测量仪器", "钻石 NV 传感"],
-      "metrics": [
-        { "label": "上市", "value": "2026-08-11 科创板" },
-        { "label": "首日市值", "value": "约 440 亿元（2026-08）" }
+      "products": [
+        "电子顺磁共振谱仪",
+        "量子传感/测量仪器",
+        "钻石 NV 传感"
       ],
-      "nodes": ["qt-sensor"],
+      "metrics": [
+        {
+          "label": "上市",
+          "value": "2026-08-11 科创板"
+        },
+        {
+          "label": "首日市值",
+          "value": "约 440 亿元（2026-08）"
+        }
+      ],
+      "nodes": [
+        "qt-cryo",
+        "qt-sensor",
+        "qt-control",
+        "qt-atomic"
+      ],
       "sources": [
-        { "title": "国仪量子登陆科创板", "url": "https://www.laoyaoba.com/n/1080480", "asOf": "2026-08" },
-        { "title": "国仪量子官网", "url": "https://ciqtek.com/contact.html", "asOf": "2026-10" }
+        {
+          "title": "国仪量子登陆科创板",
+          "url": "https://www.laoyaoba.com/n/1080480",
+          "asOf": "2026-08"
+        },
+        {
+          "title": "国仪量子官网",
+          "url": "https://ciqtek.com/contact.html",
+          "asOf": "2026-10"
+        }
       ]
     },
     {
@@ -1221,15 +3076,36 @@
       "role": "时间频率与原子钟",
       "strength": "国内时间频率龙头，产品含铷/铯原子钟、时频同步系统与北斗应用，承担小型化铯原子钟等国家重大科学仪器专项；同时布局原子陀螺仪、磁力仪等量子精密测量技术，是量子传感“时间基准”主线代表。",
       "focus": "2025-2026 推进小型化原子钟、时频同步与原子陀螺/磁力仪等量子精密测量预研。",
-      "products": ["铷原子钟", "铯原子钟", "时频同步系统"],
-      "metrics": [
-        { "label": "定位", "value": "国内时频龙头（E）" },
-        { "label": "新方向", "value": "原子陀螺/磁力仪预研（2025）" }
+      "products": [
+        "铷原子钟",
+        "铯原子钟",
+        "时频同步系统"
       ],
-      "nodes": ["qt-sensor"],
+      "metrics": [
+        {
+          "label": "定位",
+          "value": "国内时频龙头（E）"
+        },
+        {
+          "label": "新方向",
+          "value": "原子陀螺/磁力仪预研（2025）"
+        }
+      ],
+      "nodes": [
+        "qt-sensor",
+        "qt-atomic"
+      ],
       "sources": [
-        { "title": "天奥电子小型化铯原子钟技术", "url": "https://www.beidou.org/exhibitordetail_205.html", "asOf": "2025-12" },
-        { "title": "天奥电子：开展原子陀螺仪、磁力仪等研究", "url": "https://m.cls.cn/detail/612556", "asOf": "2025-11" }
+        {
+          "title": "天奥电子小型化铯原子钟技术",
+          "url": "https://www.beidou.org/exhibitordetail_205.html",
+          "asOf": "2025-12"
+        },
+        {
+          "title": "天奥电子：开展原子陀螺仪、磁力仪等研究",
+          "url": "https://m.cls.cn/detail/612556",
+          "asOf": "2025-11"
+        }
       ]
     },
     {
@@ -1244,15 +3120,36 @@
       "role": "中性原子计算与量子时钟传感",
       "strength": "中性原子平台企业，业务横跨中性原子量子计算与量子时钟/传感（Tiqker 光钟等），2026 年给出约 4,000 万美元营收指引，走“计算+传感”双轮；获多轮政府与国防订单，商业化节奏领先于纯计算公司。",
       "focus": "2025-2026 推进中性原子计算与光钟传感商业化，2026 年营收指引约 4,000 万美元。",
-      "products": ["中性原子 QPU", "Tiqker 光钟", "量子传感"],
-      "metrics": [
-        { "label": "2026 营收指引", "value": "约 4,000 万美元（2026）" },
-        { "label": "路线", "value": "中性原子+光钟（E）" }
+      "products": [
+        "中性原子 QPU",
+        "Tiqker 光钟",
+        "量子传感"
       ],
-      "nodes": ["qt-sensor"],
+      "metrics": [
+        {
+          "label": "2026 营收指引",
+          "value": "约 4,000 万美元（2026）"
+        },
+        {
+          "label": "路线",
+          "value": "中性原子+光钟（E）"
+        }
+      ],
+      "nodes": [
+        "qt-sensor",
+        "qt-atomic"
+      ],
       "sources": [
-        { "title": "Infleqtion 公布 2026 年 4,000 万美元营收指引", "url": "https://investor.wedbush.com/wedbush/article/bizwire-2026-4-8-infleqtion-announces-2026-revenue-guidance-of-40-million", "asOf": "2026-04" },
-        { "title": "Infleqtion 公司介绍", "url": "https://quantum-brief.com/companies/infleqtion", "asOf": "2026-10" }
+        {
+          "title": "Infleqtion 公布 2026 年 4,000 万美元营收指引",
+          "url": "https://investor.wedbush.com/wedbush/article/bizwire-2026-4-8-infleqtion-announces-2026-revenue-guidance-of-40-million",
+          "asOf": "2026-04"
+        },
+        {
+          "title": "Infleqtion 公司介绍",
+          "url": "https://quantum-brief.com/companies/infleqtion",
+          "asOf": "2026-10"
+        }
       ]
     },
     {
@@ -1267,14 +3164,31 @@
       "role": "冷原子量子传感与惯导",
       "strength": "由 iXblue 与 ECA Group 合并，冷原子量子传感（原子陀螺、重力仪、磁力仪）与惯性导航、光子学结合，服务国防、海事与测绘；强在工程化与抗环境干扰，是欧洲量子传感代表，技术偏“量子惯导”。",
       "focus": "2025-2026 推广冷原子量子惯导与重力测量在国防、海事场景的验证与量产。",
-      "products": ["冷原子陀螺", "量子重力仪", "磁力仪"],
-      "metrics": [
-        { "label": "区域", "value": "欧洲/法国（E）" },
-        { "label": "场景", "value": "国防/海事惯导（E）" }
+      "products": [
+        "冷原子陀螺",
+        "量子重力仪",
+        "磁力仪"
       ],
-      "nodes": ["qt-sensor"],
+      "metrics": [
+        {
+          "label": "区域",
+          "value": "欧洲/法国（E）"
+        },
+        {
+          "label": "场景",
+          "value": "国防/海事惯导（E）"
+        }
+      ],
+      "nodes": [
+        "qt-sensor",
+        "qt-atomic"
+      ],
       "sources": [
-        { "title": "Exail 冷原子量子传感", "url": "https://www.exail.com/photonics/quantum", "asOf": "2026-12" }
+        {
+          "title": "Exail 冷原子量子传感",
+          "url": "https://www.exail.com/photonics/quantum",
+          "asOf": "2026-12"
+        }
       ]
     },
     {
@@ -1289,14 +3203,1026 @@
       "role": "冷原子惯导与原子钟国防供应商",
       "strength": "斯坦福 Kasevich 团队分拆，做冷原子量子惯性传感（加速度计/陀螺）与原子钟，服务美国国防与导航 PNT 替代需求；体量小、客户以政府/国防为主，属前沿观察标的，技术指标居行业前列。",
       "focus": "2025-2026 推进无 GPS 环境冷原子惯导与便携原子钟在国防平台的验证。",
-      "products": ["冷原子加速度计", "冷原子陀螺", "原子钟"],
-      "metrics": [
-        { "label": "客户", "value": "美国国防/政府（E）" },
-        { "label": "成立", "value": "2004" }
+      "products": [
+        "冷原子加速度计",
+        "冷原子陀螺",
+        "原子钟"
       ],
-      "nodes": ["qt-sensor"],
+      "metrics": [
+        {
+          "label": "客户",
+          "value": "美国国防/政府（E）"
+        },
+        {
+          "label": "成立",
+          "value": "2004"
+        }
+      ],
+      "nodes": [
+        "qt-sensor"
+      ],
       "sources": [
-        { "title": "AOSense 公司介绍", "url": "https://aosense.com/about/", "asOf": "2026-12" }
+        {
+          "title": "AOSense 公司介绍",
+          "url": "https://aosense.com/about/",
+          "asOf": "2026-12"
+        }
+      ]
+    },
+    {
+      "id": "co-cryomech",
+      "name": "Cryomech",
+      "nameEn": "Cryomech",
+      "ticker": "",
+      "exchange": "未上市（Bluefors 旗下）",
+      "hq": "美国 纽约州锡拉丘兹",
+      "founded": "1963",
+      "website": "https://bluefors.com",
+      "role": "脉冲管制冷机与稀释制冷机冷头先驱",
+      "strength": "1963 年由 William Gifford 在锡拉丘兹创立，脉冲管制冷机（PT）与氦液化器技术先驱，为稀释制冷机与超导磁体提供无液氦冷源；2022 年被 Bluefors 收购后作为独立制冷机品牌运营，覆盖量子计算、航天与医疗低温，强在冷头可靠性与批量交付。",
+      "focus": "并入 Bluefors 后承担液氦制冷机与稀释制冷机冷头平台，2025-2026 支撑大冷量机型扩产与供应链整合。",
+      "products": [
+        "PT 系列脉冲管制冷机",
+        "氦液化器",
+        "稀释制冷机冷头"
+      ],
+      "metrics": [
+        {
+          "label": "成立",
+          "value": "1963"
+        },
+        {
+          "label": "归属",
+          "value": "Bluefors（2022 并入）"
+        }
+      ],
+      "nodes": [
+        "qt-cryo"
+      ],
+      "sources": [
+        {
+          "title": "Bluefors 完成收购 Cryomech",
+          "url": "https://bluefors.com/press-releases/bluefors-closes-the-acquisition-of-cryomech/",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "Bluefors：Cryomech 六十年制冷机发展史",
+          "url": "https://bluefors.com/stories/gifford-day-celebrating-over-60-years-of-cryomech-cryocooler-development/",
+          "asOf": "2026-12"
+        }
+      ]
+    },
+    {
+      "id": "co-fullcryo",
+      "name": "中科富海",
+      "nameEn": "Fullcryo",
+      "ticker": "",
+      "exchange": "未上市",
+      "hq": "中国 北京",
+      "founded": "2016",
+      "website": "https://www.fullcryo.com",
+      "role": "大型氢氦低温装备与稀释制冷机国产厂商",
+      "strength": "依托中科院理化所低温技术积淀，2016 年 8 月成立于北京，掌握 20K-2K 氢氦温区制冷、透平膨胀机、高真空绝热冷箱等核心技术，产品覆盖氢液化、LNG-BOG 提氦与量子计算低温装备；干式稀释制冷机与大型氦制冷机进入国内实验室与光源装置，是国产低温装备代表。",
+      "focus": "2025-2026 推进量子计算用稀释制冷机与大型氦制冷装备产业化，支撑超导量子计算低温设备国产替代。",
+      "products": [
+        "干式稀释制冷机",
+        "大型氦制冷机",
+        "氢液化装备"
+      ],
+      "metrics": [
+        {
+          "label": "成立",
+          "value": "2016-08，北京"
+        },
+        {
+          "label": "技术",
+          "value": "20K-2K 氢氦温区制冷（E）"
+        }
+      ],
+      "nodes": [
+        "qt-cryo"
+      ],
+      "sources": [
+        {
+          "title": "中科富海官网",
+          "url": "https://www.fullcryo.com/",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "新华社：中科富海在-271℃赛道上跑出中国加速度",
+          "url": "http://www.news.cn/liangzi/20250626/a817d345e5844255a674a4446be517bf/c.html",
+          "asOf": "2025-06"
+        },
+        {
+          "title": "中科富海：寒渊探量，解锁量子科技的低温密钥",
+          "url": "https://www.igex.org.cn/view/index/1202/news.html",
+          "asOf": "2025-12"
+        }
+      ]
+    },
+    {
+      "id": "co-ferrotec",
+      "name": "Ferrotec",
+      "nameEn": "Ferrotec Holdings",
+      "ticker": "6890.T",
+      "exchange": "TSE",
+      "hq": "日本 东京",
+      "founded": "1980",
+      "website": "https://www.ferrotec.com",
+      "role": "热电温控与半导体设备部件供应商",
+      "strength": "以磁性流体密封、热电制冷（Peltier）模组与半导体/石英部件起家，热解决方案业务提供高精度温控模组，服务光学、半导体与低温设备配套；在量子低温工程中作为热电温控与真空/腔体部件供应商，与稀释制冷机大厂形成部件级互补，强在批量制造与成本控制。",
+      "focus": "2025-2026 扩展热电温控模组在量子与半导体设备中的应用，推进高精度温控部件配套。",
+      "products": [
+        "热电制冷模组（Peltier）",
+        "温控系统",
+        "真空腔体部件"
+      ],
+      "metrics": [
+        {
+          "label": "成立",
+          "value": "1980"
+        },
+        {
+          "label": "温控精度",
+          "value": "约 ±0.01℃ 级模组（E）"
+        }
+      ],
+      "nodes": [
+        "qt-cryo"
+      ],
+      "sources": [
+        {
+          "title": "Ferrotec：热电模块与热管理方案",
+          "url": "https://www.ferrotec.com/products-technologies/thermoelectric-modules/",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "Ferrotec Thermal：Peltier 温控方案",
+          "url": "https://thermal.ferrotec.com/",
+          "asOf": "2026-12"
+        }
+      ]
+    },
+    {
+      "id": "co-zurich-instruments",
+      "name": "Zurich Instruments",
+      "nameEn": "Zurich Instruments",
+      "ticker": "",
+      "exchange": "未上市",
+      "hq": "瑞士 苏黎世",
+      "founded": "2008",
+      "website": "https://www.zhinst.com",
+      "role": "量子测控与锁相放大器高端仪器厂商",
+      "strength": "源自苏黎世联邦理工的低温测量与锁相放大技术团队，产品以低噪声、高带宽与实时数字信号处理见长；SHFQC+ 比特控制器把多通道微波脉冲发生、读出与反馈集成到单台仪器，客户覆盖超导、离子阱与中性原子实验室，是高端量子测控仪器的欧洲代表。",
+      "focus": "2025-2026 推出 SHFQC+ 等 8.5 GHz 比特控制器与多比特扩展方案，绑定欧洲与亚洲 QPU 实验室。",
+      "products": [
+        "SHFQC+ 比特控制器",
+        "UHFLI 锁相放大器",
+        "MFLI 低温测量"
+      ],
+      "metrics": [
+        {
+          "label": "SHFQC+",
+          "value": "8.5 GHz 比特控制器（2025）"
+        },
+        {
+          "label": "总部",
+          "value": "瑞士 苏黎世"
+        }
+      ],
+      "nodes": [
+        "qt-control"
+      ],
+      "sources": [
+        {
+          "title": "Zurich Instruments SHFQC+ 比特控制器",
+          "url": "https://www.zhinst.com/others/en/products/shfqc-qubit-controller/",
+          "asOf": "2026-12"
+        }
+      ]
+    },
+    {
+      "id": "co-qblox",
+      "name": "Qblox",
+      "nameEn": "Qblox",
+      "ticker": "",
+      "exchange": "未上市",
+      "hq": "荷兰 代尔夫特",
+      "founded": "2019",
+      "website": "https://qblox.com",
+      "role": "模块化量子测控电子学厂商",
+      "strength": "由代尔夫特理工 QuTech 分拆，主打模块化、可扩展的量子测控栈（Cluster 控制架构、QRC 与 QSM 模块），以低噪声、低延迟与多比特同步见长；获 Quantonation 与 Invest-NL 领投的 A 轮融资，客户包括欧洲超导与自旋 QPU 团队。",
+      "focus": "2025-2026 推进 Cluster 系列模块化测控在百-千比特 QPU 的部署，扩展欧洲与亚洲客户。",
+      "products": [
+        "Cluster 测控架构",
+        "QRC/QSM 测控模块",
+        "量子控制软件"
+      ],
+      "metrics": [
+        {
+          "label": "成立",
+          "value": "2019（QuTech 分拆）"
+        },
+        {
+          "label": "融资",
+          "value": "A 轮（Quantonation/Invest-NL 领投）"
+        }
+      ],
+      "nodes": [
+        "qt-control"
+      ],
+      "sources": [
+        {
+          "title": "Qblox 完成 A 轮融资，推进量子测控栈",
+          "url": "https://qblox.com/newsroom/qblox-secures-series-a-funding-quantum-control-stack-development",
+          "asOf": "2026-12"
+        }
+      ]
+    },
+    {
+      "id": "co-seeqc",
+      "name": "SeeQC",
+      "nameEn": "SeeQC",
+      "ticker": "",
+      "exchange": "未上市",
+      "hq": "美国 纽约州 Elmsford",
+      "founded": "2018",
+      "website": "https://seeqc.com",
+      "role": "SFQ 低温数字控制芯片与系统厂商",
+      "strength": "以单磁通量子（SFQ）超导数字逻辑为核心，把比特控制与读出电路与量子芯片集成在同一低温平台，目标用数字化低温控制替代大量室温微波线缆；2026-03 宣称演示 mK 温区片上集成比特控制的量子计算机原型，属低温电子学路线的代表初创。",
+      "focus": "2025-2026 推进 SFQ 片上控制芯片与 QPU 集成原型，与超导量子计算厂商合作验证低温数字控制。",
+      "products": [
+        "SFQ 控制芯片",
+        "低温控制/读出平台",
+        "量子-经典接口芯片"
+      ],
+      "metrics": [
+        {
+          "label": "成立",
+          "value": "2018"
+        },
+        {
+          "label": "进展",
+          "value": "mK 片上集成比特控制原型（2026-03 公司发布）"
+        }
+      ],
+      "nodes": [
+        "qt-cryo-elec"
+      ],
+      "sources": [
+        {
+          "title": "SeeQC：SFQ 单磁通量子控制与量子电路同平台集成",
+          "url": "https://seeqc.com/technology",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "SEEQC 公布 mK 温区片上集成比特控制的量子计算机原型",
+          "url": "https://seeqc.com/resources/seeqc-reports-first-quantum-computer-with-integrated-qubit-control-on-a-chip-at-millikelvin-temperatures",
+          "asOf": "2026-03"
+        }
+      ]
+    },
+    {
+      "id": "co-imec",
+      "name": "微电子研究中心（imec）",
+      "nameEn": "imec",
+      "ticker": "",
+      "exchange": "研究机构",
+      "hq": "比利时 鲁汶",
+      "founded": "1984",
+      "website": "https://www.imec-int.com",
+      "role": "纳米电子与量子器件研发平台",
+      "strength": "全球领先的纳米电子与数字技术研发中心，拥有 300mm 中试线；在量子计算方向推进硅自旋量子比特 CMOS 工艺兼容、超导量子芯片与低温电子学（cryo-CMOS）集成，为量子芯片提供晶圆级工艺与器件表征平台，强在工艺生态与产学研联盟。",
+      "focus": "2025-2026 推进 300mm CMOS 硅自旋量子比特与超导量子芯片低温电子学集成，输出工艺平台与设计套件。",
+      "products": [
+        "300mm CMOS 量子工艺平台",
+        "cryo-CMOS 器件",
+        "硅自旋量子比特"
+      ],
+      "metrics": [
+        {
+          "label": "成立",
+          "value": "1984"
+        },
+        {
+          "label": "产线",
+          "value": "300mm 中试线（E）"
+        }
+      ],
+      "nodes": [
+        "qt-cryo-elec"
+      ],
+      "sources": [
+        {
+          "title": "imec：300mm CMOS 硅自旋与超导量子技术进展",
+          "url": "https://www.imec-int.com/en/articles/progress-upscaling-si-spin-and-superconducting-based-quantum-technologies",
+          "asOf": "2026-12"
+        }
+      ]
+    },
+    {
+      "id": "co-diraq",
+      "name": "Diraq",
+      "nameEn": "Diraq",
+      "ticker": "",
+      "exchange": "未上市",
+      "hq": "澳大利亚 悉尼",
+      "founded": "2022",
+      "website": "https://www.diraq.com",
+      "role": "硅自旋量子计算与低温 CMOS 控制",
+      "strength": "新南威尔士大学硅自旋量子比特团队分拆，聚焦硅基 CMOS 兼容量子比特与低温控制电子学；2025 年与 Emergence Quantum 展示可在近绝对零度运行的 cryo-CMOS 控制，路线与半导体工艺兼容，目标把控制电路与量子芯片共封装，属硅路线新兴代表。",
+      "focus": "2025-2026 推进低温 CMOS 控制芯片与硅自旋比特共集成，验证可扩展控制架构。",
+      "products": [
+        "硅自旋量子比特",
+        "cryo-CMOS 控制芯片",
+        "量子芯片设计平台"
+      ],
+      "metrics": [
+        {
+          "label": "成立",
+          "value": "2022"
+        },
+        {
+          "label": "进展",
+          "value": "cryo-CMOS 低温控制演示（2025）"
+        }
+      ],
+      "nodes": [
+        "qt-cryo-elec"
+      ],
+      "sources": [
+        {
+          "title": "Diraq：低温量子计算控制合作进展",
+          "url": "https://www.diraq.com/newsdesk/blog-post-title-one-sfk9t-72msg-t48e9-4lpks-8n2x6-kygnl",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "The Quantum Insider：Diraq 与 Emergence Quantum 低温 CMOS 控制",
+          "url": "https://thequantuminsider.com/2025/06/25/quantum-partnership-yields-scalable-control-for-future-computers/",
+          "asOf": "2025-06"
+        }
+      ]
+    },
+    {
+      "id": "co-intel",
+      "name": "英特尔",
+      "nameEn": "Intel",
+      "ticker": "INTC",
+      "exchange": "NASDAQ",
+      "hq": "美国 加州圣克拉拉",
+      "founded": "1968",
+      "website": "https://www.intel.com",
+      "role": "半导体 IDM 与低温量子控制芯片探索者",
+      "strength": "以硅工艺与大规模制造见长，2019-2020 年推出 Horse Ridge 系列低温量子控制芯片，把频率控制与脉冲生成集成到 mK 温区可运行的 SoC，并利用 300mm 产线探索硅自旋量子比特；虽非量子整机厂商，但在低温 CMOS 控制方向提供工艺与芯片设计参照。",
+      "focus": "2025-2026 持续迭代 Horse Ridge 低温控制与硅自旋量子比特工艺，探索晶圆厂量子器件代工。",
+      "products": [
+        "Horse Ridge II 低温控制芯片",
+        "300mm 硅自旋量子比特工艺"
+      ],
+      "metrics": [
+        {
+          "label": "Horse Ridge II",
+          "value": "第二代低温控制芯片（2020 发布）"
+        },
+        {
+          "label": "制程",
+          "value": "300mm 硅工艺（E）"
+        }
+      ],
+      "nodes": [
+        "qt-cryo-elec"
+      ],
+      "sources": [
+        {
+          "title": "Intel 发布第二代 Horse Ridge 低温量子控制芯片",
+          "url": "https://www.intc.com/news-events/press-releases/detail/1429/intel-debuts-2nd-gen-horse-ridge-cryogenic-quantum-control",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "Wikipedia：Horse Ridge 低温控制芯片",
+          "url": "https://en.wikipedia.org/wiki/Horse_Ridge_(chip)",
+          "asOf": "2026-12"
+        }
+      ]
+    },
+    {
+      "id": "co-quantum-innovation-institute",
+      "name": "量子创新研究院",
+      "nameEn": "Quantum Innovation Institute (CAS)",
+      "ticker": "",
+      "exchange": "研究机构",
+      "hq": "中国 安徽合肥",
+      "founded": "2017",
+      "website": "https://www.kicchina.org",
+      "role": "祖冲之系列超导量子芯片研发机构",
+      "strength": "中国科学院量子信息与量子科技创新研究院（合肥国家实验室），依托中国科大，院长潘建伟，主导“祖冲之”系列超导量子计算原型机研发；2025 年祖冲之三号实现 105 数据比特、182 耦合比特，并推动光量子与量子通信研究，是中国量子科技国家战略力量。",
+      "focus": "2025-2026 推进祖冲之系列超导芯片比特数与保真度提升，协同国盾量子等开展产业化转化。",
+      "products": [
+        "祖冲之三号 105 比特芯片",
+        "超导量子芯片工艺线"
+      ],
+      "metrics": [
+        {
+          "label": "祖冲之三号",
+          "value": "105 数据比特、182 耦合比特（2025-03）"
+        },
+        {
+          "label": "成立",
+          "value": "2017"
+        }
+      ],
+      "nodes": [
+        "qt-qubit-chip"
+      ],
+      "sources": [
+        {
+          "title": "中科院：“祖冲之三号”创造新纪录",
+          "url": "https://www.cas.cn/yw/202503/t20250304_5048593.shtml",
+          "asOf": "2025-03"
+        },
+        {
+          "title": "中国科学院量子信息与量子科技创新研究院简介",
+          "url": "https://www.kicchina.org/index.php?m=content&c=index&a=show&catid=227&id=1045",
+          "asOf": "2026-12"
+        }
+      ]
+    },
+    {
+      "id": "co-aqt",
+      "name": "Alpine Quantum Technologies",
+      "nameEn": "Alpine Quantum Technologies (AQT)",
+      "ticker": "",
+      "exchange": "未上市",
+      "hq": "奥地利 因斯布鲁克",
+      "founded": "2018",
+      "website": "https://www.aqt.eu",
+      "role": "欧洲离子阱量子计算整机厂商",
+      "strength": "因斯布鲁克大学离子阱团队分拆，做基于高保真离子阱的量子计算整机与云接入，客户覆盖欧洲科研与政府项目；2025 年获欧洲招标约 1,228 万欧元离子阱量子计算机订单，强在离子阱真空/光学系统集成与欧洲公共采购渠道，是欧洲离子阱路线代表。",
+      "focus": "2025-2026 交付欧洲招标的离子阱整机并推进离子阱模块化与云端接入。",
+      "products": [
+        "离子阱量子计算机",
+        "离子阱 QPU",
+        "量子计算云服务"
+      ],
+      "metrics": [
+        {
+          "label": "欧洲订单",
+          "value": "约 1,228 万欧元（2025）"
+        },
+        {
+          "label": "成立",
+          "value": "2018"
+        }
+      ],
+      "nodes": [
+        "qt-ion-trap"
+      ],
+      "sources": [
+        {
+          "title": "AQT 新闻：欧洲离子阱量子计算机招标与公司动态",
+          "url": "https://www.aqt.eu/press/",
+          "asOf": "2025-08"
+        }
+      ]
+    },
+    {
+      "id": "co-qike-quantum",
+      "name": "启科量子",
+      "nameEn": "Qudoor",
+      "ticker": "",
+      "exchange": "未上市",
+      "hq": "中国 北京",
+      "founded": "2019",
+      "website": "https://www.qudoor.com",
+      "role": "亚洲首家离子阱量子计算公司",
+      "strength": "2019 年成立于北京，定位亚洲首家离子阱量子计算公司，同时布局量子网络；自研 ARTIQ 架构量子测控系统、低温离子阱模块化封装与离子阱整机，2023 年发布国内首台模块化离子阱量子计算工程机，强在测控系统与整机工程化集成。",
+      "focus": "2025-2026 推进模块化离子阱工程机与分布式离子阱量子网络方案，拓展行业与科研客户。",
+      "products": [
+        "模块化离子阱量子计算机",
+        "ARTIQ 架构测控系统",
+        "离子阱模块化封装"
+      ],
+      "metrics": [
+        {
+          "label": "成立",
+          "value": "2019"
+        },
+        {
+          "label": "工程机",
+          "value": "国内首台模块化离子阱工程机（2023-04）"
+        }
+      ],
+      "nodes": [
+        "qt-ion-trap"
+      ],
+      "sources": [
+        {
+          "title": "启科量子公司介绍",
+          "url": "https://www.qudoor.com/index.php?c=category&id=21",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "启科量子发布国内首台模块化离子阱量子计算工程机",
+          "url": "https://kw.beijing.gov.cn/xwdt/kcyx/xwdtyqqy/202304/t20230414_3821192.html",
+          "asOf": "2023-04"
+        }
+      ]
+    },
+    {
+      "id": "co-toptica",
+      "name": "TOPTICA Photonics",
+      "nameEn": "TOPTICA Photonics",
+      "ticker": "",
+      "exchange": "未上市",
+      "hq": "德国 慕尼黑",
+      "founded": "1998",
+      "website": "https://www.toptica.com",
+      "role": "窄线宽激光器与量子光学光源厂商",
+      "strength": "德国半导体激光与光学系统厂商，产品覆盖窄线宽激光器、光频梳、太赫兹与量子光学光源，面向量子计算/光钟提供超稳时钟激光系统与多波长扩展方案；强在激光稳频、频率梳与系统集成，客户为离子阱、中性原子与光钟实验室，是量子“光引擎”核心供应商。",
+      "focus": "2025-2026 推进量子计算用窄线宽/时钟激光器与模块化光学系统，扩展离子阱与中性原子客户。",
+      "products": [
+        "窄线宽激光器",
+        "时钟激光系统",
+        "光频梳"
+      ],
+      "metrics": [
+        {
+          "label": "成立",
+          "value": "1998"
+        },
+        {
+          "label": "时钟激光",
+          "value": "超稳时钟激光系统（2025-2026）"
+        }
+      ],
+      "nodes": [
+        "qt-laser"
+      ],
+      "sources": [
+        {
+          "title": "TOPTICA 官网",
+          "url": "https://www.toptica.com/",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "TOPTICA 量子计算用时钟激光系统",
+          "url": "https://www.photonics.com/Products/Clock-Laser-for-Quantum-Computing/pr70796",
+          "asOf": "2026-12"
+        }
+      ]
+    },
+    {
+      "id": "co-ipg-photonics",
+      "name": "IPG Photonics",
+      "nameEn": "IPG Photonics",
+      "ticker": "IPGP",
+      "exchange": "NASDAQ",
+      "hq": "美国 马萨诸塞州 Oxford",
+      "founded": "1990",
+      "website": "https://www.ipgphotonics.com",
+      "role": "高功率光纤激光器龙头",
+      "strength": "全球高功率光纤激光器龙头，垂直整合半导体泵浦源、光纤与激光模块制造，产品覆盖工业、医疗与科研；在量子方向提供单频/窄线宽光纤激光与倍频光源，用于离子阱冷却、光镊与量子传感，强在功率、效率与规模化制造。",
+      "focus": "2025-2026 在 Photonics West 等展会推广量子计算与科研用光纤激光方案，拓展高功率/窄线宽产品线。",
+      "products": [
+        "光纤激光器",
+        "窄线宽单频激光器",
+        "倍频光源"
+      ],
+      "metrics": [
+        {
+          "label": "成立",
+          "value": "1990"
+        },
+        {
+          "label": "总部",
+          "value": "美国 马萨诸塞州"
+        }
+      ],
+      "nodes": [
+        "qt-laser"
+      ],
+      "sources": [
+        {
+          "title": "IPG Photonics 在 Photonics West 2025 展示量子计算用光纤激光器",
+          "url": "https://investor.ipgphotonics.com/news/news-details/2025/IPG-Photonics-to-Showcase-Innovative-Fiber-Laser-Solutions-for-Micro-Machining-Cleaning-Scientific-and-Advanced-Applications-at-Photonics-West-2025/default.aspx",
+          "asOf": "2025-01"
+        }
+      ]
+    },
+    {
+      "id": "co-afr",
+      "name": "光库科技",
+      "nameEn": "Advanced Fiber Resources (Zhuhai)",
+      "ticker": "300620.SZ",
+      "exchange": "SZSE",
+      "hq": "中国 广东珠海",
+      "founded": "2000",
+      "website": "https://www.afrlaser.com",
+      "role": "光纤器件与薄膜铌酸锂光子芯片厂商",
+      "strength": "深交所上市，主营光纤阵列、光隔离器、光环行器与铌酸锂/薄膜铌酸锂电光调制器，收购 Lumentum 铌酸锂调制器产线并布局中国/意大利双研发中心；2025 年联合中山大学等研制薄膜铌酸锂光量子芯片，向光量子计算与 AI 数据中心高速互联延伸。",
+      "focus": "2025-2026 推进薄膜铌酸锂调制器与光量子芯片量产，2025 年营收约 14.74 亿元（+47.56%）。",
+      "products": [
+        "薄膜铌酸锂调制器",
+        "光纤阵列/隔离器",
+        "光量子芯片"
+      ],
+      "metrics": [
+        {
+          "label": "2025 营收",
+          "value": "约 14.74 亿元（+47.56%）"
+        },
+        {
+          "label": "上市",
+          "value": "300620.SZ"
+        }
+      ],
+      "nodes": [
+        "qt-laser",
+        "qt-photonic-chip"
+      ],
+      "sources": [
+        {
+          "title": "光库科技官网：公司简介",
+          "url": "https://www.afrlaser.com/about.html",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "光库科技协同突破光量子芯片（薄膜铌酸锂）",
+          "url": "https://caifuhao.eastmoney.com/news/20251208101928461270630",
+          "asOf": "2025-12"
+        }
+      ]
+    },
+    {
+      "id": "co-coherent",
+      "name": "Coherent",
+      "nameEn": "Coherent Corp.",
+      "ticker": "COHR",
+      "exchange": "NYSE",
+      "hq": "美国 匹兹堡",
+      "founded": "1971",
+      "website": "https://www.coherent.com",
+      "role": "激光与光子学全栈龙头",
+      "strength": "全球激光与光子学龙头，产品覆盖半导体激光、光纤激光、光通信模块与量子级联激光器，OBIS 系列绿光激光等用于金刚石 NV 与室温量子计算；具备从材料、芯片到模块的垂直整合能力，在光量子与量子传感光源环节提供高稳定激光器，与 IPG、TOPTICA 形成互补。",
+      "focus": "2025-2026 推广量子计算/量子传感用激光器与光子学方案，同时服务 AI 数据中心光互联扩产。",
+      "products": [
+        "OBIS 系列激光器",
+        "光通信模块",
+        "量子级联激光器"
+      ],
+      "metrics": [
+        {
+          "label": "成立",
+          "value": "1971"
+        },
+        {
+          "label": "量子应用",
+          "value": "OBIS 绿光激光用于金刚石量子（E）"
+        }
+      ],
+      "nodes": [
+        "qt-laser"
+      ],
+      "sources": [
+        {
+          "title": "Coherent：量子技术激光与光子学方案",
+          "url": "https://www.coherent.com/datacenter-communications-applications/quantum",
+          "asOf": "2026-12"
+        }
+      ]
+    },
+    {
+      "id": "co-photon-spot",
+      "name": "Photon Spot",
+      "nameEn": "Photon Spot",
+      "ticker": "",
+      "exchange": "未上市",
+      "hq": "美国 加州 Monrovia",
+      "founded": "",
+      "website": "https://www.photonspot.com",
+      "role": "SNSPD 单光子探测系统专业厂商",
+      "strength": "专注超导纳米线单光子探测器（SNSPD）与低温探测系统的美国专业厂商，产品具备超低暗计数、sub-100ps 抖动与 >90% 探测效率，配套闭环制冷与读出电子学；服务量子光学、量子计算与深空通信科研客户，是 SNSPD 细分领域的代表厂商，与滨松等传统光电探测器厂形成差异化。",
+      "focus": "2025-2026 扩大多通道 SNSPD 系统交付与低温读出集成，服务光量子计算与量子通信客户。",
+      "products": [
+        "SNSPD 探测系统",
+        "低温读出电子学",
+        "单光子探测器"
+      ],
+      "metrics": [
+        {
+          "label": "探测效率",
+          "value": ">90%（公司产品页）"
+        },
+        {
+          "label": "时间抖动",
+          "value": "<100 ps（公司产品页）"
+        }
+      ],
+      "nodes": [
+        "qt-detector"
+      ],
+      "sources": [
+        {
+          "title": "Photon Spot：SNSPD 产品与指标",
+          "url": "https://www.photonspot.com/",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "Photon Spot：公司介绍",
+          "url": "https://www.photonspot.com/about",
+          "asOf": "2026-12"
+        }
+      ]
+    },
+    {
+      "id": "co-hamamatsu",
+      "name": "滨松光子",
+      "nameEn": "Hamamatsu Photonics",
+      "ticker": "6965.T",
+      "exchange": "TSE",
+      "hq": "日本 滨松市",
+      "founded": "1953",
+      "website": "https://www.hamamatsu.com",
+      "role": "光探测器与 SPAD/MPPC 龙头",
+      "strength": "全球光电探测器龙头，产品涵盖光电倍增管、SiPM/MPPC、SPAD 阵列与单光子探测模块，可提供与 ASIC 集成的定制探测器；在量子通信、激光雷达与生物荧光成像等单光子场景供货，强在器件物理、量产一致性与全链路光电解决方案。",
+      "focus": "2025-2026 推广 SPAD/SiPM 阵列与单光子探测模块在量子通信与传感中的应用。",
+      "products": [
+        "SPAD 阵列",
+        "MPPC/SiPM",
+        "单光子探测模块"
+      ],
+      "metrics": [
+        {
+          "label": "成立",
+          "value": "1953"
+        },
+        {
+          "label": "产品",
+          "value": "SPAD/MPPC 单光子探测（E）"
+        }
+      ],
+      "nodes": [
+        "qt-detector"
+      ],
+      "sources": [
+        {
+          "title": "滨松光子：SiPM (MPPC) / SPAD 单光子探测",
+          "url": "https://www.hamamatsu.com.cn/cn/zh-cn/product/optical-sensors/mppc.html",
+          "asOf": "2026-12"
+        }
+      ]
+    },
+    {
+      "id": "co-futong",
+      "name": "赋同量子",
+      "nameEn": "PHOTEC",
+      "ticker": "",
+      "exchange": "未上市",
+      "hq": "中国 上海",
+      "founded": "2016",
+      "website": "https://www.cnphotec.com",
+      "role": "国产 SNSPD 超导纳米线单光子探测器厂商",
+      "strength": "由中科院上海微系统所等投资于 2016 年成立，聚焦超导纳米线单光子探测器（SNSPD）与光子计数/时间关联系统，承接上海微系统所超导单光子探测技术产业化；产品服务量子通信、量子光学、激光雷达与深空通信，是国内 SNSPD 工程化代表。",
+      "focus": "2025-2026 推进多通道 SNSPD 系统与低温读出集成，支撑量子通信与光量子实验国产化。",
+      "products": [
+        "SNSPD 单光子探测器",
+        "光子计数系统",
+        "低温读出模块"
+      ],
+      "metrics": [
+        {
+          "label": "成立",
+          "value": "2016（上海微系统所等投资）"
+        },
+        {
+          "label": "技术",
+          "value": "超导纳米线单光子探测（E）"
+        }
+      ],
+      "nodes": [
+        "qt-detector"
+      ],
+      "sources": [
+        {
+          "title": "赋同量子：超导纳米线单光子探测器",
+          "url": "https://www.cnphotec.com/",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "中科院上海微系统所：超导单光子探测与赋同科技成立",
+          "url": "http://www.sim.cas.cn/kjjz2016/201609/t20160920_4665666.html",
+          "asOf": "2016-09"
+        }
+      ]
+    },
+    {
+      "id": "co-microsoft",
+      "name": "微软",
+      "nameEn": "Microsoft",
+      "ticker": "MSFT",
+      "exchange": "NASDAQ",
+      "hq": "美国 雷德蒙德",
+      "founded": "1975",
+      "website": "https://www.microsoft.com",
+      "role": "拓扑量子计算与容错量子软件",
+      "strength": "以拓扑量子计算（Majorana 1 拓扑核心芯片，2025-02 发布）与 Azure Quantum 云平台切入，主打硬件级拓扑保护比特与百万比特单芯片扩展路线，并布局量子软件与纠错码设计；商业化进度落后于超导/离子阱但路线差异化明显。",
+      "focus": "2025-2026 推进 Majorana 1 拓扑量子芯片与 Azure Quantum 生态，探索硬件级纠错路径。",
+      "products": [
+        "Majorana 1 拓扑量子芯片",
+        "Azure Quantum",
+        "量子纠错/软件工具"
+      ],
+      "metrics": [
+        {
+          "label": "Majorana 1",
+          "value": "2025-02 发布（公司发布）"
+        },
+        {
+          "label": "路线",
+          "value": "拓扑量子比特（E）"
+        }
+      ],
+      "nodes": [
+        "qt-qec"
+      ],
+      "sources": [
+        {
+          "title": "Microsoft：Majorana 1 拓扑量子芯片",
+          "url": "https://news.microsoft.com/source/features/innovation/microsofts-majorana-1-chip-carves-new-path-for-quantum-computing/",
+          "asOf": "2025-02"
+        }
+      ]
+    },
+    {
+      "id": "co-teledyne",
+      "name": "泰莱达（Teledyne）",
+      "nameEn": "Teledyne Technologies",
+      "ticker": "TDY",
+      "exchange": "NYSE",
+      "hq": "美国 加州 Thousand Oaks",
+      "founded": "1960",
+      "website": "https://www.teledyne.com",
+      "role": "芯片级原子钟与量子传感仪器供应商",
+      "strength": "通过 Teledyne 旗下仪器业务提供芯片级原子钟（CSAC）、时频与国防电子系统，是 PNT 与量子传感商业化产品的代表供应商；在原子钟、惯性传感与光电仪器领域具备工程化与军用资质，客户覆盖美国国防与航空航天，是量子传感产业链下游仪表环节的重要标的。",
+      "focus": "2025-2026 推进芯片级原子钟与量子 PNT 传感产品在国防与航天平台的验证。",
+      "products": [
+        "芯片级原子钟（CSAC）",
+        "时频同步系统",
+        "惯性/光电仪器"
+      ],
+      "metrics": [
+        {
+          "label": "2025 仪器板块",
+          "value": "营收同比 +5.4%（年报）"
+        },
+        {
+          "label": "成立",
+          "value": "1960"
+        }
+      ],
+      "nodes": [
+        "qt-atomic"
+      ],
+      "sources": [
+        {
+          "title": "Teledyne 2025 年报",
+          "url": "https://www.teledyne.com/en-us/investors/Documents/2025%20Teledyne%20Annual%20Report.pdf",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "中科院战略情报：美国智库建议加速量子 PNT 传感（Teledyne 等 CSAC 厂商）",
+          "url": "https://casisd.cas.cn/zkcg/ydkb/kjqykb/2025/kjqykb2507/202508/t20250806_7901342.html",
+          "asOf": "2025-08"
+        }
+      ]
+    },
+    {
+      "id": "co-element-six",
+      "name": "元素六",
+      "nameEn": "Element Six",
+      "ticker": "",
+      "exchange": "未上市（De Beers 旗下）",
+      "hq": "卢森堡",
+      "founded": "1946",
+      "website": "https://www.e6.com",
+      "role": "人造金刚石与 NV 色心材料龙头",
+      "strength": "戴比尔斯集团旗下合成金刚石龙头，1946 年成立，掌握 CVD 单晶/多晶金刚石量产工艺；金刚石 NV 色心是室温量子磁力计、量子陀螺与量子传感的核心材料，提供高纯定向金刚石基底并与 Bosch Quantum Sensing 合作，强在材料一致性与规模化。",
+      "focus": "2025-2026 推进量子级金刚石材料与 NV 传感应用，联合 Bosch 等拓展车用/工业磁传感。",
+      "products": [
+        "CVD 单晶金刚石",
+        "NV 色心金刚石基底",
+        "超硬材料"
+      ],
+      "metrics": [
+        {
+          "label": "成立",
+          "value": "1946"
+        },
+        {
+          "label": "归属",
+          "value": "De Beers Group（E）"
+        }
+      ],
+      "nodes": [
+        "qt-atomic"
+      ],
+      "sources": [
+        {
+          "title": "Element Six：公司概况",
+          "url": "https://www.e6.com/about/corporate-information",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "Element Six：CVD 金刚石下一代应用（含 Bosch Quantum Sensing 合作）",
+          "url": "https://www.e6.com/products/next-generation-applications",
+          "asOf": "2026-12"
+        }
+      ]
+    },
+    {
+      "id": "co-bjca",
+      "name": "数字认证",
+      "nameEn": "Beijing Certificate Authority (BJCA)",
+      "ticker": "300579.SZ",
+      "exchange": "SZSE",
+      "hq": "中国 北京",
+      "founded": "2001",
+      "website": "https://www.bjca.cn",
+      "role": "电子认证与密码安全服务商",
+      "strength": "深交所上市的电子认证与电子签名龙头，聚焦网络信任体系与密码应用，服务近千万企业与数亿个人用户；具备 CA/PKI、电子签章与数据安全全栈交付能力，正跟进后量子密码迁移与混合证书试点，是政务/金融 PQC 落地的重要系统集成方。",
+      "focus": "2025-2026 推进电子认证与密码应用改造，跟踪 PQC 迁移与混合证书试点。",
+      "products": [
+        "电子认证/CA 服务",
+        "电子签名",
+        "密码应用与安全服务"
+      ],
+      "metrics": [
+        {
+          "label": "成立",
+          "value": "2001"
+        },
+        {
+          "label": "上市",
+          "value": "300579.SZ"
+        }
+      ],
+      "nodes": [
+        "qt-pqc-chip"
+      ],
+      "sources": [
+        {
+          "title": "数字认证官网",
+          "url": "https://www.bjca.cn/",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "证券时报：抗量子密码走向产业化",
+          "url": "https://www.stcn.com/article/detail/4372205.html",
+          "asOf": "2026-12"
+        }
+      ]
+    },
+    {
+      "id": "co-entrust",
+      "name": "Entrust",
+      "nameEn": "Entrust",
+      "ticker": "",
+      "exchange": "未上市",
+      "hq": "美国 明尼苏达州 Shakopee",
+      "founded": "1994",
+      "website": "https://www.entrust.com",
+      "role": "数字安全与 PQC 迁移方案商",
+      "strength": "美国数字安全公司，提供 PKI/证书、HSM、身份认证与数据保护，后量子密码方向推出 crypto-agility 平台与 PQC 迁移服务；客户覆盖政府、金融与企业，强在 PKI 存量资产发现、混合证书与证书生命周期管理，与 Thales 在欧洲 PKI 市场竞争。",
+      "focus": "2025-2026 推进 PQC 迁移评估与 crypto-agility 方案，扩展 HSM 与 PKI 后量子能力。",
+      "products": [
+        "PQC 迁移方案",
+        "HSM 硬件安全模块",
+        "PKI/证书服务"
+      ],
+      "metrics": [
+        {
+          "label": "成立",
+          "value": "1994"
+        },
+        {
+          "label": "PQC",
+          "value": "crypto-agility 与 PQC 迁移服务（E）"
+        }
+      ],
+      "nodes": [
+        "qt-pqc-chip"
+      ],
+      "sources": [
+        {
+          "title": "Entrust：后量子密码解决方案",
+          "url": "https://www.entrust.com/solutions/post-quantum-cryptography",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "Wikipedia：Entrust",
+          "url": "https://en.wikipedia.org/wiki/Entrust",
+          "asOf": "2026-12"
+        }
       ]
     }
   ],
@@ -1306,60 +4232,425 @@
       "title": "Google Willow 实现表面码纠错低于阈值",
       "summary": "Google Quantum AI 在 Willow 105 比特超导芯片上实现表面码纠错：随码距扩大，逻辑错误率呈指数下降并低于阈值，同时演示实时纠错解码，为可扩展容错量子计算提供关键实验依据，论文发表于 Nature 系列期刊。",
       "source": "https://hdl.handle.net/20.500.11850/723955",
-      "tags": ["容错", "超导", "Google"]
+      "tags": [
+        "容错",
+        "超导",
+        "Google"
+      ]
     },
     {
       "date": "2025-03",
       "title": "中国科大实现微纳卫星—可移动地面站实时星地 QKD",
       "summary": "中国科大潘建伟、彭承志、廖胜凯团队联合济南量子技术研究院、中科院上海技物所等，实现微纳量子卫星与小型化可移动地面站间实时星地量子密钥分发，单次过轨共享达 100 万比特；并与南非合作在约 12,900 公里距离建立量子密钥，完成图像数据“一次一密”加密。",
       "source": "https://www.cas.cn/cm/202503/t20250320_5059399.shtml",
-      "tags": ["量子通信", "星地QKD", "中国"]
+      "tags": [
+        "量子通信",
+        "星地QKD",
+        "中国"
+      ]
     },
     {
       "date": "2025-06",
       "title": "D-Wave Advantage2 量子退火系统商业可用",
       "summary": "D-Wave 宣布 Advantage2 退火量子计算机商业可用，处理器校准超 4,400 量子比特，主打组合优化与量子-经典混合求解；2025-10 瑞士 Swiss Quantum Technology 签署约 1,000 万欧元部署协议，显示退火在专用优化场景的商用进展。",
       "source": "https://financewire.com/2025/06/03/d-wave-nyse-qbts-launches-commercial-availability-of-advantage2tm-quantum-system/",
-      "tags": ["量子退火", "D-Wave", "商业化"]
+      "tags": [
+        "量子退火",
+        "D-Wave",
+        "商业化"
+      ]
     },
     {
       "date": "2025-10",
       "title": "Google Quantum Echoes 可验证量子优势",
       "summary": "Google 在 Willow 芯片上运行 OTOC 类“量子回声”算法，宣称比最强经典超算快约 1.3 万倍且结果可验证，论文登 Nature；学界对“实用量子优势”仍存争议，但可验证性被视为量子计算走向应用的重要一步。",
       "source": "https://www.nature.com/articles/d41586-025-03300-4",
-      "tags": ["量子优势", "Google", "Nature"]
+      "tags": [
+        "量子优势",
+        "Google",
+        "Nature"
+      ]
     },
     {
       "date": "2026-01",
       "title": "D-Wave 完成收购 Quantum Circuits",
       "summary": "D-Wave 以约 5.5 亿美元（3 亿美元股票+2.5 亿美元现金）完成收购 Quantum Circuits，把超导门模型与纠错能力并入退火平台，形成“退火+门模型”双路线布局，量子计算行业整合加速。",
       "source": "https://www.dwavequantum.com/company/newsroom/press-release/d-wave-completes-acquisition-of-quantum-circuits/",
-      "tags": ["并购", "D-Wave", "超导"]
+      "tags": [
+        "并购",
+        "D-Wave",
+        "超导"
+      ]
     },
     {
       "date": "2026-05",
       "title": "“九章四号”光量子原型机发布",
       "summary": "中国科大团队发布“九章四号”：1024 个量子压缩态输入、8176 模式可编程光量子计算原型机，首次操纵和探测高达 3,050 个光子的量子态，刷新光量子信息技术世界纪录与量子计算优越性。",
       "source": "http://www.xinhuanet.com/tech/20260514/15f45732f6b54fa580e11cda2fda6204/c.html",
-      "tags": ["光量子", "九章四号", "中国"]
+      "tags": [
+        "光量子",
+        "九章四号",
+        "中国"
+      ]
     }
   ],
   "edges": [
-    { "from": "qt-hardware", "to": "qt-compute", "label": "制冷、测控与低温电子学", "rel": "supply", "why": "超导 QPU 依赖 mK 环境与高密度微波测控" },
-    { "from": "qt-hardware", "to": "qt-ion", "label": "低温环境与测控", "rel": "supply", "why": "离子阱/中性原子需激光与真空/低温系统" },
-    { "from": "qt-hardware", "to": "qt-photonic", "label": "单光子探测与测控", "rel": "supply", "why": "超导纳米线探测器需低温制冷" },
-    { "from": "qt-hardware", "to": "qt-anneal", "label": "低温制冷与测控", "rel": "supply", "why": "退火 QPU 置于稀释制冷机中" },
-    { "from": "qt-compute", "to": "qt-software", "label": "QPU 算力接入与编译", "rel": "supply", "why": "超导真机通过云与编译器对外提供算力" },
-    { "from": "qt-ion", "to": "qt-software", "label": "离子阱/中性原子接入", "rel": "supply", "why": "激光操控需专用编译与脉冲调度" },
-    { "from": "qt-photonic", "to": "qt-software", "label": "光量子接入", "rel": "supply", "why": "光路配置与测量反馈由软件编排" },
-    { "from": "qt-anneal", "to": "qt-software", "label": "退火求解器接入", "rel": "supply", "why": "QUBO/Ising 建模与混合求解依赖软件栈" },
-    { "from": "qt-software", "to": "qt-comm", "label": "量子网络编排与算法", "rel": "enables", "why": "量子网络控制、路由与密钥管理软件" },
-    { "from": "qt-software", "to": "qt-pqc", "label": "密码资产发现与迁移评估", "rel": "enables", "why": "量子算法分析驱动 PQC 迁移工具链" },
-    { "from": "qt-photonic", "to": "qt-comm", "label": "单光子源与探测", "rel": "enables", "why": "光子芯片与探测器是 QKD 与量子网络器件基础" },
-    { "from": "qt-compute", "to": "qt-pqc", "label": "RSA/ECC 威胁驱动", "rel": "demand", "why": "量子算力进展催生抗量子密码迁移需求" },
-    { "from": "qt-comm", "to": "qt-pqc", "label": "QKD 与 PQC 互补", "rel": "other", "why": "QKD 管密钥分发，PQC 管算法迁移，二者并用以保量子安全" },
-    { "from": "qt-ion", "to": "qt-sensor", "label": "原子操控技术外溢", "rel": "enables", "why": "离子阱/冷原子技术用于原子钟与重力仪" },
-    { "from": "qt-photonic", "to": "qt-sensor", "label": "光子芯片与探测", "rel": "enables", "why": "单光子探测与激光技术用于量子精密测量" },
-    { "from": "qt-hardware", "to": "qt-sensor", "label": "低温与测控", "rel": "supply", "why": "超导与自旋量子传感依赖低温与低噪声测控" }
+    {
+      "from": "qt-hardware",
+      "to": "qt-compute",
+      "label": "制冷、测控与低温电子学",
+      "rel": "supply",
+      "why": "超导 QPU 依赖 mK 环境与高密度微波测控"
+    },
+    {
+      "from": "qt-hardware",
+      "to": "qt-ion",
+      "label": "低温环境与测控",
+      "rel": "supply",
+      "why": "离子阱/中性原子需激光与真空/低温系统"
+    },
+    {
+      "from": "qt-hardware",
+      "to": "qt-photonic",
+      "label": "单光子探测与测控",
+      "rel": "supply",
+      "why": "超导纳米线探测器需低温制冷"
+    },
+    {
+      "from": "qt-hardware",
+      "to": "qt-anneal",
+      "label": "低温制冷与测控",
+      "rel": "supply",
+      "why": "退火 QPU 置于稀释制冷机中"
+    },
+    {
+      "from": "qt-compute",
+      "to": "qt-software",
+      "label": "QPU 算力接入与编译",
+      "rel": "supply",
+      "why": "超导真机通过云与编译器对外提供算力"
+    },
+    {
+      "from": "qt-ion",
+      "to": "qt-software",
+      "label": "离子阱/中性原子接入",
+      "rel": "supply",
+      "why": "激光操控需专用编译与脉冲调度"
+    },
+    {
+      "from": "qt-photonic",
+      "to": "qt-software",
+      "label": "光量子接入",
+      "rel": "supply",
+      "why": "光路配置与测量反馈由软件编排"
+    },
+    {
+      "from": "qt-anneal",
+      "to": "qt-software",
+      "label": "退火求解器接入",
+      "rel": "supply",
+      "why": "QUBO/Ising 建模与混合求解依赖软件栈"
+    },
+    {
+      "from": "qt-software",
+      "to": "qt-comm",
+      "label": "量子网络编排与算法",
+      "rel": "enables",
+      "why": "量子网络控制、路由与密钥管理软件"
+    },
+    {
+      "from": "qt-software",
+      "to": "qt-pqc",
+      "label": "密码资产发现与迁移评估",
+      "rel": "enables",
+      "why": "量子算法分析驱动 PQC 迁移工具链"
+    },
+    {
+      "from": "qt-photonic",
+      "to": "qt-comm",
+      "label": "单光子源与探测",
+      "rel": "enables",
+      "why": "光子芯片与探测器是 QKD 与量子网络器件基础"
+    },
+    {
+      "from": "qt-compute",
+      "to": "qt-pqc",
+      "label": "RSA/ECC 威胁驱动",
+      "rel": "demand",
+      "why": "量子算力进展催生抗量子密码迁移需求"
+    },
+    {
+      "from": "qt-comm",
+      "to": "qt-pqc",
+      "label": "QKD 与 PQC 互补",
+      "rel": "other",
+      "why": "QKD 管密钥分发，PQC 管算法迁移，二者并用以保量子安全"
+    },
+    {
+      "from": "qt-ion",
+      "to": "qt-sensor",
+      "label": "原子操控技术外溢",
+      "rel": "enables",
+      "why": "离子阱/冷原子技术用于原子钟与重力仪"
+    },
+    {
+      "from": "qt-photonic",
+      "to": "qt-sensor",
+      "label": "光子芯片与探测",
+      "rel": "enables",
+      "why": "单光子探测与激光技术用于量子精密测量"
+    },
+    {
+      "from": "qt-hardware",
+      "to": "qt-sensor",
+      "label": "低温与测控",
+      "rel": "supply",
+      "why": "超导与自旋量子传感依赖低温与低噪声测控"
+    },
+    {
+      "from": "qt-cryo",
+      "to": "qt-hardware",
+      "label": "稀释制冷机与低温恒温器",
+      "rel": "supply",
+      "why": "低温环境是超导/退火 QPU 的物理底座"
+    },
+    {
+      "from": "qt-control",
+      "to": "qt-hardware",
+      "label": "测控系统与微波读出",
+      "rel": "supply",
+      "why": "任意波形/微波/FPGA 读出构成 QPU 控制系统"
+    },
+    {
+      "from": "qt-cryo-elec",
+      "to": "qt-hardware",
+      "label": "低温电子学与 SFQ/CMOS 控制",
+      "rel": "supply",
+      "why": "把测控与读出搬入 mK 温区，缓解布线墙"
+    },
+    {
+      "from": "qt-qubit-chip",
+      "to": "qt-compute",
+      "label": "超导量子芯片与约瑟夫森结",
+      "rel": "supply",
+      "why": "超导 QPU 的核心芯片与耦合器"
+    },
+    {
+      "from": "qt-cryo",
+      "to": "qt-qubit-chip",
+      "label": "mK 级测试与运行环境",
+      "rel": "supply",
+      "why": "量子芯片需在稀释制冷机中测试与运行"
+    },
+    {
+      "from": "qt-control",
+      "to": "qt-qubit-chip",
+      "label": "比特操控脉冲与读出",
+      "rel": "supply",
+      "why": "比特门与读出依赖测控脉冲与采集"
+    },
+    {
+      "from": "qt-cryo-elec",
+      "to": "qt-qubit-chip",
+      "label": "低温控制与读出芯片协同",
+      "rel": "supply",
+      "why": "低温电子学与量子芯片共封装缩小链路"
+    },
+    {
+      "from": "qt-cryo",
+      "to": "qt-detector",
+      "label": "SNSPD 所需 mK 低温制冷",
+      "rel": "supply",
+      "why": "超导纳米线探测器需极低温工作环境"
+    },
+    {
+      "from": "qt-hardware",
+      "to": "qt-cryo",
+      "label": "稀释制冷机扩链需求",
+      "rel": "demand",
+      "why": "QPU 扩产带动大冷量稀释制冷机采购"
+    },
+    {
+      "from": "qt-hardware",
+      "to": "qt-control",
+      "label": "测控通道扩张需求",
+      "rel": "demand",
+      "why": "比特数增长带动千-万通道测控系统需求"
+    },
+    {
+      "from": "qt-compute",
+      "to": "qt-cryo-elec",
+      "label": "万比特扩链的低温控制需求",
+      "rel": "demand",
+      "why": "布线墙与热负载推动低温电子学验证"
+    },
+    {
+      "from": "qt-compute",
+      "to": "qt-qubit-chip",
+      "label": "QPU 迭代对超导芯片的需求",
+      "rel": "demand",
+      "why": "整机路线图牵引芯片比特数与良率提升"
+    },
+    {
+      "from": "qt-laser",
+      "to": "qt-ion",
+      "label": "激光冷却/寻址与门操控",
+      "rel": "supply",
+      "why": "离子阱/中性原子需多路稳频激光"
+    },
+    {
+      "from": "qt-ion-trap",
+      "to": "qt-ion",
+      "label": "离子阱芯片/真空与电极",
+      "rel": "supply",
+      "why": "陷阱与真空封装是离子阱整机核心"
+    },
+    {
+      "from": "qt-laser",
+      "to": "qt-photonic",
+      "label": "泵浦与压缩态光源激光",
+      "rel": "supply",
+      "why": "光量子计算依赖高稳定泵浦激光"
+    },
+    {
+      "from": "qt-ion",
+      "to": "qt-laser",
+      "label": "离子阱/中性原子激光系统需求",
+      "rel": "demand",
+      "why": "整机每台需数十至上百路激光"
+    },
+    {
+      "from": "qt-ion",
+      "to": "qt-ion-trap",
+      "label": "离子阱整机对陷阱芯片需求",
+      "rel": "demand",
+      "why": "QCCD 与模块化整机牵引微加工电极"
+    },
+    {
+      "from": "qt-ion-trap",
+      "to": "qt-atomic",
+      "label": "离子囚禁与真空工艺外溢",
+      "rel": "enables",
+      "why": "离子阱工艺用于离子钟与精密测量"
+    },
+    {
+      "from": "qt-laser",
+      "to": "qt-atomic",
+      "label": "窄线宽激光/光频梳用于原子钟",
+      "rel": "enables",
+      "why": "稳频激光与光梳是原子钟与光钟核心"
+    },
+    {
+      "from": "qt-photonic-chip",
+      "to": "qt-photonic",
+      "label": "光量子芯片/TFLN 波导",
+      "rel": "supply",
+      "why": "芯片化光路是光量子扩展的前提"
+    },
+    {
+      "from": "qt-detector",
+      "to": "qt-photonic",
+      "label": "单光子探测与读出",
+      "rel": "supply",
+      "why": "光量子采样与测量依赖单光子探测"
+    },
+    {
+      "from": "qt-photonic",
+      "to": "qt-photonic-chip",
+      "label": "光量子整机对芯片化光路需求",
+      "rel": "demand",
+      "why": "大型光量子装置牵引 TFLN/硅光流片"
+    },
+    {
+      "from": "qt-photonic",
+      "to": "qt-detector",
+      "label": "单光子探测需求",
+      "rel": "demand",
+      "why": "光量子与光通信实验牵引 SNSPD/SPAD"
+    },
+    {
+      "from": "qt-detector",
+      "to": "qt-qkd-device",
+      "label": "单光子探测器件",
+      "rel": "supply",
+      "why": "QKD 接收端依赖高效率单光子探测"
+    },
+    {
+      "from": "qt-qec",
+      "to": "qt-software",
+      "label": "纠错解码器与运行时",
+      "rel": "supply",
+      "why": "实时解码器与 QPU 运行时构成纠错软件栈"
+    },
+    {
+      "from": "qt-qec",
+      "to": "qt-compute",
+      "label": "纠错与容错架构",
+      "rel": "enables",
+      "why": "表面码/逻辑比特方案牵引超导整机设计"
+    },
+    {
+      "from": "qt-compute",
+      "to": "qt-qec",
+      "label": "逻辑比特突破依赖纠错",
+      "rel": "demand",
+      "why": "超导路线把容错纠错作为下一阶段主线"
+    },
+    {
+      "from": "qt-qkd-device",
+      "to": "qt-comm",
+      "label": "QKD 终端/量子路由器/安全网关",
+      "rel": "supply",
+      "why": "QKD 设备是量子通信网络接入层"
+    },
+    {
+      "from": "qt-comm",
+      "to": "qt-qkd-device",
+      "label": "量子网络建设带动的设备需求",
+      "rel": "demand",
+      "why": "干线/城域网与运营商项目拉动整机采购"
+    },
+    {
+      "from": "qt-pqc-chip",
+      "to": "qt-pqc",
+      "label": "PQC 密码卡/HSM/安全模块",
+      "rel": "supply",
+      "why": "PQC 算法需要硬件安全模块与加速卡承载"
+    },
+    {
+      "from": "qt-pqc",
+      "to": "qt-pqc-chip",
+      "label": "PQC 迁移硬件加速需求",
+      "rel": "demand",
+      "why": "算法迁移牵引密码卡/HSM 改造与升级"
+    },
+    {
+      "from": "qt-qkd-device",
+      "to": "qt-pqc-chip",
+      "label": "量子安全网关的 PQC 芯片/模块需求",
+      "rel": "demand",
+      "why": "QKD 与 PQC 融合网关需硬件密码模块"
+    },
+    {
+      "from": "qt-atomic",
+      "to": "qt-sensor",
+      "label": "原子钟/量子陀螺/磁力计/NV 器件",
+      "rel": "supply",
+      "why": "原子钟与 NV 器件构成量子传感整机核心"
+    },
+    {
+      "from": "qt-sensor",
+      "to": "qt-atomic",
+      "label": "量子传感整机对原子钟与 NV 器件需求",
+      "rel": "demand",
+      "why": "PNT 与磁测量需求牵引器件量产"
+    },
+    {
+      "from": "qt-ion",
+      "to": "qt-atomic",
+      "label": "原子操控技术外溢",
+      "rel": "enables",
+      "why": "离子/冷原子操控用于离子钟与原子陀螺"
+    }
   ]
 }

@@ -26,6 +26,36 @@
     var n = parseInt(h, 16);
     return 'rgba(' + ((n >> 16) & 255) + ',' + ((n >> 8) & 255) + ',' + (n & 255) + ',' + a + ')';
   }
+  /* label metrics: approximate rendered width in "CJK glyph units" */
+  function glyphUnits(str) {
+    var u = 0, t = String(str || '');
+    for (var i = 0; i < t.length; i++) u += (t.charCodeAt(i) >= 0x2e80) ? 1 : 0.56;
+    return u;
+  }
+  /* wrap a node name into at most 2 lines so it stays inside its column */
+  function labelLines(str, maxUnits) {
+    var s = String(str || '');
+    function wrap(limit) {
+      var lines = [], cur = '', cu = 0, i = 0;
+      while (i < s.length) {
+        var u = glyphUnits(s.charAt(i));
+        if (cu + u > limit && cur) {
+          lines.push(cur); cur = ''; cu = 0;
+          if (lines.length >= 2) break;
+        }
+        cur += s.charAt(i); cu += u; i++;
+      }
+      if (cur) lines.push(cur);
+      return { lines: lines, done: i >= s.length };
+    }
+    var r = wrap(maxUnits);
+    if (!r.done) {
+      r = wrap(Math.max(maxUnits - 1, 2));
+      if (r.lines.length === 1) r.lines.push('');
+      r.lines[1] += '…';
+    }
+    return r.lines.length ? r.lines : [''];
+  }
 
   /* ---------- data accessors ---------- */
   function treeById(id) {
@@ -306,7 +336,12 @@
     var hubIds = Object.keys(hubMap);
 
     // geometry
-    var COL_W = 146, ROW_H = 100, BAND_HDR = 54, BAND_BOT = 30, BAND_GAP = 44;
+    var LBL_MAX = 11;            // max "CJK glyph units" per label line (12px font in a 146px column)
+    var LBL_LH = 14;             // extra line height
+    var nLines = 1;
+    nodes.forEach(function (n) { nLines = Math.max(nLines, labelLines(n.name, LBL_MAX).length); });
+    hubIds.forEach(function (hid) { var hn = nodeById(hid); if (hn) nLines = Math.max(nLines, labelLines(hn.name, LBL_MAX).length); });
+    var COL_W = 146, ROW_H = 100 + (nLines - 1) * LBL_LH, BAND_HDR = 54, BAND_BOT = 30, BAND_GAP = 44;
     var LEFT_LBL = 104, HUB_W = hubIds.length ? 236 : 0, PAD_X = 26, PAD_TOP = 18, PAD_BOT = 34;
     var maxCnt = 1;
     layers.forEach(function (L) { maxCnt = Math.max(maxCnt, (byLayer[L.id] || []).length); });
@@ -472,10 +507,13 @@
       if (n.hub) {
         s('circle', { r: n._r + 6, fill: 'none', stroke: '#ffd166', 'stroke-width': 1.2, 'stroke-dasharray': '3 4', opacity: .85 }, g);
       }
-      var lbl = s('text', { 'class': 'lbl', 'text-anchor': 'middle', y: n._r + 17 }, g);
-      lbl.textContent = n.name;
+      var lines = labelLines(n.name, LBL_MAX);
+      lines.forEach(function (ln, li) {
+        var lbl = s('text', { 'class': 'lbl', 'text-anchor': 'middle', y: n._r + 17 + li * LBL_LH }, g);
+        lbl.textContent = ln;
+      });
       if (n.nameEn) {
-        var sub = s('text', { 'class': 'sub', 'text-anchor': 'middle', y: n._r + 30 }, g);
+        var sub = s('text', { 'class': 'sub', 'text-anchor': 'middle', y: n._r + 17 + (lines.length - 1) * LBL_LH + 13 }, g);
         sub.textContent = n.nameEn.length > 16 ? n.nameEn.slice(0, 15) + '…' : n.nameEn;
       }
       bindNodeEvents(g, n);
@@ -490,9 +528,12 @@
       s('circle', { r: hp.r + 14, fill: 'url(#nodeGlowGold)', 'class': 'halo', opacity: .6 }, g);
       s('circle', { r: hp.r, fill: hexA(c, .22), stroke: '#ffd166', 'stroke-width': 1.7, filter: 'url(#softGlow)' }, g);
       s('circle', { r: 6.5, fill: '#ffd166', opacity: .95 }, g);
-      var lbl = s('text', { 'class': 'lbl', 'text-anchor': 'middle', y: hp.r + 17 }, g);
-      lbl.textContent = n.name;
-      var sub = s('text', { 'class': 'sub', 'text-anchor': 'middle', y: hp.r + 30 }, g);
+      var hlines = labelLines(n.name, LBL_MAX);
+      hlines.forEach(function (ln, li) {
+        var lbl = s('text', { 'class': 'lbl', 'text-anchor': 'middle', y: hp.r + 17 + li * LBL_LH }, g);
+        lbl.textContent = ln;
+      });
+      var sub = s('text', { 'class': 'sub', 'text-anchor': 'middle', y: hp.r + 17 + (hlines.length - 1) * LBL_LH + 13 }, g);
       sub.textContent = (htree.name || '') + ' · 枢纽';
       sub.style.fill = '#e8c07a';
       bindNodeEvents(g, n, true);

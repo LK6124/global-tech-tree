@@ -24,18 +24,53 @@
       "summary": "EDA 是芯片设计的工业软件底座，覆盖架构、验证、物理实现与签核全流程；AI 加速器越复杂、先进节点越依赖其仿真与验证能力。Synopsys、Cadence 与西门子 EDA 合计占全球约七成以上份额，国产华大九天等正从点工具向全流程突破。",
       "why": "AI 芯片设计复杂度与流片成本指数上升，EDA 工具链与 IP 位于设计源头；美国对华 EDA 出口管制反复，是最上游的卡点之一。",
       "metrics": [
-        { "label": "三大 EDA 厂商 2025 营收合计", "value": "约 146 亿美元（E）" },
-        { "label": "Synopsys 2025 营收", "value": "70.5 亿美元（FY2025）" },
-        { "label": "Cadence 2025 营收", "value": "53.0 亿美元" },
-        { "label": "Synopsys 中国区收入占比", "value": "约 16%（2024）" },
-        { "label": "华大九天 2025 营收", "value": "13.2 亿元，同比 +8.4%" }
+        {
+          "label": "三大 EDA 厂商 2025 营收合计",
+          "value": "约 146 亿美元（E）"
+        },
+        {
+          "label": "Synopsys 2025 营收",
+          "value": "70.5 亿美元（FY2025）"
+        },
+        {
+          "label": "Cadence 2025 营收",
+          "value": "53.0 亿美元"
+        },
+        {
+          "label": "Synopsys 中国区收入占比",
+          "value": "约 16%（2024）"
+        },
+        {
+          "label": "华大九天 2025 营收",
+          "value": "13.2 亿元，同比 +8.4%"
+        }
       ],
       "sources": [
-        { "title": "SemiAnalysis: EDA Market Primer", "url": "https://newsletter.semianalysis.com/p/eda-market-primer", "asOf": "2026-12" },
-        { "title": "Yicai: 美国解除 EDA 对华出口限制", "url": "https://www.yicaiglobal.com/news/chinese-chipmakers-see-relief-as-us-lifts-eda-tool-curbs", "asOf": "2026-12" },
-        { "title": "TrendForce: 美国 EDA 限制对中国区收入影响", "url": "https://www.trendforce.com/news/2025/06/02/news-china-revenue-at-risk-as-u-s-curbs-slam-eda-giants-impact-on-synopsys-cadence-and-more/", "asOf": "2026-12" },
-        { "title": "华大九天 2025 年度报告", "url": "https://money.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?stockid=301269&id=12233352", "asOf": "2026-12" },
-        { "title": "EET-China: 华大九天 2025 半年报", "url": "https://www.eet-china.com/news/202509106147.html", "asOf": "2026-12" }
+        {
+          "title": "SemiAnalysis: EDA Market Primer",
+          "url": "https://newsletter.semianalysis.com/p/eda-market-primer",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "Yicai: 美国解除 EDA 对华出口限制",
+          "url": "https://www.yicaiglobal.com/news/chinese-chipmakers-see-relief-as-us-lifts-eda-tool-curbs",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "TrendForce: 美国 EDA 限制对中国区收入影响",
+          "url": "https://www.trendforce.com/news/2025/06/02/news-china-revenue-at-risk-as-u-s-curbs-slam-eda-giants-impact-on-synopsys-cadence-and-more/",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "华大九天 2025 年度报告",
+          "url": "https://money.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?stockid=301269&id=12233352",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "EET-China: 华大九天 2025 半年报",
+          "url": "https://www.eet-china.com/news/202509106147.html",
+          "asOf": "2026-12"
+        }
       ]
     },
     {
@@ -49,18 +84,53 @@
       "summary": "前道晶圆设备涵盖光刻、刻蚀、薄膜沉积、离子注入、清洗与量检测，是先进制程扩产与制程升级的物理前提。ASML 独占 EUV 光刻，美日欧五强合计占全球约八成份额；中国北方华创、中微公司在中低端加速替代，高端仍受出口管制约束。",
       "why": "AI GPU 的 3nm/2nm 产能全靠前道设备扩产，设备交付节奏与出口管制直接决定 AI 算力供给。",
       "metrics": [
-        { "label": "全球半导体设备销售额", "value": "2025 约 1255 亿美元；2026E 1659 亿美元（+23.2%，SEMI）" },
-        { "label": "EUV 光刻机供应", "value": "ASML 唯一供应商，High-NA 已出货" },
-        { "label": "ASML 2025 净销售额", "value": "327 亿欧元" },
-        { "label": "Tokyo Electron FY2025 净销售", "value": "2.43 万亿日元，同比 +32.8%" },
-        { "label": "北方华创 2025 营收", "value": "393.5 亿元，同比 +30.9%" }
+        {
+          "label": "全球半导体设备销售额",
+          "value": "2025 约 1255 亿美元；2026E 1659 亿美元（+23.2%，SEMI）"
+        },
+        {
+          "label": "EUV 光刻机供应",
+          "value": "ASML 唯一供应商，High-NA 已出货"
+        },
+        {
+          "label": "ASML 2025 净销售额",
+          "value": "327 亿欧元"
+        },
+        {
+          "label": "Tokyo Electron FY2025 净销售",
+          "value": "2.43 万亿日元，同比 +32.8%"
+        },
+        {
+          "label": "北方华创 2025 营收",
+          "value": "393.5 亿元，同比 +30.9%"
+        }
       ],
       "sources": [
-        { "title": "SEMI: 2028 年全球设备销售预测 2290 亿美元（含 2026 预测）", "url": "https://www.semi.org/en/semi-press-release/global-semiconductor-equipment-sales-forecast-to-reach-a-record-229-billion-dollars-in-2028-semi-reports", "asOf": "2026-12" },
-        { "title": "Economic Times: SEMI 2026 设备销售 1650 亿美元", "url": "https://economictimes.indiatimes.com/tech/technology/global-semiconductor-manufacturing-equipment-sales-to-reach-165-billion-in-2026-industry-body/articleshow/132394340.cms", "asOf": "2026-12" },
-        { "title": "ASML 2025 年业绩", "url": "https://www.stocktitan.net/sec-filings/ASML/6-k-asml-holding-nv-current-report-foreign-issuer-4f59322d84e3.html", "asOf": "2026-12" },
-        { "title": "北方华创 2025 年报", "url": "https://quote.cfi.cn/ybdata.aspx?id=20260419000294", "asOf": "2026-12" },
-        { "title": "TrendForce: 中微公司 2025 年营收", "url": "https://www.trendforce.cn/industry-news/semiconductors/20260228-3634.html", "asOf": "2026-12" }
+        {
+          "title": "SEMI: 2028 年全球设备销售预测 2290 亿美元（含 2026 预测）",
+          "url": "https://www.semi.org/en/semi-press-release/global-semiconductor-equipment-sales-forecast-to-reach-a-record-229-billion-dollars-in-2028-semi-reports",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "Economic Times: SEMI 2026 设备销售 1650 亿美元",
+          "url": "https://economictimes.indiatimes.com/tech/technology/global-semiconductor-manufacturing-equipment-sales-to-reach-165-billion-in-2026-industry-body/articleshow/132394340.cms",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "ASML 2025 年业绩",
+          "url": "https://www.stocktitan.net/sec-filings/ASML/6-k-asml-holding-nv-current-report-foreign-issuer-4f59322d84e3.html",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "北方华创 2025 年报",
+          "url": "https://quote.cfi.cn/ybdata.aspx?id=20260419000294",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "TrendForce: 中微公司 2025 年营收",
+          "url": "https://www.trendforce.cn/industry-news/semiconductors/20260228-3634.html",
+          "asOf": "2026-12"
+        }
       ]
     },
     {
@@ -74,18 +144,53 @@
       "summary": "先进封装与测试设备是 CoWoS/2.5D 与 HBM 堆叠落地的关键装备，涵盖混合键合、热压键合、减薄划片、探针与 ATE 测试。AI 加速器带动键合与测试设备需求快增，Besi、ASMPT、Disco、Advantest 主导核心机台。",
       "why": "封装环节的产能与良率瓶颈最终落到键合、切割、测试机台；HBM4 与 3D 堆叠进一步提升单机价值量。",
       "metrics": [
-        { "label": "SEMI 测试设备销售", "value": "2025 同比 +55.3%；2026E 153 亿美元（+31.0%）" },
-        { "label": "Besi 2025Q4 订单", "value": "2.504 亿欧元，同比 +105.4%" },
-        { "label": "Disco FY2025 净销售", "value": "4368.9 亿日元，同比 +11.1%" },
-        { "label": "Teradyne 2025 营收", "value": "32 亿美元，同比 +13.1%" },
-        { "label": "中科飞测 2025 营收", "value": "20.53 亿元，同比 +48.8%" }
+        {
+          "label": "SEMI 测试设备销售",
+          "value": "2025 同比 +55.3%；2026E 153 亿美元（+31.0%）"
+        },
+        {
+          "label": "Besi 2025Q4 订单",
+          "value": "2.504 亿欧元，同比 +105.4%"
+        },
+        {
+          "label": "Disco FY2025 净销售",
+          "value": "4368.9 亿日元，同比 +11.1%"
+        },
+        {
+          "label": "Teradyne 2025 营收",
+          "value": "32 亿美元，同比 +13.1%"
+        },
+        {
+          "label": "中科飞测 2025 营收",
+          "value": "20.53 亿元，同比 +48.8%"
+        }
       ],
       "sources": [
-        { "title": "SEMI: 2028 设备市场预测（含测试设备）", "url": "https://www.semi.org/en/semi-press-release/global-semiconductor-equipment-sales-forecast-to-reach-a-record-229-billion-dollars-in-2028-semi-reports", "asOf": "2026-12" },
-        { "title": "Besi 2025Q4 及全年业绩", "url": "https://markets.businessinsider.com/news/stocks/be-semiconductor-industries-n-v-announces-q4-25-and-full-year-2025-results-1035844109", "asOf": "2026-12" },
-        { "title": "Disco FY2025 决算", "url": "https://www.disco.co.jp/eg/ir/library/doc/fr/fr20260422.pdf", "asOf": "2026-12" },
-        { "title": "ASMPT: 收购 AEi 公告", "url": "https://www.asmpt.com/en/news-center/press-releases/agreement-of-aei-acquisition/", "asOf": "2026-12" },
-        { "title": "中科飞测 2025 年报解读", "url": "https://m.elecfans.com/article/7927876.html", "asOf": "2026-12" }
+        {
+          "title": "SEMI: 2028 设备市场预测（含测试设备）",
+          "url": "https://www.semi.org/en/semi-press-release/global-semiconductor-equipment-sales-forecast-to-reach-a-record-229-billion-dollars-in-2028-semi-reports",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "Besi 2025Q4 及全年业绩",
+          "url": "https://markets.businessinsider.com/news/stocks/be-semiconductor-industries-n-v-announces-q4-25-and-full-year-2025-results-1035844109",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "Disco FY2025 决算",
+          "url": "https://www.disco.co.jp/eg/ir/library/doc/fr/fr20260422.pdf",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "ASMPT: 收购 AEi 公告",
+          "url": "https://www.asmpt.com/en/news-center/press-releases/agreement-of-aei-acquisition/",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "中科飞测 2025 年报解读",
+          "url": "https://m.elecfans.com/article/7927876.html",
+          "asOf": "2026-12"
+        }
       ]
     },
     {
@@ -99,18 +204,53 @@
       "summary": "半导体材料包括硅片、光刻胶、CMP 抛光材料、电子特气与封装基板膜材等，是晶圆制造与先进封装的耗材基础。信越、SUMCO 等主导大硅片与高端光刻胶，沪硅产业、安集科技、鼎龙股份在硅片与 CMP 环节加速导入，认证周期长、替代壁垒高。",
       "why": "先进制程与 HBM 扩产直接拉动硅片、CMP 与封装材料消耗；材料端多为日美寡头格局，是隐性卡点。",
       "metrics": [
-        { "label": "全球半导体材料市场", "value": "2025 约 732 亿美元（SEMI，创纪录）" },
-        { "label": "12 英寸硅片前五厂商份额", "value": "超过 90%" },
-        { "label": "先进封装材料占封装材料比重", "value": "2023 约 37.9% → 2025 约 42%" },
-        { "label": "沪硅产业 2025 营收", "value": "37.16 亿元，同比 +9.7%" },
-        { "label": "安集科技 2025 营收", "value": "25.04 亿元，同比 +36.5%" }
+        {
+          "label": "全球半导体材料市场",
+          "value": "2025 约 732 亿美元（SEMI，创纪录）"
+        },
+        {
+          "label": "12 英寸硅片前五厂商份额",
+          "value": "超过 90%"
+        },
+        {
+          "label": "先进封装材料占封装材料比重",
+          "value": "2023 约 37.9% → 2025 约 42%"
+        },
+        {
+          "label": "沪硅产业 2025 营收",
+          "value": "37.16 亿元，同比 +9.7%"
+        },
+        {
+          "label": "安集科技 2025 营收",
+          "value": "25.04 亿元，同比 +36.5%"
+        }
       ],
       "sources": [
-        { "title": "DIGITIMES: SEMI 2025 全球半导体材料市场 732 亿美元", "url": "https://www.digitimes.com/news/a20260513VL212/semi-materials-market-growth-2025.html", "asOf": "2026-12" },
-        { "title": "GEP: 全球半导体硅片行业格局", "url": "https://www.gep.com/mind/blog/outlook-for-the-global-semiconductor-silicon-wafer-industry", "asOf": "2026-12" },
-        { "title": "央广网: 沪硅产业 2025 年报", "url": "https://finance.cnr.cn/ycbd/20260416/t20260416_527587690.shtml", "asOf": "2026-12" },
-        { "title": "安集科技 2025 年度报告摘要", "url": "https://www.anjimicro.com/gongying/126.html", "asOf": "2026-12" },
-        { "title": "36氪: 先进封装材料占比提升", "url": "https://m.36kr.com/p/4060549745546116", "asOf": "2026-12" }
+        {
+          "title": "DIGITIMES: SEMI 2025 全球半导体材料市场 732 亿美元",
+          "url": "https://www.digitimes.com/news/a20260513VL212/semi-materials-market-growth-2025.html",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "GEP: 全球半导体硅片行业格局",
+          "url": "https://www.gep.com/mind/blog/outlook-for-the-global-semiconductor-silicon-wafer-industry",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "央广网: 沪硅产业 2025 年报",
+          "url": "https://finance.cnr.cn/ycbd/20260416/t20260416_527587690.shtml",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "安集科技 2025 年度报告摘要",
+          "url": "https://www.anjimicro.com/gongying/126.html",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "36氪: 先进封装材料占比提升",
+          "url": "https://m.36kr.com/p/4060549745546116",
+          "asOf": "2026-12"
+        }
       ]
     },
     {
@@ -121,22 +261,59 @@
       "status": "core",
       "chokepoint": 3,
       "hub": true,
-      "hubFor": ["ai"],
+      "hubFor": [
+        "ai"
+      ],
       "summary": "先进制程代工是 AI 芯片从设计走向量产的枢纽。台积电占全球晶圆代工近七成份额，2nm 于 2025 年量产、2026 年底扩至约 12 万片/月；三星与 Intel 追赶 2nm/18A，中芯国际、华虹承接国产替代，是算力供给的核心卡点。",
       "why": "AI GPU/ASIC 全部依赖头部代工产能，先进节点与 CoWoS 产能分配直接决定芯片出货节奏与成本。",
       "metrics": [
-        { "label": "台积电 2025 营收", "value": "3.81 万亿新台币，同比 +31.6%" },
-        { "label": "台积电 2025Q4 毛利率", "value": "62.3%；净利 5057.4 亿新台币，同比 +35%" },
-        { "label": "全球晶圆代工份额（2025）", "value": "台积电近 70%" },
-        { "label": "中芯国际 2025 营收", "value": "93.27 亿美元，同比 +16.2%；净利 6.85 亿美元，同比 +39%" },
-        { "label": "华虹半导体 2025Q4 收入", "value": "6.6 亿美元，同比 +22.4%" }
+        {
+          "label": "台积电 2025 营收",
+          "value": "3.81 万亿新台币，同比 +31.6%"
+        },
+        {
+          "label": "台积电 2025Q4 毛利率",
+          "value": "62.3%；净利 5057.4 亿新台币，同比 +35%"
+        },
+        {
+          "label": "全球晶圆代工份额（2025）",
+          "value": "台积电近 70%"
+        },
+        {
+          "label": "中芯国际 2025 营收",
+          "value": "93.27 亿美元，同比 +16.2%；净利 6.85 亿美元，同比 +39%"
+        },
+        {
+          "label": "华虹半导体 2025Q4 收入",
+          "value": "6.6 亿美元，同比 +22.4%"
+        }
       ],
       "sources": [
-        { "title": "IT之家: 台积电 2025 年营收 38090.54 亿新台币", "url": "https://m.ithome.com/html/911848.htm", "asOf": "2026-12" },
-        { "title": "IT之家: 台积电 2025Q4 营收破万亿新台币", "url": "https://www.ithome.com/0/913/447.htm", "asOf": "2026-12" },
-        { "title": "世界日报: 中芯国际 2025 年财报", "url": "https://www.worldjournal.com/wj/story/121477/9405972", "asOf": "2026-12" },
-        { "title": "IT之家: 华虹半导体 2025Q4 业绩", "url": "https://m.ithome.com/html/921482.htm", "asOf": "2026-12" },
-        { "title": "TechPowerUp: 台积电 2nm 2026 年底扩至 12 万片/月", "url": "https://www.techpowerup.com/forums/threads/tsmc-to-scale-2-nm-production-to-120-000-wafers-per-month-by-the-end-of-2026.353153/", "asOf": "2026-12" }
+        {
+          "title": "IT之家: 台积电 2025 年营收 38090.54 亿新台币",
+          "url": "https://m.ithome.com/html/911848.htm",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "IT之家: 台积电 2025Q4 营收破万亿新台币",
+          "url": "https://www.ithome.com/0/913/447.htm",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "世界日报: 中芯国际 2025 年财报",
+          "url": "https://www.worldjournal.com/wj/story/121477/9405972",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "IT之家: 华虹半导体 2025Q4 业绩",
+          "url": "https://m.ithome.com/html/921482.htm",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "TechPowerUp: 台积电 2nm 2026 年底扩至 12 万片/月",
+          "url": "https://www.techpowerup.com/forums/threads/tsmc-to-scale-2-nm-production-to-120-000-wafers-per-month-by-the-end-of-2026.353153/",
+          "asOf": "2026-12"
+        }
       ]
     },
     {
@@ -150,18 +327,53 @@
       "summary": "先进封装将 GPU 与 HBM 以 2.5D/3D、CoWoS 集成，是高算力芯片性能与带宽的关键。台积电 CoWoS 月产能 2026 年 12-14 万片，行业缺口约 10%；日月光、Amkor 及长电、通富、华天、盛合晶微承接订单。",
       "why": "AI 加速器与 HBM 的带宽、散热与集成密度取决于先进封装，CoWoS 产能长期是算力扩张的硬约束。",
       "metrics": [
-        { "label": "台积电 CoWoS 月产能", "value": "2025 约 7.5 万片 → 2026 约 12-14 万片；含 OSAT 行业近 20 万片" },
-        { "label": "CoWoS 供需缺口", "value": "约 20% → 2026 年底约 10%" },
-        { "label": "日月光 2025 营收", "value": "6454 亿新台币，同比 +8.4%；ATM 收入 +20%" },
-        { "label": "长电科技 2025 营收", "value": "388.7 亿元，同比 +8.1%；先进封装收入 270 亿元" },
-        { "label": "盛合晶微科创板上市", "value": "2026-04-21，代码 688820，2.5D 中国大陆份额约 85%" }
+        {
+          "label": "台积电 CoWoS 月产能",
+          "value": "2025 约 7.5 万片 → 2026 约 12-14 万片；含 OSAT 行业近 20 万片"
+        },
+        {
+          "label": "CoWoS 供需缺口",
+          "value": "约 20% → 2026 年底约 10%"
+        },
+        {
+          "label": "日月光 2025 营收",
+          "value": "6454 亿新台币，同比 +8.4%；ATM 收入 +20%"
+        },
+        {
+          "label": "长电科技 2025 营收",
+          "value": "388.7 亿元，同比 +8.1%；先进封装收入 270 亿元"
+        },
+        {
+          "label": "盛合晶微科创板上市",
+          "value": "2026-04-21，代码 688820，2.5D 中国大陆份额约 85%"
+        }
       ],
       "sources": [
-        { "title": "财联社: 台积电 CoWoS 供需缺口 2026 年底收窄至 10%", "url": "https://www.cls.cn/detail/2400184", "asOf": "2026-12" },
-        { "title": "华尔街见闻: CoWoS 缺口从 20% 降至 10%", "url": "https://wallstreetcn.com/articles/3774694", "asOf": "2026-12" },
-        { "title": "日月光 2025 年业绩与 2026 展望", "url": "https://www.theglobeandmail.com/investing/markets/stocks/ASX/pressreleases/68109/ase-technology-holding-posts-strong-2025-growth-and-projects-further-ai-driven-expansion-in-2026/", "asOf": "2026-12" },
-        { "title": "爱集微: 长电科技 2025 年报", "url": "https://ijiwei.com/n/1009673", "asOf": "2026-12" },
-        { "title": "盛合晶微: 正式登陆科创板", "url": "https://www.sjsemi.com/about/22699/154754.html", "asOf": "2026-12" }
+        {
+          "title": "财联社: 台积电 CoWoS 供需缺口 2026 年底收窄至 10%",
+          "url": "https://www.cls.cn/detail/2400184",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "华尔街见闻: CoWoS 缺口从 20% 降至 10%",
+          "url": "https://wallstreetcn.com/articles/3774694",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "日月光 2025 年业绩与 2026 展望",
+          "url": "https://www.theglobeandmail.com/investing/markets/stocks/ASX/pressreleases/68109/ase-technology-holding-posts-strong-2025-growth-and-projects-further-ai-driven-expansion-in-2026/",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "爱集微: 长电科技 2025 年报",
+          "url": "https://ijiwei.com/n/1009673",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "盛合晶微: 正式登陆科创板",
+          "url": "https://www.sjsemi.com/about/22699/154754.html",
+          "asOf": "2026-12"
+        }
       ]
     },
     {
@@ -175,18 +387,53 @@
       "summary": "HBM 以硅通孔与堆叠工艺实现超高带宽，是 AI 加速卡标配内存。SK 海力士、三星、美光三分天下，2026Q2 份额约 50%/33%/18%；HBM4 2026 年起量、导入 Vera Rubin，长鑫存储追赶 HBM3E，供给集中。",
       "why": "HBM 容量与带宽直接决定大模型训练/推理吞吐，HBM 产能与良率是 AI 芯片出货的硬约束。",
       "metrics": [
-        { "label": "HBM 收入份额（2026Q2）", "value": "SK 海力士约 50%、三星约 33%、美光约 18%（Counterpoint）" },
-        { "label": "HBM 市场规模", "value": "2024 约 180 亿美元 → 2025 约 350 亿美元（Micron CEO 口径）" },
-        { "label": "SK 海力士 FY2025 营收", "value": "97.1 万亿韩元；营业利润 47.2 万亿韩元" },
-        { "label": "三星 HBM4 进度", "value": "2026 年 2 月率先量产，6 月进入 NVIDIA Vera Rubin" },
-        { "label": "长鑫科技科创板上市", "value": "2026-07-27，代码 688825，首日约 +470%" }
+        {
+          "label": "HBM 收入份额（2026Q2）",
+          "value": "SK 海力士约 50%、三星约 33%、美光约 18%（Counterpoint）"
+        },
+        {
+          "label": "HBM 市场规模",
+          "value": "2024 约 180 亿美元 → 2025 约 350 亿美元（Micron CEO 口径）"
+        },
+        {
+          "label": "SK 海力士 FY2025 营收",
+          "value": "97.1 万亿韩元；营业利润 47.2 万亿韩元"
+        },
+        {
+          "label": "三星 HBM4 进度",
+          "value": "2026 年 2 月率先量产，6 月进入 NVIDIA Vera Rubin"
+        },
+        {
+          "label": "长鑫科技科创板上市",
+          "value": "2026-07-27，代码 688825，首日约 +470%"
+        }
       ],
       "sources": [
-        { "title": "Counterpoint: 全球 DRAM 与 HBM 份额", "url": "https://counterpointresearch.com/en/insights/global-dram-and-hbm-market-share", "asOf": "2026-12" },
-        { "title": "SK hynix: FY25 财务业绩", "url": "https://news.skhynix.com/en/sk-hynix-announces-fy25-financial-results/", "asOf": "2026-12" },
-        { "title": "MLQ: HBM 市场——SK 海力士、三星与美光", "url": "https://mlq.ai/academy/advanced-packaging-and-hbm-memory/the-hbm-market-sk-hynix-samsung-and-micron/", "asOf": "2026-12" },
-        { "title": "智通财经: 三星 HBM4 获英伟达认证并量产", "url": "https://www.zhitongcaijing.com/content/detail/1397185.html", "asOf": "2026-12" },
-        { "title": "纽约时报中文网: 长鑫科技上市首日大涨", "url": "https://cn.nytimes.com/business/20260728/cxmt-stock-price-ai/dual", "asOf": "2026-12" }
+        {
+          "title": "Counterpoint: 全球 DRAM 与 HBM 份额",
+          "url": "https://counterpointresearch.com/en/insights/global-dram-and-hbm-market-share",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "SK hynix: FY25 财务业绩",
+          "url": "https://news.skhynix.com/en/sk-hynix-announces-fy25-financial-results/",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "MLQ: HBM 市场——SK 海力士、三星与美光",
+          "url": "https://mlq.ai/academy/advanced-packaging-and-hbm-memory/the-hbm-market-sk-hynix-samsung-and-micron/",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "智通财经: 三星 HBM4 获英伟达认证并量产",
+          "url": "https://www.zhitongcaijing.com/content/detail/1397185.html",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "纽约时报中文网: 长鑫科技上市首日大涨",
+          "url": "https://cn.nytimes.com/business/20260728/cxmt-stock-price-ai/dual",
+          "asOf": "2026-12"
+        }
       ]
     },
     {
@@ -200,18 +447,743 @@
       "summary": "AI 存储指企业级 SSD 与 HBM 之外的 DRAM/NAND 供给。大模型带来海量吞吐，2026 年 DRAM/NAND 价格上行、企业级 SSD 缺口扩大；三星、SK 海力士、美光、铠侠、闪迪与长江存储主导供给，AI 需求重塑周期。",
       "why": "AI 数据中心对内存与闪存容量、带宽要求提升，HBM 占用 DRAM 产能挤压传统存储供给，存储是 AI 算力的隐性瓶颈。",
       "metrics": [
-        { "label": "NAND 份额（2026Q3）", "value": "三星 28%、SK 海力士 19%、铠侠 15%" },
-        { "label": "DRAM 合约价", "value": "2026Q1 预计环比近翻倍（TrendForce）" },
-        { "label": "SSD 大宗价", "value": "2026Q3 环比约 +20%，连续 6 季上涨" },
-        { "label": "长江存储 NAND 份额", "value": "2025 约 8% → 2026 约 13%" },
-        { "label": "全球 NAND 市场规模", "value": "2026Q4 约 428 亿美元，环比 +81.8%" }
+        {
+          "label": "NAND 份额（2026Q3）",
+          "value": "三星 28%、SK 海力士 19%、铠侠 15%"
+        },
+        {
+          "label": "DRAM 合约价",
+          "value": "2026Q1 预计环比近翻倍（TrendForce）"
+        },
+        {
+          "label": "SSD 大宗价",
+          "value": "2026Q3 环比约 +20%，连续 6 季上涨"
+        },
+        {
+          "label": "长江存储 NAND 份额",
+          "value": "2025 约 8% → 2026 约 13%"
+        },
+        {
+          "label": "全球 NAND 市场规模",
+          "value": "2026Q4 约 428 亿美元，环比 +81.8%"
+        }
       ],
       "sources": [
-        { "title": "Counterpoint: 全球 NAND 市场份额", "url": "https://counterpointresearch.com/en/insights/global-nand-memory-market-share", "asOf": "2026-12" },
-        { "title": "集微网: SSD 价格连续 6 季上涨", "url": "https://www.ijiwei.com/n/1117698", "asOf": "2026-12" },
-        { "title": "S&P Global Ratings: 存储涨价信用影响", "url": "https://www.spglobal.com/ratings/en/regulatory/article/asia-tech-hardware-the-credit-impact-of-rising-memory-prices-s101660049", "asOf": "2026-12" },
-        { "title": "C114: 长江存储 NAND 出货量全球第三", "url": "https://m.c114.com.cn/w16-1319244.html", "asOf": "2026-12" },
-        { "title": "快科技: 2026Q4 全球 NAND 市场规模", "url": "https://news.mydrivers.com/1/1125/1125344.htm", "asOf": "2026-12" }
+        {
+          "title": "Counterpoint: 全球 NAND 市场份额",
+          "url": "https://counterpointresearch.com/en/insights/global-nand-memory-market-share",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "集微网: SSD 价格连续 6 季上涨",
+          "url": "https://www.ijiwei.com/n/1117698",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "S&P Global Ratings: 存储涨价信用影响",
+          "url": "https://www.spglobal.com/ratings/en/regulatory/article/asia-tech-hardware-the-credit-impact-of-rising-memory-prices-s101660049",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "C114: 长江存储 NAND 出货量全球第三",
+          "url": "https://m.c114.com.cn/w16-1319244.html",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "快科技: 2026Q4 全球 NAND 市场规模",
+          "url": "https://news.mydrivers.com/1/1125/1125344.htm",
+          "asOf": "2026-12"
+        }
+      ]
+    },
+    {
+      "id": "ai-litho",
+      "name": "光刻设备与光学系统",
+      "nameEn": "Lithography Systems & Optics",
+      "layer": "L1",
+      "status": "core",
+      "chokepoint": 3,
+      "hub": false,
+      "summary": "光刻设备是先进制程图形化的核心，ASML 垄断 EUV 并占整体光刻市场 60% 以上，尼康、佳能次之，上海微电子推进国产前道光刻；High-NA EUV 交付节奏直接决定晶圆厂先进产能上限。",
+      "why": "单台 EUV 约 2 亿美元以上、交付周期 1-2 年，是先进制程扩张最硬的瓶颈，也是出口管制焦点。",
+      "metrics": [
+        {
+          "label": "全球光刻机市场规模",
+          "value": "约 196 亿美元（2022，三大厂商出货 551 台口径）"
+        },
+        {
+          "label": "ASML 光刻机份额",
+          "value": "整体 60% 以上、EUV 100%（2025，约/E）"
+        },
+        {
+          "label": "ASML 2025 净销售额",
+          "value": "327 亿欧元，净利润 96 亿欧元（2025 年报）"
+        },
+        {
+          "label": "Nikon / Canon 格局",
+          "value": "全球第二 / 第三（2025，约/E）"
+        }
+      ],
+      "sources": [
+        {
+          "title": "东方财富：光刻机行业深度报告（三大厂商出货与市场规模）",
+          "url": "https://pdf.dfcfw.com/pdf/H3_AP202304191585568075_1.pdf",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "知乎：全球光刻机竞争格局（ASML/Nikon/Canon）",
+          "url": "https://zhuanlan.zhihu.com/p/2009219078028551777",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "ASML 2025 年度业绩",
+          "url": "https://www.asml.com/en/investors/financial-results",
+          "asOf": "2026-12"
+        }
+      ]
+    },
+    {
+      "id": "ai-etch-depo",
+      "name": "刻蚀与薄膜沉积设备",
+      "nameEn": "Etch, Deposition & Cleaning Equipment",
+      "layer": "L1",
+      "status": "core",
+      "chokepoint": 3,
+      "hub": false,
+      "summary": "刻蚀、薄膜沉积与清洗设备是前道制造工序最多的设备大类，泛林、应用材料、东京电子在刻蚀领域合计占近九成，ASM International 主导 ALD；中微、北方华创、拓荆在刻蚀与沉积加速替代。",
+      "why": "刻蚀与薄膜沉积约占晶圆厂设备投资三成，3D NAND 与 GAA 使高深宽比刻蚀、ALD 用量激增，国产化直接决定扩产自主度。",
+      "metrics": [
+        {
+          "label": "全球刻蚀设备市场规模",
+          "value": "超过 1000 亿元（2025，约/E）"
+        },
+        {
+          "label": "三大刻蚀设备厂份额",
+          "value": "泛林/应用材料/东京电子合计接近 90%（2025）"
+        },
+        {
+          "label": "全球薄膜沉积设备市场",
+          "value": "约 230 亿美元（2024）"
+        },
+        {
+          "label": "中微公司 2025 营收",
+          "value": "约 80 亿元（E）"
+        }
+      ],
+      "sources": [
+        {
+          "title": "36氪：刻蚀设备全球格局与国产替代",
+          "url": "https://m.36kr.com/p/3547093841145991",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "财联社：晶圆厂设备投资与刻蚀设备占比",
+          "url": "https://www.cls.cn/detail/1297569",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "拓荆科技：薄膜沉积与混合键合设备（2025）",
+          "url": "https://pdf.dfcfw.com/pdf/H3_AP202507071704594291_1.pdf",
+          "asOf": "2026-12"
+        }
+      ]
+    },
+    {
+      "id": "ai-test-equip",
+      "name": "量测、测试设备与探针卡",
+      "nameEn": "Metrology, Inspection & Test Equipment",
+      "layer": "L1",
+      "status": "key",
+      "chokepoint": 3,
+      "hub": false,
+      "summary": "量测与测试设备覆盖晶圆量测、探针卡与成品 ATE，是良率控制与 AI 芯片高速接口测试的关键。KLA、应用材料、日立等前五厂商占八成以上，爱德万与泰瑞达垄断高端测试机，华峰测控、中科飞测追赶。",
+      "why": "HBM 堆叠与 2.5D 封装大幅增加高速测试与量测步骤，测试时间与机台需求同步放大，高端设备仍高度依赖进口。",
+      "metrics": [
+        {
+          "label": "全球半导体量检测市场",
+          "value": "约 128.3 亿美元（2023）"
+        },
+        {
+          "label": "中国大陆量检测市场",
+          "value": "约 42.3 亿美元（2023）"
+        },
+        {
+          "label": "全球量检测份额 CR5",
+          "value": "80% 以上（2024，KLA 等）"
+        },
+        {
+          "label": "全球 ATE 测试机市场",
+          "value": "约 45 亿美元（2025，约/E）"
+        }
+      ],
+      "sources": [
+        {
+          "title": "智研咨询：半导体量检测设备行业格局",
+          "url": "https://www.chyxx.com/industry/1241764.html",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "东方财富：量检测设备深度报告（全球与中国市场）",
+          "url": "https://pdf.dfcfw.com/pdf/H3_AP202405271634723060_1.pdf",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "爱德万测试：先进 SoC/HBM 测试方案",
+          "url": "https://www.advantest.com/en/products/",
+          "asOf": "2026-12"
+        }
+      ]
+    },
+    {
+      "id": "ai-photoresist",
+      "name": "光刻胶与光刻材料",
+      "nameEn": "Photoresist & Lithography Materials",
+      "layer": "L1",
+      "status": "key",
+      "chokepoint": 3,
+      "hub": false,
+      "summary": "光刻胶决定光刻分辨率与良率，按曝光波长分为 G/I 线、KrF、ArF、ArFi 与 EUV 五类。JSR、信越、东京应化、杜邦主导高端市场，彤程新材、晶瑞电材、南大光电从 KrF/ArF 突破。",
+      "why": "光刻胶保质期短、验证周期长，先进节点 EUV 胶高度依赖日本，是「材料卡脖子」最典型的环节。",
+      "metrics": [
+        {
+          "label": "中国半导体光刻胶市场规模",
+          "value": "约 125-130 亿元（2025E）"
+        },
+        {
+          "label": "全球光刻胶市场增速",
+          "value": "约 7%（2025，约/E）"
+        },
+        {
+          "label": "全球 KrF / ArF / ArFi 市场",
+          "value": "6.9 / 1.96 / 7.59 亿美元（2021）"
+        },
+        {
+          "label": "中国高端光刻胶国产化率",
+          "value": "低于 10%（2025，约/E）"
+        }
+      ],
+      "sources": [
+        {
+          "title": "雪球：光刻胶行业全景扫描（2025 年终版）",
+          "url": "https://xueqiu.com/5809541025/364119722",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "36氪：半导体光刻胶材料国产化现状",
+          "url": "https://m.36kr.com/p/2438627518099718",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "知乎：光刻胶行业深度（市场空间与国产替代）",
+          "url": "https://zhuanlan.zhihu.com/p/8473634810",
+          "asOf": "2026-12"
+        }
+      ]
+    },
+    {
+      "id": "ai-specialty-gas",
+      "name": "电子特气与湿电子化学品",
+      "nameEn": "Electronic Specialty Gases & Wet Chemicals",
+      "layer": "L1",
+      "status": "key",
+      "chokepoint": 2,
+      "hub": false,
+      "summary": "电子特气与湿电子化学品贯穿清洗、刻蚀、沉积、掺杂等全部工艺，纯度要求 6N-7N；林德、液化空气、大阳日酸、空气化工曾占中国特气市场约 86%，华特气体、金宏气体、雅克科技加速国产化。",
+      "why": "气体与湿化学品消耗量大且不可替代，一旦断供整条晶圆线停摆，是晶圆厂供应链安全的首要环节。",
+      "metrics": [
+        {
+          "label": "中国电子特气前四厂商份额",
+          "value": "约 86%（空气化工 25%、林德 23%、液化空气 22%、大阳日酸 16%，2020）"
+        },
+        {
+          "label": "全球电子特气市场规模",
+          "value": "约 68 亿美元（2026E）"
+        },
+        {
+          "label": "中国电子特气市场规模",
+          "value": "约 317 亿元（2026E）"
+        },
+        {
+          "label": "中国电子特气国产化率",
+          "value": "约 45%（2026E，集微咨询口径）"
+        }
+      ],
+      "sources": [
+        {
+          "title": "东方财富：电子特气行业深度（中国市场份额）",
+          "url": "https://pdf.dfcfw.com/pdf/H3_AP202308021593156873_1.pdf",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "集微咨询：2026 中国电子特气市场规模与国产化率",
+          "url": "https://www.sohu.com/a/1092859756_166680",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "华特气体官网产品与客户",
+          "url": "http://www.huategas.com/",
+          "asOf": "2026-12"
+        }
+      ]
+    },
+    {
+      "id": "ai-cmp-material",
+      "name": "CMP 抛光材料",
+      "nameEn": "CMP Slurry & Polishing Pads",
+      "layer": "L1",
+      "status": "key",
+      "chokepoint": 2,
+      "hub": false,
+      "summary": "CMP 抛光液与抛光垫用于晶圆平坦化，先进制程与 3D 存储层数增加使 CMP 步骤和耗材用量攀升。卡博特约占抛光液 33%，卡博特、Entegris、富士美、Resonac 合计近八成，鼎龙股份与安集科技引领国产替代。",
+      "why": "抛光液与抛光垫对一致性和寿命要求极高，且与制程配方深度绑定，客户验证壁垒高、替代周期长。",
+      "metrics": [
+        {
+          "label": "全球 CMP 抛光液份额（卡博特）",
+          "value": "约 33%（2023，引东方财富研报）"
+        },
+        {
+          "label": "全球 CMP 耗材 CR5",
+          "value": "约 80%（2023）"
+        },
+        {
+          "label": "鼎龙股份 2025 营收",
+          "value": "约 40 亿元（E）"
+        },
+        {
+          "label": "安集科技 2025 营收",
+          "value": "约 22 亿元（E）"
+        }
+      ],
+      "sources": [
+        {
+          "title": "东方财富：CMP 抛光材料行业深度（份额数据）",
+          "url": "https://pdf.dfcfw.com/pdf/H3_AP202308011592975598_1.pdf",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "前瞻产业研究院：CMP 抛光材料竞争格局",
+          "url": "https://bg.qianzhan.com/report/detail/300/230425-b5f0d7fa.html",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "富士美（Fujimi）CMP 抛光液产品",
+          "url": "https://www.fujimiinc.co.jp/chinese/service/cmp/topics.html",
+          "asOf": "2026-12"
+        }
+      ]
+    },
+    {
+      "id": "ai-target-parts",
+      "name": "靶材与设备零部件",
+      "nameEn": "Sputtering Targets & Equipment Parts",
+      "layer": "L1",
+      "status": "key",
+      "chokepoint": 2,
+      "hub": false,
+      "summary": "高纯溅射靶材用于晶圆金属互连与阻挡层沉积，设备零部件（腔体、阀门、静电吸盘、石英件）决定设备国产化率。JX 金属、霍尼韦尔、东曹主导高端靶材，江丰电子、有研新材、富创精密、新莱应材快速成长。",
+      "why": "高纯靶材与腔体零部件是晶圆厂长期消耗品，日美掌握高端供应，国产替代直接关系设备国产化闭环。",
+      "metrics": [
+        {
+          "label": "全球半导体靶材市场",
+          "value": "约 30 亿美元（2025）"
+        },
+        {
+          "label": "2030 年市场规模预测",
+          "value": "约 60 亿美元（E）"
+        },
+        {
+          "label": "2026 年供需缺口",
+          "value": "约 18%（E）"
+        },
+        {
+          "label": "JX 金属全球份额",
+          "value": "约 55%（2025，约/E）"
+        }
+      ],
+      "sources": [
+        {
+          "title": "搜狐：半导体靶材供需缺口与 JX 金属份额",
+          "url": "https://www.sohu.com/a/1103573032_122014422",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "东方财富：高端靶材竞争格局（JX 金属/霍尼韦尔/东曹）",
+          "url": "https://caifuhao.eastmoney.com/news/20260227223104315365480",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "江丰电子官网",
+          "url": "https://www.kfmic.com/",
+          "asOf": "2026-12"
+        }
+      ]
+    },
+    {
+      "id": "ai-photomask",
+      "name": "掩膜版 / 光罩",
+      "nameEn": "Photomasks",
+      "layer": "L1",
+      "status": "key",
+      "chokepoint": 2,
+      "hub": false,
+      "summary": "掩膜版是光刻图形转移的母版，先进制程 EUV 掩膜与 OPC 计算对精度要求极高，需配套电子束写机与检测设备。大日本印刷、Photronics、凸版主导高端市场，清溢光电与路维光电是国产代表。",
+      "why": "每一代新制程都需重新设计与制造掩膜版，先进节点掩膜成本与交付周期直接卡住新品流片节奏。",
+      "metrics": [
+        {
+          "label": "清溢光电 2025 营收",
+          "value": "12.4 亿元；半导体掩膜版收入 2.04 亿元（+5.63%）"
+        },
+        {
+          "label": "路维光电 2025 营收",
+          "value": "11.55 亿元"
+        },
+        {
+          "label": "全球高端掩膜版格局",
+          "value": "大日本印刷/Photronics/凸版主导（2025，约/E）"
+        },
+        {
+          "label": "中国掩膜版国产化率",
+          "value": "约 30%（2025，约/E）"
+        }
+      ],
+      "sources": [
+        {
+          "title": "知乎：掩膜版行业与清溢/路维对比",
+          "url": "https://zhuanlan.zhihu.com/p/2037968593585976189",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "清溢光电 2025 年年度报告（半导体掩膜版收入）",
+          "url": "https://money.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?stockid=688138&id=12200692",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "Photronics：全球光罩产能布局",
+          "url": "https://www.photronics.com/",
+          "asOf": "2026-12"
+        }
+      ]
+    },
+    {
+      "id": "ai-filler",
+      "name": "电子级硅微粉与球形填料",
+      "nameEn": "Electronic-Grade Silica & Spherical Fillers",
+      "layer": "L1",
+      "status": "key",
+      "chokepoint": 2,
+      "hub": false,
+      "summary": "电子级硅微粉与球形填料是环氧塑封料、覆铜板与封装基板的关键无机填充材料，AI 服务器与先进封装使其需求快速增长。联瑞新材、石英股份、雅克科技、壹石通与日本 Admatechs、Denka 构成主要供给。",
+      "why": "高纯度球形硅微粉决定塑封料的热膨胀系数与介电性能，直接影响 HBM 与先进封装的翘曲控制与信号完整性。",
+      "metrics": [
+        {
+          "label": "中国覆铜板用硅微粉市场增速",
+          "value": "约 29% CAGR（2023-2026E）"
+        },
+        {
+          "label": "联瑞新材 2025H1 营收",
+          "value": "5.19 亿元，同比 +17.12%"
+        },
+        {
+          "label": "雅克科技 2025H1 营收",
+          "value": "42.93 亿元，同比 +31.82%"
+        },
+        {
+          "label": "电子级球形硅微粉国产化率",
+          "value": "约 50%（2025，约/E）"
+        }
+      ],
+      "sources": [
+        {
+          "title": "华经产业研究院：2025 中国硅微粉行业市场现状与竞争格局",
+          "url": "https://m.huaon.com/channel/trend/1105543.html",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "联瑞新材 2025 年年度报告",
+          "url": "http://file.finance.sina.com.cn/211.154.219.97:9494/MRGG/CNSESH_STOCK/2026/2026-4/2026-04-22/12132109.PDF",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "东方财富：电子级硅微粉行业深度",
+          "url": "https://pdf.dfcfw.com/pdf/H3_AP202401261618317539_1.pdf",
+          "asOf": "2026-12"
+        }
+      ]
+    },
+    {
+      "id": "ai-emc",
+      "name": "封装材料（EMC / 胶膜 / 底部填充）",
+      "nameEn": "Encapsulation Materials (EMC / Underfill / Build-up Film)",
+      "layer": "L1",
+      "status": "key",
+      "chokepoint": 2,
+      "hub": false,
+      "summary": "环氧塑封料、底部填充胶、积层胶膜是芯片封装的基础材料，AI 芯片 FCBGA 与 2.5D/3D 封装对低翘曲、高导热、低介电材料要求更高。住友电木、Resonac、松下主导高端 EMC，华海诚科、德邦科技、衡所华威推进国产替代。",
+      "why": "先进封装材料决定大尺寸芯片的翘曲与散热，高端 GMC 与底部填充胶仍高度依赖日系供应，是封装环节的材料卡点。",
+      "metrics": [
+        {
+          "label": "中国半导体用 EMC 市场规模",
+          "value": "约 85 亿元（2022）"
+        },
+        {
+          "label": "中国 EMC 市场规模预测",
+          "value": "2025E 突破 120 亿元（约/E）"
+        },
+        {
+          "label": "中国 EMC 高端国产占比",
+          "value": "约 30%，QFN/BGA/FC 等高端 90% 以上为日系（2025，约/E）"
+        },
+        {
+          "label": "华海诚科 2025 营收",
+          "value": "约 6 亿元（E）"
+        }
+      ],
+      "sources": [
+        {
+          "title": "雪球：环氧塑封料市场规模与国产格局（华海诚科）",
+          "url": "https://xueqiu.com/8207914852/330228193",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "东方财富：国内环氧塑封料主要供应商（先进封装突破）",
+          "url": "https://pdf.dfcfw.com/pdf/H3_AP202407011637380500_1.pdf",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "知乎：环氧塑封料（EMC）技术与市场",
+          "url": "https://zhuanlan.zhihu.com/p/709976395",
+          "asOf": "2026-12"
+        }
+      ]
+    },
+    {
+      "id": "ai-substrate",
+      "name": "IC 载板 / ABF 载板",
+      "nameEn": "IC Substrates (ABF / BT / FCBGA)",
+      "layer": "L1",
+      "status": "core",
+      "chokepoint": 3,
+      "hub": false,
+      "summary": "IC 载板是连接芯片与 PCB 的高密度互连基板，AI 服务器与 GPU 采用大尺寸 FCBGA，对 ABF 膜、TGV 与嵌埋工艺要求极高。揖斐电、新光电气、欣兴电子、景硕主导高端，深南电路、兴森科技、珠海越亚推进国产化。",
+      "why": "ABF 载板长期供不应求且高端被日台企业垄断，味之素 ABF 膜近乎独家供应，是先进封装最稀缺的材料环节。",
+      "metrics": [
+        {
+          "label": "全球 IC 载板市场规模",
+          "value": "约 250 亿美元（2025，约/E）"
+        },
+        {
+          "label": "2027 年市场规模预测",
+          "value": "约 280 亿美元（E）"
+        },
+        {
+          "label": "中国 IC 载板国产化率",
+          "value": "约 12% → 20%（2025-2026E）"
+        },
+        {
+          "label": "味之素 ABF 膜份额与缺口",
+          "value": "份额约 95%；缺口 2026H2 8-14%、2027 21-34%（E）"
+        }
+      ],
+      "sources": [
+        {
+          "title": "化工网：味之素 ABF 膜供给缺口与扩产节奏",
+          "url": "https://news.chemnet.com/toutiao/detail-79048.html",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "知乎：IC 载板全球格局与国产化率",
+          "url": "https://zhuanlan.zhihu.com/p/1987822776522937379",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "东方财富：IC 载板行业深度（Prismark 数据）",
+          "url": "https://pdf.dfcfw.com/pdf/H3_AP202309201599453195_1.pdf",
+          "asOf": "2026-12"
+        }
+      ]
+    },
+    {
+      "id": "ai-tsv-bonding",
+      "name": "TSV / 混合键合",
+      "nameEn": "TSV & Hybrid Bonding",
+      "layer": "L1",
+      "status": "core",
+      "chokepoint": 3,
+      "hub": false,
+      "summary": "TSV 硅通孔与混合键合实现 HBM 堆叠与 3D 芯粒的高密度互连，键合精度向 1μm 级演进。应用材料、EV Group、SUSS、BESI、ASMPT 提供键合设备，拓荆科技 W2W/D2W 混合键合已获重复订单。",
+      "why": "HBM4 与 3D 封装把混合键合变成必经工艺，键合设备与工艺良率直接决定堆叠层数与带宽上限。",
+      "metrics": [
+        {
+          "label": "全球半导体键合设备市场",
+          "value": "约 9.85 亿美元（2025）"
+        },
+        {
+          "label": "2026 年预测",
+          "value": "约 10.25 亿美元（E，Straits Research）"
+        },
+        {
+          "label": "2034 年预测",
+          "value": "约 14.14 亿美元（E）"
+        },
+        {
+          "label": "拓荆科技 2025 营收",
+          "value": "约 40 亿元（E）"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Straits Research：全球半导体键合设备市场规模",
+          "url": "https://straitsresearch.com/zh/report/semiconductor-bonding-market",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "EV Group：混合键合套刻精度突破（面向芯粒集成）",
+          "url": "https://www.evgroup.com/zh/company/news/detail/ev-group-achieves-breakthrough-in-hybrid-bonding-overlay-control-for-chiplet-integration",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "东方财富：拓荆科技混合键合设备订单与市场空间",
+          "url": "https://pdf.dfcfw.com/pdf/H3_AP202503201645125998_1.pdf",
+          "asOf": "2026-12"
+        }
+      ]
+    },
+    {
+      "id": "ai-nand",
+      "name": "NAND Flash 与存储颗粒",
+      "nameEn": "NAND Flash Memory",
+      "layer": "L1",
+      "status": "core",
+      "chokepoint": 3,
+      "hub": false,
+      "summary": "NAND Flash 是 AI 数据中心 SSD 与大容量存储的核心介质，QLC/PLC 与 200 层以上堆叠推动单颗容量迈向 1Tb 以上。三星、SK 海力士、铠侠、美光、闪迪与长江存储构成主要供给，AI 需求带动 NAND 价格上行。",
+      "why": "大模型训练数据与推理缓存驱动企业级 SSD 容量需求，NAND 产能与堆叠层数竞赛决定存储供给弹性。",
+      "metrics": [
+        {
+          "label": "全球 NAND Flash 市场规模",
+          "value": "约 650 亿美元（2025，约/E）"
+        },
+        {
+          "label": "2026 年市场规模预测",
+          "value": "约 750 亿美元（E）"
+        },
+        {
+          "label": "三星 NAND 份额",
+          "value": "约 30%（2025，约/E）"
+        },
+        {
+          "label": "长江存储全球份额",
+          "value": "约 8%（2025，约/E）"
+        }
+      ],
+      "sources": [
+        {
+          "title": "TrendForce：NAND Flash 供需与价格趋势",
+          "url": "https://www.trendforce.com/presscenter/news",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "Techninsights：3D NAND 层数竞赛与厂商份额",
+          "url": "https://www.techinsights.com/",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "长江存储官网",
+          "url": "https://www.ymtc.com/",
+          "asOf": "2026-12"
+        }
+      ]
+    },
+    {
+      "id": "ai-hdd",
+      "name": "近线 HDD 与温存储",
+      "nameEn": "Nearline HDD & Warm Storage",
+      "layer": "L1",
+      "status": "core",
+      "chokepoint": 3,
+      "hub": false,
+      "summary": "近线 HDD 是数据中心冷数据与大容量归档的主力，希捷、西部数据与东芝三足鼎立，HAMR 推动单盘容量向 30TB 以上演进。东芝 2025 年 HDD 营收约 35 亿美元、出货 182EB，TDK 是唯一独立磁头供应商，供不应求。",
+      "why": "AI 数据湖与备份需求使大容量 HDD 供不应求，2025 年下半年起近线 HDD 交期拉长、涨价明显，产能集中于三家厂商。",
+      "metrics": [
+        {
+          "label": "东芝 HDD 2025 营收",
+          "value": "约 35 亿美元（2025）"
+        },
+        {
+          "label": "东芝 HDD 2025 出货",
+          "value": "182EB / 2110 万台（2025）"
+        },
+        {
+          "label": "东芝按容量份额与目标",
+          "value": "略超 10%，目标中期 30%（约/E）"
+        },
+        {
+          "label": "全球近线 HDD 集中度",
+          "value": "希捷/西部数据/东芝三家约 95%（2025，约/E）"
+        }
+      ],
+      "sources": [
+        {
+          "title": "钛媒体：东芝 HDD 出货与市场份额",
+          "url": "https://www.tmtpost.com/agent/ai-article?id=20623",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "财联社：HDD 供应紧张与东芝扩产计划",
+          "url": "https://www.cls.cn/detail/2497433",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "TDK：HDD 磁头技术与供应格局",
+          "url": "https://www.tdk.com/en/featured_stories/entry_025.html",
+          "asOf": "2026-12"
+        }
+      ]
+    },
+    {
+      "id": "ai-storage-ctrl",
+      "name": "SSD 主控与存储接口芯片",
+      "nameEn": "SSD Controllers & Storage Interface ICs",
+      "layer": "L1",
+      "status": "key",
+      "chokepoint": 2,
+      "hub": false,
+      "summary": "SSD 主控与存储接口芯片决定 SSD 的性能、可靠性与功耗，PCIe 5.0/6.0 与 CXL 带动主控升级。慧荣与群联主导消费级市场，三星、美光自研企业级主控，美满电子 Bravera 覆盖数据中心，联芸科技进入 PCIe 5.0。",
+      "why": "SSD 主控是存储模组中价值量最高的芯片，企业级主控长期被海外厂商垄断，国产主控仍在追赶。",
+      "metrics": [
+        {
+          "label": "慧荣消费级 SSD 主控份额",
+          "value": "30% 以上，全球最大 NAND 主控厂（2024）"
+        },
+        {
+          "label": "台系慧荣/群联消费级主控合计",
+          "value": "约 50% 以上（2025，约/E）"
+        },
+        {
+          "label": "联芸科技 2025 营收",
+          "value": "约 13 亿元（E）"
+        },
+        {
+          "label": "企业级 SSD 主控格局",
+          "value": "三星/美光/西部数据自研为主，第三方份额有限（E）"
+        }
+      ],
+      "sources": [
+        {
+          "title": "知乎：SSD 主控芯片格局（慧荣/群联/联芸）",
+          "url": "https://zhuanlan.zhihu.com/p/484889674",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "东方财富：存储主控芯片行业深度",
+          "url": "https://pdf.dfcfw.com/pdf/H3_AP202301051581720192_1.pdf",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "联芸科技官网",
+          "url": "https://www.maxio-tech.com/",
+          "asOf": "2026-12"
+        }
       ]
     }
   ],
@@ -228,15 +1200,37 @@
       "role": "EDA 与 IP 全球龙头",
       "strength": "全球最大 EDA 厂商，覆盖数字实现、验证、模拟与 IP 全流程，2024 年并入 Ansys 补强多物理场仿真；先进节点签核工具与 AI 驱动设计平台构成高壁垒，客户覆盖全球头部芯片公司。",
       "focus": "推进 Ansys 整合与 AI 驱动的芯片设计全流程平台，2025 年推出面向 2nm 的设计与验证方案；中国区收入占比已从约 16% 回落。",
-      "products": ["Design Compiler", "VCS", "PrimeTime", "Fusion Compiler", "Ansys 仿真套件"],
-      "metrics": [
-        { "label": "FY2025 营收", "value": "70.5 亿美元" },
-        { "label": "全球 EDA 份额", "value": "约 32%（E）" }
+      "products": [
+        "Design Compiler",
+        "VCS",
+        "PrimeTime",
+        "Fusion Compiler",
+        "Ansys 仿真套件"
       ],
-      "nodes": ["ai-eda"],
+      "metrics": [
+        {
+          "label": "FY2025 营收",
+          "value": "70.5 亿美元"
+        },
+        {
+          "label": "全球 EDA 份额",
+          "value": "约 32%（E）"
+        }
+      ],
+      "nodes": [
+        "ai-eda"
+      ],
       "sources": [
-        { "title": "SemiAnalysis: EDA Market Primer", "url": "https://newsletter.semianalysis.com/p/eda-market-primer", "asOf": "2026-12" },
-        { "title": "TrendForce: 美国 EDA 限制影响", "url": "https://www.trendforce.com/news/2025/06/02/news-china-revenue-at-risk-as-u-s-curbs-slam-eda-giants-impact-on-synopsys-cadence-and-more/", "asOf": "2026-12" }
+        {
+          "title": "SemiAnalysis: EDA Market Primer",
+          "url": "https://newsletter.semianalysis.com/p/eda-market-primer",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "TrendForce: 美国 EDA 限制影响",
+          "url": "https://www.trendforce.com/news/2025/06/02/news-china-revenue-at-risk-as-u-s-curbs-slam-eda-giants-impact-on-synopsys-cadence-and-more/",
+          "asOf": "2026-12"
+        }
       ]
     },
     {
@@ -251,15 +1245,37 @@
       "role": "EDA 全球第二、IP 与系统仿真强",
       "strength": "以 Innovus 物理实现、Virtuoso 模拟设计与 Tensilica IP 见长，2025 年营收 53 亿美元；在 3D-IC 与系统级验证布局早，AI 驱动优化工具渗透头部云厂与算力芯片客户。",
       "focus": "加码 3D-IC 与先进封装协同设计及 AI 自动化，2025 年推出面向 2nm 与 Chiplet 的参考流程。",
-      "products": ["Innovus", "Virtuoso", "Genus", "Tempus", "Cerebrus"],
-      "metrics": [
-        { "label": "2025 营收", "value": "53.0 亿美元" },
-        { "label": "全球 EDA 份额", "value": "约 24%（E）" }
+      "products": [
+        "Innovus",
+        "Virtuoso",
+        "Genus",
+        "Tempus",
+        "Cerebrus"
       ],
-      "nodes": ["ai-eda"],
+      "metrics": [
+        {
+          "label": "2025 营收",
+          "value": "53.0 亿美元"
+        },
+        {
+          "label": "全球 EDA 份额",
+          "value": "约 24%（E）"
+        }
+      ],
+      "nodes": [
+        "ai-eda"
+      ],
       "sources": [
-        { "title": "SemiAnalysis: EDA Market Primer", "url": "https://newsletter.semianalysis.com/p/eda-market-primer", "asOf": "2026-12" },
-        { "title": "VLSI: 全球 EDA 厂商排名", "url": "https://www.vlsi.kr/en/global-eda-ranking-top5-en/", "asOf": "2026-12" }
+        {
+          "title": "SemiAnalysis: EDA Market Primer",
+          "url": "https://newsletter.semianalysis.com/p/eda-market-primer",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "VLSI: 全球 EDA 厂商排名",
+          "url": "https://www.vlsi.kr/en/global-eda-ranking-top5-en/",
+          "asOf": "2026-12"
+        }
       ]
     },
     {
@@ -274,13 +1290,28 @@
       "role": "EDA 三巨头之一（Siemens EDA）",
       "strength": "旗下 Siemens EDA（原 Mentor）在 DFT、PCB/封装设计与 Calibre 物理验证领域领先，Calibre 是先进节点签核事实标准；依托工业软件与数字孪生体系，与汽车、工业客户协同强。",
       "focus": "推动 Calibre 与 AI 驱动的验证流程，强化 3D-IC 与系统级设计平台；EDA 业务收入估约 23 亿美元。",
-      "products": ["Calibre", "Questa", "Tessent", "Xpedition", "Innovator3D IC"],
-      "metrics": [
-        { "label": "EDA 营收（估）", "value": "约 22-25 亿美元（2025E）" }
+      "products": [
+        "Calibre",
+        "Questa",
+        "Tessent",
+        "Xpedition",
+        "Innovator3D IC"
       ],
-      "nodes": ["ai-eda"],
+      "metrics": [
+        {
+          "label": "EDA 营收（估）",
+          "value": "约 22-25 亿美元（2025E）"
+        }
+      ],
+      "nodes": [
+        "ai-eda"
+      ],
       "sources": [
-        { "title": "VLSI: 全球 EDA 厂商排名", "url": "https://www.vlsi.kr/en/global-eda-ranking-top5-en/", "asOf": "2026-12" }
+        {
+          "title": "VLSI: 全球 EDA 厂商排名",
+          "url": "https://www.vlsi.kr/en/global-eda-ranking-top5-en/",
+          "asOf": "2026-12"
+        }
       ]
     },
     {
@@ -295,14 +1326,32 @@
       "role": "处理器 IP 架构龙头",
       "strength": "全球移动与嵌入式 CPU IP 核心供应商，以授权加版税模式覆盖 CPU、GPU、NPU 与 CSS 计算子系统；FY2025 营收超 40 亿美元、版税首破 20 亿美元，数据中心与 AI 定制芯片采用率快速提升。",
       "focus": "推广面向数据中心的 Neoverse CSS 与 AI 计算子系统，推进 Armv9 架构与自研芯片战略。",
-      "products": ["Neoverse CSS", "Cortex-X", "Ethos-U NPU", "Mali GPU", "Armv9"],
-      "metrics": [
-        { "label": "FY2025 营收", "value": "超 40 亿美元" },
-        { "label": "版税收入", "value": "20 亿美元（FY2025 首破）" }
+      "products": [
+        "Neoverse CSS",
+        "Cortex-X",
+        "Ethos-U NPU",
+        "Mali GPU",
+        "Armv9"
       ],
-      "nodes": ["ai-eda"],
+      "metrics": [
+        {
+          "label": "FY2025 营收",
+          "value": "超 40 亿美元"
+        },
+        {
+          "label": "版税收入",
+          "value": "20 亿美元（FY2025 首破）"
+        }
+      ],
+      "nodes": [
+        "ai-eda"
+      ],
       "sources": [
-        { "title": "Arm: FYE25 业绩", "url": "https://newsroom.arm.com/news/arm-q4-fye25-results", "asOf": "2026-12" }
+        {
+          "title": "Arm: FYE25 业绩",
+          "url": "https://newsroom.arm.com/news/arm-q4-fye25-results",
+          "asOf": "2026-12"
+        }
       ]
     },
     {
@@ -317,15 +1366,36 @@
       "role": "国产 EDA 龙头",
       "strength": "国内规模最大的 EDA 企业，在模拟全流程、平板显示设计工具上具备完整能力，并布局数字实现与晶圆制造 EDA；2025 年营收 13.2 亿元，是国产替代最主要的整线平台之一，但先进数字签核仍待补全。",
       "focus": "推进数字全流程与射频、晶圆制造 EDA 补齐，2025 年研发投入维持高位，并购整合加速产品线扩展。",
-      "products": ["Empyrean ALPS", "Empyrean Aether", "Empyrean Skipper", "数模混合设计平台"],
-      "metrics": [
-        { "label": "2025 营收", "value": "13.2 亿元，同比 +8.4%" },
-        { "label": "2025 扣非净利", "value": "约 -0.10 亿元" }
+      "products": [
+        "Empyrean ALPS",
+        "Empyrean Aether",
+        "Empyrean Skipper",
+        "数模混合设计平台"
       ],
-      "nodes": ["ai-eda"],
+      "metrics": [
+        {
+          "label": "2025 营收",
+          "value": "13.2 亿元，同比 +8.4%"
+        },
+        {
+          "label": "2025 扣非净利",
+          "value": "约 -0.10 亿元"
+        }
+      ],
+      "nodes": [
+        "ai-eda"
+      ],
       "sources": [
-        { "title": "EET-China: 华大九天 2025 半年报", "url": "https://www.eet-china.com/news/202509106147.html", "asOf": "2026-12" },
-        { "title": "华大九天 2025 年度报告", "url": "https://money.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?stockid=301269&id=12233352", "asOf": "2026-12" }
+        {
+          "title": "EET-China: 华大九天 2025 半年报",
+          "url": "https://www.eet-china.com/news/202509106147.html",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "华大九天 2025 年度报告",
+          "url": "https://money.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?stockid=301269&id=12233352",
+          "asOf": "2026-12"
+        }
       ]
     },
     {
@@ -340,15 +1410,36 @@
       "role": "器件建模与制造类 EDA 国产代表",
       "strength": "以器件建模、PDK 与电路仿真为特色，在晶圆厂工艺开发与器件模型领域客户覆盖台积电、三星等头部厂，并通过并购向制造类 EDA 与设计工具延伸；2025 年营收 4.84 亿元、同比 +15.4%。",
       "focus": "从点工具向设计-制造协同平台扩展，推进 DTCO（设计工艺协同优化）与硅片测试数据服务。",
-      "products": ["BSIMProPlus", "NanoSpice", "ME-Pro", "SDEP"],
-      "metrics": [
-        { "label": "2025 营收", "value": "4.84 亿元，同比 +15.4%" },
-        { "label": "2025 归母净利", "value": "0.34 亿元，扭亏为盈" }
+      "products": [
+        "BSIMProPlus",
+        "NanoSpice",
+        "ME-Pro",
+        "SDEP"
       ],
-      "nodes": ["ai-eda"],
+      "metrics": [
+        {
+          "label": "2025 营收",
+          "value": "4.84 亿元，同比 +15.4%"
+        },
+        {
+          "label": "2025 归母净利",
+          "value": "0.34 亿元，扭亏为盈"
+        }
+      ],
+      "nodes": [
+        "ai-eda"
+      ],
       "sources": [
-        { "title": "世展网: 概伦电子 2025 年业绩", "url": "https://www.seccw.com/document/detail/id/43571.html", "asOf": "2026-12" },
-        { "title": "腾讯新闻: 概伦电子 2025 年扭亏为盈", "url": "https://news.qq.com/rain/a/20260126A05CHC00", "asOf": "2026-12" }
+        {
+          "title": "世展网: 概伦电子 2025 年业绩",
+          "url": "https://www.seccw.com/document/detail/id/43571.html",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "腾讯新闻: 概伦电子 2025 年扭亏为盈",
+          "url": "https://news.qq.com/rain/a/20260126A05CHC00",
+          "asOf": "2026-12"
+        }
       ]
     },
     {
@@ -363,15 +1454,37 @@
       "role": "EUV 光刻机唯一供应商",
       "strength": "全球唯一 EUV 光刻机供应商，High-NA EUV 领先，加上 ArFi/ArF/KrF 与量测全套光刻解决方案，形成不可替代的整机、光源、镜片与光刻胶协同生态；2025 年净销售额 327 亿欧元、净利 96 亿欧元。",
       "focus": "推进 High-NA EUV 客户验证与产能爬坡，2025 年启动 120 亿欧元回购；对华出口受管制影响持续。",
-      "products": ["EUV (NXE)", "High-NA EUV (EXE)", "DUV ArFi/i-line", "量测与计算光刻"],
-      "metrics": [
-        { "label": "2025 净销售额", "value": "327 亿欧元" },
-        { "label": "2025 净利", "value": "96 亿欧元" }
+      "products": [
+        "EUV (NXE)",
+        "High-NA EUV (EXE)",
+        "DUV ArFi/i-line",
+        "量测与计算光刻"
       ],
-      "nodes": ["ai-fab-equip"],
+      "metrics": [
+        {
+          "label": "2025 净销售额",
+          "value": "327 亿欧元"
+        },
+        {
+          "label": "2025 净利",
+          "value": "96 亿欧元"
+        }
+      ],
+      "nodes": [
+        "ai-fab-equip",
+        "ai-litho"
+      ],
       "sources": [
-        { "title": "StockTitan: ASML 2025 年业绩公告", "url": "https://www.stocktitan.net/sec-filings/ASML/6-k-asml-holding-nv-current-report-foreign-issuer-4f59322d84e3.html", "asOf": "2026-12" },
-        { "title": "Investing News: ASML 2025 净销售 327 亿欧元", "url": "https://investingnews.com/asml-reports-euro32-7-billion-total-net-sales-and-euro9-6-billion-net-income-in-2025/", "asOf": "2026-12" }
+        {
+          "title": "StockTitan: ASML 2025 年业绩公告",
+          "url": "https://www.stocktitan.net/sec-filings/ASML/6-k-asml-holding-nv-current-report-foreign-issuer-4f59322d84e3.html",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "Investing News: ASML 2025 净销售 327 亿欧元",
+          "url": "https://investingnews.com/asml-reports-euro32-7-billion-total-net-sales-and-euro9-6-billion-net-income-in-2025/",
+          "asOf": "2026-12"
+        }
       ]
     },
     {
@@ -386,13 +1499,30 @@
       "role": "全球最大半导体设备厂商",
       "strength": "覆盖薄膜沉积、刻蚀、离子注入、CMP 与封装设备最广的平台型龙头，FY2025 营收 284 亿美元；在先进逻辑与 HBM 封装设备上份额领先，客户绑定深、装机量庞大。",
       "focus": "围绕环绕栅极（GAA）、背面供电与先进封装扩产，推进 AI 芯片制程设备组合。",
-      "products": ["Producer 沉积", "Centris 刻蚀", "Endura", "CMP", "先进封装设备"],
-      "metrics": [
-        { "label": "FY2025 营收", "value": "284 亿美元，同比 +4.4%" }
+      "products": [
+        "Producer 沉积",
+        "Centris 刻蚀",
+        "Endura",
+        "CMP",
+        "先进封装设备"
       ],
-      "nodes": ["ai-fab-equip"],
+      "metrics": [
+        {
+          "label": "FY2025 营收",
+          "value": "284 亿美元，同比 +4.4%"
+        }
+      ],
+      "nodes": [
+        "ai-fab-equip",
+        "ai-etch-depo",
+        "ai-tsv-bonding"
+      ],
       "sources": [
-        { "title": "StockTitan: Applied Materials 营收数据", "url": "https://www.stocktitan.net/financials/AMAT/revenue", "asOf": "2026-12" }
+        {
+          "title": "StockTitan: Applied Materials 营收数据",
+          "url": "https://www.stocktitan.net/financials/AMAT/revenue",
+          "asOf": "2026-12"
+        }
       ]
     },
     {
@@ -407,13 +1537,28 @@
       "role": "刻蚀与沉积设备龙头",
       "strength": "在 3D NAND 与先进逻辑的刻蚀、薄膜沉积（ALD）等环节全球领先，装机量与服务收入稳定；受益 HBM/DRAM 与先进封装扩产，截至 2026 年 3 月 TTM 营收 216.8 亿美元、同比 +47.4%。",
       "focus": "围绕 3D 存储与先进封装刻蚀、沉积设备扩产，2025-2026 年持续受益存储资本开支上行。",
-      "products": ["Flex 刻蚀", "Altus 沉积", "Striker", "SABRE 电镀"],
-      "metrics": [
-        { "label": "TTM 营收（至 2026-03）", "value": "216.8 亿美元，同比 +47.4%" }
+      "products": [
+        "Flex 刻蚀",
+        "Altus 沉积",
+        "Striker",
+        "SABRE 电镀"
       ],
-      "nodes": ["ai-fab-equip"],
+      "metrics": [
+        {
+          "label": "TTM 营收（至 2026-03）",
+          "value": "216.8 亿美元，同比 +47.4%"
+        }
+      ],
+      "nodes": [
+        "ai-fab-equip",
+        "ai-etch-depo"
+      ],
       "sources": [
-        { "title": "WallStreetZen: Lam Research 营收", "url": "https://www.wallstreetzen.com/stocks/us/nasdaq/lrcx/revenue", "asOf": "2026-12" }
+        {
+          "title": "WallStreetZen: Lam Research 营收",
+          "url": "https://www.wallstreetzen.com/stocks/us/nasdaq/lrcx/revenue",
+          "asOf": "2026-12"
+        }
       ]
     },
     {
@@ -428,15 +1573,37 @@
       "role": "日本最大半导体设备厂商",
       "strength": "在光刻涂胶显影（Coater/Developer）、刻蚀与薄膜沉积领域全球领先，涂胶显影设备近乎垄断；FY2025 净销售 2.43 万亿日元、同比 +32.8%，FY2026 H1 营收 1.67 万亿日元、+41.3%。",
       "focus": "受益 DRAM/HBM 与先进逻辑扩产，上修 FY2026 盈利指引，推进 High-NA 配套与先进封装设备。",
-      "products": ["涂胶显影机", "刻蚀机", "ALD/CVD 沉积", "清洗设备"],
-      "metrics": [
-        { "label": "FY2025 净销售", "value": "2.43 万亿日元，同比 +32.8%" },
-        { "label": "FY2026 H1 营收", "value": "1.67 万亿日元，同比 +41.3%" }
+      "products": [
+        "涂胶显影机",
+        "刻蚀机",
+        "ALD/CVD 沉积",
+        "清洗设备"
       ],
-      "nodes": ["ai-fab-equip"],
+      "metrics": [
+        {
+          "label": "FY2025 净销售",
+          "value": "2.43 万亿日元，同比 +32.8%"
+        },
+        {
+          "label": "FY2026 H1 营收",
+          "value": "1.67 万亿日元，同比 +41.3%"
+        }
+      ],
+      "nodes": [
+        "ai-fab-equip",
+        "ai-etch-depo"
+      ],
       "sources": [
-        { "title": "Tokyo Electron: FY2025 决算说明会", "url": "https://www.tel.com/ir/library/report/l8gqgo00000000gl-att/fy25q4transcript-e.pdf", "asOf": "2026-12" },
-        { "title": "TradingView: Tokyo Electron 上调利润预期", "url": "https://www.tradingview.com/news/gurufocus:dba7de764094b:0-tokyo-electron-stocks-fall-7-06-as-ai-fears-override-1-17-trillion-profit-forecast/", "asOf": "2026-12" }
+        {
+          "title": "Tokyo Electron: FY2025 决算说明会",
+          "url": "https://www.tel.com/ir/library/report/l8gqgo00000000gl-att/fy25q4transcript-e.pdf",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "TradingView: Tokyo Electron 上调利润预期",
+          "url": "https://www.tradingview.com/news/gurufocus:dba7de764094b:0-tokyo-electron-stocks-fall-7-06-as-ai-fears-override-1-17-trillion-profit-forecast/",
+          "asOf": "2026-12"
+        }
       ]
     },
     {
@@ -451,14 +1618,32 @@
       "role": "量检测设备全球龙头",
       "strength": "前道量测与缺陷检测绝对龙头，process control 市场份额约五成，覆盖掩模检查、晶圆缺陷检测与量测全线；FY2025 营收 121.6 亿美元、净利 40.6 亿美元，先进节点占比提升带动利润率。",
       "focus": "推进 2nm 与 High-NA 量检测及 AI 缺陷识别，2025Q3 销售 41 亿美元、同比 +29%。",
-      "products": ["掩模检测", "晶圆缺陷检测", "套刻量测", "SpectraShape"],
-      "metrics": [
-        { "label": "FY2025 营收", "value": "121.6 亿美元" },
-        { "label": "FY2025 净利", "value": "40.6 亿美元" }
+      "products": [
+        "掩模检测",
+        "晶圆缺陷检测",
+        "套刻量测",
+        "SpectraShape"
       ],
-      "nodes": ["ai-fab-equip"],
+      "metrics": [
+        {
+          "label": "FY2025 营收",
+          "value": "121.6 亿美元"
+        },
+        {
+          "label": "FY2025 净利",
+          "value": "40.6 亿美元"
+        }
+      ],
+      "nodes": [
+        "ai-fab-equip",
+        "ai-test-equip"
+      ],
       "sources": [
-        { "title": "KLA: FY2025 第四季度及全年业绩", "url": "https://ir.kla.com/news-events/press-releases/detail/500/kla-corporation-reports-fiscal-2025-fourth-quarter-and-full-year", "asOf": "2026-12" }
+        {
+          "title": "KLA: FY2025 第四季度及全年业绩",
+          "url": "https://ir.kla.com/news-events/press-releases/detail/500/kla-corporation-reports-fiscal-2025-fourth-quarter-and-full-year",
+          "asOf": "2026-12"
+        }
       ]
     },
     {
@@ -473,15 +1658,37 @@
       "role": "国产刻蚀设备龙头",
       "strength": "国内等离子体刻蚀设备核心供应商，CCP/ICP 刻蚀覆盖 5nm 以下先进制程并进入台积电供应链，同时布局 MOCVD 与薄膜沉积；2025 年营收 123.85 亿元、同比 +36.6%，净利 21.1 亿元。",
       "focus": "刻蚀产品线向先进制程与更多机台扩展，推进薄膜沉积与量检测设备新品。",
-      "products": ["CCP 刻蚀", "ICP 刻蚀", "MOCVD", "薄膜沉积"],
-      "metrics": [
-        { "label": "2025 营收", "value": "123.85 亿元，同比 +36.6%" },
-        { "label": "2025 归母净利", "value": "21.11 亿元，同比 +30.7%" }
+      "products": [
+        "CCP 刻蚀",
+        "ICP 刻蚀",
+        "MOCVD",
+        "薄膜沉积"
       ],
-      "nodes": ["ai-fab-equip"],
+      "metrics": [
+        {
+          "label": "2025 营收",
+          "value": "123.85 亿元，同比 +36.6%"
+        },
+        {
+          "label": "2025 归母净利",
+          "value": "21.11 亿元，同比 +30.7%"
+        }
+      ],
+      "nodes": [
+        "ai-fab-equip",
+        "ai-etch-depo"
+      ],
       "sources": [
-        { "title": "TrendForce: 中微公司 2025 年营收", "url": "https://www.trendforce.cn/industry-news/semiconductors/20260228-3634.html", "asOf": "2026-12" },
-        { "title": "全球半导体观察: 中微公司业绩", "url": "https://www.dramx.com/News/cailiao-shebei/20260228-40000.html", "asOf": "2026-12" }
+        {
+          "title": "TrendForce: 中微公司 2025 年营收",
+          "url": "https://www.trendforce.cn/industry-news/semiconductors/20260228-3634.html",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "全球半导体观察: 中微公司业绩",
+          "url": "https://www.dramx.com/News/cailiao-shebei/20260228-40000.html",
+          "asOf": "2026-12"
+        }
       ]
     },
     {
@@ -496,15 +1703,39 @@
       "role": "国产半导体设备平台型龙头",
       "strength": "国内产品线最全的半导体设备企业，覆盖刻蚀、薄膜沉积、氧化扩散、清洗与封装设备，2025 年营收 393.5 亿元、同比 +30.9%；集成电路设备收入增速超 50%，是国产替代核心平台。",
       "focus": "2025 年集成电路设备出货高增，2026Q1 营收同比 +25.8%，继续扩产并补齐量检测等短板。",
-      "products": ["刻蚀机", "PVD/CVD/ALD", "氧化扩散炉", "清洗机", "封装设备"],
-      "metrics": [
-        { "label": "2025 营收", "value": "393.53 亿元，同比 +30.9%" },
-        { "label": "2025 归母净利", "value": "55.22 亿元" }
+      "products": [
+        "刻蚀机",
+        "PVD/CVD/ALD",
+        "氧化扩散炉",
+        "清洗机",
+        "封装设备"
       ],
-      "nodes": ["ai-fab-equip"],
+      "metrics": [
+        {
+          "label": "2025 营收",
+          "value": "393.53 亿元，同比 +30.9%"
+        },
+        {
+          "label": "2025 归母净利",
+          "value": "55.22 亿元"
+        }
+      ],
+      "nodes": [
+        "ai-fab-equip",
+        "ai-etch-depo",
+        "ai-target-parts"
+      ],
       "sources": [
-        { "title": "中财网: 北方华创 2025 年报", "url": "https://quote.cfi.cn/ybdata.aspx?id=20260419000294", "asOf": "2026-12" },
-        { "title": "中财网: 北方华创 2026Q1 业绩", "url": "https://gg.cfi.cn/ybdata.aspx?id=20260424000478", "asOf": "2026-12" }
+        {
+          "title": "中财网: 北方华创 2025 年报",
+          "url": "https://quote.cfi.cn/ybdata.aspx?id=20260419000294",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "中财网: 北方华创 2026Q1 业绩",
+          "url": "https://gg.cfi.cn/ybdata.aspx?id=20260424000478",
+          "asOf": "2026-12"
+        }
       ]
     },
     {
@@ -519,14 +1750,34 @@
       "role": "先进封装与 SMT 设备龙头",
       "strength": "全球领先的半导体封装设备商，TCB 热压键合机台在 HBM 与 2.5D 封装中领先，兼有焊线机、固晶机与 SMT 业务；2025 年推进收购 AEi，强化 CPO/硅光与精密组装能力。",
       "focus": "TCB 与混合键合设备扩产，布局 CPO 共封装光学与 AI 封装整线方案。",
-      "products": ["TCB 热压键合机", "混合键合设备", "焊线机", "固晶机", "SMT"],
-      "metrics": [
-        { "label": "TCB 地位", "value": "HBM 堆叠主流设备供应商（E）" }
+      "products": [
+        "TCB 热压键合机",
+        "混合键合设备",
+        "焊线机",
+        "固晶机",
+        "SMT"
       ],
-      "nodes": ["ai-advpkg-equip"],
+      "metrics": [
+        {
+          "label": "TCB 地位",
+          "value": "HBM 堆叠主流设备供应商（E）"
+        }
+      ],
+      "nodes": [
+        "ai-advpkg-equip",
+        "ai-tsv-bonding"
+      ],
       "sources": [
-        { "title": "MarketScreener: ASMPT 2025 年全年业绩", "url": "https://ca.marketscreener.com/news/asmpt-limited-reports-earnings-results-for-the-full-year-ended-december-31-2025-ce7e5cd3df88f525", "asOf": "2026-12" },
-        { "title": "ASMPT: 收购 AEi 公告", "url": "https://www.asmpt.com/en/news-center/press-releases/agreement-of-aei-acquisition/", "asOf": "2026-12" }
+        {
+          "title": "MarketScreener: ASMPT 2025 年全年业绩",
+          "url": "https://ca.marketscreener.com/news/asmpt-limited-reports-earnings-results-for-the-full-year-ended-december-31-2025-ce7e5cd3df88f525",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "ASMPT: 收购 AEi 公告",
+          "url": "https://www.asmpt.com/en/news-center/press-releases/agreement-of-aei-acquisition/",
+          "asOf": "2026-12"
+        }
       ]
     },
     {
@@ -541,14 +1792,31 @@
       "role": "混合键合与先进封装设备核心供应商",
       "strength": "在混合键合（Hybrid Bonding）与固晶设备领域全球领先，设备用于 3D 芯片堆叠与 HBM 封装；2025Q4 营收 1.664 亿欧元、净利 0.428 亿欧元，订单 2.504 亿欧元、同比 +105.4%，订单高增。",
       "focus": "混合键合设备向 3D-IC 与下一代 HBM 扩展，2025 年报订单大幅回升。",
-      "products": ["混合键合机台", "固晶机", "电镀/清洗设备"],
-      "metrics": [
-        { "label": "2025Q4 订单", "value": "2.504 亿欧元，同比 +105.4%" },
-        { "label": "2025Q4 营收", "value": "1.664 亿欧元" }
+      "products": [
+        "混合键合机台",
+        "固晶机",
+        "电镀/清洗设备"
       ],
-      "nodes": ["ai-advpkg-equip"],
+      "metrics": [
+        {
+          "label": "2025Q4 订单",
+          "value": "2.504 亿欧元，同比 +105.4%"
+        },
+        {
+          "label": "2025Q4 营收",
+          "value": "1.664 亿欧元"
+        }
+      ],
+      "nodes": [
+        "ai-advpkg-equip",
+        "ai-tsv-bonding"
+      ],
       "sources": [
-        { "title": "Business Insider: Besi 2025Q4 及全年业绩", "url": "https://markets.businessinsider.com/news/stocks/be-semiconductor-industries-n-v-announces-q4-25-and-full-year-2025-results-1035844109", "asOf": "2026-12" }
+        {
+          "title": "Business Insider: Besi 2025Q4 及全年业绩",
+          "url": "https://markets.businessinsider.com/news/stocks/be-semiconductor-industries-n-v-announces-q4-25-and-full-year-2025-results-1035844109",
+          "asOf": "2026-12"
+        }
       ]
     },
     {
@@ -563,14 +1831,30 @@
       "role": "晶圆切割与减薄设备龙头",
       "strength": "全球晶圆切割机（Dicing Saw）与减薄机（Grinder）绝对龙头，在 HBM 堆叠所需的超薄晶圆减薄、划片环节份额领先；FY2025 净销售 4368.9 亿日元、营业利润 1849.9 亿日元，盈利能力极强。",
       "focus": "受益 HBM 与先进封装扩产，推进 300mm 晶圆减薄与激光切割设备升级。",
-      "products": ["划片机", "减薄机", "激光切割设备"],
-      "metrics": [
-        { "label": "FY2025 净销售", "value": "4368.9 亿日元，同比 +11.1%" },
-        { "label": "FY2025 营业利润", "value": "1849.9 亿日元" }
+      "products": [
+        "划片机",
+        "减薄机",
+        "激光切割设备"
       ],
-      "nodes": ["ai-advpkg-equip"],
+      "metrics": [
+        {
+          "label": "FY2025 净销售",
+          "value": "4368.9 亿日元，同比 +11.1%"
+        },
+        {
+          "label": "FY2025 营业利润",
+          "value": "1849.9 亿日元"
+        }
+      ],
+      "nodes": [
+        "ai-advpkg-equip"
+      ],
       "sources": [
-        { "title": "DISCO: FY2025 决算", "url": "https://www.disco.co.jp/eg/ir/library/doc/fr/fr20260422.pdf", "asOf": "2026-12" }
+        {
+          "title": "DISCO: FY2025 决算",
+          "url": "https://www.disco.co.jp/eg/ir/library/doc/fr/fr20260422.pdf",
+          "asOf": "2026-12"
+        }
       ]
     },
     {
@@ -585,15 +1869,36 @@
       "role": "半导体测试设备（ATE）龙头",
       "strength": "全球 ATE 测试机龙头，SoC 测试机与存储测试机并重，AI 加速器与 HBM 测试需求推动营收高增；FY2026 营收约 1.2 万亿日元，2026 年利润指引 +6%，客户覆盖几乎所有头部芯片厂。",
       "focus": "AI 芯片与 HBM 测试需求驱动，扩产高频 SoC 测试机与系统级测试平台。",
-      "products": ["V93000 SoC 测试机", "T5500 存储测试机", "系统级测试"],
-      "metrics": [
-        { "label": "FY2026 营收（估）", "value": "约 1.2 万亿日元" },
-        { "label": "2026 利润指引", "value": "同比 +6%" }
+      "products": [
+        "V93000 SoC 测试机",
+        "T5500 存储测试机",
+        "系统级测试"
       ],
-      "nodes": ["ai-advpkg-equip"],
+      "metrics": [
+        {
+          "label": "FY2026 营收（估）",
+          "value": "约 1.2 万亿日元"
+        },
+        {
+          "label": "2026 利润指引",
+          "value": "同比 +6%"
+        }
+      ],
+      "nodes": [
+        "ai-advpkg-equip",
+        "ai-test-equip"
+      ],
       "sources": [
-        { "title": "CNA: Advantest 预计年度利润增长 6%", "url": "https://www.channelnewsasia.com/business/japans-advantest-expects-6-annual-profit-growth-ai-boosts-testing-5088921", "asOf": "2026-12" },
-        { "title": "StockAnalysis: Advantest 营收", "url": "https://stockanalysis.com/quote/tyo/6857/revenue/", "asOf": "2026-12" }
+        {
+          "title": "CNA: Advantest 预计年度利润增长 6%",
+          "url": "https://www.channelnewsasia.com/business/japans-advantest-expects-6-annual-profit-growth-ai-boosts-testing-5088921",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "StockAnalysis: Advantest 营收",
+          "url": "https://stockanalysis.com/quote/tyo/6857/revenue/",
+          "asOf": "2026-12"
+        }
       ]
     },
     {
@@ -608,14 +1913,33 @@
       "role": "ATE 测试与机器人设备商",
       "strength": "全球第二大 ATE 厂商，在存储、模拟与射频测试领域强，并布局 HBM 与 AI 芯片测试；2025 年营收 32 亿美元、同比 +13.1%，测试业务受 AI 计算与存储需求拉动。",
       "focus": "扩大 AI 计算与内存测试机台出货，2025Q4 业绩由 AI compute/memory 驱动。",
-      "products": ["UltraFLEXplus", "J750", "存储测试机", "系统测试"],
-      "metrics": [
-        { "label": "2025 营收", "value": "32 亿美元，同比 +13.1%" }
+      "products": [
+        "UltraFLEXplus",
+        "J750",
+        "存储测试机",
+        "系统测试"
       ],
-      "nodes": ["ai-advpkg-equip"],
+      "metrics": [
+        {
+          "label": "2025 营收",
+          "value": "32 亿美元，同比 +13.1%"
+        }
+      ],
+      "nodes": [
+        "ai-advpkg-equip",
+        "ai-test-equip"
+      ],
       "sources": [
-        { "title": "StockTitan: Teradyne 营收数据", "url": "https://www.stocktitan.net/financials/TER/revenue", "asOf": "2026-12" },
-        { "title": "AIJourn: Teradyne 2025 年业绩", "url": "https://aijourn.com/teradyne-reports-fourth-quarter-and-full-year-2025-results/", "asOf": "2026-12" }
+        {
+          "title": "StockTitan: Teradyne 营收数据",
+          "url": "https://www.stocktitan.net/financials/TER/revenue",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "AIJourn: Teradyne 2025 年业绩",
+          "url": "https://aijourn.com/teradyne-reports-fourth-quarter-and-full-year-2025-results/",
+          "asOf": "2026-12"
+        }
       ]
     },
     {
@@ -630,14 +1954,32 @@
       "role": "国产量检测设备龙头",
       "strength": "国内前道量测与缺陷检测设备代表，覆盖无图形/有图形晶圆缺陷检测、三维形貌量测与套刻精度等，2025 年营收 20.53 亿元、同比 +48.8%，归母净利 5865 万元实现扭亏。",
       "focus": "向先进制程量检测与先进封装检测拓展，2025 年营收高增并扭亏。",
-      "products": ["晶圆缺陷检测", "三维形貌量测", "套刻精度量测", "封装检测"],
-      "metrics": [
-        { "label": "2025 营收", "value": "20.53 亿元，同比 +48.8%" },
-        { "label": "2025 归母净利", "value": "0.59 亿元，扭亏" }
+      "products": [
+        "晶圆缺陷检测",
+        "三维形貌量测",
+        "套刻精度量测",
+        "封装检测"
       ],
-      "nodes": ["ai-advpkg-equip"],
+      "metrics": [
+        {
+          "label": "2025 营收",
+          "value": "20.53 亿元，同比 +48.8%"
+        },
+        {
+          "label": "2025 归母净利",
+          "value": "0.59 亿元，扭亏"
+        }
+      ],
+      "nodes": [
+        "ai-advpkg-equip",
+        "ai-test-equip"
+      ],
       "sources": [
-        { "title": "电子发烧友: 中科飞测 2025 年报", "url": "https://m.elecfans.com/article/7927876.html", "asOf": "2026-12" }
+        {
+          "title": "电子发烧友: 中科飞测 2025 年报",
+          "url": "https://m.elecfans.com/article/7927876.html",
+          "asOf": "2026-12"
+        }
       ]
     },
     {
@@ -652,14 +1994,31 @@
       "role": "国产模拟/混合信号测试机龙头",
       "strength": "国内模拟与混合信号 ATE 龙头，STS 系列测试机在消费、工业与电源芯片测试市占领先，并向 SoC 测试延伸；2025 年营收 13.46 亿元、同比 +48.7%，净利同比 +61.2%。",
       "focus": "推进 STS 系列向 SoC 与功率测试扩展，受益国产测试设备替代。",
-      "products": ["STS 8200", "STS 8300", "功率测试系统"],
-      "metrics": [
-        { "label": "2025 营收", "value": "13.46 亿元，同比 +48.7%" },
-        { "label": "2025 净利", "value": "同比 +61.2%" }
+      "products": [
+        "STS 8200",
+        "STS 8300",
+        "功率测试系统"
       ],
-      "nodes": ["ai-advpkg-equip"],
+      "metrics": [
+        {
+          "label": "2025 营收",
+          "value": "13.46 亿元，同比 +48.7%"
+        },
+        {
+          "label": "2025 净利",
+          "value": "同比 +61.2%"
+        }
+      ],
+      "nodes": [
+        "ai-advpkg-equip",
+        "ai-test-equip"
+      ],
       "sources": [
-        { "title": "老友记: 华峰测控 2025 年业绩", "url": "https://www.laoyaoba.com/n/985223", "asOf": "2026-12" }
+        {
+          "title": "老友记: 华峰测控 2025 年业绩",
+          "url": "https://www.laoyaoba.com/n/985223",
+          "asOf": "2026-12"
+        }
       ]
     },
     {
@@ -674,15 +2033,39 @@
       "role": "全球半导体硅片与光刻胶龙头",
       "strength": "全球最大半导体硅片供应商（份额 30% 以上），同时是 EUV/ArF 高端光刻胶领导者，并在有机硅、稀土磁体等领域布局；FY2025 合并净销售额约 2.57 万亿日元，电子材料贡献核心利润。",
       "focus": "扩产 12 英寸硅片并推进 EUV 光刻胶与先进封装材料放量。",
-      "products": ["12 英寸硅片", "EUV/ArF 光刻胶", "光掩模基板", "封装材料"],
-      "metrics": [
-        { "label": "全球硅片份额", "value": "约 30%+（2025E）" },
-        { "label": "FY2025 净销售（估）", "value": "约 2.57 万亿日元" }
+      "products": [
+        "12 英寸硅片",
+        "EUV/ArF 光刻胶",
+        "光掩模基板",
+        "封装材料"
       ],
-      "nodes": ["ai-materials"],
+      "metrics": [
+        {
+          "label": "全球硅片份额",
+          "value": "约 30%+（2025E）"
+        },
+        {
+          "label": "FY2025 净销售（估）",
+          "value": "约 2.57 万亿日元"
+        }
+      ],
+      "nodes": [
+        "ai-materials",
+        "ai-photoresist",
+        "ai-emc",
+        "ai-filler"
+      ],
       "sources": [
-        { "title": "GEP: 全球半导体硅片行业格局", "url": "https://www.gep.com/mind/blog/outlook-for-the-global-semiconductor-silicon-wafer-industry", "asOf": "2026-12" },
-        { "title": "维瑞评级: 信越化学公司概况", "url": "http://verityrank.com.cn/companies/shin-etsu-chemical", "asOf": "2026-12" }
+        {
+          "title": "GEP: 全球半导体硅片行业格局",
+          "url": "https://www.gep.com/mind/blog/outlook-for-the-global-semiconductor-silicon-wafer-industry",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "维瑞评级: 信越化学公司概况",
+          "url": "http://verityrank.com.cn/companies/shin-etsu-chemical",
+          "asOf": "2026-12"
+        }
       ]
     },
     {
@@ -697,13 +2080,26 @@
       "role": "全球第二大半导体硅片供应商",
       "strength": "日本硅片双雄之一，12 英寸与 8 英寸硅片全球份额约两成，客户覆盖台积电、三星、美光等；业绩与晶圆厂开工率强相关，2025 年受存储与先进逻辑扩产拉动逐步复苏。",
       "focus": "推进 12 英寸硅片产能扩张与先进制程产品占比提升。",
-      "products": ["12 英寸硅片", "8 英寸硅片", "外延片"],
-      "metrics": [
-        { "label": "全球硅片份额", "value": "约 20%（E）" }
+      "products": [
+        "12 英寸硅片",
+        "8 英寸硅片",
+        "外延片"
       ],
-      "nodes": ["ai-materials"],
+      "metrics": [
+        {
+          "label": "全球硅片份额",
+          "value": "约 20%（E）"
+        }
+      ],
+      "nodes": [
+        "ai-materials"
+      ],
       "sources": [
-        { "title": "GEP: 全球半导体硅片行业格局", "url": "https://www.gep.com/mind/blog/outlook-for-the-global-semiconductor-silicon-wafer-industry", "asOf": "2026-12" }
+        {
+          "title": "GEP: 全球半导体硅片行业格局",
+          "url": "https://www.gep.com/mind/blog/outlook-for-the-global-semiconductor-silicon-wafer-industry",
+          "asOf": "2026-12"
+        }
       ]
     },
     {
@@ -718,13 +2114,26 @@
       "role": "全球第三大硅片供应商",
       "strength": "通过收购 SunEdison 半导体硅片业务跻身全球前三，在 12 英寸与 8 英寸硅片、SOI 与化合物半导体领域布局，美国德州 Sherman 新 12 英寸厂 2025 年启用，投资追加至 35 亿美元以上。",
       "focus": "美国本土 12 英寸硅片产能爬坡，强化供应链本地化。",
-      "products": ["12 英寸硅片", "8 英寸硅片", "SOI 硅片"],
-      "metrics": [
-        { "label": "全球硅片份额", "value": "约 15-17%（E）" }
+      "products": [
+        "12 英寸硅片",
+        "8 英寸硅片",
+        "SOI 硅片"
       ],
-      "nodes": ["ai-materials"],
+      "metrics": [
+        {
+          "label": "全球硅片份额",
+          "value": "约 15-17%（E）"
+        }
+      ],
+      "nodes": [
+        "ai-materials"
+      ],
       "sources": [
-        { "title": "全球半导体观察: 环球晶美国 12 英寸硅晶圆厂落成", "url": "https://www.dramx.com/News/made-sealing/20250520-38487.html", "asOf": "2026-12" }
+        {
+          "title": "全球半导体观察: 环球晶美国 12 英寸硅晶圆厂落成",
+          "url": "https://www.dramx.com/News/made-sealing/20250520-38487.html",
+          "asOf": "2026-12"
+        }
       ]
     },
     {
@@ -739,15 +2148,36 @@
       "role": "中国最大半导体硅片厂商",
       "strength": "国内规模最大的半导体硅片企业，覆盖 300mm 抛光片/外延片与 200mm 及以下产品，旗下新傲科技布局 SOI；2025 年营收 37.16 亿元、同比 +9.7%，受扩产折旧影响亏损约 15.08 亿元。",
       "focus": "300mm 硅片产能爬坡与高端产品客户认证，亏损主要来自扩产期折旧。",
-      "products": ["300mm 抛光片", "300mm 外延片", "200mm 及以下硅片", "SOI"],
-      "metrics": [
-        { "label": "2025 营收", "value": "37.16 亿元，同比 +9.7%" },
-        { "label": "2025 归母净利", "value": "约 -15.08 亿元" }
+      "products": [
+        "300mm 抛光片",
+        "300mm 外延片",
+        "200mm 及以下硅片",
+        "SOI"
       ],
-      "nodes": ["ai-materials"],
+      "metrics": [
+        {
+          "label": "2025 营收",
+          "value": "37.16 亿元，同比 +9.7%"
+        },
+        {
+          "label": "2025 归母净利",
+          "value": "约 -15.08 亿元"
+        }
+      ],
+      "nodes": [
+        "ai-materials"
+      ],
       "sources": [
-        { "title": "央广网: 沪硅产业 2025 年报", "url": "https://finance.cnr.cn/ycbd/20260416/t20260416_527587690.shtml", "asOf": "2026-12" },
-        { "title": "每日经济新闻: 沪硅产业 2025 业绩快报", "url": "https://www.nbd.com.cn/articles/2026-02-27/4272693.html", "asOf": "2026-12" }
+        {
+          "title": "央广网: 沪硅产业 2025 年报",
+          "url": "https://finance.cnr.cn/ycbd/20260416/t20260416_527587690.shtml",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "每日经济新闻: 沪硅产业 2025 业绩快报",
+          "url": "https://www.nbd.com.cn/articles/2026-02-27/4272693.html",
+          "asOf": "2026-12"
+        }
       ]
     },
     {
@@ -762,13 +2192,26 @@
       "role": "ABF 封装基板膜材全球主导供应商",
       "strength": "其 ABF（Ajinomoto Build-up Film）是高性能 CPU/GPU 封装基板的绝缘膜材，全球市场份额极高、近乎垄断；AI 芯片推动 ABF 基板规格升级与用量提升，是其电子材料业务的核心增长点。",
       "focus": "扩产 ABF 膜材以应对 AI 芯片封装基板需求，推进新一代低介电材料。",
-      "products": ["ABF 膜材", "食品与氨基酸", "医药"],
-      "metrics": [
-        { "label": "ABF 市场地位", "value": "全球主导，近乎垄断（E）" }
+      "products": [
+        "ABF 膜材",
+        "食品与氨基酸",
+        "医药"
       ],
-      "nodes": ["ai-materials"],
+      "metrics": [
+        {
+          "label": "ABF 市场地位",
+          "value": "全球主导，近乎垄断（E）"
+        }
+      ],
+      "nodes": [
+        "ai-materials"
+      ],
       "sources": [
-        { "title": "OpenPR: ABF 膜材市场份额受 AI 驱动", "url": "https://www.openpr.com/news/4551739/abf-ajinomoto-build-up-film-market-share-driven-by-ai", "asOf": "2026-12" }
+        {
+          "title": "OpenPR: ABF 膜材市场份额受 AI 驱动",
+          "url": "https://www.openpr.com/news/4551739/abf-ajinomoto-build-up-film-market-share-driven-by-ai",
+          "asOf": "2026-12"
+        }
       ]
     },
     {
@@ -783,13 +2226,29 @@
       "role": "半导体前驱体与电子特气材料商",
       "strength": "国内半导体前驱体（ALD/CVD 材料）龙头，并购 UP Chemical 后进入韩国存储大厂供应链，并布局电子特气、光刻胶与 LNG 复合材料；2025 年营收 86.1 亿元、同比 +25.5%。",
       "focus": "前驱体与电子特气产能扩张，切入 HBM 与先进制程材料供应。",
-      "products": ["前驱体", "电子特气", "光刻胶", "LNG 保温材料"],
-      "metrics": [
-        { "label": "2025 营收", "value": "86.11 亿元，同比 +25.5%" }
+      "products": [
+        "前驱体",
+        "电子特气",
+        "光刻胶",
+        "LNG 保温材料"
       ],
-      "nodes": ["ai-materials"],
+      "metrics": [
+        {
+          "label": "2025 营收",
+          "value": "86.11 亿元，同比 +25.5%"
+        }
+      ],
+      "nodes": [
+        "ai-materials",
+        "ai-specialty-gas",
+        "ai-filler"
+      ],
       "sources": [
-        { "title": "AIGBK: 雅克科技 2025 年营收与利润", "url": "https://www.aigbk.com/article/yake_tech_2025_revenue_profit_growth_financial_expenses_surge", "asOf": "2026-12" }
+        {
+          "title": "AIGBK: 雅克科技 2025 年营收与利润",
+          "url": "https://www.aigbk.com/article/yake_tech_2025_revenue_profit_growth_financial_expenses_surge",
+          "asOf": "2026-12"
+        }
       ]
     },
     {
@@ -804,14 +2263,32 @@
       "role": "CMP 抛光垫国产龙头",
       "strength": "国内 CMP 抛光垫唯一规模量产供应商，同时布局 CMP 抛光液、清洗液、YPI 与半导体显示材料；2025 年营收 36.6 亿元、净利 7.2 亿元，半导体业务占比约 57%，国产替代份额持续提升。",
       "focus": "CMP 抛光材料与先进封装材料放量，半导体业务占比持续提升。",
-      "products": ["CMP 抛光垫", "CMP 抛光液", "清洗液", "YPI 材料"],
-      "metrics": [
-        { "label": "2025 营收", "value": "36.6 亿元" },
-        { "label": "2025 净利", "value": "7.2 亿元" }
+      "products": [
+        "CMP 抛光垫",
+        "CMP 抛光液",
+        "清洗液",
+        "YPI 材料"
       ],
-      "nodes": ["ai-materials"],
+      "metrics": [
+        {
+          "label": "2025 营收",
+          "value": "36.6 亿元"
+        },
+        {
+          "label": "2025 净利",
+          "value": "7.2 亿元"
+        }
+      ],
+      "nodes": [
+        "ai-materials",
+        "ai-cmp-material"
+      ],
       "sources": [
-        { "title": "观察者网: 鼎龙股份 2025 年报", "url": "https://www.guancha.cn/GongSi/2026_04_23_814635.shtml", "asOf": "2026-12" }
+        {
+          "title": "观察者网: 鼎龙股份 2025 年报",
+          "url": "https://www.guancha.cn/GongSi/2026_04_23_814635.shtml",
+          "asOf": "2026-12"
+        }
       ]
     },
     {
@@ -826,15 +2303,37 @@
       "role": "CMP 抛光液国产龙头",
       "strength": "国内 CMP 抛光液龙头，产品覆盖铜、钨、介电层抛光液与清洗液，进入国内主流晶圆厂并逐步导入先进制程；2025 年营收 25.04 亿元、同比 +36.5%，归母净利 7.84 亿元。",
       "focus": "先进制程与先进封装用抛光液、清洗液新品导入，2025 年营收净利高增。",
-      "products": ["CMP 抛光液", "清洗液", "电镀液", "封装材料"],
-      "metrics": [
-        { "label": "2025 营收", "value": "25.04 亿元，同比 +36.5%" },
-        { "label": "2025 归母净利", "value": "7.84 亿元" }
+      "products": [
+        "CMP 抛光液",
+        "清洗液",
+        "电镀液",
+        "封装材料"
       ],
-      "nodes": ["ai-materials"],
+      "metrics": [
+        {
+          "label": "2025 营收",
+          "value": "25.04 亿元，同比 +36.5%"
+        },
+        {
+          "label": "2025 归母净利",
+          "value": "7.84 亿元"
+        }
+      ],
+      "nodes": [
+        "ai-materials",
+        "ai-cmp-material"
+      ],
       "sources": [
-        { "title": "安集科技: 2025 年度报告摘要", "url": "https://www.anjimicro.com/gongying/126.html", "asOf": "2026-12" },
-        { "title": "安集科技 2025 年年度报告", "url": "http://money.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?stockid=688019&id=12096524", "asOf": "2026-12" }
+        {
+          "title": "安集科技: 2025 年度报告摘要",
+          "url": "https://www.anjimicro.com/gongying/126.html",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "安集科技 2025 年年度报告",
+          "url": "http://money.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?stockid=688019&id=12096524",
+          "asOf": "2026-12"
+        }
       ]
     },
     {
@@ -849,18 +2348,52 @@
       "role": "全球先进制程代工绝对龙头",
       "strength": "全球晶圆代工龙头，2025 年份额近 70%，3nm/2nm 领先三星与 Intel 约 1-2 代，CoWoS 先进封装产能与客户绑定构成双重壁垒；2025 年营收 3.81 万亿新台币、同比 +31.6%，Q4 毛利率 62.3%。",
       "focus": "2nm 2025 年量产、2026 年底月产能扩至约 12 万片，A16 计划 2026Q4 生产就绪，2026 年美元营收增速指引接近 30%。",
-      "products": ["N2 (2nm)", "N3 (3nm)", "A16 (1.6nm)", "CoWoS / SoIC", "成熟制程"],
-      "metrics": [
-        { "label": "2025 营收", "value": "3.81 万亿新台币，同比 +31.6%" },
-        { "label": "2025Q4 毛利率", "value": "62.3%" },
-        { "label": "2026 营收指引", "value": "美元营收增速约 30%" }
+      "products": [
+        "N2 (2nm)",
+        "N3 (3nm)",
+        "A16 (1.6nm)",
+        "CoWoS / SoIC",
+        "成熟制程"
       ],
-      "nodes": ["ai-foundry", "ai-advpkg"],
+      "metrics": [
+        {
+          "label": "2025 营收",
+          "value": "3.81 万亿新台币，同比 +31.6%"
+        },
+        {
+          "label": "2025Q4 毛利率",
+          "value": "62.3%"
+        },
+        {
+          "label": "2026 营收指引",
+          "value": "美元营收增速约 30%"
+        }
+      ],
+      "nodes": [
+        "ai-foundry",
+        "ai-advpkg"
+      ],
       "sources": [
-        { "title": "IT之家: 台积电 2025 年营收 38090.54 亿元新台币", "url": "https://m.ithome.com/html/911848.htm", "asOf": "2026-12" },
-        { "title": "IT之家: 台积电 2025Q4 营收破万亿新台币", "url": "https://www.ithome.com/0/913/447.htm", "asOf": "2026-12" },
-        { "title": "财联社: 台积电 CoWoS 供需与产能", "url": "https://www.cls.cn/detail/2400184", "asOf": "2026-12" },
-        { "title": "Wccftech: 台积电 A16 节点 2026 生产就绪", "url": "https://wccftech.com/tsmc-a16-node-promises-speed-boost-power-cut-over-2nm-backside-power-production-q4-2026/", "asOf": "2026-12" }
+        {
+          "title": "IT之家: 台积电 2025 年营收 38090.54 亿元新台币",
+          "url": "https://m.ithome.com/html/911848.htm",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "IT之家: 台积电 2025Q4 营收破万亿新台币",
+          "url": "https://www.ithome.com/0/913/447.htm",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "财联社: 台积电 CoWoS 供需与产能",
+          "url": "https://www.cls.cn/detail/2400184",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "Wccftech: 台积电 A16 节点 2026 生产就绪",
+          "url": "https://wccftech.com/tsmc-a16-node-promises-speed-boost-power-cut-over-2nm-backside-power-production-q4-2026/",
+          "asOf": "2026-12"
+        }
       ]
     },
     {
@@ -875,16 +2408,45 @@
       "role": "存储、代工与 HBM 综合巨头",
       "strength": "全球最大存储厂商与先进制程代工追赶者，DRAM/NAND 份额居前，2025 年营业利润 43.6 万亿韩元、同比 +33.2%；HBM4 于 2026 年 2 月率先量产并导入 NVIDIA Vera Rubin，代工 2nm 与 HBM 垂直整合是差异化优势。",
       "focus": "HBM4 量产抢份额、2nm 代工争抢外部客户，2026 年 HBM 收入份额有望超 30%。",
-      "products": ["HBM4", "HBM3E", "DRAM", "NAND", "2nm 代工"],
-      "metrics": [
-        { "label": "2025 营业利润", "value": "43.6 万亿韩元，同比 +33.2%" },
-        { "label": "2026Q2 HBM 收入份额", "value": "约 33%" }
+      "products": [
+        "HBM4",
+        "HBM3E",
+        "DRAM",
+        "NAND",
+        "2nm 代工"
       ],
-      "nodes": ["ai-foundry", "ai-hbm", "ai-storage"],
+      "metrics": [
+        {
+          "label": "2025 营业利润",
+          "value": "43.6 万亿韩元，同比 +33.2%"
+        },
+        {
+          "label": "2026Q2 HBM 收入份额",
+          "value": "约 33%"
+        }
+      ],
+      "nodes": [
+        "ai-foundry",
+        "ai-hbm",
+        "ai-storage",
+        "ai-nand"
+      ],
       "sources": [
-        { "title": "IT之家: 三星电子 2025 年全年业绩", "url": "https://www.ithome.com/0/917/374.htm", "asOf": "2026-12" },
-        { "title": "Counterpoint: 全球 DRAM 与 HBM 份额", "url": "https://counterpointresearch.com/en/insights/global-dram-and-hbm-market-share", "asOf": "2026-12" },
-        { "title": "智通财经: 三星 HBM4 获英伟达认证并量产", "url": "https://www.zhitongcaijing.com/content/detail/1397185.html", "asOf": "2026-12" }
+        {
+          "title": "IT之家: 三星电子 2025 年全年业绩",
+          "url": "https://www.ithome.com/0/917/374.htm",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "Counterpoint: 全球 DRAM 与 HBM 份额",
+          "url": "https://counterpointresearch.com/en/insights/global-dram-and-hbm-market-share",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "智通财经: 三星 HBM4 获英伟达认证并量产",
+          "url": "https://www.zhitongcaijing.com/content/detail/1397185.html",
+          "asOf": "2026-12"
+        }
       ]
     },
     {
@@ -899,14 +2461,31 @@
       "role": "IDM 转型中的先进制程挑战者",
       "strength": "唯一同时具备先进制程、封装与芯片设计的美国 IDM，18A/14A 节点与先进封装（EMIB/Foveros）是其代工业务核心；2025 年营收承压、Q4 营收 137 亿美元，追赶台积电与三星仍处投入期。",
       "focus": "推进 18A 风险量产与外部代工客户导入，代工业务寻求战略合作与资本支持。",
-      "products": ["18A/14A 制程", "EMIB/Foveros 封装", "Gaudi 加速器", "Xeon"],
-      "metrics": [
-        { "label": "2025Q4 营收", "value": "137 亿美元" },
-        { "label": "先进制程", "value": "18A 2025 年风险量产（E）" }
+      "products": [
+        "18A/14A 制程",
+        "EMIB/Foveros 封装",
+        "Gaudi 加速器",
+        "Xeon"
       ],
-      "nodes": ["ai-foundry"],
+      "metrics": [
+        {
+          "label": "2025Q4 营收",
+          "value": "137 亿美元"
+        },
+        {
+          "label": "先进制程",
+          "value": "18A 2025 年风险量产（E）"
+        }
+      ],
+      "nodes": [
+        "ai-foundry"
+      ],
       "sources": [
-        { "title": "StockTitan: Intel 2025Q4 及全年业绩", "url": "https://www.stocktitan.net/news/INTC/intel-reports-fourth-quarter-and-full-year-2025-financial-pyefzoq9xkrg.html", "asOf": "2026-12" }
+        {
+          "title": "StockTitan: Intel 2025Q4 及全年业绩",
+          "url": "https://www.stocktitan.net/news/INTC/intel-reports-fourth-quarter-and-full-year-2025-financial-pyefzoq9xkrg.html",
+          "asOf": "2026-12"
+        }
       ]
     },
     {
@@ -921,17 +2500,45 @@
       "role": "中国大陆晶圆代工龙头",
       "strength": "中国大陆规模最大、制程最先进的代工厂，覆盖 28nm 至 14nm 及以下逻辑工艺与特色工艺，2025 年营收 93.27 亿美元、同比 +16.2%，产能利用率 93.5%，但受美出口管制限制先进设备获取。",
       "focus": "2026 年营收增速目标高于同业平均，资本开支与 2025 年持平，推进 N+3 等先进工艺。",
-      "products": ["28nm/14nm 逻辑", "特色工艺", "成熟制程", "先进封装"],
-      "metrics": [
-        { "label": "2025 营收", "value": "93.27 亿美元，同比 +16.2%" },
-        { "label": "2025 净利", "value": "6.85 亿美元，同比 +39%" },
-        { "label": "2025 产能利用率", "value": "93.5%" }
+      "products": [
+        "28nm/14nm 逻辑",
+        "特色工艺",
+        "成熟制程",
+        "先进封装"
       ],
-      "nodes": ["ai-foundry"],
+      "metrics": [
+        {
+          "label": "2025 营收",
+          "value": "93.27 亿美元，同比 +16.2%"
+        },
+        {
+          "label": "2025 净利",
+          "value": "6.85 亿美元，同比 +39%"
+        },
+        {
+          "label": "2025 产能利用率",
+          "value": "93.5%"
+        }
+      ],
+      "nodes": [
+        "ai-foundry"
+      ],
       "sources": [
-        { "title": "世界日报: 中芯国际 2025 年财报", "url": "https://www.worldjournal.com/wj/story/121477/9405972", "asOf": "2026-12" },
-        { "title": "爱集微: 中芯国际 2025Q4 财报", "url": "https://ijiwei.com/n/982416", "asOf": "2026-12" },
-        { "title": "SMIC 2025 年度报告（HKEX）", "url": "https://www.hkexnews.hk/listedco/listconews/sehk/2026/0408/2026040801181.pdf", "asOf": "2026-12" }
+        {
+          "title": "世界日报: 中芯国际 2025 年财报",
+          "url": "https://www.worldjournal.com/wj/story/121477/9405972",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "爱集微: 中芯国际 2025Q4 财报",
+          "url": "https://ijiwei.com/n/982416",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "SMIC 2025 年度报告（HKEX）",
+          "url": "https://www.hkexnews.hk/listedco/listconews/sehk/2026/0408/2026040801181.pdf",
+          "asOf": "2026-12"
+        }
       ]
     },
     {
@@ -946,15 +2553,36 @@
       "role": "特色工艺晶圆代工龙头",
       "strength": "中国第二大晶圆代工厂，聚焦功率器件、嵌入式存储、模拟与射频等特色工艺，12 英寸产能持续扩张；2025Q4 收入 6.6 亿美元、同比 +22.4%，稼动率与价格回升带动盈利改善。",
       "focus": "12 英寸特色工艺扩产与产能利用率提升，受益功率与模拟需求复苏。",
-      "products": ["功率器件", "嵌入式非易失存储", "模拟与电源管理", "12 英寸特色工艺"],
-      "metrics": [
-        { "label": "2025Q4 收入", "value": "6.6 亿美元，同比 +22.4%" },
-        { "label": "2025Q1 收入", "value": "5.41 亿美元，同比 +17.6%" }
+      "products": [
+        "功率器件",
+        "嵌入式非易失存储",
+        "模拟与电源管理",
+        "12 英寸特色工艺"
       ],
-      "nodes": ["ai-foundry"],
+      "metrics": [
+        {
+          "label": "2025Q4 收入",
+          "value": "6.6 亿美元，同比 +22.4%"
+        },
+        {
+          "label": "2025Q1 收入",
+          "value": "5.41 亿美元，同比 +17.6%"
+        }
+      ],
+      "nodes": [
+        "ai-foundry"
+      ],
       "sources": [
-        { "title": "IT之家: 华虹半导体 2025Q4 业绩", "url": "https://m.ithome.com/html/921482.htm", "asOf": "2026-12" },
-        { "title": "IT之家: 华虹半导体 2025Q1 业绩", "url": "https://www.ithome.com/0/852/281.htm", "asOf": "2026-12" }
+        {
+          "title": "IT之家: 华虹半导体 2025Q4 业绩",
+          "url": "https://m.ithome.com/html/921482.htm",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "IT之家: 华虹半导体 2025Q1 业绩",
+          "url": "https://www.ithome.com/0/852/281.htm",
+          "asOf": "2026-12"
+        }
       ]
     },
     {
@@ -969,15 +2597,36 @@
       "role": "全球最大封测代工厂",
       "strength": "全球最大 OSAT 封测厂，覆盖传统打线、倒装、2.5D/3D 与系统级封装，2025 年营收 6454 亿新台币、同比 +8.4%，ATM 半导体封装收入 +20%，是台积电 CoWoS 外溢订单主要承接方之一。",
       "focus": "扩充先进封装与测试产能，承接 AI 芯片 CoWoS 及类 CoWoS 外溢订单。",
-      "products": ["2.5D/3D 封装", "FCBGA", "SiP", "封装测试"],
-      "metrics": [
-        { "label": "2025 营收", "value": "6454 亿新台币，同比 +8.4%" },
-        { "label": "2025 净利", "value": "407 亿新台币" }
+      "products": [
+        "2.5D/3D 封装",
+        "FCBGA",
+        "SiP",
+        "封装测试"
       ],
-      "nodes": ["ai-advpkg"],
+      "metrics": [
+        {
+          "label": "2025 营收",
+          "value": "6454 亿新台币，同比 +8.4%"
+        },
+        {
+          "label": "2025 净利",
+          "value": "407 亿新台币"
+        }
+      ],
+      "nodes": [
+        "ai-advpkg"
+      ],
       "sources": [
-        { "title": "Globe and Mail: 日月光 2025 年业绩与 2026 展望", "url": "https://www.theglobeandmail.com/investing/markets/stocks/ASX/pressreleases/68109/ase-technology-holding-posts-strong-2025-growth-and-projects-further-ai-driven-expansion-in-2026/", "asOf": "2026-12" },
-        { "title": "Investing.com: 日月光 2025Q4 业绩", "url": "https://www.investing.com/news/company-news/ase-technology-q4-2025-slides-revenue-up-12-ai-drives-growth-93CH-4486732", "asOf": "2026-12" }
+        {
+          "title": "Globe and Mail: 日月光 2025 年业绩与 2026 展望",
+          "url": "https://www.theglobeandmail.com/investing/markets/stocks/ASX/pressreleases/68109/ase-technology-holding-posts-strong-2025-growth-and-projects-further-ai-driven-expansion-in-2026/",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "Investing.com: 日月光 2025Q4 业绩",
+          "url": "https://www.investing.com/news/company-news/ase-technology-q4-2025-slides-revenue-up-12-ai-drives-growth-93CH-4486732",
+          "asOf": "2026-12"
+        }
       ]
     },
     {
@@ -992,15 +2641,36 @@
       "role": "全球第二大 OSAT",
       "strength": "全球第二大封测厂，聚焦先进封装（2.5D、HD Fan-Out、汽车与存储封装），美国本土与海外产能同步扩张；2025 年净销售 67.1 亿美元、同比 +6%，Q3 先进封装与计算收入创纪录，并与台积电扩大合作。",
       "focus": "扩产先进封装承接 AI 芯片外溢订单，2025 年先进封装与计算业务创纪录。",
-      "products": ["2.5D TSV", "HD Fan-Out", "FCBGA", "汽车封装"],
-      "metrics": [
-        { "label": "2025 净销售", "value": "67.1 亿美元，同比 +6%" },
-        { "label": "2025 净利", "value": "3.74 亿美元" }
+      "products": [
+        "2.5D TSV",
+        "HD Fan-Out",
+        "FCBGA",
+        "汽车封装"
       ],
-      "nodes": ["ai-advpkg"],
+      "metrics": [
+        {
+          "label": "2025 净销售",
+          "value": "67.1 亿美元，同比 +6%"
+        },
+        {
+          "label": "2025 净利",
+          "value": "3.74 亿美元"
+        }
+      ],
+      "nodes": [
+        "ai-advpkg"
+      ],
       "sources": [
-        { "title": "Amkor: 2025Q4 及全年业绩", "url": "https://ir.amkor.com/news-releases/news-release-details/amkor-technology-reports-financial-results-fourth-quarter-and-11", "asOf": "2026-12" },
-        { "title": "StockTitan: Amkor 2025Q3 业绩", "url": "https://www.stocktitan.net/news/AMKR/amkor-technology-reports-financial-results-for-the-third-quarter-gtchgipbwnag.html", "asOf": "2026-12" }
+        {
+          "title": "Amkor: 2025Q4 及全年业绩",
+          "url": "https://ir.amkor.com/news-releases/news-release-details/amkor-technology-reports-financial-results-fourth-quarter-and-11",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "StockTitan: Amkor 2025Q3 业绩",
+          "url": "https://www.stocktitan.net/news/AMKR/amkor-technology-reports-financial-results-for-the-third-quarter-gtchgipbwnag.html",
+          "asOf": "2026-12"
+        }
       ]
     },
     {
@@ -1015,15 +2685,36 @@
       "role": "中国大陆封测龙头",
       "strength": "中国大陆最大封测企业、全球前三，覆盖 SiP、FCBGA、2.5D/3D 与晶圆级封装；2025 年营收 388.7 亿元、同比 +8.1%，先进封装收入 270 亿元创历史新高，XDFOI 平台面向 Chiplet 与 HBM 集成。",
       "focus": "先进封装收入占比提升，扩产 2.5D/Chiplet 与汽车电子封装。",
-      "products": ["XDFOI Chiplet", "FCBGA", "SiP", "晶圆级封装"],
-      "metrics": [
-        { "label": "2025 营收", "value": "388.7 亿元，同比 +8.1%" },
-        { "label": "2025 先进封装收入", "value": "270 亿元，历史新高" }
+      "products": [
+        "XDFOI Chiplet",
+        "FCBGA",
+        "SiP",
+        "晶圆级封装"
       ],
-      "nodes": ["ai-advpkg"],
+      "metrics": [
+        {
+          "label": "2025 营收",
+          "value": "388.7 亿元，同比 +8.1%"
+        },
+        {
+          "label": "2025 先进封装收入",
+          "value": "270 亿元，历史新高"
+        }
+      ],
+      "nodes": [
+        "ai-advpkg"
+      ],
       "sources": [
-        { "title": "爱集微: 长电科技 2025 年报", "url": "https://ijiwei.com/n/1009673", "asOf": "2026-12" },
-        { "title": "世展网: 长电科技 2025 业绩", "url": "https://www.seccw.com/document/detail/id/43786.html", "asOf": "2026-12" }
+        {
+          "title": "爱集微: 长电科技 2025 年报",
+          "url": "https://ijiwei.com/n/1009673",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "世展网: 长电科技 2025 业绩",
+          "url": "https://www.seccw.com/document/detail/id/43786.html",
+          "asOf": "2026-12"
+        }
       ]
     },
     {
@@ -1038,15 +2729,36 @@
       "role": "AMD 核心封测伙伴",
       "strength": "全球 AMD 最大封测代工伙伴，承接其 CPU/GPU 先进封装，布局大尺寸 FCBGA、Chiplet 与 2.5D 封装；2025 年营收 279.2 亿元、同比 +16.9%，归母净利 12.2 亿元、同比 +79.9%，AI 算力封装带动增长。",
       "focus": "扩产先进封装与 Chiplet 产能，2025 年净利润高增，2026 年推进 CPO 等新品验证。",
-      "products": ["FCBGA", "Chiplet 封装", "2.5D 封装", "CPO 封装"],
-      "metrics": [
-        { "label": "2025 营收", "value": "279.2 亿元，同比 +16.9%" },
-        { "label": "2025 归母净利", "value": "12.2 亿元，同比 +79.9%" }
+      "products": [
+        "FCBGA",
+        "Chiplet 封装",
+        "2.5D 封装",
+        "CPO 封装"
       ],
-      "nodes": ["ai-advpkg"],
+      "metrics": [
+        {
+          "label": "2025 营收",
+          "value": "279.2 亿元，同比 +16.9%"
+        },
+        {
+          "label": "2025 归母净利",
+          "value": "12.2 亿元，同比 +79.9%"
+        }
+      ],
+      "nodes": [
+        "ai-advpkg"
+      ],
       "sources": [
-        { "title": "中财网: 通富微电 2025 年报", "url": "https://gg.cfi.cn/ybdata.aspx?id=20260419000116", "asOf": "2026-12" },
-        { "title": "腾讯新闻: 通富微电 2025 年业绩预告", "url": "https://news.qq.com/rain/a/20260120A06BRO00", "asOf": "2026-12" }
+        {
+          "title": "中财网: 通富微电 2025 年报",
+          "url": "https://gg.cfi.cn/ybdata.aspx?id=20260419000116",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "腾讯新闻: 通富微电 2025 年业绩预告",
+          "url": "https://news.qq.com/rain/a/20260120A06BRO00",
+          "asOf": "2026-12"
+        }
       ]
     },
     {
@@ -1061,15 +2773,36 @@
       "role": "中国大陆封测前三",
       "strength": "国内封测前三企业，覆盖传统封装与晶圆级、FC、SiP 等先进封装，布局南京、西安、昆山基地；2025 年营收 172.14 亿元、同比 +19.0%，封装量 628.8 亿只，2026 年营收目标 200 亿元。",
       "focus": "先进封装国产线 2025 下半年跑通，2026 年营收目标 200 亿元。",
-      "products": ["晶圆级封装", "FCBGA", "SiP", "传统封装"],
-      "metrics": [
-        { "label": "2025 营收", "value": "172.14 亿元，同比 +19.0%" },
-        { "label": "2025 封装量", "value": "628.8 亿只，同比 +9.3%" }
+      "products": [
+        "晶圆级封装",
+        "FCBGA",
+        "SiP",
+        "传统封装"
       ],
-      "nodes": ["ai-advpkg"],
+      "metrics": [
+        {
+          "label": "2025 营收",
+          "value": "172.14 亿元，同比 +19.0%"
+        },
+        {
+          "label": "2025 封装量",
+          "value": "628.8 亿只，同比 +9.3%"
+        }
+      ],
+      "nodes": [
+        "ai-advpkg"
+      ],
       "sources": [
-        { "title": "新浪财经: 华天科技 2025 年年度报告", "url": "https://money.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?stockid=002185&id=12045582", "asOf": "2026-12" },
-        { "title": "同花顺: 华天科技 2026 年营收目标", "url": "https://basic.10jqka.com.cn/002185/worth.html", "asOf": "2026-12" }
+        {
+          "title": "新浪财经: 华天科技 2025 年年度报告",
+          "url": "https://money.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?stockid=002185&id=12045582",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "同花顺: 华天科技 2026 年营收目标",
+          "url": "https://basic.10jqka.com.cn/002185/worth.html",
+          "asOf": "2026-12"
+        }
       ]
     },
     {
@@ -1084,15 +2817,36 @@
       "role": "国内 2.5D/3D 先进封装龙头",
       "strength": "国内晶圆级先进封测龙头，起步于 12 英寸中段硅片加工，Bumping、12 英寸 WLCSP 与 2.5D 集成国内领先，2.5D 中国大陆份额约 85%；2026-04-21 科创板上市，募资 48 亿元投向 3D 多芯片集成封装。",
       "focus": "募资扩产 3D 多芯片集成封装，承接国产 AI 芯片 2.5D 封装需求。",
-      "products": ["2.5D 封装", "12 英寸 WLCSP", "Bumping", "3D 集成"],
-      "metrics": [
-        { "label": "2.5D 中国大陆份额", "value": "约 85%（2024）" },
-        { "label": "IPO 募资", "value": "48 亿元（2026-04）" }
+      "products": [
+        "2.5D 封装",
+        "12 英寸 WLCSP",
+        "Bumping",
+        "3D 集成"
       ],
-      "nodes": ["ai-advpkg"],
+      "metrics": [
+        {
+          "label": "2.5D 中国大陆份额",
+          "value": "约 85%（2024）"
+        },
+        {
+          "label": "IPO 募资",
+          "value": "48 亿元（2026-04）"
+        }
+      ],
+      "nodes": [
+        "ai-advpkg"
+      ],
       "sources": [
-        { "title": "盛合晶微: 正式登陆科创板", "url": "https://www.sjsemi.com/about/22699/154754.html", "asOf": "2026-12" },
-        { "title": "艾邦半导体: 盛合晶微 IPO 获注册", "url": "https://www.ab-sm.com/a/73022", "asOf": "2026-12" }
+        {
+          "title": "盛合晶微: 正式登陆科创板",
+          "url": "https://www.sjsemi.com/about/22699/154754.html",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "艾邦半导体: 盛合晶微 IPO 获注册",
+          "url": "https://www.ab-sm.com/a/73022",
+          "asOf": "2026-12"
+        }
       ]
     },
     {
@@ -1107,17 +2861,46 @@
       "role": "HBM 全球龙头",
       "strength": "HBM 全球第一，2026Q2 收入份额约 50%，HBM3E 12-Hi 主力供应 NVIDIA，HBM4 绑定 Vera Rubin 平台；FY2025 营收 97.1 万亿韩元创纪录、营业利润 47.2 万亿韩元，HBM 收入翻倍以上增长。",
       "focus": "HBM4 量产与 2026 年 HBM 产能扩张，维持 50% 左右份额；推进龙仁新晶圆厂投资。",
-      "products": ["HBM3E 12-Hi", "HBM4", "DRAM", "NAND"],
-      "metrics": [
-        { "label": "2026Q2 HBM 收入份额", "value": "约 50%" },
-        { "label": "FY2025 营收", "value": "97.1 万亿韩元" },
-        { "label": "FY2025 营业利润", "value": "47.2 万亿韩元" }
+      "products": [
+        "HBM3E 12-Hi",
+        "HBM4",
+        "DRAM",
+        "NAND"
       ],
-      "nodes": ["ai-hbm", "ai-storage"],
+      "metrics": [
+        {
+          "label": "2026Q2 HBM 收入份额",
+          "value": "约 50%"
+        },
+        {
+          "label": "FY2025 营收",
+          "value": "97.1 万亿韩元"
+        },
+        {
+          "label": "FY2025 营业利润",
+          "value": "47.2 万亿韩元"
+        }
+      ],
+      "nodes": [
+        "ai-hbm",
+        "ai-storage"
+      ],
       "sources": [
-        { "title": "SK hynix: FY25 财务业绩", "url": "https://news.skhynix.com/en/sk-hynix-announces-fy25-financial-results/", "asOf": "2026-12" },
-        { "title": "MLQ: HBM 市场——SK 海力士、三星与美光", "url": "https://mlq.ai/academy/advanced-packaging-and-hbm-memory/the-hbm-market-sk-hynix-samsung-and-micron/", "asOf": "2026-12" },
-        { "title": "CNBC: SK hynix 2025 年创纪录利润", "url": "https://www.cnbc.com/2026/01/28/sk-hynix-smashes-earnings-estimates-as-ai-memory-demand-drives-record-profit.html", "asOf": "2026-12" }
+        {
+          "title": "SK hynix: FY25 财务业绩",
+          "url": "https://news.skhynix.com/en/sk-hynix-announces-fy25-financial-results/",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "MLQ: HBM 市场——SK 海力士、三星与美光",
+          "url": "https://mlq.ai/academy/advanced-packaging-and-hbm-memory/the-hbm-market-sk-hynix-samsung-and-micron/",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "CNBC: SK hynix 2025 年创纪录利润",
+          "url": "https://www.cnbc.com/2026/01/28/sk-hynix-smashes-earnings-estimates-as-ai-memory-demand-drives-record-profit.html",
+          "asOf": "2026-12"
+        }
       ]
     },
     {
@@ -1132,15 +2915,39 @@
       "role": "HBM 第三大供应商",
       "strength": "全球第三大存储厂商，HBM3E 已量产并切入 AI 加速器供应链，2026Q2 HBM 收入份额约 18%；FY2025 营收 373.8 亿美元，Q4 创纪录 113.2 亿美元，HBM 与高端 DRAM 驱动盈利能力回升。",
       "focus": "HBM4 送样与量产推进，扩产美国与日本 DRAM/HBM 产能。",
-      "products": ["HBM3E", "HBM4", "DDR5", "企业级 SSD", "NAND"],
-      "metrics": [
-        { "label": "2026Q2 HBM 收入份额", "value": "约 18%" },
-        { "label": "FY2025 营收", "value": "373.8 亿美元" }
+      "products": [
+        "HBM3E",
+        "HBM4",
+        "DDR5",
+        "企业级 SSD",
+        "NAND"
       ],
-      "nodes": ["ai-hbm", "ai-storage"],
+      "metrics": [
+        {
+          "label": "2026Q2 HBM 收入份额",
+          "value": "约 18%"
+        },
+        {
+          "label": "FY2025 营收",
+          "value": "373.8 亿美元"
+        }
+      ],
+      "nodes": [
+        "ai-hbm",
+        "ai-storage",
+        "ai-nand"
+      ],
       "sources": [
-        { "title": "Blocks & Files: 美光 FY2025 创纪录营收", "url": "https://www.blocksandfiles.com/ai-ml/2025/09/24/micron-rides-ai-fueled-dram-wave-to-record-revenue/1588442", "asOf": "2026-12" },
-        { "title": "MLQ: HBM 市场——SK 海力士、三星与美光", "url": "https://mlq.ai/academy/advanced-packaging-and-hbm-memory/the-hbm-market-sk-hynix-samsung-and-micron/", "asOf": "2026-12" }
+        {
+          "title": "Blocks & Files: 美光 FY2025 创纪录营收",
+          "url": "https://www.blocksandfiles.com/ai-ml/2025/09/24/micron-rides-ai-fueled-dram-wave-to-record-revenue/1588442",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "MLQ: HBM 市场——SK 海力士、三星与美光",
+          "url": "https://mlq.ai/academy/advanced-packaging-and-hbm-memory/the-hbm-market-sk-hynix-samsung-and-micron/",
+          "asOf": "2026-12"
+        }
       ]
     },
     {
@@ -1155,16 +2962,42 @@
       "role": "中国大陆 DRAM 唯一规模量产 IDM",
       "strength": "中国大陆唯一通用 DRAM 规模量产 IDM，DDR5 与 16nm D1z 已量产，2026 年初全球 DRAM 份额第四；HBM3 样品已交付并推进 HBM3E 风险试产，2026-07-27 科创板上市首日约 +470%，成亚洲 2026 最大 IPO。",
       "focus": "扩产 DDR5 与 HBM3/HBM3E，2026 年推进 HBM 全面量产与科创板募资扩产。",
-      "products": ["DDR5", "LPDDR5", "HBM3", "HBM3E（试产）"],
-      "metrics": [
-        { "label": "全球 DRAM 份额", "value": "2026 年初约第四（E）" },
-        { "label": "IPO 首日涨幅", "value": "约 +470%（2026-07-27）" }
+      "products": [
+        "DDR5",
+        "LPDDR5",
+        "HBM3",
+        "HBM3E（试产）"
       ],
-      "nodes": ["ai-hbm", "ai-storage"],
+      "metrics": [
+        {
+          "label": "全球 DRAM 份额",
+          "value": "2026 年初约第四（E）"
+        },
+        {
+          "label": "IPO 首日涨幅",
+          "value": "约 +470%（2026-07-27）"
+        }
+      ],
+      "nodes": [
+        "ai-hbm",
+        "ai-storage"
+      ],
       "sources": [
-        { "title": "纽约时报中文网: 长鑫科技上市首日大涨", "url": "https://cn.nytimes.com/business/20260728/cxmt-stock-price-ai/dual", "asOf": "2026-12" },
-        { "title": "长鑫科技: 科创板上市公告", "url": "http://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?stockid=688825&id=12460380", "asOf": "2026-12" },
-        { "title": "维基百科: 长鑫存储", "url": "https://zh.wikipedia.org/wiki/%E9%95%BF%E9%91%AB%E5%AD%98%E5%82%A8", "asOf": "2026-12" }
+        {
+          "title": "纽约时报中文网: 长鑫科技上市首日大涨",
+          "url": "https://cn.nytimes.com/business/20260728/cxmt-stock-price-ai/dual",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "长鑫科技: 科创板上市公告",
+          "url": "http://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?stockid=688825&id=12460380",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "维基百科: 长鑫存储",
+          "url": "https://zh.wikipedia.org/wiki/%E9%95%BF%E9%91%AB%E5%AD%98%E5%82%A8",
+          "asOf": "2026-12"
+        }
       ]
     },
     {
@@ -1179,14 +3012,33 @@
       "role": "NAND 闪存主要供应商",
       "strength": "全球 NAND 份额约 15%（2026Q3），由东芝存储业务分拆而来，在 BiCS FLASH 3D NAND 上技术领先，与闪迪共享日本合资产线；2025 年有消息称与美国、日本方面探讨合建 NAND 新厂。",
       "focus": "推进 BiCS 8/9 代与 AI 数据中心企业级 SSD，评估美国新建 NAND 产能。",
-      "products": ["BiCS FLASH 3D NAND", "企业级 SSD", "UFS", "存储卡"],
-      "metrics": [
-        { "label": "2026Q3 NAND 份额", "value": "约 15%" }
+      "products": [
+        "BiCS FLASH 3D NAND",
+        "企业级 SSD",
+        "UFS",
+        "存储卡"
       ],
-      "nodes": ["ai-storage"],
+      "metrics": [
+        {
+          "label": "2026Q3 NAND 份额",
+          "value": "约 15%"
+        }
+      ],
+      "nodes": [
+        "ai-storage",
+        "ai-nand"
+      ],
       "sources": [
-        { "title": "Counterpoint: 全球 NAND 市场份额", "url": "https://counterpointresearch.com/en/insights/global-nand-memory-market-share", "asOf": "2026-12" },
-        { "title": "TrendForce: 美日或合建 NAND 新厂（铠侠/闪迪）", "url": "https://www.trendforce.com/news/2025/11/28/news-u-s-japan-rumored-mulling-joint-nand-fab-with-kioxia-sandisk-likely-in/", "asOf": "2026-12" }
+        {
+          "title": "Counterpoint: 全球 NAND 市场份额",
+          "url": "https://counterpointresearch.com/en/insights/global-nand-memory-market-share",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "TrendForce: 美日或合建 NAND 新厂（铠侠/闪迪）",
+          "url": "https://www.trendforce.com/news/2025/11/28/news-u-s-japan-rumored-mulling-joint-nand-fab-with-kioxia-sandisk-likely-in/",
+          "asOf": "2026-12"
+        }
       ]
     },
     {
@@ -1201,14 +3053,33 @@
       "role": "NAND 与 AI 数据中心 SSD 供应商",
       "strength": "2025 年 2 月从西部数据分拆独立上市，聚焦 NAND 闪存与 SSD，云与企业级业务 2025 年营收同比 +195%；与铠侠在日本共享合资产线，受益 AI 数据中心大容量 SSD 需求爆发。",
       "focus": "扩产企业级 SSD 与 QLC NAND，承接 AI 推理与数据中心存储需求。",
-      "products": ["企业级 SSD", "QLC NAND", "消费级 SSD", "存储卡"],
-      "metrics": [
-        { "label": "云业务营收增速", "value": "同比 +195%（2025）" }
+      "products": [
+        "企业级 SSD",
+        "QLC NAND",
+        "消费级 SSD",
+        "存储卡"
       ],
-      "nodes": ["ai-storage"],
+      "metrics": [
+        {
+          "label": "云业务营收增速",
+          "value": "同比 +195%（2025）"
+        }
+      ],
+      "nodes": [
+        "ai-storage",
+        "ai-nand"
+      ],
       "sources": [
-        { "title": "Panabee: SanDisk 2025 年业绩", "url": "https://www.panabee.com/news/sandisk-earnings-q2-2025", "asOf": "2026-12" },
-        { "title": "MoneyDJ: SanDisk 公司基本资料", "url": "https://www.moneydj.com/us/basic/basic0001/SNDK", "asOf": "2026-12" }
+        {
+          "title": "Panabee: SanDisk 2025 年业绩",
+          "url": "https://www.panabee.com/news/sandisk-earnings-q2-2025",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "MoneyDJ: SanDisk 公司基本资料",
+          "url": "https://www.moneydj.com/us/basic/basic0001/SNDK",
+          "asOf": "2026-12"
+        }
       ]
     },
     {
@@ -1223,31 +3094,2986 @@
       "role": "中国 NAND 闪存龙头",
       "strength": "中国 NAND 闪存龙头，自研 Xtacking 架构，2026Q2 NAND 出货量全球第三（超过铠侠、美光），营收份额由 9% 升至约 14%；正扩产并推进企业级 SSD，受美实体清单限制设备与扩产节奏。",
       "focus": "扩产 232 层及以上 NAND 与数据中心 SSD，份额快速提升。",
-      "products": ["3D NAND（Xtacking）", "企业级 SSD", "消费级 SSD", "UFS"],
-      "metrics": [
-        { "label": "NAND 营收份额", "value": "2026Q2 约 14%" },
-        { "label": "2026Q1 营收增速", "value": "同比 +445%，份额约 13%" }
+      "products": [
+        "3D NAND（Xtacking）",
+        "企业级 SSD",
+        "消费级 SSD",
+        "UFS"
       ],
-      "nodes": ["ai-storage"],
+      "metrics": [
+        {
+          "label": "NAND 营收份额",
+          "value": "2026Q2 约 14%"
+        },
+        {
+          "label": "2026Q1 营收增速",
+          "value": "同比 +445%，份额约 13%"
+        }
+      ],
+      "nodes": [
+        "ai-storage",
+        "ai-nand"
+      ],
       "sources": [
-        { "title": "C114: 长江存储 NAND 出货量全球第三", "url": "https://m.c114.com.cn/w16-1319244.html", "asOf": "2026-12" },
-        { "title": "世展网: 长江存储 2026Q1 营收与份额", "url": "https://www.esshow.cn/Document/detail/id/9107.html", "asOf": "2026-12" }
+        {
+          "title": "C114: 长江存储 NAND 出货量全球第三",
+          "url": "https://m.c114.com.cn/w16-1319244.html",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "世展网: 长江存储 2026Q1 营收与份额",
+          "url": "https://www.esshow.cn/Document/detail/id/9107.html",
+          "asOf": "2026-12"
+        }
+      ]
+    },
+    {
+      "id": "co-zeiss",
+      "name": "蔡司",
+      "nameEn": "Carl Zeiss SMT",
+      "ticker": "",
+      "exchange": "未上市",
+      "hq": "德国 Oberkochen",
+      "founded": "1846",
+      "website": "https://www.zeiss.com/semiconductor-manufacturing-technology/",
+      "role": "EUV 光刻光学系统独家供应商",
+      "strength": "蔡司半导体制造技术部门为 ASML 提供 EUV 投影物镜与照明光学系统，是 EUV 光刻机不可替代的光学核心；依靠超精密抛光与多层膜镀膜工艺，形成数十年的技术与资本壁垒，同时供应 High-NA EUV 的新一代反射镜组。",
+      "focus": "2025-2026 为 High-NA EUV 量产爬坡扩产光学元件，并推进晶圆厂量测光学与先进封装光学方案。",
+      "products": [
+        "EUV 投影物镜",
+        "High-NA EUV 反射镜",
+        "DUV 浸没光学系统"
+      ],
+      "metrics": [
+        {
+          "label": "EUV 光学供应地位",
+          "value": "ASML EUV 光学独家供应商（E）"
+        },
+        {
+          "label": "集团营收",
+          "value": "约 110 亿欧元（2024 财年，约/E）"
+        }
+      ],
+      "nodes": [
+        "ai-litho"
+      ],
+      "sources": [
+        {
+          "title": "蔡司半导体制造技术：EUV 光学",
+          "url": "https://www.zeiss.com/semiconductor-manufacturing-technology/",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "知乎：全球光刻机产业链格局",
+          "url": "https://zhuanlan.zhihu.com/p/2009219078028551777",
+          "asOf": "2026-12"
+        }
+      ]
+    },
+    {
+      "id": "co-cymer",
+      "name": "Cymer",
+      "nameEn": "Cymer (ASML)",
+      "ticker": "",
+      "exchange": "ASML 全资子公司",
+      "hq": "美国 加州 San Diego",
+      "founded": "1986",
+      "website": "https://www.cymer.com/",
+      "role": "EUV/DUV 光源系统供应商",
+      "strength": "ASML 全资子公司，专注准分子激光光源与 EUV 锡等离子体光源，是 EUV 光刻机功率与稳定性的核心瓶颈环节；光源功率直接决定 EUV 晶圆产出率，Cymer 在 San Diego 建有大规模光源产线与研发中心。",
+      "focus": "2025-2026 推进更高功率 EUV 光源研发以提升 High-NA 与标准 EUV 机台产出率。",
+      "products": [
+        "EUV 光源系统",
+        "ArF/ArFi 准分子激光光源",
+        "光源维护与升级方案"
+      ],
+      "metrics": [
+        {
+          "label": "EUV 光源地位",
+          "value": "ASML EUV 机台光源独家供应（E）"
+        },
+        {
+          "label": "收购",
+          "value": "2013 年被 ASML 以约 25 亿美元收购"
+        }
+      ],
+      "nodes": [
+        "ai-litho"
+      ],
+      "sources": [
+        {
+          "title": "Cymer 官网",
+          "url": "https://www.cymer.com/",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "ASML：EUV 光源技术",
+          "url": "https://www.asml.com/en/technology/euv-lithography",
+          "asOf": "2026-12"
+        }
+      ]
+    },
+    {
+      "id": "co-nikon",
+      "name": "尼康",
+      "nameEn": "Nikon",
+      "ticker": "7731.T",
+      "exchange": "TSE",
+      "hq": "日本 东京",
+      "founded": "1917",
+      "website": "https://www.nikon.com/",
+      "role": "DUV 光刻机与光学系统供应商",
+      "strength": "传统光刻巨头，提供 ArF 浸没式、KrF 与 i 线光刻机及 FPD 光刻设备，全球光刻机市场份额位居第二；在光学设计与精密机械上仍有积累，但 EUV 路线退出后高端市场被 ASML 拉开差距，正发力成熟制程与面板设备。",
+      "focus": "2025-2026 以成熟制程光刻与先进封装、FPD 光刻设备守住份额，并推进数码相机与工业光学业务。",
+      "products": [
+        "ArF 浸没式光刻机",
+        "KrF/i 线光刻机",
+        "FPD 光刻设备"
+      ],
+      "metrics": [
+        {
+          "label": "全球光刻机份额",
+          "value": "全球第二（2025，约/E）"
+        },
+        {
+          "label": "2025 财年营收",
+          "value": "约 7500 亿日元（E）"
+        }
+      ],
+      "nodes": [
+        "ai-litho"
+      ],
+      "sources": [
+        {
+          "title": "尼康官网：半导体光刻设备",
+          "url": "https://www.nikon.com/",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "知乎：全球光刻机竞争格局",
+          "url": "https://zhuanlan.zhihu.com/p/2009219078028551777",
+          "asOf": "2026-12"
+        }
+      ]
+    },
+    {
+      "id": "co-canon",
+      "name": "佳能",
+      "nameEn": "Canon",
+      "ticker": "7751.T",
+      "exchange": "TSE",
+      "hq": "日本 东京",
+      "founded": "1937",
+      "website": "https://global.canon/en/",
+      "role": "光刻机与纳米压印设备供应商",
+      "strength": "全球第三大光刻机厂商，覆盖 i 线/KrF 光刻机与面板、封装光刻设备；押注纳米压印（NIL）路线，推出可服务于先进封装与部分前道图形的 FPA-1200NZ2C 设备，试图以更低成本绕开 EUV 光刻。",
+      "focus": "2025-2026 推广纳米压印光刻在先进封装与存储的应用，并扩大成熟制程 DUV 出货。",
+      "products": [
+        "FPA-1200NZ2C 纳米压印光刻机",
+        "i 线/KrF 光刻机",
+        "FPD 光刻设备"
+      ],
+      "metrics": [
+        {
+          "label": "全球光刻机份额",
+          "value": "全球第三（2025，约/E）"
+        },
+        {
+          "label": "纳米压印设备",
+          "value": "FPA-1200NZ2C 已对外出货（2025）"
+        }
+      ],
+      "nodes": [
+        "ai-litho"
+      ],
+      "sources": [
+        {
+          "title": "佳能：纳米压印光刻技术",
+          "url": "https://global.canon/en/technology/nil.html",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "东方财富：光刻机行业深度报告",
+          "url": "https://pdf.dfcfw.com/pdf/H3_AP202304191585568075_1.pdf",
+          "asOf": "2026-12"
+        }
+      ]
+    },
+    {
+      "id": "co-smee",
+      "name": "上海微电子",
+      "nameEn": "SMEE",
+      "ticker": "",
+      "exchange": "未上市",
+      "hq": "中国 上海",
+      "founded": "2002",
+      "website": "https://www.smee.com.cn/",
+      "role": "国产前道光刻机龙头",
+      "strength": "国内唯一具备前道晶圆光刻机研制能力的整机厂商，产品覆盖封装光刻机、LED 光刻机与 90nm 级 DUV 光刻机，正攻关 28nm 浸没式光刻；同时布局先进封装光刻与激光退火设备，是国产光刻设备突破的关键载体。",
+      "focus": "2025-2026 推进 28nm 浸没式光刻机验证与量产，并扩大先进封装光刻机出货。",
+      "products": [
+        "DUV 光刻机",
+        "先进封装光刻机",
+        "LED 光刻机",
+        "激光退火设备"
+      ],
+      "metrics": [
+        {
+          "label": "前道 DUV 节点",
+          "value": "90nm 级量产、28nm 浸没式攻关（约/E）"
+        },
+        {
+          "label": "封装光刻机份额",
+          "value": "国内领先（约/E）"
+        }
+      ],
+      "nodes": [
+        "ai-litho"
+      ],
+      "sources": [
+        {
+          "title": "上海微电子官网",
+          "url": "https://www.smee.com.cn/",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "知乎：国产光刻机进展",
+          "url": "https://zhuanlan.zhihu.com/p/2009219078028551777",
+          "asOf": "2026-12"
+        }
+      ]
+    },
+    {
+      "id": "co-asm-international",
+      "name": "ASM International",
+      "nameEn": "ASM International",
+      "ticker": "ASM.AS",
+      "exchange": "Euronext Amsterdam",
+      "hq": "荷兰 Almere",
+      "founded": "1968",
+      "website": "https://www.asm.com/",
+      "role": "原子层沉积（ALD）设备龙头",
+      "strength": "ALD 设备全球领先供应商，在 GAA 环绕栅极与 High-k 金属栅沉积中占据主导份额；凭借原子级厚度控制与高产能平台，成为 3nm 以下节点关键设备，同时在 SiGe 外延与先进封装沉积上拓展。",
+      "focus": "2025-2026 受益 GAA 与背面供电带来的 ALD 层数增加，扩产并推进新一代高产能 ALD 平台。",
+      "products": [
+        "Intrepid ALD",
+        "Eagle XP 外延设备",
+        "ALD 高产能平台"
+      ],
+      "metrics": [
+        {
+          "label": "ALD 设备份额",
+          "value": "全球领先（约/E）"
+        },
+        {
+          "label": "2025 营收",
+          "value": "约 33 亿欧元（E）"
+        }
+      ],
+      "nodes": [
+        "ai-etch-depo"
+      ],
+      "sources": [
+        {
+          "title": "ASM International 官网",
+          "url": "https://www.asm.com/",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "拓荆科技深度：薄膜沉积设备市场",
+          "url": "https://pdf.dfcfw.com/pdf/H3_AP202507071704594291_1.pdf",
+          "asOf": "2026-12"
+        }
+      ]
+    },
+    {
+      "id": "co-formfactor",
+      "name": "FormFactor",
+      "nameEn": "FormFactor",
+      "ticker": "FORM",
+      "exchange": "NASDAQ",
+      "hq": "美国 加州 Livermore",
+      "founded": "1993",
+      "website": "https://www.formfactor.com/",
+      "role": "探针卡与晶圆级测试接口龙头",
+      "strength": "全球探针卡龙头，同时覆盖晶圆级测试与测量系统；在 HBM 与先进封装的高密度、高频测试接口上拥有优势，产品包括垂直探针卡、MEMS 探针卡与晶圆探针台，是先进封装测试扩产的关键耗材供应商。",
+      "focus": "2025-2026 伴随 HBM 与 2.5D 封装测试需求增长扩产探针卡，并推进高频与低温测试接口方案。",
+      "products": [
+        "垂直/MEMS 探针卡",
+        "晶圆探针台",
+        "HBM 测试接口",
+        "测量系统"
+      ],
+      "metrics": [
+        {
+          "label": "全球探针卡份额",
+          "value": "全球领先（约/E）"
+        },
+        {
+          "label": "FY2025 营收",
+          "value": "约 8 亿美元（E）"
+        }
+      ],
+      "nodes": [
+        "ai-test-equip"
+      ],
+      "sources": [
+        {
+          "title": "FormFactor 官网",
+          "url": "https://www.formfactor.com/",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "智研咨询：半导体量检测设备行业格局",
+          "url": "https://www.chyxx.com/industry/1241764.html",
+          "asOf": "2026-12"
+        }
+      ]
+    },
+    {
+      "id": "co-jsr",
+      "name": "JSR",
+      "nameEn": "JSR Corporation",
+      "ticker": "4185.T",
+      "exchange": "TSE",
+      "hq": "日本 东京",
+      "founded": "1957",
+      "website": "https://www.jsr.co.jp/english/",
+      "role": "光刻胶与电子材料龙头",
+      "strength": "全球光刻胶龙头之一，ArF、EUV 光刻胶与感光材料技术领先，同时覆盖先进封装材料、CMP 抛光液与显示材料；2024 年完成私有化后加大半导体材料投入，在 EUV 与 High-NA 光刻胶研发上处于第一梯队。",
+      "focus": "2025-2026 加速 EUV 与 High-NA 光刻胶量产验证，扩大先进封装材料收入占比。",
+      "products": [
+        "ArF/EUV 光刻胶",
+        "KrF 光刻胶",
+        "CMP 抛光液",
+        "先进封装材料"
+      ],
+      "metrics": [
+        {
+          "label": "EUV 光刻胶地位",
+          "value": "全球第一梯队（约/E）"
+        },
+        {
+          "label": "FY2025 营收",
+          "value": "约 4500 亿日元（E）"
+        }
+      ],
+      "nodes": [
+        "ai-photoresist"
+      ],
+      "sources": [
+        {
+          "title": "JSR 官网",
+          "url": "https://www.jsr.co.jp/english/",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "雪球：光刻胶行业全景扫描（2025）",
+          "url": "https://xueqiu.com/5809541025/364119722",
+          "asOf": "2026-12"
+        }
+      ]
+    },
+    {
+      "id": "co-tokyo-ohka",
+      "name": "东京应化",
+      "nameEn": "Tokyo Ohka Kogyo (TOK)",
+      "ticker": "4186.T",
+      "exchange": "TSE",
+      "hq": "日本 川崎",
+      "founded": "1940",
+      "website": "https://www.tok.co.jp/english/",
+      "role": "半导体光刻胶专业龙头",
+      "strength": "全球领先的光刻胶专业厂商，覆盖 i 线、KrF、ArF 与 EUV 光刻胶及配套显影液、剥离液；在 ArF 浸没式光刻胶领域份额领先，与 ASML、东京电子形成紧密的材料-设备协同，是先进制程光刻胶核心供应商。",
+      "focus": "2025-2026 推进 EUV 与 High-NA 光刻胶验证，扩大先进封装光刻胶与高纯化学品业务。",
+      "products": [
+        "ArF 浸没式光刻胶",
+        "KrF/i 线光刻胶",
+        "EUV 光刻胶",
+        "高纯显影液/剥离液"
+      ],
+      "metrics": [
+        {
+          "label": "全球光刻胶份额",
+          "value": "全球前三（约/E）"
+        },
+        {
+          "label": "FY2025 营收",
+          "value": "约 1900 亿日元（E）"
+        }
+      ],
+      "nodes": [
+        "ai-photoresist"
+      ],
+      "sources": [
+        {
+          "title": "东京应化官网",
+          "url": "https://www.tok.co.jp/english/",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "雪球：光刻胶行业全景扫描（2025）",
+          "url": "https://xueqiu.com/5809541025/364119722",
+          "asOf": "2026-12"
+        }
+      ]
+    },
+    {
+      "id": "co-dupont",
+      "name": "杜邦",
+      "nameEn": "DuPont",
+      "ticker": "DD",
+      "exchange": "NYSE",
+      "hq": "美国 特拉华州 Wilmington",
+      "founded": "1802",
+      "website": "https://www.dupont.com/",
+      "role": "电子材料与光刻胶供应商",
+      "strength": "在电子材料领域布局广泛，覆盖光刻胶、CMP 抛光垫（IC1000 系列）、封装材料与先进互连材料；CMP 抛光垫长期与卡博特、陶氏并列主要供应商，光刻胶与感光材料在成熟制程及先进封装中具备份额。",
+      "focus": "2025-2026 分拆电子业务并加大先进封装材料与 CMP 耗材投入，推进 High-NA 光刻胶材料验证。",
+      "products": [
+        "CMP 抛光垫 IC1000",
+        "光刻胶与感光材料",
+        "封装胶材",
+        "互连材料"
+      ],
+      "metrics": [
+        {
+          "label": "CMP 抛光垫地位",
+          "value": "全球主要供应商之一（约/E）"
+        },
+        {
+          "label": "2025 营收",
+          "value": "约 120 亿美元（E）"
+        }
+      ],
+      "nodes": [
+        "ai-photoresist",
+        "ai-cmp-material",
+        "ai-emc"
+      ],
+      "sources": [
+        {
+          "title": "杜邦官网",
+          "url": "https://www.dupont.com/",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "前瞻产业研究院：CMP 抛光材料竞争格局",
+          "url": "https://bg.qianzhan.com/report/detail/300/230425-b5f0d7fa.html",
+          "asOf": "2026-12"
+        }
+      ]
+    },
+    {
+      "id": "co-tongcheng",
+      "name": "彤程新材",
+      "nameEn": "Red Avenue New Materials",
+      "ticker": "603650.SH",
+      "exchange": "SSE",
+      "hq": "中国 上海",
+      "founded": "1999",
+      "website": "https://www.tongchengchemical.com/",
+      "role": "国产光刻胶与橡胶助剂双龙头",
+      "strength": "通过控股北京科华切入半导体光刻胶，产品覆盖 KrF、ArF、i 线光刻胶与显示用光刻胶；KrF 光刻胶已实现量产，ArF 光刻胶进入客户验证与销售阶段，同时保留橡胶助剂主业，是国产光刻胶最具代表性的上市公司平台。",
+      "focus": "2025-2026 扩大 KrF 光刻胶出货并推进 ArF 光刻胶量产，布局 EUV 光刻胶研发与光刻胶树脂自供。",
+      "products": [
+        "KrF 光刻胶",
+        "ArF 光刻胶",
+        "i 线光刻胶",
+        "显示光刻胶",
+        "橡胶助剂"
+      ],
+      "metrics": [
+        {
+          "label": "2025 营收",
+          "value": "约 35 亿元（E）"
+        },
+        {
+          "label": "ArF 光刻胶进展",
+          "value": "已形成销售并持续放量（2025，约/E）"
+        }
+      ],
+      "nodes": [
+        "ai-photoresist"
+      ],
+      "sources": [
+        {
+          "title": "东方财富：光刻胶+橡胶助剂双龙头深度",
+          "url": "https://pdf.dfcfw.com/pdf/H3_AP202503111644257529_1.pdf",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "雪球：光刻胶行业全景扫描（2025）",
+          "url": "https://xueqiu.com/5809541025/364119722",
+          "asOf": "2026-12"
+        }
+      ]
+    },
+    {
+      "id": "co-jingrui",
+      "name": "晶瑞电材",
+      "nameEn": "Jingrui Electronic Materials",
+      "ticker": "300655.SZ",
+      "exchange": "SZSE",
+      "hq": "中国 江苏 苏州",
+      "founded": "2001",
+      "website": "http://www.jingrui.com.cn/",
+      "role": "国产光刻胶与超净高纯化学品供应商",
+      "strength": "国内较早布局半导体光刻胶与超净高纯试剂的企业，i 线/KrF 光刻胶已向主流晶圆厂供货，超净高纯双氧水、硫酸、氨水在 8/12 英寸产线实现量产；通过子公司苏州瑞红深耕光刻胶三十年，是国产湿电子化学品与光刻胶并行的代表。",
+      "focus": "2025-2026 推进 ArF 光刻胶研发验证，扩大超净高纯试剂在 12 英寸产线的份额。",
+      "products": [
+        "i 线/KrF 光刻胶",
+        "超净高纯双氧水/硫酸/氨水",
+        "锂电池材料"
+      ],
+      "metrics": [
+        {
+          "label": "2025 营收",
+          "value": "约 18 亿元（E）"
+        },
+        {
+          "label": "高纯试剂产线",
+          "value": "覆盖 8/12 英寸主流晶圆厂（约/E）"
+        }
+      ],
+      "nodes": [
+        "ai-photoresist",
+        "ai-specialty-gas"
+      ],
+      "sources": [
+        {
+          "title": "晶瑞电材官网",
+          "url": "http://www.jingrui.com.cn/",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "36氪：半导体光刻胶材料国产化",
+          "url": "https://m.36kr.com/p/2438627518099718",
+          "asOf": "2026-12"
+        }
+      ]
+    },
+    {
+      "id": "co-nata",
+      "name": "南大光电",
+      "nameEn": "Nata Opto-electronic Material",
+      "ticker": "300346.SZ",
+      "exchange": "SZSE",
+      "hq": "中国 江苏 苏州",
+      "founded": "2000",
+      "website": "http://www.nata-cn.com/",
+      "role": "国产前驱体与 ArF 光刻胶厂商",
+      "strength": "国内领先的电子特气与前驱体企业，同时承担国家 02 专项 ArF 光刻胶研发任务，ArF 光刻胶已通过客户验证并小批量销售；MO 源、高纯磷烷/砷烷与前驱体在 LED 与半导体领域具备份额，是国产光刻胶突破的重要平台。",
+      "focus": "2025-2026 推进 ArF 光刻胶量产与客户导入，扩大前驱体与电子特气产能。",
+      "products": [
+        "ArF 光刻胶",
+        "MO 源",
+        "高纯磷烷/砷烷",
+        "前驱体材料"
+      ],
+      "metrics": [
+        {
+          "label": "2025 营收",
+          "value": "约 25 亿元（E）"
+        },
+        {
+          "label": "ArF 光刻胶",
+          "value": "通过客户验证并小批量销售（约/E）"
+        }
+      ],
+      "nodes": [
+        "ai-photoresist",
+        "ai-specialty-gas"
+      ],
+      "sources": [
+        {
+          "title": "南大光电官网",
+          "url": "http://www.nata-cn.com/",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "36氪：半导体光刻胶材料国产化",
+          "url": "https://m.36kr.com/p/2438627518099718",
+          "asOf": "2026-12"
+        }
+      ]
+    },
+    {
+      "id": "co-linde",
+      "name": "林德",
+      "nameEn": "Linde",
+      "ticker": "LIN",
+      "exchange": "NASDAQ",
+      "hq": "英国 Woking / 爱尔兰",
+      "founded": "1879",
+      "website": "https://www.linde.com/",
+      "role": "全球工业与电子特气龙头",
+      "strength": "全球最大工业气体与电子特气供应商之一，产品覆盖大宗气体、电子级特种气体、前驱体与现场制气；在中国电子特气市场份额约 23%，依托全球气体管网与本地化工厂服务晶圆厂，是半导体气体供应链的核心玩家。",
+      "focus": "2025-2026 扩大中国与东南亚电子特气现场制气项目，支持先进制程与存储扩产。",
+      "products": [
+        "电子级大宗气体",
+        "特种气体",
+        "前驱体",
+        "现场制气服务"
+      ],
+      "metrics": [
+        {
+          "label": "中国电子特气份额",
+          "value": "约 23%（2020）"
+        },
+        {
+          "label": "2025 营收",
+          "value": "约 330 亿美元（E）"
+        }
+      ],
+      "nodes": [
+        "ai-specialty-gas"
+      ],
+      "sources": [
+        {
+          "title": "东方财富：电子特气行业深度（中国份额）",
+          "url": "https://pdf.dfcfw.com/pdf/H3_AP202308021593156873_1.pdf",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "林德官网",
+          "url": "https://www.linde.com/",
+          "asOf": "2026-12"
+        }
+      ]
+    },
+    {
+      "id": "co-air-liquide",
+      "name": "液化空气",
+      "nameEn": "Air Liquide",
+      "ticker": "AI.PA",
+      "exchange": "Euronext Paris",
+      "hq": "法国 巴黎",
+      "founded": "1902",
+      "website": "https://www.airliquide.com/",
+      "role": "全球工业与电子特气巨头",
+      "strength": "全球工业气体与电子材料巨头，旗下 Electronic 业务提供电子特气、前驱体与高纯化学品；在中国电子特气市场份额约 22%，并在上海、无锡等地设有电子材料工厂，与主流晶圆厂签订长期供气协议。",
+      "focus": "2025-2026 扩大在华电子特气与先进材料产能，承接存储与逻辑晶圆厂扩产需求。",
+      "products": [
+        "电子特气",
+        "前驱体",
+        "高纯化学品",
+        "现场制气"
+      ],
+      "metrics": [
+        {
+          "label": "中国电子特气份额",
+          "value": "约 22%（2020）"
+        },
+        {
+          "label": "2025 营收",
+          "value": "约 270 亿欧元（E）"
+        }
+      ],
+      "nodes": [
+        "ai-specialty-gas"
+      ],
+      "sources": [
+        {
+          "title": "东方财富：电子特气行业深度（中国份额）",
+          "url": "https://pdf.dfcfw.com/pdf/H3_AP202308021593156873_1.pdf",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "液化空气官网",
+          "url": "https://www.airliquide.com/",
+          "asOf": "2026-12"
+        }
+      ]
+    },
+    {
+      "id": "co-nippon-sanso",
+      "name": "大阳日酸",
+      "nameEn": "Nippon Sanso (NSC)",
+      "ticker": "4091.T",
+      "exchange": "TSE",
+      "hq": "日本 东京",
+      "founded": "1910",
+      "website": "https://nsc.jp.nipponsanso.com/en/",
+      "role": "日本电子特气龙头",
+      "strength": "日本最大工业气体厂商，电子特气业务覆盖高纯氨、氯化氢、含氟气体与前驱体，在中国电子特气市场份额约 16%；依托日本半导体材料体系，是全球晶圆厂特种气体的主要供应商之一。",
+      "focus": "2025-2026 扩大高纯电子特气与前驱体产能，紧跟先进制程与存储扩产。",
+      "products": [
+        "高纯氨/氯化氢",
+        "含氟特种气体",
+        "前驱体",
+        "电子级大宗气体"
+      ],
+      "metrics": [
+        {
+          "label": "中国电子特气份额",
+          "value": "约 16%（2020）"
+        },
+        {
+          "label": "FY2025 营收",
+          "value": "约 1.1 万亿日元（E）"
+        }
+      ],
+      "nodes": [
+        "ai-specialty-gas"
+      ],
+      "sources": [
+        {
+          "title": "大阳日酸官网",
+          "url": "https://nsc.jp.nipponsanso.com/en/",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "东方财富：电子特气行业深度（中国份额）",
+          "url": "https://pdf.dfcfw.com/pdf/H3_AP202308021593156873_1.pdf",
+          "asOf": "2026-12"
+        }
+      ]
+    },
+    {
+      "id": "co-huate",
+      "name": "华特气体",
+      "nameEn": "Huate Gas",
+      "ticker": "688268.SH",
+      "exchange": "SSE 科创板",
+      "hq": "中国 广东 佛山",
+      "founded": "1999",
+      "website": "http://www.huategas.com/",
+      "role": "国产电子特气龙头",
+      "strength": "国内电子特气领先企业，产品覆盖光刻气、含氟气体、高纯碳氢气体等百余种，多款产品通过 ASML、东京电子等国际设备商认证并进入英特尔、中芯国际等产线；在光刻混合气与含氟电子特气上具备国产替代优势。",
+      "focus": "2025-2026 提升光刻气与稀有气体混配气份额，扩大先进制程客户导入。",
+      "products": [
+        "光刻混合气",
+        "高纯含氟气体",
+        "高纯碳氢气体",
+        "稀有气体混配"
+      ],
+      "metrics": [
+        {
+          "label": "2025 营收",
+          "value": "约 18 亿元（E）"
+        },
+        {
+          "label": "国际认证",
+          "value": "通过 ASML/TEL 等设备商认证（约/E）"
+        }
+      ],
+      "nodes": [
+        "ai-specialty-gas"
+      ],
+      "sources": [
+        {
+          "title": "华特气体官网",
+          "url": "http://www.huategas.com/",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "集微咨询：2026 中国电子特气市场",
+          "url": "https://www.sohu.com/a/1092859756_166680",
+          "asOf": "2026-12"
+        }
+      ]
+    },
+    {
+      "id": "co-jinhong",
+      "name": "金宏气体",
+      "nameEn": "Jinhong Gas",
+      "ticker": "688106.SH",
+      "exchange": "SSE 科创板",
+      "hq": "中国 江苏 苏州",
+      "founded": "1999",
+      "website": "https://www.jinhonggas.com/",
+      "role": "国产综合气体与电子特气供应商",
+      "strength": "国内综合气体龙头之一，业务覆盖大宗气体、特种气体与电子级高纯气体，在超纯氨、电子级氧化亚氮、高纯二氧化碳等产品上实现国产替代并进入头部晶圆厂；同时提供现场制气与气体回收服务，区域布局密集。",
+      "focus": "2025-2026 扩大电子级超纯氨与高纯二氧化碳产能，提升半导体电子特气收入占比。",
+      "products": [
+        "超纯氨",
+        "电子级氧化亚氮",
+        "高纯二氧化碳",
+        "特种气体",
+        "现场制气"
+      ],
+      "metrics": [
+        {
+          "label": "2025 营收",
+          "value": "约 26 亿元（E）"
+        },
+        {
+          "label": "电子级超纯氨",
+          "value": "国内领先并进入头部晶圆厂（约/E）"
+        }
+      ],
+      "nodes": [
+        "ai-specialty-gas"
+      ],
+      "sources": [
+        {
+          "title": "金宏气体官网",
+          "url": "https://www.jinhonggas.com/",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "集微咨询：2026 中国电子特气市场",
+          "url": "https://www.sohu.com/a/1092859756_166680",
+          "asOf": "2026-12"
+        }
+      ]
+    },
+    {
+      "id": "co-entegris",
+      "name": "英特格",
+      "nameEn": "Entegris",
+      "ticker": "ENTG",
+      "exchange": "NASDAQ",
+      "hq": "美国 马萨诸塞州 Billerica",
+      "founded": "1966",
+      "website": "https://www.entegris.com/",
+      "role": "半导体材料与过滤/输送耗材龙头",
+      "strength": "半导体材料与制程耗材平台，产品覆盖高纯化学品输送、过滤、CMP 抛光液/抛光垫、特种涂层与晶圆包装；通过收购 CMC Materials 将 CMP 浆料业务（原 Cabot Microelectronics）并入，在 CMP 耗材领域份额位居前列。",
+      "focus": "2025-2026 整合 CMP 浆料与抛光垫业务，扩大先进制程与先进封装过滤/材料方案。",
+      "products": [
+        "CMP 抛光液",
+        "CMP 抛光垫",
+        "高纯化学品过滤",
+        "晶圆包装"
+      ],
+      "metrics": [
+        {
+          "label": "CMP 浆料份额",
+          "value": "通过收购 CMC Materials 成为全球龙头之一（约/E）"
+        },
+        {
+          "label": "2025 营收",
+          "value": "约 34 亿美元（E）"
+        }
+      ],
+      "nodes": [
+        "ai-cmp-material"
+      ],
+      "sources": [
+        {
+          "title": "Entegris 官网",
+          "url": "https://www.entegris.com/",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "前瞻产业研究院：CMP 抛光材料竞争格局",
+          "url": "https://bg.qianzhan.com/report/detail/300/230425-b5f0d7fa.html",
+          "asOf": "2026-12"
+        }
+      ]
+    },
+    {
+      "id": "co-cmc",
+      "name": "卡博特微电子",
+      "nameEn": "CMC Materials (原 Cabot Microelectronics)",
+      "ticker": "",
+      "exchange": "已被 Entegris 收购",
+      "hq": "美国 伊利诺伊州 Aurora",
+      "founded": "1999",
+      "website": "https://www.cmcmaterials.com/",
+      "role": "CMP 抛光液龙头",
+      "strength": "全球 CMP 抛光液龙头，2020 年市占约 33%，产品覆盖铜/钨/介质抛光液与抛光垫；2022 年被 Entegris 以约 65 亿美元收购后成为其 CMP 业务核心，客户覆盖台积电、三星、英特尔等全球主流晶圆厂。",
+      "focus": "2025-2026 推进先进节点与先进封装用 CMP 浆料研发，扩大抛光垫与清洗液配套。",
+      "products": [
+        "铜/钨 CMP 抛光液",
+        "介质 CMP 抛光液",
+        "CMP 抛光垫",
+        "清洗液"
+      ],
+      "metrics": [
+        {
+          "label": "全球 CMP 抛光液份额",
+          "value": "约 33%（2023，引东方财富研报）"
+        },
+        {
+          "label": "收购交易",
+          "value": "2022 年被 Entegris 以约 65 亿美元收购"
+        }
+      ],
+      "nodes": [
+        "ai-cmp-material"
+      ],
+      "sources": [
+        {
+          "title": "东方财富：CMP 抛光材料行业深度",
+          "url": "https://pdf.dfcfw.com/pdf/H3_AP202308011592975598_1.pdf",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "CMC Materials 官网",
+          "url": "https://www.cmcmaterials.com/",
+          "asOf": "2026-12"
+        }
+      ]
+    },
+    {
+      "id": "co-fujimi",
+      "name": "富士美",
+      "nameEn": "Fujimi",
+      "ticker": "5384.T",
+      "exchange": "TSE",
+      "hq": "日本 东京",
+      "founded": "1950",
+      "website": "https://www.fujimiinc.co.jp/chinese/",
+      "role": "CMP 抛光液与精密研磨材料供应商",
+      "strength": "日本精密研磨与 CMP 抛光液专业厂商，产品覆盖硅片抛光液、钴/钨/铜 CMP 浆料与高纯研磨微粉；在硅片与部分金属 CMP 浆料上具备份额，长期服务日本与全球晶圆厂，是 CMP 耗材主要供应商之一。",
+      "focus": "2025-2026 扩大先进节点与先进封装用 CMP 浆料出货，推进海外产能布局。",
+      "products": [
+        "CMP 抛光液",
+        "硅片抛光液",
+        "精密研磨微粉"
+      ],
+      "metrics": [
+        {
+          "label": "CMP 浆料地位",
+          "value": "全球主要供应商之一（约/E）"
+        },
+        {
+          "label": "FY2025 营收",
+          "value": "约 600 亿日元（E）"
+        }
+      ],
+      "nodes": [
+        "ai-cmp-material"
+      ],
+      "sources": [
+        {
+          "title": "富士美官网 CMP 抛光液",
+          "url": "https://www.fujimiinc.co.jp/chinese/service/cmp/topics.html",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "前瞻产业研究院：CMP 抛光材料竞争格局",
+          "url": "https://bg.qianzhan.com/report/detail/300/230425-b5f0d7fa.html",
+          "asOf": "2026-12"
+        }
+      ]
+    },
+    {
+      "id": "co-jx-nippon",
+      "name": "JX 金属",
+      "nameEn": "JX Nippon Mining & Metals",
+      "ticker": "5714.T",
+      "exchange": "TSE",
+      "hq": "日本 东京",
+      "founded": "1905",
+      "website": "https://www.jx-nippon.com/",
+      "role": "全球高纯溅射靶材龙头",
+      "strength": "全球半导体高纯溅射靶材龙头，铜、钽、钨等靶材市占约 55%，覆盖从高纯金属提纯到靶材加工的全流程；依托 LME 金属冶炼与精密加工能力，长期服务台积电、三星、英特尔等全球晶圆厂，是靶材环节最核心的卡点企业。",
+      "focus": "2025-2026 扩产先进制程用高纯铜/钽靶材，并推进半导体材料业务分拆上市。",
+      "products": [
+        "高纯铜靶材",
+        "钽/钨靶材",
+        "高纯金属材料",
+        "化合物半导体材料"
+      ],
+      "metrics": [
+        {
+          "label": "全球靶材份额",
+          "value": "约 55%（2025，约/E）"
+        },
+        {
+          "label": "FY2025 营收",
+          "value": "约 1.2 万亿日元（E）"
+        }
+      ],
+      "nodes": [
+        "ai-target-parts"
+      ],
+      "sources": [
+        {
+          "title": "搜狐：半导体靶材供需缺口与 JX 金属份额",
+          "url": "https://www.sohu.com/a/1103573032_122014422",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "JX 金属官网",
+          "url": "https://www.jx-nippon.com/",
+          "asOf": "2026-12"
+        }
+      ]
+    },
+    {
+      "id": "co-honeywell",
+      "name": "霍尼韦尔",
+      "nameEn": "Honeywell",
+      "ticker": "HON",
+      "exchange": "NASDAQ",
+      "hq": "美国 北卡罗来纳州 Charlotte",
+      "founded": "1906",
+      "website": "https://www.honeywell.com/",
+      "role": "高纯靶材与电子材料供应商",
+      "strength": "全球高纯溅射靶材主要供应商之一，产品覆盖铜、钽、钛、铝等靶材与电子级特种化学品；在高端靶材市场与 JX 金属、东曹等并列主要玩家，同时通过电子材料业务服务晶圆厂互连工艺。",
+      "focus": "2025-2026 推进先进制程靶材与电子材料产能扩张，配合分拆与业务聚焦战略。",
+      "products": [
+        "高纯铜/钽/钛靶材",
+        "电子级特种化学品",
+        "先进材料"
+      ],
+      "metrics": [
+        {
+          "label": "高端靶材地位",
+          "value": "全球主要供应商之一（约/E）"
+        },
+        {
+          "label": "2025 营收",
+          "value": "约 380 亿美元（E）"
+        }
+      ],
+      "nodes": [
+        "ai-target-parts"
+      ],
+      "sources": [
+        {
+          "title": "东方财富：高端靶材竞争格局",
+          "url": "https://caifuhao.eastmoney.com/news/20260227223104315365480",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "霍尼韦尔官网",
+          "url": "https://www.honeywell.com/",
+          "asOf": "2026-12"
+        }
+      ]
+    },
+    {
+      "id": "co-tosoh",
+      "name": "东曹",
+      "nameEn": "Tosoh",
+      "ticker": "4042.T",
+      "exchange": "TSE",
+      "hq": "日本 东京",
+      "founded": "1935",
+      "website": "https://www.tosoh.com/",
+      "role": "高纯靶材与电子材料专业厂商",
+      "strength": "日本化学与材料厂商，半导体业务覆盖高纯溅射靶材（钽、铜、钌）、石英玻璃与电子级化学品；在高纯金属提纯与靶材键合工艺上具备积累，是全球晶圆厂靶材供应链的重要参与者。",
+      "focus": "2025-2026 扩大先进制程用钽/铜靶材产能，推进半导体材料业务增长。",
+      "products": [
+        "高纯钽/铜/钌靶材",
+        "石英玻璃",
+        "电子级化学品",
+        "分子筛"
+      ],
+      "metrics": [
+        {
+          "label": "靶材地位",
+          "value": "全球主要供应商之一（约/E）"
+        },
+        {
+          "label": "FY2025 营收",
+          "value": "约 1.1 万亿日元（E）"
+        }
+      ],
+      "nodes": [
+        "ai-target-parts"
+      ],
+      "sources": [
+        {
+          "title": "东曹官网",
+          "url": "https://www.tosoh.com/",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "东方财富：高端靶材竞争格局",
+          "url": "https://caifuhao.eastmoney.com/news/20260227223104315365480",
+          "asOf": "2026-12"
+        }
+      ]
+    },
+    {
+      "id": "co-kfmic",
+      "name": "江丰电子",
+      "nameEn": "Konfoong Materials (KFMI)",
+      "ticker": "300666.SZ",
+      "exchange": "SZSE",
+      "hq": "中国 浙江 宁波",
+      "founded": "2005",
+      "website": "https://www.kfmic.com/",
+      "role": "国产高纯溅射靶材龙头",
+      "strength": "国内高纯溅射靶材龙头，产品覆盖铝、钛、铜、钽、钨等靶材，已进入台积电、中芯国际等主流晶圆厂供应链，并向上游高纯金属提纯延伸；同时通过沈阳富创等布局半导体设备零部件，是靶材与零部件国产化的代表。",
+      "focus": "2025-2026 扩大先进制程铜/钽靶材与零部件业务，推进海外产能布局。",
+      "products": [
+        "高纯铜/钛/钽/钨靶材",
+        "高纯金属材料",
+        "设备零部件"
+      ],
+      "metrics": [
+        {
+          "label": "2025 营收",
+          "value": "约 40 亿元（E）"
+        },
+        {
+          "label": "靶材客户",
+          "value": "台积电、中芯国际等（约/E）"
+        }
+      ],
+      "nodes": [
+        "ai-target-parts"
+      ],
+      "sources": [
+        {
+          "title": "江丰电子官网",
+          "url": "https://www.kfmic.com/",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "搜狐：半导体靶材供需缺口",
+          "url": "https://www.sohu.com/a/1103573032_122014422",
+          "asOf": "2026-12"
+        }
+      ]
+    },
+    {
+      "id": "co-fortune-semi",
+      "name": "富创精密",
+      "nameEn": "Fortune Precision",
+      "ticker": "688409.SH",
+      "exchange": "SSE 科创板",
+      "hq": "中国 辽宁 沈阳",
+      "founded": "2008",
+      "website": "https://www.fortune-semi.com/",
+      "role": "半导体设备精密零部件龙头",
+      "strength": "国内半导体设备精密零部件龙头，产品覆盖腔体、气体分配盘、静电吸盘、内衬等，是应用材料、东京电子与国产设备商的核心供应商；在精密加工、焊接与表面处理上具平台能力，是设备国产化闭环的关键一环。",
+      "focus": "2025-2026 扩大先进制程零部件与海外客户份额，推进气体管路与模组业务。",
+      "products": [
+        "腔体/内衬",
+        "气体分配盘",
+        "静电吸盘",
+        "精密模组"
+      ],
+      "metrics": [
+        {
+          "label": "2025 营收",
+          "value": "约 35 亿元（E）"
+        },
+        {
+          "label": "客户",
+          "value": "应用材料、东京电子及国产设备商（约/E）"
+        }
+      ],
+      "nodes": [
+        "ai-target-parts"
+      ],
+      "sources": [
+        {
+          "title": "富创精密官网",
+          "url": "https://www.fortune-semi.com/",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "搜狐：半导体靶材与零部件供应链",
+          "url": "https://www.sohu.com/a/1103573032_122014422",
+          "asOf": "2026-12"
+        }
+      ]
+    },
+    {
+      "id": "co-kinglai",
+      "name": "新莱应材",
+      "nameEn": "Kinglai",
+      "ticker": "300260.SZ",
+      "exchange": "SZSE",
+      "hq": "中国 江苏 昆山",
+      "founded": "2000",
+      "website": "https://www.kinglai.com.cn/",
+      "role": "高纯流体设备与半导体零部件供应商",
+      "strength": "国内高纯流体与真空系统零部件厂商，产品覆盖超高纯阀门、管件、泵与气体输送模组，服务半导体设备商与晶圆厂；在超高纯洁净度控制与真空密封上具备积累，受益于半导体设备零部件国产化。",
+      "focus": "2025-2026 扩大半导体级阀门与气体模组产能，切入先进制程与先进封装供应链。",
+      "products": [
+        "超高纯阀门/管件",
+        "真空系统零部件",
+        "气体输送模组",
+        "食品饮料流体设备"
+      ],
+      "metrics": [
+        {
+          "label": "2025 营收",
+          "value": "约 35 亿元（E）"
+        },
+        {
+          "label": "半导体业务",
+          "value": "零部件国产化持续推进（约/E）"
+        }
+      ],
+      "nodes": [
+        "ai-target-parts"
+      ],
+      "sources": [
+        {
+          "title": "新莱应材官网",
+          "url": "https://www.kinglai.com.cn/",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "搜狐：半导体零部件供应链",
+          "url": "https://www.sohu.com/a/1103573032_122014422",
+          "asOf": "2026-12"
+        }
+      ]
+    },
+    {
+      "id": "co-photronics",
+      "name": "Photronics",
+      "nameEn": "Photronics",
+      "ticker": "PLAB",
+      "exchange": "NASDAQ",
+      "hq": "美国 康涅狄格州 Brookfield",
+      "founded": "1969",
+      "website": "https://www.photronics.com/",
+      "role": "全球市场化掩膜版龙头",
+      "strength": "全球最大的市场化光罩（掩膜版）制造商之一，服务逻辑、存储、显示与先进封装客户；在美、欧、亚设有工厂，先进制程掩膜版与 FPD 光罩并重，通过合资模式贴近台积电、三星等大客户产能布局。",
+      "focus": "2025-2026 扩大先进制程与先进封装掩膜版产能，推进 High-NA EUV 掩膜版能力建设。",
+      "products": [
+        "先进制程掩膜版",
+        "FPD 光罩",
+        "先进封装掩膜版"
+      ],
+      "metrics": [
+        {
+          "label": "FY2025 营收",
+          "value": "约 9 亿美元（E）"
+        },
+        {
+          "label": "全球市场化份额",
+          "value": "全球前列（约/E）"
+        }
+      ],
+      "nodes": [
+        "ai-photomask"
+      ],
+      "sources": [
+        {
+          "title": "Photronics 官网",
+          "url": "https://www.photronics.com/",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "知乎：掩膜版行业与国产化",
+          "url": "https://zhuanlan.zhihu.com/p/2037968593585976189",
+          "asOf": "2026-12"
+        }
+      ]
+    },
+    {
+      "id": "co-toppan",
+      "name": "凸版印刷",
+      "nameEn": "Toppan",
+      "ticker": "7911.T",
+      "exchange": "TSE",
+      "hq": "日本 东京",
+      "founded": "1900",
+      "website": "https://www.toppan.com/en/",
+      "role": "全球光罩与印刷电子龙头",
+      "strength": "全球领先的光罩（掩膜版）制造商，覆盖先进制程半导体光罩与 FPD 光罩，在 EUV 掩膜版与检测技术上布局较早；依托印刷与精密加工底蕴，长期服务日本与全球晶圆厂，是高端光罩主要供应商。",
+      "focus": "2025-2026 扩大 EUV 掩膜版产能，推进半导体与显示材料业务结构转型。",
+      "products": [
+        "EUV/ArF 光罩",
+        "FPD 光罩",
+        "半导体材料",
+        "印刷电子"
+      ],
+      "metrics": [
+        {
+          "label": "全球高端光罩地位",
+          "value": "全球前三（约/E）"
+        },
+        {
+          "label": "FY2025 营收",
+          "value": "约 1.7 万亿日元（E）"
+        }
+      ],
+      "nodes": [
+        "ai-photomask"
+      ],
+      "sources": [
+        {
+          "title": "凸版印刷官网",
+          "url": "https://www.toppan.com/en/",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "知乎：掩膜版行业与国产化",
+          "url": "https://zhuanlan.zhihu.com/p/2037968593585976189",
+          "asOf": "2026-12"
+        }
+      ]
+    },
+    {
+      "id": "co-dnp",
+      "name": "大日本印刷",
+      "nameEn": "Dai Nippon Printing (DNP)",
+      "ticker": "7912.T",
+      "exchange": "TSE",
+      "hq": "日本 东京",
+      "founded": "1876",
+      "website": "https://www.dnp.co.jp/eng/",
+      "role": "全球高端光罩龙头",
+      "strength": "全球高端半导体光罩龙头之一，EUV 掩膜版与先进制程光罩技术领先，同时供应 FPD 光罩与柔性电路材料；依托超精密加工与缺陷控制能力，与凸版、Photronics 共同主导全球高端掩膜版市场。",
+      "focus": "2025-2026 扩大 EUV 与 High-NA 掩膜版产能，并推进半导体材料业务增长。",
+      "products": [
+        "EUV 掩膜版",
+        "ArF/DUV 光罩",
+        "FPD 光罩",
+        "柔性电路材料"
+      ],
+      "metrics": [
+        {
+          "label": "全球高端光罩地位",
+          "value": "全球前三（约/E）"
+        },
+        {
+          "label": "FY2025 营收",
+          "value": "约 1.4 万亿日元（E）"
+        }
+      ],
+      "nodes": [
+        "ai-photomask"
+      ],
+      "sources": [
+        {
+          "title": "大日本印刷官网",
+          "url": "https://www.dnp.co.jp/eng/",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "知乎：掩膜版行业与国产化",
+          "url": "https://zhuanlan.zhihu.com/p/2037968593585976189",
+          "asOf": "2026-12"
+        }
+      ]
+    },
+    {
+      "id": "co-qingyi",
+      "name": "清溢光电",
+      "nameEn": "Qingyi Optical",
+      "ticker": "688138.SH",
+      "exchange": "SSE 科创板",
+      "hq": "中国 广东 深圳",
+      "founded": "1997",
+      "website": "https://www.supermask.com/",
+      "role": "国产掩膜版龙头",
+      "strength": "国内掩膜版龙头，产品覆盖半导体掩膜版（i 线/KrF 及部分 ArF）、FPD 光罩与触控掩膜版；2025 年营收 12.4 亿元，半导体芯片掩膜版收入 2.04 亿元并同比增长 5.63%，正推进高端半导体掩膜版产能建设。",
+      "focus": "2025-2026 推进佛山高端掩膜版项目与 140nm 级半导体掩膜版量产，切入先进制程与先进封装。",
+      "products": [
+        "半导体掩膜版",
+        "FPD 光罩",
+        "触控掩膜版"
+      ],
+      "metrics": [
+        {
+          "label": "2025 营收",
+          "value": "12.4 亿元"
+        },
+        {
+          "label": "2025 半导体掩膜版收入",
+          "value": "2.04 亿元，同比 +5.63%"
+        }
+      ],
+      "nodes": [
+        "ai-photomask"
+      ],
+      "sources": [
+        {
+          "title": "清溢光电 2025 年年度报告（半导体掩膜版收入）",
+          "url": "https://money.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?stockid=688138&id=12200692",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "清溢光电官网",
+          "url": "https://www.supermask.com/",
+          "asOf": "2026-12"
+        }
+      ]
+    },
+    {
+      "id": "co-newway",
+      "name": "路维光电",
+      "nameEn": "Newway Photomask",
+      "ticker": "688401.SH",
+      "exchange": "SSE 科创板",
+      "hq": "中国 广东 深圳",
+      "founded": "2012",
+      "website": "http://www.newwaymask.com/",
+      "role": "国产掩膜版与光罩供应商",
+      "strength": "国内掩膜版主要厂商，产品覆盖 FPD 光罩、半导体掩膜版与触控掩膜版；2025 年营收 11.55 亿元，在 G8.5/G11 高世代 FPD 光罩与 250nm 级半导体掩膜版上具备量产能力，正推进更高精度半导体掩膜版研发。",
+      "focus": "2025-2026 扩大半导体掩膜版产能与客户导入，推进高精度掩膜版产线建设。",
+      "products": [
+        "FPD 光罩",
+        "半导体掩膜版",
+        "触控掩膜版"
+      ],
+      "metrics": [
+        {
+          "label": "2025 营收",
+          "value": "11.55 亿元"
+        },
+        {
+          "label": "半导体掩膜版",
+          "value": "250nm 级量产并推进更高精度（约/E）"
+        }
+      ],
+      "nodes": [
+        "ai-photomask"
+      ],
+      "sources": [
+        {
+          "title": "知乎：掩膜版行业与清溢/路维对比",
+          "url": "https://zhuanlan.zhihu.com/p/2037968593585976189",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "路维光电官网",
+          "url": "http://www.newwaymask.com/",
+          "asOf": "2026-12"
+        }
+      ]
+    },
+    {
+      "id": "co-novoray",
+      "name": "联瑞新材",
+      "nameEn": "Novoray",
+      "ticker": "688300.SH",
+      "exchange": "SSE 科创板",
+      "hq": "中国 江苏 连云港",
+      "founded": "2009",
+      "website": "https://www.novoray.com/",
+      "role": "国产电子级硅微粉龙头",
+      "strength": "国内电子级硅微粉龙头，产品覆盖结晶硅微粉、熔融硅微粉与球形硅微粉，广泛应用于环氧塑封料、覆铜板与封装基板；2025H1 营收 5.19 亿元、同比 +17.12%，AI 服务器高频高速覆铜板与先进封装需求驱动球形产品放量。",
+      "focus": "2025-2026 扩大球形硅微粉与低 α 射线产品产能，切入 HBM 与先进封装塑封料供应链。",
+      "products": [
+        "球形硅微粉",
+        "熔融/结晶硅微粉",
+        "低 α 射线填料",
+        "电子级氧化硅"
+      ],
+      "metrics": [
+        {
+          "label": "2025H1 营收",
+          "value": "5.19 亿元，同比 +17.12%"
+        },
+        {
+          "label": "行业地位",
+          "value": "国产电子级硅微粉龙头（约/E）"
+        }
+      ],
+      "nodes": [
+        "ai-filler"
+      ],
+      "sources": [
+        {
+          "title": "华经产业研究院：2025 中国硅微粉行业市场现状",
+          "url": "https://m.huaon.com/channel/trend/1105543.html",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "联瑞新材 2025 年年度报告",
+          "url": "http://file.finance.sina.com.cn/211.154.219.97:9494/MRGG/CNSESH_STOCK/2026/2026-4/2026-04-22/12132109.PDF",
+          "asOf": "2026-12"
+        }
+      ]
+    },
+    {
+      "id": "co-quartz",
+      "name": "石英股份",
+      "nameEn": "Quartz Pacific (Jiangsu Pacific Quartz)",
+      "ticker": "603688.SH",
+      "exchange": "SSE",
+      "hq": "中国 江苏 连云港",
+      "founded": "1992",
+      "website": "http://www.quartzpacific.com/",
+      "role": "高纯石英砂与石英材料龙头",
+      "strength": "国内高纯石英砂与石英制品龙头，产品覆盖高纯石英砂、石英管棒与石英坩埚，同时向电子级石英材料与半导体石英件延伸；在石英砂提纯上具技术与资源优势，受益于半导体石英件国产化与光伏需求波动。",
+      "focus": "2025-2026 推进半导体级石英件与电子级硅微粉业务，提升半导体收入占比。",
+      "products": [
+        "高纯石英砂",
+        "石英管棒/坩埚",
+        "半导体石英件",
+        "电子级硅微粉"
+      ],
+      "metrics": [
+        {
+          "label": "2025 营收",
+          "value": "约 30 亿元（E）"
+        },
+        {
+          "label": "高纯石英砂地位",
+          "value": "国内龙头之一（约/E）"
+        }
+      ],
+      "nodes": [
+        "ai-filler",
+        "ai-target-parts"
+      ],
+      "sources": [
+        {
+          "title": "石英股份官网",
+          "url": "http://www.quartzpacific.com/",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "华经产业研究院：2025 中国硅微粉行业市场现状",
+          "url": "https://m.huaon.com/channel/trend/1105543.html",
+          "asOf": "2026-12"
+        }
+      ]
+    },
+    {
+      "id": "co-estone",
+      "name": "壹石通",
+      "nameEn": "Estone",
+      "ticker": "688733.SH",
+      "exchange": "SSE 科创板",
+      "hq": "中国 安徽 蚌埠",
+      "founded": "2006",
+      "website": "https://www.estone.com.cn/",
+      "role": "电子级球形硅微粉与功能填料供应商",
+      "strength": "国内球形硅微粉与功能填料厂商，产品覆盖电子级球形硅微粉、勃姆石与陶瓷粉体，服务覆铜板、环氧塑封料与锂电隔膜；在电子级球形硅微粉领域扩产明显，是国产填料的重要补充力量。",
+      "focus": "2025-2026 扩大电子级球形硅微粉产能，推进先进封装与高频覆铜板客户导入。",
+      "products": [
+        "球形硅微粉",
+        "勃姆石",
+        "陶瓷粉体"
+      ],
+      "metrics": [
+        {
+          "label": "2025 营收",
+          "value": "约 8 亿元（E）"
+        },
+        {
+          "label": "电子级球形硅微粉",
+          "value": "产能持续扩张（约/E）"
+        }
+      ],
+      "nodes": [
+        "ai-filler"
+      ],
+      "sources": [
+        {
+          "title": "壹石通官网",
+          "url": "https://www.estone.com.cn/",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "华经产业研究院：2025 中国硅微粉行业市场现状",
+          "url": "https://m.huaon.com/channel/trend/1105543.html",
+          "asOf": "2026-12"
+        }
+      ]
+    },
+    {
+      "id": "co-admatechs",
+      "name": "Admatechs",
+      "nameEn": "Admatechs",
+      "ticker": "",
+      "exchange": "未上市",
+      "hq": "日本 爱知",
+      "founded": "1998",
+      "website": "https://www.admatechs.com/",
+      "role": "球形硅微粉专业龙头",
+      "strength": "日本球形硅微粉专业厂商，以高温火焰熔融法生产高纯球形二氧化硅填料，产品用于高端环氧塑封料、封装基板与覆铜板；在低 α 射线、低介电与高填充球形填料上技术领先，是高端封装材料的关键上游供应商。",
+      "focus": "2025-2026 扩大先进封装用高纯球形填料产能，服务 AI 芯片与 HBM 封装材料需求。",
+      "products": [
+        "球形二氧化硅填料",
+        "低 α 射线球形粉",
+        "高纯电子级填料"
+      ],
+      "metrics": [
+        {
+          "label": "球形填料地位",
+          "value": "高端封装材料主要供应商（约/E）"
+        },
+        {
+          "label": "产能",
+          "value": "扩产先进封装用球形填料（约/E）"
+        }
+      ],
+      "nodes": [
+        "ai-filler"
+      ],
+      "sources": [
+        {
+          "title": "Admatechs 官网",
+          "url": "https://www.admatechs.com/",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "东方财富：电子级硅微粉行业深度",
+          "url": "https://pdf.dfcfw.com/pdf/H3_AP202401261618317539_1.pdf",
+          "asOf": "2026-12"
+        }
+      ]
+    },
+    {
+      "id": "co-denka",
+      "name": "Denka",
+      "nameEn": "Denka",
+      "ticker": "4061.T",
+      "exchange": "TSE",
+      "hq": "日本 东京",
+      "founded": "1915",
+      "website": "https://www.denka.co.jp/eng/",
+      "role": "电子级球形硅微粉与封装材料供应商",
+      "strength": "日本化学材料厂商，电子业务覆盖球形二氧化硅填料、封装用树脂与导热材料；在电子级球形硅微粉与低 α 射线填料领域具备份额，服务高端半导体封装与覆铜板客户，是日系封装材料体系的重要环节。",
+      "focus": "2025-2026 扩大电子级球形硅微粉与先进封装材料产能，推进半导体业务增长。",
+      "products": [
+        "球形硅微粉",
+        "低 α 射线填料",
+        "封装用树脂",
+        "导热材料"
+      ],
+      "metrics": [
+        {
+          "label": "电子级球形填料地位",
+          "value": "全球主要供应商之一（约/E）"
+        },
+        {
+          "label": "FY2025 营收",
+          "value": "约 4000 亿日元（E）"
+        }
+      ],
+      "nodes": [
+        "ai-filler"
+      ],
+      "sources": [
+        {
+          "title": "Denka 官网",
+          "url": "https://www.denka.co.jp/eng/",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "东方财富：电子级硅微粉行业深度",
+          "url": "https://pdf.dfcfw.com/pdf/H3_AP202401261618317539_1.pdf",
+          "asOf": "2026-12"
+        }
+      ]
+    },
+    {
+      "id": "co-sumitomo-bakelite",
+      "name": "住友电木",
+      "nameEn": "Sumitomo Bakelite",
+      "ticker": "4203.T",
+      "exchange": "TSE",
+      "hq": "日本 东京",
+      "founded": "1932",
+      "website": "https://www.sumibe.co.jp/english/",
+      "role": "全球环氧塑封料龙头",
+      "strength": "全球环氧塑封料龙头，产品覆盖先进封装用 EMC、底部填充胶、积层胶膜与光刻胶配套材料；在 FCBGA、2.5D/3D 封装与 HBM 堆叠材料上技术领先，是日系封装材料体系的核心，客户覆盖全球主要封测厂与 IDM。",
+      "focus": "2025-2026 扩大先进封装用低翘曲 EMC 与底部填充胶产能，配合 AI 芯片封装需求。",
+      "products": [
+        "EMC 环氧塑封料",
+        "底部填充胶",
+        "积层胶膜",
+        "封装用树脂"
+      ],
+      "metrics": [
+        {
+          "label": "全球 EMC 地位",
+          "value": "全球龙头（约/E）"
+        },
+        {
+          "label": "FY2025 营收",
+          "value": "约 2500 亿日元（E）"
+        }
+      ],
+      "nodes": [
+        "ai-emc"
+      ],
+      "sources": [
+        {
+          "title": "住友电木官网",
+          "url": "https://www.sumibe.co.jp/english/",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "雪球：环氧塑封料市场规模与国产格局",
+          "url": "https://xueqiu.com/8207914852/330228193",
+          "asOf": "2026-12"
+        }
+      ]
+    },
+    {
+      "id": "co-resonac",
+      "name": "Resonac",
+      "nameEn": "Resonac (原日立化成)",
+      "ticker": "4004.T",
+      "exchange": "TSE",
+      "hq": "日本 东京",
+      "founded": "1962",
+      "website": "https://www.resonac.com/",
+      "role": "先进封装材料与 EMC 龙头",
+      "strength": "由昭和电工与日立化成合并成立的半导体材料巨头，产品覆盖 EMC、积层胶膜、底部填充胶、CMP 浆料与光刻胶；在先进封装材料领域技术领先，是 AI 芯片 FCBGA 与 HBM 封装材料的主要供应商之一。",
+      "focus": "2025-2026 扩大先进封装材料（EMC、胶膜、底部填充）产能，推进半导体材料业务增长。",
+      "products": [
+        "EMC 环氧塑封料",
+        "积层胶膜",
+        "底部填充胶",
+        "CMP 浆料",
+        "光刻胶"
+      ],
+      "metrics": [
+        {
+          "label": "先进封装材料地位",
+          "value": "全球领先（约/E）"
+        },
+        {
+          "label": "FY2025 营收",
+          "value": "约 1.4 万亿日元（E）"
+        }
+      ],
+      "nodes": [
+        "ai-emc",
+        "ai-cmp-material",
+        "ai-photoresist"
+      ],
+      "sources": [
+        {
+          "title": "Resonac 官网",
+          "url": "https://www.resonac.com/",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "知乎：环氧塑封料（EMC）技术与市场",
+          "url": "https://zhuanlan.zhihu.com/p/709976395",
+          "asOf": "2026-12"
+        }
+      ]
+    },
+    {
+      "id": "co-huahai",
+      "name": "华海诚科",
+      "nameEn": "Huahai Chengke",
+      "ticker": "688535.SH",
+      "exchange": "SSE 科创板",
+      "hq": "中国 江苏 连云港",
+      "founded": "2010",
+      "website": "http://hhck-em.com/",
+      "role": "国产环氧塑封料龙头",
+      "strength": "国内环氧塑封料主要供应商，产品覆盖传统封装用 EMC、先进封装用 GMC 与底部填充胶，在 QFN/BGA 等中高端封装材料上实现国产替代；2025 年营收规模约 6 亿元，正推进先进封装材料产能建设与客户验证。",
+      "focus": "2025-2026 扩大先进封装用 GMC/底部填充胶产能，推进车规与存储封装材料导入。",
+      "products": [
+        "环氧塑封料 EMC",
+        "GMC 颗粒状塑封料",
+        "底部填充胶",
+        "封装胶黏剂"
+      ],
+      "metrics": [
+        {
+          "label": "2025 营收",
+          "value": "约 6 亿元（E）"
+        },
+        {
+          "label": "国产 EMC 地位",
+          "value": "国内主要供应商（约/E）"
+        }
+      ],
+      "nodes": [
+        "ai-emc"
+      ],
+      "sources": [
+        {
+          "title": "华海诚科官网",
+          "url": "http://hhck-em.com/",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "雪球：环氧塑封料市场规模与国产格局",
+          "url": "https://xueqiu.com/8207914852/330228193",
+          "asOf": "2026-12"
+        }
+      ]
+    },
+    {
+      "id": "co-darbond",
+      "name": "德邦科技",
+      "nameEn": "Darbond",
+      "ticker": "688035.SH",
+      "exchange": "SSE 科创板",
+      "hq": "中国 山东 烟台",
+      "founded": "2003",
+      "website": "https://www.darbond.com/",
+      "role": "国产电子封装胶黏剂龙头",
+      "strength": "国内电子封装材料厂商，产品覆盖底部填充胶、导热界面材料、封装胶黏剂与晶圆级封装材料；在半导体先进封装与新能源领域同步布局，是国产底部填充胶与导热材料的重要供应商。",
+      "focus": "2025-2026 扩大先进封装底部填充胶与导热材料出货，推进晶圆级封装材料验证。",
+      "products": [
+        "底部填充胶",
+        "导热界面材料",
+        "封装胶黏剂",
+        "晶圆级封装材料"
+      ],
+      "metrics": [
+        {
+          "label": "2025 营收",
+          "value": "约 15 亿元（E）"
+        },
+        {
+          "label": "先进封装材料",
+          "value": "底部填充胶与导热材料量产（约/E）"
+        }
+      ],
+      "nodes": [
+        "ai-emc"
+      ],
+      "sources": [
+        {
+          "title": "德邦科技官网",
+          "url": "https://www.darbond.com/",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "东方财富：国内环氧塑封料主要供应商",
+          "url": "https://pdf.dfcfw.com/pdf/H3_AP202407011637380500_1.pdf",
+          "asOf": "2026-12"
+        }
+      ]
+    },
+    {
+      "id": "co-hysol-huawei",
+      "name": "衡所华威",
+      "nameEn": "Hysol Huawei Electronics",
+      "ticker": "",
+      "exchange": "未上市",
+      "hq": "中国 江苏 连云港",
+      "founded": "2000",
+      "website": "http://www.hysol.com.cn/",
+      "role": "国产环氧塑封料主要厂商",
+      "strength": "国内环氧塑封料主要生产商之一，产品覆盖集成电路封装用 EMC、晶体管封装料与特种塑封料，客户包括长电科技、通富微电等封测厂；在传统封装材料国产化中具备份额，正推进先进封装用 GMC 与绿色环保塑封料。",
+      "focus": "2025-2026 推进先进封装用 GMC 与低翘曲 EMC 研发量产，扩大封测厂客户份额。",
+      "products": [
+        "环氧塑封料 EMC",
+        "GMC 塑封料",
+        "特种塑封料"
+      ],
+      "metrics": [
+        {
+          "label": "国产 EMC 地位",
+          "value": "国内主要供应商之一（约/E）"
+        },
+        {
+          "label": "客户",
+          "value": "长电科技、通富微电等封测厂（约/E）"
+        }
+      ],
+      "nodes": [
+        "ai-emc"
+      ],
+      "sources": [
+        {
+          "title": "衡所华威官网",
+          "url": "http://www.hysol.com.cn/",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "东方财富：国内环氧塑封料主要供应商",
+          "url": "https://pdf.dfcfw.com/pdf/H3_AP202407011637380500_1.pdf",
+          "asOf": "2026-12"
+        }
+      ]
+    },
+    {
+      "id": "co-ibiden",
+      "name": "揖斐电",
+      "nameEn": "Ibiden",
+      "ticker": "4062.T",
+      "exchange": "TSE",
+      "hq": "日本 岐阜县大垣",
+      "founded": "1912",
+      "website": "https://www.ibiden.com/",
+      "role": "高端 FCBGA 载板龙头",
+      "strength": "全球高端 IC 载板龙头，尤其在大尺寸 FCBGA 与 AI 芯片用 ABF 载板上技术与产能领先，是英特尔、英伟达等大客户的核心供应商；正大规模扩产以承接 AI 服务器 CPU/GPU 载板需求，同时经营环保与陶瓷业务。",
+      "focus": "2025-2026 在日本与海外扩产 FCBGA 载板产能，推进 AI 芯片用高层数大尺寸载板量产。",
+      "products": [
+        "FCBGA 载板",
+        "ABF 载板",
+        "CSP/BGA 载板",
+        "陶瓷制品"
+      ],
+      "metrics": [
+        {
+          "label": "高端 FCBGA 地位",
+          "value": "全球龙头（约/E）"
+        },
+        {
+          "label": "FY2025 营收",
+          "value": "约 4000 亿日元（E）"
+        }
+      ],
+      "nodes": [
+        "ai-substrate"
+      ],
+      "sources": [
+        {
+          "title": "揖斐电官网",
+          "url": "https://www.ibiden.com/",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "知乎：IC 载板全球格局与国产化率",
+          "url": "https://zhuanlan.zhihu.com/p/1987822776522937379",
+          "asOf": "2026-12"
+        }
+      ]
+    },
+    {
+      "id": "co-shinko",
+      "name": "新光电气",
+      "nameEn": "Shinko Electric Industries",
+      "ticker": "6967.T",
+      "exchange": "TSE",
+      "hq": "日本 长野县千曲",
+      "founded": "1946",
+      "website": "https://www.shinko.co.jp/english/",
+      "role": "高端 IC 载板与封装基板厂商",
+      "strength": "日本高端 IC 载板厂商，产品覆盖 FCBGA、FC-CSP 与内存模组载板，在高性能 CPU/GPU 载板领域具备份额；依托精细线路与翘曲控制能力，服务英特尔、AMD 与日本半导体客户，是高端载板主要供应商。",
+      "focus": "2025-2026 扩大 AI 芯片用 FCBGA 载板产能，并推进先进封装载板技术。",
+      "products": [
+        "FCBGA 载板",
+        "FC-CSP 载板",
+        "内存模组载板"
+      ],
+      "metrics": [
+        {
+          "label": "高端载板地位",
+          "value": "全球主要供应商之一（约/E）"
+        },
+        {
+          "label": "FY2025 营收",
+          "value": "约 2000 亿日元（E）"
+        }
+      ],
+      "nodes": [
+        "ai-substrate"
+      ],
+      "sources": [
+        {
+          "title": "新光电气官网",
+          "url": "https://www.shinko.co.jp/english/",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "知乎：IC 载板全球格局与国产化率",
+          "url": "https://zhuanlan.zhihu.com/p/1987822776522937379",
+          "asOf": "2026-12"
+        }
+      ]
+    },
+    {
+      "id": "co-unimicron",
+      "name": "欣兴电子",
+      "nameEn": "Unimicron",
+      "ticker": "3037.TW",
+      "exchange": "TWSE",
+      "hq": "中国台湾 桃园",
+      "founded": "1990",
+      "website": "https://www.unimicron.com/",
+      "role": "全球 IC 载板龙头",
+      "strength": "全球 IC 载板龙头之一，产品覆盖 ABF 载板、BT 载板与 HDI/PCB，是英特尔、苹果等大客户的重要供应商；在 AI 服务器 CPU/GPU 大尺寸载板上具备产能与技术优势，同时布局先进封装载板与新厂扩产。",
+      "focus": "2025-2026 扩大 ABF 载板产能，推进 AI 芯片用大尺寸高层数载板量产。",
+      "products": [
+        "ABF 载板",
+        "BT 载板",
+        "HDI/PCB",
+        "先进封装载板"
+      ],
+      "metrics": [
+        {
+          "label": "全球 IC 载板地位",
+          "value": "全球龙头之一（约/E）"
+        },
+        {
+          "label": "2025 营收",
+          "value": "约 1200 亿新台币（E）"
+        }
+      ],
+      "nodes": [
+        "ai-substrate"
+      ],
+      "sources": [
+        {
+          "title": "欣兴电子官网",
+          "url": "https://www.unimicron.com/",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "知乎：IC 载板全球格局与国产化率",
+          "url": "https://zhuanlan.zhihu.com/p/1987822776522937379",
+          "asOf": "2026-12"
+        }
+      ]
+    },
+    {
+      "id": "co-kinsus",
+      "name": "景硕科技",
+      "nameEn": "Kinsus Interconnect Technology",
+      "ticker": "3189.TW",
+      "exchange": "TWSE",
+      "hq": "中国台湾 桃园",
+      "founded": "2000",
+      "website": "https://www.kinsus.com.tw/",
+      "role": "IC 载板与先进封装基板厂商",
+      "strength": "台湾 IC 载板主要厂商，产品覆盖 FCBGA、FC-CSP、WB 与 BGA 载板，服务手机 SoC、AI 加速器与网通芯片客户；在 ABF 载板与细线路工艺上具能力，正推进先进封装载板产能扩张。",
+      "focus": "2025-2026 扩大 ABF 载板与先进封装载板产能，争取 AI 芯片客户订单。",
+      "products": [
+        "ABF 载板",
+        "FC-CSP 载板",
+        "BGA/WB 载板"
+      ],
+      "metrics": [
+        {
+          "label": "IC 载板地位",
+          "value": "台湾主要载板厂商（约/E）"
+        },
+        {
+          "label": "2025 营收",
+          "value": "约 400 亿新台币（E）"
+        }
+      ],
+      "nodes": [
+        "ai-substrate"
+      ],
+      "sources": [
+        {
+          "title": "景硕科技官网",
+          "url": "https://www.kinsus.com.tw/",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "知乎：IC 载板全球格局与国产化率",
+          "url": "https://zhuanlan.zhihu.com/p/1987822776522937379",
+          "asOf": "2026-12"
+        }
+      ]
+    },
+    {
+      "id": "co-shennan",
+      "name": "深南电路",
+      "nameEn": "Shennan Circuits",
+      "ticker": "002916.SZ",
+      "exchange": "SZSE",
+      "hq": "中国 广东 深圳",
+      "founded": "1984",
+      "website": "https://www.scc.com.cn/",
+      "role": "PCB/载板/封装基板综合龙头",
+      "strength": "国内 PCB 与封装基板综合龙头，覆盖高速通信板、数据中心板、IC 载板与电子装联；2025 年营收 236.47 亿元（+32.05%）、归母净利 32.76 亿元（+74.47%），AI 服务器与交换机板高速增长，并推进 FCBGA 载板产能建设。",
+      "focus": "2025-2026 扩产高速多层 PCB 与 FCBGA 载板，承接 AI 服务器、交换机与存储封装需求。",
+      "products": [
+        "高速通信 PCB",
+        "数据中心服务器板",
+        "FCBGA/BT 封装基板",
+        "电子装联"
+      ],
+      "metrics": [
+        {
+          "label": "2025 营收",
+          "value": "236.47 亿元，同比 +32.05%"
+        },
+        {
+          "label": "2025 归母净利",
+          "value": "32.76 亿元，同比 +74.47%"
+        }
+      ],
+      "nodes": [
+        "ai-substrate"
+      ],
+      "sources": [
+        {
+          "title": "深南电路 2025 年年度报告",
+          "url": "https://money.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?stockid=002916&id=11992852",
+          "asOf": "2026-03"
+        },
+        {
+          "title": "深南电路官网",
+          "url": "https://www.scc.com.cn/",
+          "asOf": "2026-12"
+        }
+      ]
+    },
+    {
+      "id": "co-fastprint",
+      "name": "兴森科技",
+      "nameEn": "Fastprint",
+      "ticker": "002436.SZ",
+      "exchange": "SZSE",
+      "hq": "中国 广东 深圳",
+      "founded": "1999",
+      "website": "https://www.chinafastprint.com/",
+      "role": "国产 IC 载板与 PCB 厂商",
+      "strength": "国内 PCB 与 IC 载板厂商，通过珠海与广州基地布局 FCBGA 载板，是国内较早进入高端 ABF 载板领域的企业；同时经营样板与小批量 PCB 业务，载板业务处于产能爬坡与客户认证阶段，是国产载板突破的重要力量。",
+      "focus": "2025-2026 推进 FCBGA 载板良率提升与客户认证，扩大 ABF 载板产能。",
+      "products": [
+        "FCBGA 载板",
+        "BT 载板",
+        "PCB 样板/小批量板",
+        "半导体测试板"
+      ],
+      "metrics": [
+        {
+          "label": "2025 营收",
+          "value": "约 65 亿元（E）"
+        },
+        {
+          "label": "FCBGA 载板",
+          "value": "产能爬坡与客户认证中（约/E）"
+        }
+      ],
+      "nodes": [
+        "ai-substrate"
+      ],
+      "sources": [
+        {
+          "title": "兴森科技官网",
+          "url": "https://www.chinafastprint.com/",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "知乎：IC 载板全球格局与国产化率",
+          "url": "https://zhuanlan.zhihu.com/p/1987822776522937379",
+          "asOf": "2026-12"
+        }
+      ]
+    },
+    {
+      "id": "co-ev-group",
+      "name": "EV Group",
+      "nameEn": "EV Group (EVG)",
+      "ticker": "",
+      "exchange": "未上市",
+      "hq": "奥地利 St. Florian",
+      "founded": "1980",
+      "website": "https://www.evgroup.com/",
+      "role": "晶圆键合与混合键合设备龙头",
+      "strength": "全球晶圆键合设备龙头，产品覆盖混合键合、临时键合/解键合、晶圆对准与光刻设备；在 3D 集成与先进封装混合键合领域市占领先，2025 年在混合键合套刻精度上取得突破，服务台积电、英特尔与存储客户。",
+      "focus": "2025-2026 推出面向 3D 芯粒与 HBM 的混合键合设备，扩大先进封装客户份额。",
+      "products": [
+        "混合键合设备",
+        "临时键合/解键合设备",
+        "晶圆对准系统",
+        "光刻设备"
+      ],
+      "metrics": [
+        {
+          "label": "晶圆键合设备地位",
+          "value": "全球龙头之一（约/E）"
+        },
+        {
+          "label": "混合键合套刻精度",
+          "value": "2025 年取得突破（官网）"
+        }
+      ],
+      "nodes": [
+        "ai-tsv-bonding"
+      ],
+      "sources": [
+        {
+          "title": "EV Group：混合键合套刻精度突破",
+          "url": "https://www.evgroup.com/zh/company/news/detail/ev-group-achieves-breakthrough-in-hybrid-bonding-overlay-control-for-chiplet-integration",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "EV Group 官网",
+          "url": "https://www.evgroup.com/",
+          "asOf": "2026-12"
+        }
+      ]
+    },
+    {
+      "id": "co-suss-microtec",
+      "name": "SUSS MicroTec",
+      "nameEn": "SUSS MicroTec",
+      "ticker": "SMHN.DE",
+      "exchange": "XETRA",
+      "hq": "德国 Garching",
+      "founded": "1949",
+      "website": "https://www.suss.com/",
+      "role": "晶圆键合与光刻设备供应商",
+      "strength": "德国半导体设备厂商，产品覆盖晶圆键合（含混合键合）、临时键合/解键合、涂胶显影与光刻设备；在先进封装与 3D 集成领域客户覆盖欧亚主要封测厂与 IDM，受益于混合键合与芯粒封装需求增长。",
+      "focus": "2025-2026 扩大混合键合与临时键合设备产能，推进面板级封装与先进封装设备。",
+      "products": [
+        "晶圆键合设备",
+        "临时键合/解键合设备",
+        "涂胶显影设备",
+        "光刻设备"
+      ],
+      "metrics": [
+        {
+          "label": "键合设备地位",
+          "value": "全球主要供应商之一（约/E）"
+        },
+        {
+          "label": "2025 营收",
+          "value": "约 4 亿欧元（E）"
+        }
+      ],
+      "nodes": [
+        "ai-tsv-bonding"
+      ],
+      "sources": [
+        {
+          "title": "SUSS MicroTec 官网",
+          "url": "https://www.suss.com/",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "Straits Research：全球半导体键合设备市场",
+          "url": "https://straitsresearch.com/zh/report/semiconductor-bonding-market",
+          "asOf": "2026-12"
+        }
+      ]
+    },
+    {
+      "id": "co-piotech",
+      "name": "拓荆科技",
+      "nameEn": "Piotech",
+      "ticker": "688072.SH",
+      "exchange": "SSE 科创板",
+      "hq": "中国 辽宁 沈阳",
+      "founded": "2010",
+      "website": "https://www.piotech.cn/",
+      "role": "国产薄膜沉积与混合键合设备龙头",
+      "strength": "国内薄膜沉积设备龙头，产品覆盖 PECVD、ALD、SACVD 与 HDPCVD，并布局晶圆级混合键合设备；混合键合设备已在 W2W/D2W 场景获得重复订单，是国产先进封装设备突破的代表，同时受益存储与逻辑扩产。",
+      "focus": "2025-2026 扩大 PECVD/ALD 份额，推进 W2W/D2W 混合键合设备量产交付。",
+      "products": [
+        "PECVD 设备",
+        "ALD 设备",
+        "SACVD 设备",
+        "混合键合设备"
+      ],
+      "metrics": [
+        {
+          "label": "2025 营收",
+          "value": "约 40 亿元（E）"
+        },
+        {
+          "label": "混合键合设备",
+          "value": "W2W/D2W 重复订单（2025）"
+        }
+      ],
+      "nodes": [
+        "ai-tsv-bonding",
+        "ai-etch-depo"
+      ],
+      "sources": [
+        {
+          "title": "东方财富：拓荆科技深度（薄膜沉积与混合键合）",
+          "url": "https://pdf.dfcfw.com/pdf/H3_AP202507071704594291_1.pdf",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "拓荆科技官网",
+          "url": "https://www.piotech.cn/",
+          "asOf": "2026-12"
+        }
+      ]
+    },
+    {
+      "id": "co-seagate",
+      "name": "希捷",
+      "nameEn": "Seagate Technology",
+      "ticker": "STX",
+      "exchange": "NASDAQ",
+      "hq": "美国 爱尔兰都柏林 / 加州 Fremont",
+      "founded": "1979",
+      "website": "https://www.seagate.com/",
+      "role": "近线 HDD 与存储设备龙头",
+      "strength": "全球近线 HDD 龙头之一，HAMR 热辅助磁记录技术推动单盘容量向 30TB 以上演进，企业级近线与 VIA 存储平台服务云厂商数据中心；2025-2026 受益 AI 数据湖与大容量存储需求，近线 HDD 供不应求、价格上行。",
+      "focus": "2025-2026 推进 HAMR 大容量 HDD 量产，扩大云数据中心客户份额。",
+      "products": [
+        "近线 HDD",
+        "HAMR 大容量硬盘",
+        "外置存储",
+        "存储系统"
+      ],
+      "metrics": [
+        {
+          "label": "全球近线 HDD 地位",
+          "value": "与西部数据、东芝三足鼎立（约/E）"
+        },
+        {
+          "label": "FY2025 营收",
+          "value": "约 95 亿美元（E）"
+        }
+      ],
+      "nodes": [
+        "ai-hdd"
+      ],
+      "sources": [
+        {
+          "title": "希捷官网",
+          "url": "https://www.seagate.com/",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "钛媒体：东芝 HDD 出货与市场份额",
+          "url": "https://www.tmtpost.com/agent/ai-article?id=20623",
+          "asOf": "2026-12"
+        }
+      ]
+    },
+    {
+      "id": "co-wdc",
+      "name": "西部数据",
+      "nameEn": "Western Digital",
+      "ticker": "WDC",
+      "exchange": "NASDAQ",
+      "hq": "美国 加州 San Jose",
+      "founded": "1970",
+      "website": "https://www.westerndigital.com/",
+      "role": "近线 HDD 与存储设备龙头",
+      "strength": "全球 HDD 龙头之一，产品覆盖企业级近线 HDD、消费级硬盘与嵌入式存储；2025 年完成 NAND 业务分拆后聚焦 HDD，与希捷、东芝共享近线硬盘供不应求格局，HAMR 与多磁头技术推动容量升级。",
+      "focus": "2025-2026 推进大容量近线 HDD 量产，扩大云数据中心客户份额与产能。",
+      "products": [
+        "企业级近线 HDD",
+        "消费级硬盘",
+        "嵌入式存储"
+      ],
+      "metrics": [
+        {
+          "label": "全球 HDD 地位",
+          "value": "全球龙头之一（约/E）"
+        },
+        {
+          "label": "FY2025 营收",
+          "value": "约 95 亿美元（E）"
+        }
+      ],
+      "nodes": [
+        "ai-hdd"
+      ],
+      "sources": [
+        {
+          "title": "西部数据官网",
+          "url": "https://www.westerndigital.com/",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "财联社：HDD 供应紧张与厂商扩产",
+          "url": "https://www.cls.cn/detail/2497433",
+          "asOf": "2026-12"
+        }
+      ]
+    },
+    {
+      "id": "co-toshiba",
+      "name": "东芝",
+      "nameEn": "Toshiba",
+      "ticker": "6502.T",
+      "exchange": "TSE",
+      "hq": "日本 东京",
+      "founded": "1875",
+      "website": "https://www.global.toshiba/",
+      "role": "近线 HDD 主要厂商",
+      "strength": "全球三大 HDD 厂商之一，近线大容量硬盘按容量份额略超 10%，目标中期提升至 30%；2025 年 HDD 营收约 35 亿美元、出货 182EB，依赖与 TDK 的磁头供应及自有产线扩产，受益数据中心大容量存储需求。",
+      "focus": "2025-2026 扩大近线 HDD 产能与容量，推进热辅助磁记录与新一代磁头技术。",
+      "products": [
+        "近线 HDD",
+        "大容量硬盘",
+        "企业级存储"
+      ],
+      "metrics": [
+        {
+          "label": "2025 HDD 营收",
+          "value": "约 35 亿美元"
+        },
+        {
+          "label": "2025 HDD 出货",
+          "value": "182EB / 2110 万台"
+        }
+      ],
+      "nodes": [
+        "ai-hdd"
+      ],
+      "sources": [
+        {
+          "title": "钛媒体：东芝 HDD 出货与市场份额",
+          "url": "https://www.tmtpost.com/agent/ai-article?id=20623",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "财联社：HDD 供应紧张与东芝扩产计划",
+          "url": "https://www.cls.cn/detail/2497433",
+          "asOf": "2026-12"
+        }
+      ]
+    },
+    {
+      "id": "co-tdk",
+      "name": "TDK",
+      "nameEn": "TDK",
+      "ticker": "6762.T",
+      "exchange": "TSE",
+      "hq": "日本 东京",
+      "founded": "1935",
+      "website": "https://www.tdk.com/",
+      "role": "HDD 磁头与磁性材料供应商",
+      "strength": "全球唯一独立 HDD 磁头供应商，为希捷、东芝、西部数据供应磁头与磁头组件；在磁性材料与薄膜磁头上积累深厚，受益近线 HDD 容量升级与磁头技术迭代，同时经营 MLCC、传感器与电池等电子元件业务。",
+      "focus": "2025-2026 扩产大容量 HDD 磁头，推进热辅助磁记录磁头量产。",
+      "products": [
+        "HDD 磁头",
+        "磁头组件",
+        "MLCC",
+        "磁性材料",
+        "电池"
+      ],
+      "metrics": [
+        {
+          "label": "HDD 磁头地位",
+          "value": "全球唯一独立供应商（财联社）"
+        },
+        {
+          "label": "FY2025 营收",
+          "value": "约 2.4 万亿日元（E）"
+        }
+      ],
+      "nodes": [
+        "ai-hdd"
+      ],
+      "sources": [
+        {
+          "title": "财联社：TDK 为唯一独立 HDD 磁头供应商",
+          "url": "https://www.cls.cn/detail/2498217",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "TDK：HDD 磁头技术与供应格局",
+          "url": "https://www.tdk.com/en/featured_stories/entry_025.html",
+          "asOf": "2026-12"
+        }
+      ]
+    },
+    {
+      "id": "co-silicon-motion",
+      "name": "慧荣科技",
+      "nameEn": "Silicon Motion",
+      "ticker": "SIMO",
+      "exchange": "NASDAQ",
+      "hq": "中国台湾 新竹",
+      "founded": "1995",
+      "website": "https://www.siliconmotion.com/",
+      "role": "全球 SSD 主控龙头",
+      "strength": "全球最大 NAND 闪存主控芯片厂商之一，消费级 SSD 主控市占 30% 以上，产品覆盖 PCIe 4.0/5.0 SSD 主控、嵌入式存储与 UFS 控制器；客户覆盖全球主要 SSD 模组厂，正推进企业级与 PCIe 6.0 主控研发。",
+      "focus": "2025-2026 推进 PCIe 5.0/6.0 企业级 SSD 主控量产，扩大数据中心与车载存储份额。",
+      "products": [
+        "PCIe 5.0 SSD 主控",
+        "消费级 SATA/PCIe 主控",
+        "UFS/eMMC 控制器",
+        "企业级主控"
+      ],
+      "metrics": [
+        {
+          "label": "消费级 SSD 主控份额",
+          "value": "30% 以上（2024）"
+        },
+        {
+          "label": "FY2025 营收",
+          "value": "约 8 亿美元（E）"
+        }
+      ],
+      "nodes": [
+        "ai-storage-ctrl"
+      ],
+      "sources": [
+        {
+          "title": "知乎：SSD 主控芯片格局（慧荣/群联/联芸）",
+          "url": "https://zhuanlan.zhihu.com/p/484889674",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "慧荣科技官网",
+          "url": "https://www.siliconmotion.com/",
+          "asOf": "2026-12"
+        }
+      ]
+    },
+    {
+      "id": "co-phison",
+      "name": "群联电子",
+      "nameEn": "Phison Electronics",
+      "ticker": "8299.TWO",
+      "exchange": "TPEx",
+      "hq": "中国台湾 新竹",
+      "founded": "2000",
+      "website": "https://www.phison.com/",
+      "role": "SSD 主控与存储模组方案龙头",
+      "strength": "全球主要 NAND 主控与存储模组方案厂商，产品覆盖消费级/企业级 SSD 主控、嵌入式存储与车规存储；与铠侠、美光等 NAND 原厂深度合作，在消费级 SSD 主控市场与慧荣形成双寡头，正拓展企业级与 PCIe 5.0 方案。",
+      "focus": "2025-2026 推进 PCIe 5.0 企业级 SSD 主控与 AI 数据中心存储方案，扩大车载存储份额。",
+      "products": [
+        "SSD 主控芯片",
+        "存储模组方案",
+        "车规存储",
+        "嵌入式存储"
+      ],
+      "metrics": [
+        {
+          "label": "消费级主控地位",
+          "value": "与慧荣合计 50% 以上（2025，约/E）"
+        },
+        {
+          "label": "2025 营收",
+          "value": "约 600 亿新台币（E）"
+        }
+      ],
+      "nodes": [
+        "ai-storage-ctrl"
+      ],
+      "sources": [
+        {
+          "title": "群联电子官网",
+          "url": "https://www.phison.com/",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "知乎：SSD 主控芯片格局",
+          "url": "https://zhuanlan.zhihu.com/p/484889674",
+          "asOf": "2026-12"
+        }
+      ]
+    },
+    {
+      "id": "co-marvell",
+      "name": "美满电子",
+      "nameEn": "Marvell",
+      "ticker": "MRVL",
+      "exchange": "NASDAQ",
+      "hq": "美国 圣克拉拉",
+      "founded": "1995",
+      "website": "https://www.marvell.com/",
+      "role": "数据中心存储主控与高速互联芯片",
+      "strength": "以高速 SerDes、存储主控与光 DSP 切入数据中心，Bravera 系列 SSD 主控覆盖 PCIe 5.0/6.0 企业级 SSD，同时提供定制 ASIC 与光互联芯片；在 AI 数据中心存储与网络互连上具备份额，客户覆盖主要云厂商与 SSD 厂商。",
+      "focus": "2025-2026 推进 PCIe 6.0 企业级 SSD 主控与 CXL 存储方案，扩大数据中心客户份额。",
+      "products": [
+        "Bravera SSD 主控",
+        "定制 ASIC",
+        "800G/1.6T PAM4 DSP",
+        "CXL 存储方案"
+      ],
+      "metrics": [
+        {
+          "label": "企业级 SSD 主控地位",
+          "value": "主要供应商之一（约/E）"
+        },
+        {
+          "label": "FY2025 营收",
+          "value": "约 75-80 亿美元（E）"
+        }
+      ],
+      "nodes": [
+        "ai-storage-ctrl"
+      ],
+      "sources": [
+        {
+          "title": "美满电子官网",
+          "url": "https://www.marvell.com/",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "东方财富：存储主控芯片行业深度",
+          "url": "https://pdf.dfcfw.com/pdf/H3_AP202301051581720192_1.pdf",
+          "asOf": "2026-12"
+        }
+      ]
+    },
+    {
+      "id": "co-maxio",
+      "name": "联芸科技",
+      "nameEn": "Maxio Technology",
+      "ticker": "688449.SH",
+      "exchange": "SSE 科创板",
+      "hq": "中国 浙江 杭州",
+      "founded": "2014",
+      "website": "https://www.maxio-tech.com/",
+      "role": "国产 SSD 主控龙头",
+      "strength": "国内领先的 SSD 主控芯片厂商，产品覆盖 SATA、PCIe 3.0/4.0/5.0 SSD 主控与嵌入式存储主控，已进入江波龙、佰维等模组厂供应链；2024 年科创板上市后加大 PCIe 5.0 与企业级主控研发，是国产主控替代的代表。",
+      "focus": "2025-2026 推进 PCIe 5.0/6.0 企业级主控量产，扩大数据中心与车载存储客户。",
+      "products": [
+        "SATA/PCIe SSD 主控",
+        "PCIe 5.0 主控",
+        "嵌入式存储主控"
+      ],
+      "metrics": [
+        {
+          "label": "2025 营收",
+          "value": "约 13 亿元（E）"
+        },
+        {
+          "label": "国产主控地位",
+          "value": "国产 SSD 主控龙头（约/E）"
+        }
+      ],
+      "nodes": [
+        "ai-storage-ctrl"
+      ],
+      "sources": [
+        {
+          "title": "联芸科技官网",
+          "url": "https://www.maxio-tech.com/",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "东方财富：存储主控芯片行业深度",
+          "url": "https://pdf.dfcfw.com/pdf/H3_AP202301051581720192_1.pdf",
+          "asOf": "2026-12"
+        }
       ]
     }
   ],
   "edges": [
-    { "from": "ai-eda", "to": "ai-gpu", "label": "芯片设计工具与 IP", "rel": "enables", "why": "EDA 与处理器 IP 是 GPU/ASIC 设计的前置工具链" },
-    { "from": "ai-fab-equip", "to": "ai-foundry", "label": "前道晶圆设备", "rel": "supply", "why": "先进制程产能扩张完全依赖前道设备交付" },
-    { "from": "ai-materials", "to": "ai-foundry", "label": "硅片/光刻胶/靶材等", "rel": "supply", "why": "晶圆制造耗材，认证壁垒高" },
-    { "from": "ai-foundry", "to": "ai-advpkg", "label": "晶圆代工", "rel": "supply", "why": "先进制程裸片是先进封装的输入" },
-    { "from": "ai-advpkg-equip", "to": "ai-advpkg", "label": "键合/减薄/测试设备", "rel": "supply", "why": "CoWoS 与 2.5D 产线核心机台" },
-    { "from": "ai-advpkg-equip", "to": "ai-hbm", "label": "混合键合与测试设备", "rel": "supply", "why": "HBM 堆叠与测试依赖键合、减薄、量测设备" },
-    { "from": "ai-materials", "to": "ai-advpkg", "label": "封装基板膜材与封装材料", "rel": "supply", "why": "ABF 膜材、封装基板与关键封装材料" },
-    { "from": "ai-hbm", "to": "ai-advpkg", "label": "HBM 堆叠集成", "rel": "feed", "why": "HBM 作为芯粒与 GPU 共同集成于 CoWoS 载板" },
-    { "from": "ai-advpkg", "to": "ai-gpu", "label": "CoWoS/2.5D 集成", "rel": "enables", "why": "先进封装决定 AI 加速器的带宽、功耗与交付节奏" },
-    { "from": "ai-hbm", "to": "ai-gpu", "label": "高带宽内存", "rel": "supply", "why": "HBM 是 AI 加速卡标配内存，带宽决定吞吐" },
-    { "from": "ai-storage", "to": "ai-server", "label": "企业级 SSD 与内存", "rel": "supply", "why": "AI 服务器与数据中心的大容量存储供给" },
-    { "from": "ai-foundry", "to": "ai-gpu", "label": "先进制程制造", "rel": "supply", "why": "GPU/ASIC 先进节点流片与量产依赖头部代工" }
+    {
+      "from": "ai-eda",
+      "to": "ai-gpu",
+      "label": "芯片设计工具与 IP",
+      "rel": "enables",
+      "why": "EDA 与处理器 IP 是 GPU/ASIC 设计的前置工具链"
+    },
+    {
+      "from": "ai-fab-equip",
+      "to": "ai-foundry",
+      "label": "前道晶圆设备",
+      "rel": "supply",
+      "why": "先进制程产能扩张完全依赖前道设备交付"
+    },
+    {
+      "from": "ai-materials",
+      "to": "ai-foundry",
+      "label": "硅片/光刻胶/靶材等",
+      "rel": "supply",
+      "why": "晶圆制造耗材，认证壁垒高"
+    },
+    {
+      "from": "ai-foundry",
+      "to": "ai-advpkg",
+      "label": "晶圆代工",
+      "rel": "supply",
+      "why": "先进制程裸片是先进封装的输入"
+    },
+    {
+      "from": "ai-advpkg-equip",
+      "to": "ai-advpkg",
+      "label": "键合/减薄/测试设备",
+      "rel": "supply",
+      "why": "CoWoS 与 2.5D 产线核心机台"
+    },
+    {
+      "from": "ai-advpkg-equip",
+      "to": "ai-hbm",
+      "label": "混合键合与测试设备",
+      "rel": "supply",
+      "why": "HBM 堆叠与测试依赖键合、减薄、量测设备"
+    },
+    {
+      "from": "ai-materials",
+      "to": "ai-advpkg",
+      "label": "封装基板膜材与封装材料",
+      "rel": "supply",
+      "why": "ABF 膜材、封装基板与关键封装材料"
+    },
+    {
+      "from": "ai-hbm",
+      "to": "ai-advpkg",
+      "label": "HBM 堆叠集成",
+      "rel": "feed",
+      "why": "HBM 作为芯粒与 GPU 共同集成于 CoWoS 载板"
+    },
+    {
+      "from": "ai-advpkg",
+      "to": "ai-gpu",
+      "label": "CoWoS/2.5D 集成",
+      "rel": "enables",
+      "why": "先进封装决定 AI 加速器的带宽、功耗与交付节奏"
+    },
+    {
+      "from": "ai-hbm",
+      "to": "ai-gpu",
+      "label": "高带宽内存",
+      "rel": "supply",
+      "why": "HBM 是 AI 加速卡标配内存，带宽决定吞吐"
+    },
+    {
+      "from": "ai-storage",
+      "to": "ai-server",
+      "label": "企业级 SSD 与内存",
+      "rel": "supply",
+      "why": "AI 服务器与数据中心的大容量存储供给"
+    },
+    {
+      "from": "ai-foundry",
+      "to": "ai-gpu",
+      "label": "先进制程制造",
+      "rel": "supply",
+      "why": "GPU/ASIC 先进节点流片与量产依赖头部代工"
+    },
+    {
+      "from": "ai-litho",
+      "to": "ai-foundry",
+      "label": "光刻机与光学系统",
+      "rel": "supply",
+      "why": "EUV/DUV 光刻机是先进制程图形化的核心设备"
+    },
+    {
+      "from": "ai-etch-depo",
+      "to": "ai-foundry",
+      "label": "刻蚀/薄膜沉积/清洗设备",
+      "rel": "supply",
+      "why": "前道刻蚀、沉积与清洗设备直接支撑晶圆制造"
+    },
+    {
+      "from": "ai-test-equip",
+      "to": "ai-foundry",
+      "label": "量测与晶圆测试设备",
+      "rel": "supply",
+      "why": "在线量测与晶圆级测试决定先进制程良率"
+    },
+    {
+      "from": "ai-photoresist",
+      "to": "ai-foundry",
+      "label": "光刻胶与配套化学品",
+      "rel": "supply",
+      "why": "光刻胶是光刻图形转移的核心耗材"
+    },
+    {
+      "from": "ai-specialty-gas",
+      "to": "ai-foundry",
+      "label": "电子特气与湿电子化学品",
+      "rel": "supply",
+      "why": "特气与湿化学品贯穿几乎全部晶圆制造工序"
+    },
+    {
+      "from": "ai-cmp-material",
+      "to": "ai-foundry",
+      "label": "CMP 抛光液/抛光垫",
+      "rel": "supply",
+      "why": "CMP 耗材用于每层互连的晶圆平坦化"
+    },
+    {
+      "from": "ai-target-parts",
+      "to": "ai-foundry",
+      "label": "高纯靶材与设备零部件",
+      "rel": "supply",
+      "why": "溅射靶材与腔体零部件是晶圆厂长期耗材"
+    },
+    {
+      "from": "ai-photomask",
+      "to": "ai-foundry",
+      "label": "掩膜版/光罩",
+      "rel": "supply",
+      "why": "掩膜版是光刻图形转移的母版"
+    },
+    {
+      "from": "ai-test-equip",
+      "to": "ai-advpkg",
+      "label": "先进封装量测与测试",
+      "rel": "supply",
+      "why": "2.5D/3D 封装需要更多探针卡与高速测试"
+    },
+    {
+      "from": "ai-filler",
+      "to": "ai-advpkg",
+      "label": "球形硅微粉填料",
+      "rel": "supply",
+      "why": "EMC 与载板用球形填料控制翘曲与介电性能"
+    },
+    {
+      "from": "ai-filler",
+      "to": "ai-hbm",
+      "label": "HBM 封装填料",
+      "rel": "supply",
+      "why": "HBM 堆叠塑封料依赖低应力球形填料"
+    },
+    {
+      "from": "ai-filler",
+      "to": "ai-substrate",
+      "label": "载板用填料",
+      "rel": "supply",
+      "why": "高频高速载板使用球形硅微粉改善介电性能"
+    },
+    {
+      "from": "ai-emc",
+      "to": "ai-advpkg",
+      "label": "环氧塑封料/底部填充胶",
+      "rel": "supply",
+      "why": "先进封装需低翘曲 EMC 与底部填充胶"
+    },
+    {
+      "from": "ai-emc",
+      "to": "ai-hbm",
+      "label": "HBM 封装材料",
+      "rel": "supply",
+      "why": "HBM 堆叠塑封与底部填充依赖高端封装材料"
+    },
+    {
+      "from": "ai-substrate",
+      "to": "ai-advpkg",
+      "label": "IC 载板/ABF 载板",
+      "rel": "supply",
+      "why": "大尺寸 FCBGA 载板是 AI 芯片封装的核心基材"
+    },
+    {
+      "from": "ai-tsv-bonding",
+      "to": "ai-hbm",
+      "label": "TSV 与混合键合",
+      "rel": "supply",
+      "why": "HBM 层间堆叠依赖 TSV 与混合键合设备工艺"
+    },
+    {
+      "from": "ai-tsv-bonding",
+      "to": "ai-advpkg",
+      "label": "2.5D/3D 键合设备",
+      "rel": "supply",
+      "why": "3D 芯粒集成需要高精度混合键合设备"
+    },
+    {
+      "from": "ai-nand",
+      "to": "ai-storage",
+      "label": "NAND 闪存颗粒",
+      "rel": "supply",
+      "why": "企业级 SSD 以 NAND 颗粒为核心介质"
+    },
+    {
+      "from": "ai-hdd",
+      "to": "ai-storage",
+      "label": "近线机械硬盘",
+      "rel": "supply",
+      "why": "大容量冷数据与归档存储依赖近线 HDD"
+    },
+    {
+      "from": "ai-storage-ctrl",
+      "to": "ai-storage",
+      "label": "SSD 主控与接口芯片",
+      "rel": "supply",
+      "why": "SSD 主控决定读写性能与可靠性"
+    },
+    {
+      "from": "ai-foundry",
+      "to": "ai-litho",
+      "label": "先进制程扩产采购光刻机",
+      "rel": "demand",
+      "why": "2nm/18A 扩产直接拉动 EUV/High-NA 光刻机需求与交付排期"
+    },
+    {
+      "from": "ai-foundry",
+      "to": "ai-etch-depo",
+      "label": "刻蚀/沉积设备采购",
+      "rel": "demand",
+      "why": "3D NAND 层数与 GAA 结构升级拉动刻蚀与ALD设备需求"
+    },
+    {
+      "from": "ai-foundry",
+      "to": "ai-test-equip",
+      "label": "量测与晶圆测试采购",
+      "rel": "demand",
+      "why": "先进节点良率爬坡拉动在线量测与晶圆级测试设备"
+    },
+    {
+      "from": "ai-advpkg",
+      "to": "ai-test-equip",
+      "label": "先进封装测试需求",
+      "rel": "demand",
+      "why": "2.5D/3D 封装与 HBM 堆叠需要更多探针卡与高速测试"
+    },
+    {
+      "from": "ai-foundry",
+      "to": "ai-photoresist",
+      "label": "光刻胶采购",
+      "rel": "demand",
+      "why": "先进制程层数与 EUV 光刻拉动 ArF/EUV 光刻胶用量"
+    },
+    {
+      "from": "ai-foundry",
+      "to": "ai-specialty-gas",
+      "label": "电子特气采购",
+      "rel": "demand",
+      "why": "晶圆制造全流程消耗电子特气与湿化学品，扩产直接拉动"
+    },
+    {
+      "from": "ai-foundry",
+      "to": "ai-cmp-material",
+      "label": "CMP 抛光材料采购",
+      "rel": "demand",
+      "why": "先进制程与 3D 存储层数增加使 CMP 步骤和耗材用量上升"
+    },
+    {
+      "from": "ai-foundry",
+      "to": "ai-target-parts",
+      "label": "靶材与设备零部件采购",
+      "rel": "demand",
+      "why": "晶圆厂扩产与设备维护需要高纯靶材与腔体零部件"
+    },
+    {
+      "from": "ai-foundry",
+      "to": "ai-photomask",
+      "label": "掩膜版采购",
+      "rel": "demand",
+      "why": "每一代新制程与新芯片流片都要重新制作掩膜版"
+    },
+    {
+      "from": "ai-advpkg",
+      "to": "ai-filler",
+      "label": "封装填料需求",
+      "rel": "demand",
+      "why": "先进封装塑封料与载板拉动球形硅微粉需求"
+    },
+    {
+      "from": "ai-hbm",
+      "to": "ai-filler",
+      "label": "HBM 塑封填料需求",
+      "rel": "demand",
+      "why": "HBM 堆叠塑封与底填需要低应力球形填料"
+    },
+    {
+      "from": "ai-advpkg",
+      "to": "ai-emc",
+      "label": "塑封料与底填胶需求",
+      "rel": "demand",
+      "why": "大尺寸 FCBGA 封装拉动低翘曲 EMC 与底部填充胶"
+    },
+    {
+      "from": "ai-hbm",
+      "to": "ai-emc",
+      "label": "HBM 封装材料需求",
+      "rel": "demand",
+      "why": "HBM 堆叠塑封与底部填充胶需求"
+    },
+    {
+      "from": "ai-advpkg",
+      "to": "ai-substrate",
+      "label": "IC 载板采购",
+      "rel": "demand",
+      "why": "2.5D/3D 封装与 GPU 大尺寸 FCBGA 载板需求"
+    },
+    {
+      "from": "ai-hbm",
+      "to": "ai-tsv-bonding",
+      "label": "TSV/混合键合工艺需求",
+      "rel": "demand",
+      "why": "HBM4 与 3D 堆叠依赖 TSV 与混合键合设备"
+    },
+    {
+      "from": "ai-advpkg",
+      "to": "ai-tsv-bonding",
+      "label": "3D 键合设备需求",
+      "rel": "demand",
+      "why": "3D 芯粒集成拉动混合键合与临时键合设备"
+    },
+    {
+      "from": "ai-storage",
+      "to": "ai-nand",
+      "label": "NAND 颗粒采购",
+      "rel": "demand",
+      "why": "企业级 SSD 与 AI 海量吞吐拉动 NAND 颗粒需求"
+    },
+    {
+      "from": "ai-storage",
+      "to": "ai-hdd",
+      "label": "近线 HDD 采购",
+      "rel": "demand",
+      "why": "数据湖与归档存储容量需求拉动近线 HDD"
+    },
+    {
+      "from": "ai-storage",
+      "to": "ai-storage-ctrl",
+      "label": "SSD 主控采购",
+      "rel": "demand",
+      "why": "企业级 SSD 升级 PCIe 5.0/6.0 拉动主控芯片需求"
+    }
   ],
   "events": [
     {
@@ -1255,12 +6081,27 @@
       "title": "美国解除对华 EDA 软件出口限制",
       "summary": "2025 年 6 月美国要求 EDA 厂商暂停对华供货后，7 月 3 日左右撤销相关许可要求，Synopsys、Cadence 与西门子 EDA 恢复对华出货；事件暴露了 EDA 作为最上游卡点的地缘风险，也加速国产 EDA 替代。",
       "tree": "ai",
-      "nodeIds": ["ai-eda"],
-      "companyIds": ["co-synopsys", "co-cadence", "co-siemens", "co-empyrean"],
+      "nodeIds": [
+        "ai-eda"
+      ],
+      "companyIds": [
+        "co-synopsys",
+        "co-cadence",
+        "co-siemens",
+        "co-empyrean"
+      ],
       "importance": 2,
       "sources": [
-        { "title": "Yicai: 美国解除 EDA 对华出口限制", "url": "https://www.yicaiglobal.com/news/chinese-chipmakers-see-relief-as-us-lifts-eda-tool-curbs", "asOf": "2026-12" },
-        { "title": "Baltimore Chronicle: 美国撤销对华芯片设计软件许可", "url": "https://baltimorechronicle.com/society/2025/07/05/u-s-lifts-export-licenses-for-chip-design-software-to-china/", "asOf": "2026-12" }
+        {
+          "title": "Yicai: 美国解除 EDA 对华出口限制",
+          "url": "https://www.yicaiglobal.com/news/chinese-chipmakers-see-relief-as-us-lifts-eda-tool-curbs",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "Baltimore Chronicle: 美国撤销对华芯片设计软件许可",
+          "url": "https://baltimorechronicle.com/society/2025/07/05/u-s-lifts-export-licenses-for-chip-design-software-to-china/",
+          "asOf": "2026-12"
+        }
       ]
     },
     {
@@ -1268,12 +6109,25 @@
       "title": "台积电 2025 年营收 3.81 万亿新台币，Q4 毛利率 62.3%",
       "summary": "台积电 2025 年全年合并营收约 3.81 万亿新台币、同比 +31.6%，第四季度营收突破 1 万亿新台币、毛利率 62.3%、净利 5057.4 亿新台币；公司给出 2026 年美元营收增速接近 30% 的指引，确认 AI 需求推动先进制程与 CoWoS 扩产。",
       "tree": "ai",
-      "nodeIds": ["ai-foundry", "ai-advpkg"],
-      "companyIds": ["co-tsmc"],
+      "nodeIds": [
+        "ai-foundry",
+        "ai-advpkg"
+      ],
+      "companyIds": [
+        "co-tsmc"
+      ],
       "importance": 3,
       "sources": [
-        { "title": "IT之家: 台积电 2025 年营收 38090.54 亿新台币", "url": "https://m.ithome.com/html/911848.htm", "asOf": "2026-12" },
-        { "title": "IT之家: 台积电 2025Q4 营收破万亿新台币", "url": "https://www.ithome.com/0/913/447.htm", "asOf": "2026-12" }
+        {
+          "title": "IT之家: 台积电 2025 年营收 38090.54 亿新台币",
+          "url": "https://m.ithome.com/html/911848.htm",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "IT之家: 台积电 2025Q4 营收破万亿新台币",
+          "url": "https://www.ithome.com/0/913/447.htm",
+          "asOf": "2026-12"
+        }
       ]
     },
     {
@@ -1281,12 +6135,24 @@
       "title": "三星 HBM4 率先量产并获 NVIDIA/AMD 认证",
       "summary": "三星电子 HBM4 通过 NVIDIA 与 AMD 最终质量测试，于 2026 年 2 月启动量产、5 月起大规模出货，6 月进入 NVIDIA Vera Rubin AI 产品线；这是三星在 HBM 市场扭转份额劣势的关键一步，Counterpoint 预计其 2026 年 HBM 份额将超过 30%。",
       "tree": "ai",
-      "nodeIds": ["ai-hbm"],
-      "companyIds": ["co-samsung"],
+      "nodeIds": [
+        "ai-hbm"
+      ],
+      "companyIds": [
+        "co-samsung"
+      ],
       "importance": 3,
       "sources": [
-        { "title": "智通财经: 三星 HBM4 获英伟达认证并量产", "url": "https://www.zhitongcaijing.com/content/detail/1397185.html", "asOf": "2026-12" },
-        { "title": "TrendForce: 三星 HBM4 通过质量测试", "url": "https://www.trendforce.cn/industry-news/semiconductors/20260129-3181.html", "asOf": "2026-12" }
+        {
+          "title": "智通财经: 三星 HBM4 获英伟达认证并量产",
+          "url": "https://www.zhitongcaijing.com/content/detail/1397185.html",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "TrendForce: 三星 HBM4 通过质量测试",
+          "url": "https://www.trendforce.cn/industry-news/semiconductors/20260129-3181.html",
+          "asOf": "2026-12"
+        }
       ]
     },
     {
@@ -1294,12 +6160,24 @@
       "title": "盛合晶微登陆科创板，募资 48 亿元扩产 3D 封装",
       "summary": "国内晶圆级先进封测龙头盛合晶微（688820.SH）于 2026 年 4 月 21 日在科创板上市，IPO 拟募资 48 亿元投向三维多芯片集成封装等项目；其 2.5D 封装在中国大陆份额约 85%，上市将加速国产 AI 芯片先进封装产能建设。",
       "tree": "ai",
-      "nodeIds": ["ai-advpkg"],
-      "companyIds": ["co-sjsemi"],
+      "nodeIds": [
+        "ai-advpkg"
+      ],
+      "companyIds": [
+        "co-sjsemi"
+      ],
       "importance": 2,
       "sources": [
-        { "title": "盛合晶微: 正式登陆科创板", "url": "https://www.sjsemi.com/about/22699/154754.html", "asOf": "2026-12" },
-        { "title": "艾邦半导体: 盛合晶微 IPO 注册获批", "url": "https://www.ab-sm.com/a/73022", "asOf": "2026-12" }
+        {
+          "title": "盛合晶微: 正式登陆科创板",
+          "url": "https://www.sjsemi.com/about/22699/154754.html",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "艾邦半导体: 盛合晶微 IPO 注册获批",
+          "url": "https://www.ab-sm.com/a/73022",
+          "asOf": "2026-12"
+        }
       ]
     },
     {
@@ -1307,12 +6185,25 @@
       "title": "长鑫科技科创板上市，DRAM/HBM 国产化提速",
       "summary": "长鑫科技（688825.SH）以 8.66 元/股发行价登陆科创板，上市首日大涨约 470%，成为亚洲 2026 年最大 IPO；公司 DDR5 与 16nm D1z 已量产，HBM3 样品交付并推进 HBM3E 风险试产，募资将用于扩产与 HBM 追赶。",
       "tree": "ai",
-      "nodeIds": ["ai-hbm", "ai-storage"],
-      "companyIds": ["co-cxmt"],
+      "nodeIds": [
+        "ai-hbm",
+        "ai-storage"
+      ],
+      "companyIds": [
+        "co-cxmt"
+      ],
       "importance": 3,
       "sources": [
-        { "title": "东方财富: 长鑫科技 7 月 27 日科创板上市", "url": "https://wap.eastmoney.com/a/202607233819076938.html", "asOf": "2026-12" },
-        { "title": "纽约时报中文网: 长鑫科技上市首日大涨", "url": "https://cn.nytimes.com/business/20260728/cxmt-stock-price-ai/dual", "asOf": "2026-12" }
+        {
+          "title": "东方财富: 长鑫科技 7 月 27 日科创板上市",
+          "url": "https://wap.eastmoney.com/a/202607233819076938.html",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "纽约时报中文网: 长鑫科技上市首日大涨",
+          "url": "https://cn.nytimes.com/business/20260728/cxmt-stock-price-ai/dual",
+          "asOf": "2026-12"
+        }
       ]
     }
   ]

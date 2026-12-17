@@ -507,6 +507,699 @@
      "asOf": "2026-04"
     }
    ]
+  },
+  {
+   "id": "ai-cpu",
+   "name": "服务器 CPU",
+   "nameEn": "Server CPUs",
+   "layer": "L2",
+   "status": "key",
+   "chokepoint": 2,
+   "hub": false,
+   "summary": "服务器 CPU 是 AI 服务器的机头与调度核心，x86 阵营 Intel、AMD 占约九成份额，Arm 以 Neoverse 平台切入云厂自研，海光、鲲鹏、飞腾、龙芯构成国产替代阵营；2026 年 CPU 缺货与涨价成算力扩张新瓶颈。",
+   "why": "AI 服务器每颗 GPU 需配 1-2 颗 CPU，CPU 供给与迭代直接决定整机出货与国产算力自主可控进度。",
+   "metrics": [
+    {
+     "label": "x86 占服务器 CPU 市场",
+     "value": "约 90%（2025）；Arm 份额 2026E 超 20%（E）"
+    },
+    {
+     "label": "TrendForce：2026 服务器 CPU 价格",
+     "value": "涨幅可达 20%-30%（E）"
+    },
+    {
+     "label": "海光信息 2025 营收",
+     "value": "143.77 亿元，同比 +56.92%"
+    },
+    {
+     "label": "飞腾信息 2025 营收",
+     "value": "超 25.5 亿元，累计 CPU 销量破 1300 万片"
+    }
+   ],
+   "sources": [
+    {
+     "title": "TrendForce：2027 年服务器 CPU 出货量同比增长超 40%",
+     "url": "https://www.trendforce.com/presscenter/news/20261022-13279.html",
+     "asOf": "2026-10"
+    },
+    {
+     "title": "CPU 缺货到 2027 年：服务器 CPU 涨价 20%-30%",
+     "url": "https://m.36kr.com/p/3977026054304260",
+     "asOf": "2026-08"
+    },
+    {
+     "title": "龙芯 3C6000 系列服务器处理器发布",
+     "url": "https://www.ithome.com/0/863/769.htm",
+     "asOf": "2025-06"
+    },
+    {
+     "title": "飞腾信息 2025 年企业营收超 25.5 亿元",
+     "url": "https://www.phytium.com.cn/homepage/news/946/",
+     "asOf": "2026-01"
+    },
+    {
+     "title": "海光信息 2025 年报：DCU 加速出货",
+     "url": "https://www.fxbaogao.com/detail/5344348",
+     "asOf": "2026-04"
+    }
+   ]
+  },
+  {
+   "id": "ai-infer-asic",
+   "name": "推理专用芯片/ASIC",
+   "nameEn": "Inference ASICs",
+   "layer": "L2",
+   "status": "key",
+   "chokepoint": 1,
+   "hub": false,
+   "summary": "以低延迟、高能效和单位 token 成本优势切入大模型推理，Groq LPU、Cerebras 晶圆级引擎、SambaNova RDU 与燧原、瀚博代表非 GPU 路线；Agent 与实时推理放量下，成为 GPU 之外的第三极。",
+   "why": "推理负载占比随应用爆发持续提升，专用芯片可绕开 GPU 通用性与 HBM 瓶颈，决定推理成本下降曲线。",
+   "metrics": [
+    {
+     "label": "Cerebras 2025 营收",
+     "value": "约 5.1 亿美元，同比 +76%；净利约 8790 万美元"
+    },
+    {
+     "label": "Groq 估值",
+     "value": "约 69 亿美元（2025 年完成 7.5 亿美元融资后）"
+    },
+    {
+     "label": "SambaNova 估值",
+     "value": "约 110 亿美元（2026-07，F 轮首关 10 亿美元）"
+    },
+    {
+     "label": "燧原科技 2026H1 营收",
+     "value": "11.2 亿元，同比 +279.08%"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Cerebras 重新递交 IPO 招股书（2025 营收 5.1 亿美元）",
+     "url": "https://www.cnbc.com/2026/04/17/cerebras-new-ipo-ai-chips.html",
+     "asOf": "2026-04"
+    },
+    {
+     "title": "SambaNova 完成 10 亿美元 F 轮首关、估值 110 亿美元",
+     "url": "https://techcrunch.com/2026/07/08/sambanova-draws-1b-at-11b-valuation-in-series-f-first-close/",
+     "asOf": "2026-07"
+    },
+    {
+     "title": "Groq 完成 7.5 亿美元融资、投后估值 69 亿美元",
+     "url": "https://www.stcn.com/article/detail/3346519.html",
+     "asOf": "2025-09"
+    },
+    {
+     "title": "燧原科技 2026H1 营收 11.2 亿元、同比 +279%",
+     "url": "https://www.zjfh.cn/newsDetail_6_1366",
+     "asOf": "2026-09"
+    },
+    {
+     "title": "瀚博半导体官网：载天系列推理加速卡",
+     "url": "https://www.vastaitech.com/",
+     "asOf": "2026-01"
+    }
+   ]
+  },
+  {
+   "id": "ai-switch-asic",
+   "name": "交换芯片（以太网/IB/PCIe Switch）",
+   "nameEn": "Switch ASICs",
+   "layer": "L2",
+   "status": "core",
+   "chokepoint": 3,
+   "hub": false,
+   "summary": "交换芯片是 AI 集群咽喉，博通 Tomahawk 6 达 102.4T，Marvell 以低时延突围，NVIDIA 以 NVLink/Quantum 闭环，盛科通信追赶；以太网/IB/PCIe 并行，SerDes 与 CPO 集成是壁垒。",
+   "why": "交换芯片决定集群端口密度与互联时延，约占交换机 BOM 三成，高端市场被博通、Marvell、NVIDIA 垄断。",
+   "metrics": [
+    {
+     "label": "Broadcom Tomahawk 6",
+     "value": "单芯片 102.4 Tbps，2025-06 出货"
+    },
+    {
+     "label": "Marvell Teralynx 10",
+     "value": "51.2T、5nm、64×800GbE（2025）"
+    },
+    {
+     "label": "盛科通信 2025 营收",
+     "value": "11.51 亿元，同比 +6.35%；归母净利 -1.50 亿元"
+    },
+    {
+     "label": "800G/1.6T 商用节奏",
+     "value": "800G 交换机 2025 年量产、1.6T 端口 2026E 商用（E）"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Marvell Teralynx 10：51.2T 低时延可编程交换芯片",
+     "url": "https://www.marvell.com/blogs/51-2t-teralynx-10-industrys-lowest-latency-programmable-switch.html",
+     "asOf": "2025-06"
+    },
+    {
+     "title": "Broadcom 出货 Tomahawk 6 102.4T 交换芯片",
+     "url": "https://insidehpc.com/2025/06/broadcom-ships-tomahawk-6-102-4-tbps-switch/",
+     "asOf": "2025-06"
+    },
+    {
+     "title": "盛科通信 2025 年年度报告",
+     "url": "http://money.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?stockid=688702&id=12142346",
+     "asOf": "2026-04"
+    },
+    {
+     "title": "AI 网络超级周期：800G 量产、1.6T 2026 商用",
+     "url": "https://wallstreetcn.com/articles/3763594",
+     "asOf": "2026-03"
+    }
+   ]
+  },
+  {
+   "id": "ai-switch-system",
+   "name": "交换机整机/白盒交换机",
+   "nameEn": "Switch Systems & White-box",
+   "layer": "L2",
+   "status": "key",
+   "chokepoint": 1,
+   "hub": false,
+   "summary": "交换机整机由交换芯片、光模块与软件集成而来，Arista 以 EOS 与白盒生态领跑，思科靠 Nexus 守企业市场，智邦与广达承接云厂白盒 ODM，华为、新华三、锐捷主导国内；800G 于 2025 年量产，1.6T 2026 年起商用。",
+   "why": "整机与白盒 ODM 决定集群网络交付速度，云厂直采白盒推动价值从品牌厂向 ODM 迁移。",
+   "metrics": [
+    {
+     "label": "Arista 2025 全年营收",
+     "value": "约 90 亿美元，同比 +28.6%"
+    },
+    {
+     "label": "新华三 S12500R-128DH",
+     "value": "整机 51.2T、128×400G 端口（2025-11）"
+    },
+    {
+     "label": "锐捷网络 2025 前三季营收",
+     "value": "106.80 亿元，同比 +27.50%"
+    },
+    {
+     "label": "智邦科技 2026 年 6 月营收",
+     "value": "约 39.6 亿新台币，同比 +61%"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Arista 2025Q4 及全年业绩",
+     "url": "https://investors.arista.com/Communications/Press-Releases-and-Events/Press-Release-Detail/2026/Arista-Networks-Inc--Reports-Fourth-Quarter-and-Year-End-2025-Financial-Results/default.aspx",
+     "asOf": "2026-02"
+    },
+    {
+     "title": "新华三发布国内最高密度盒式 DCI 交换机",
+     "url": "https://www.h3c.com/cn/About_H3C/News_Media/Company_News/202511/2692196_30008_0.htm",
+     "asOf": "2025-11"
+    },
+    {
+     "title": "锐捷网络：预计明年 800G 交换机收入翻倍",
+     "url": "https://m.c114.com.cn/w3542-1299226.html",
+     "asOf": "2025-11"
+    },
+    {
+     "title": "智邦科技 2026 年 6 月营收报告",
+     "url": "https://www.accton.com/accton-jun-2026-sales-revenue-report/",
+     "asOf": "2026-07"
+    }
+   ]
+  },
+  {
+   "id": "ai-optical-chip",
+   "name": "光芯片/激光器（EML/VCSEL/DFB/硅光）",
+   "nameEn": "Optical Chips & Lasers",
+   "layer": "L2",
+   "status": "key",
+   "chokepoint": 3,
+   "hub": false,
+   "summary": "光芯片是光模块价值核心，200G EML、CW 激光器与 VCSEL 决定 800G/1.6T 良率成本；Lumentum、Coherent、博通主导高端激光器，源杰科技、长光华芯在 DFB/EML 与高功率芯片加速替代，产能与良率成瓶颈。",
+   "why": "光芯片约占光模块成本四成，高端 EML 交期与扩产节奏直接约束 800G/1.6T 光模块出货。",
+   "metrics": [
+    {
+     "label": "Lumentum FY2026 Q1 营收",
+     "value": "5.338 亿美元，GAAP 净利 420 万美元（2025-11）"
+    },
+    {
+     "label": "200G EML 扩产节奏",
+     "value": "Lumentum 2025 年 +40%、2026 年再 +40%（E）"
+    },
+    {
+     "label": "源杰科技 2025 营收",
+     "value": "6.01 亿元，同比 +138.5%；归母净利 1.91 亿元扭亏"
+    },
+    {
+     "label": "长光华芯 2025 营收",
+     "value": "4.77 亿元，同比 +75.09%；归母净利 2176 万元"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Lumentum 2026 财年 Q1 业绩",
+     "url": "https://investor.lumentum.com/financial-news-releases/news-details/2025/Lumentum-Announces-First-Quarter-of-Fiscal-Year-2026-Financial-Results/default.aspx",
+     "asOf": "2025-11"
+    },
+    {
+     "title": "Coherent FY2025 业绩",
+     "url": "https://markets.financialcontent.com/worldnow/article/gnwcq-2025-8-13-coherent-corp-reports-fourth-quarter-and-full-year-fiscal-2025-results",
+     "asOf": "2025-08"
+    },
+    {
+     "title": "源杰科技 2025 年报：营收 6.01 亿元、同比 +138.5%",
+     "url": "https://wap.eastmoney.com/a/202603243682880924.html",
+     "asOf": "2026-03"
+    },
+    {
+     "title": "长光华芯 2025 年营收增长 75%、净利润扭亏",
+     "url": "https://wap.eastmoney.com/a/202604183709736962.html",
+     "asOf": "2026-04"
+    }
+   ]
+  },
+  {
+   "id": "ai-cpo",
+   "name": "CPO/硅光互联/光引擎",
+   "nameEn": "CPO, Silicon Photonics & Optical Engines",
+   "layer": "L2",
+   "status": "key",
+   "chokepoint": 2,
+   "hub": false,
+   "summary": "CPO 把光引擎与交换 ASIC 共封装，突破可插拔模块功耗带宽瓶颈。博通 Davisson、NVIDIA 已送样并规划放量；中际旭创、天孚通信、新易盛、Fabrinet 以光引擎、无源器件与代工切入硅光 CPO 供应链。",
+   "why": "CPO 是 1.6T 之后光互联主流路线，重排光模块与交换芯片价值分配，是 2026-2027 年确定性升级。",
+   "metrics": [
+    {
+     "label": "Broadcom Tomahawk 6 CPO（Davisson）",
+     "value": "102.4T，2025-10 送样/出货"
+    },
+    {
+     "label": "NVIDIA CPO 交换机",
+     "value": "128×800Gb/s 或 512×200Gb/s，总带宽 100Tb/s（2025）"
+    },
+    {
+     "label": "中际旭创 2025 归母净利",
+     "value": "98-118 亿元，同比 +89.5%~128.2%（预告）"
+    },
+    {
+     "label": "天孚通信 2025 营收",
+     "value": "51.63 亿元，同比 +58.79%"
+    }
+   ],
+   "sources": [
+    {
+     "title": "NVIDIA 发布 Spectrum-X Photonics CPO 交换机",
+     "url": "https://www.hpcwire.com/off-the-wire/nvidia-announces-spectrum-x-photonics-co-packaged-optics-networking-switches-to-scale-ai-factories-to-millions-of-gpus/",
+     "asOf": "2025-03"
+    },
+    {
+     "title": "Broadcom Tomahawk 6 Davisson（CPO 版本）出货",
+     "url": "https://www.servethehome.com/broadcom-tomahawk-6-davisson-102-4t-switch-with-co-packaged-optics-shipping/",
+     "asOf": "2025-10"
+    },
+    {
+     "title": "中际旭创 2025 业绩预告与 1.6T 放量",
+     "url": "https://www.c-fol.net/m/news/view.php?id=20260202160802",
+     "asOf": "2026-02"
+    },
+    {
+     "title": "天孚通信 2025 年报",
+     "url": "https://gg.cfi.cn/ybdata.aspx?id=20260424000272",
+     "asOf": "2026-04"
+    }
+   ]
+  },
+  {
+   "id": "ai-pcb-ccl",
+   "name": "AI 服务器 PCB/覆铜板/高速铜箔",
+   "nameEn": "AI Server PCBs, CCL & Copper Foil",
+   "layer": "L2",
+   "status": "key",
+   "chokepoint": 2,
+   "hub": false,
+   "summary": "AI 服务器与交换机推动 PCB 向高频高速、高层数与 HDI 升级，覆铜板（M8/M9）与高速铜箔同步紧缺。沪电股份、深南电路供应服务器与交换机板，生益科技、台光电、建滔与松下主导高速覆铜板，2025 年多家业绩大幅增长。",
+   "why": "高层数高速 PCB 与 M8 级覆铜板是 GPU 主板与 800G 交换机的基础，认证周期长、供给集中。",
+   "metrics": [
+    {
+     "label": "沪电股份 2025 营收",
+     "value": "189.45 亿元，同比 +42.00%；归母净利 38.22 亿元，+47.74%"
+    },
+    {
+     "label": "生益科技 2025 营收",
+     "value": "284.31 亿元，同比 +39.45%；归母净利 33.34 亿元，+91.75%"
+    },
+    {
+     "label": "深南电路 2025 营收",
+     "value": "236.47 亿元，同比 +32.05%；归母净利 32.76 亿元，+74.47%"
+    },
+    {
+     "label": "台光电 2026 年 11 月营收",
+     "value": "265.12 亿新台币，同比 +226.1%"
+    }
+   ],
+   "sources": [
+    {
+     "title": "沪电股份 2025 年营收 189.45 亿元、净利 +47.74%",
+     "url": "https://wallstreetcn.com/articles/3768270",
+     "asOf": "2026-03"
+    },
+    {
+     "title": "生益科技 2025 年营收 284.31 亿元、净利 +91.75%",
+     "url": "https://www.stcn.com/article/detail/3809201.html",
+     "asOf": "2026-04"
+    },
+    {
+     "title": "深南电路 2025 年年度报告",
+     "url": "https://money.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?stockid=002916&id=11992852",
+     "asOf": "2026-03"
+    },
+    {
+     "title": "台光电 2026 年 11 月合并营收 265.12 亿新台币、年增 226.14%",
+     "url": "https://news.cnyes.com/news/id/6681057",
+     "asOf": "2026-12"
+    },
+    {
+     "title": "建滔积层板 2025 年报：收入 204 亿港元",
+     "url": "https://www.moomoo.com/hans/news/notice/307002979/kb-laminates-annual-report-2025",
+     "asOf": "2026-03"
+    }
+   ]
+  },
+  {
+   "id": "ai-hvdc",
+   "name": "数据中心 HVDC/800V 电源架/BBU",
+   "nameEn": "HVDC, 800V Power Racks & BBU",
+   "layer": "L2",
+   "status": "key",
+   "chokepoint": 2,
+   "hub": false,
+   "summary": "单柜功率迈向 600kW-1MW，传统 54V 供电吃紧，800V HVDC、电源架与 BBU 成为下一代架构。Vertiv、台达、施耐德、麦格米特、欧陆通角逐电源架与固态变压器，NVIDIA 主导的 800V 生态预计 2027 年落地。",
+   "why": "HVDC 架构决定单柜可承载功率与端到端能效，是 2026-2027 年 AIDC 交付的首要电气瓶颈。",
+   "metrics": [
+    {
+     "label": "NVIDIA 800V HVDC 架构",
+     "value": "约 2027 年随 Rubin/Kyber 规模落地（E）"
+    },
+    {
+     "label": "Vertiv 2025Q3 订单",
+     "value": "同比约 +60%，积压创纪录（2025-10）"
+    },
+    {
+     "label": "中恒电气 2025 营收",
+     "value": "21.37 亿元，同比 +8.94%；2025Q4 归母净利 +127.5%"
+    },
+    {
+     "label": "欧陆通 2025 数据中心电源营收",
+     "value": "20.15 亿元，同比 +38.15%；高功率产品 12.99 亿元，+66.52%"
+    }
+   ],
+   "sources": [
+    {
+     "title": "NVIDIA 800V HVDC 机柜供电架构",
+     "url": "https://www.high-tech-mag.com/nvidias-innovative-800v-hvdc-architecture-for-server-racks/",
+     "asOf": "2025-05"
+    },
+    {
+     "title": "Vertiv 2025Q3 订单与积压",
+     "url": "https://www.stocktitan.net/news/VRT/vertiv-reports-strong-third-quarter-results-including-organic-orders-fw43pakedef7.html",
+     "asOf": "2025-11"
+    },
+    {
+     "title": "中恒电气 2025 年报：HVDC 业务加速",
+     "url": "https://quote.cfi.cn/ybdata.aspx?id=20260424000409",
+     "asOf": "2026-04"
+    },
+    {
+     "title": "欧陆通 2025 年报：高功率数据中心电源营收增长显著",
+     "url": "https://www.cnstock.com/commonDetail/688974",
+     "asOf": "2026-04"
+    }
+   ]
+  },
+  {
+   "id": "ai-ups",
+   "name": "UPS/柴发/备电",
+   "nameEn": "UPS, Generators & Backup Power",
+   "layer": "L2",
+   "status": "key",
+   "chokepoint": 1,
+   "hub": false,
+   "summary": "UPS 与柴油发电机组构成数据中心最后一道备电防线。伊顿、维谛、施耐德占据高端 UPS 与母线槽，康明斯、卡特彼勒柴发机组订单受数据中心拉动创新高，科士达、科华数据以 UPS/HVDC 双线切入国内互联网与运营商市场。",
+   "why": "AI 数据中心对供电连续性要求提升，UPS、柴发与并网审批是项目按期投运的前置条件。",
+   "metrics": [
+    {
+     "label": "Cummins 2025 全年营收",
+     "value": "约 337 亿美元，同比 -1%；净利润约 28.4 亿美元"
+    },
+    {
+     "label": "Caterpillar 2025 全年销售收入",
+     "value": "676 亿美元，同比 +4%"
+    },
+    {
+     "label": "科士达 2025 营收",
+     "value": "52.70 亿元；数据中心业务 29.55 亿元，同比 +13.76%"
+    },
+    {
+     "label": "科华数据 2025 营收",
+     "value": "81.6 亿元，同比 +5.2%"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Cummins 2025Q4 及全年业绩",
+     "url": "https://investor.cummins.com/news/detail/689/cummins-reports-strong-fourth-quarter-and-full-year-2025",
+     "asOf": "2026-02"
+    },
+    {
+     "title": "Caterpillar 2025Q4 及全年业绩",
+     "url": "https://investors.caterpillar.com/news/news-details/2026/Caterpillar-Reports-Fourth-Quarter-and-Full-Year-2025-Results/default.aspx",
+     "asOf": "2026-02"
+    },
+    {
+     "title": "科士达 2025 年年度报告",
+     "url": "https://money.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?stockid=002518&id=12204290",
+     "asOf": "2026-04"
+    },
+    {
+     "title": "科华数据 2025 及 2026Q1 业绩",
+     "url": "https://gg.cfi.cn/ybdata.aspx?id=20260428000483",
+     "asOf": "2026-04"
+    }
+   ]
+  },
+  {
+   "id": "ai-cooling-equip",
+   "name": "冷板/CDU/快接头/Manifold",
+   "nameEn": "Cold Plates, CDUs, Quick Disconnects & Manifolds",
+   "layer": "L2",
+   "status": "key",
+   "chokepoint": 2,
+   "hub": false,
+   "summary": "冷板、CDU、快接头与 Manifold 是液冷系统核心硬件。Vertiv、奇鋐、双鸿已进入 NVIDIA GB200/GB300 液冷供应链，英维克、申菱环境、高澜股份提供冷板与系统集成；单柜功率升至 120kW 以上，液冷从选配变刚需。",
+   "why": "液冷设备是高功率密度机柜的唯一解，CDU 与快接头的产能、良率和漏水可靠性决定交付。",
+   "metrics": [
+    {
+     "label": "Vertiv 2025Q3 净销售额",
+     "value": "26.8 亿美元，订单同比 +60%（2025Q3）"
+    },
+    {
+     "label": "英维克 2025 营收",
+     "value": "60.68 亿元，同比 +32.23%"
+    },
+    {
+     "label": "双鸿 2025 营收",
+     "value": "232.76 亿新台币，同比 +47.6%"
+    },
+    {
+     "label": "奇鋐 2025 年 1-9 月营收",
+     "value": "约 918 亿新台币（2025Q1-Q3）"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Vertiv 2025Q3 订单 +60%",
+     "url": "https://www.stocktitan.net/news/VRT/vertiv-reports-strong-third-quarter-results-including-organic-orders-fw43pakedef7.html",
+     "asOf": "2025-11"
+    },
+    {
+     "title": "英维克 2025 营收 60.68 亿元",
+     "url": "https://wallstreetcn.com/articles/3770437",
+     "asOf": "2026-04"
+    },
+    {
+     "title": "双鸿 2025 营收与液冷占比",
+     "url": "https://www.pocket.tw/school/articles/6523/",
+     "asOf": "2026-03"
+    },
+    {
+     "title": "申菱环境 2026 一季报与液冷业务",
+     "url": "https://gg.cfi.cn/ybdata.aspx?id=20260429000806",
+     "asOf": "2026-04"
+    }
+   ]
+  },
+  {
+   "id": "ai-coolant",
+   "name": "氟化液/冷却液",
+   "nameEn": "Dielectric Fluids & Coolants",
+   "layer": "L2",
+   "status": "watch",
+   "chokepoint": 2,
+   "hub": false,
+   "summary": "氟化液与冷却液是浸没式与冷板液冷的传热介质，需兼顾绝缘、传热与低 GWP。3M 于 2025 年底退出 PFAS 制造，供给转向科慕 Opteon 2P50 及国内新宙邦、巨化股份、永和股份；环保法规与 GWP 限制重塑竞争格局。",
+   "why": "冷却液直接决定浸没式液冷的可行性与运维安全，PFAS 监管收紧带来供给缺口，是潜在卡点。",
+   "metrics": [
+    {
+     "label": "3M 退出 PFAS 制造",
+     "value": "2025 年底前全面退出（2022-12 宣布）"
+    },
+    {
+     "label": "Chemours 2025 净销售",
+     "value": "58.08 亿美元，同比基本持平；TSS 业务增长"
+    },
+    {
+     "label": "新宙邦 2025 营收",
+     "value": "96.39 亿元，同比 +22.84%；归母净利 10.97 亿元，+16.48%"
+    },
+    {
+     "label": "巨化股份 2025 营收",
+     "value": "269.91 亿元，同比 +10.33%；归母净利 37.83 亿元，+94.29%"
+    }
+   ],
+   "sources": [
+    {
+     "title": "3M 宣布 2025 年底前退出 PFAS 制造",
+     "url": "https://news.3m.com/2022-12-20-3M-to-Exit-PFAS-Manufacturing-by-the-End-of-2025",
+     "asOf": "2022-12"
+    },
+    {
+     "title": "Chemours Opteon 2P50 两相浸没冷却液",
+     "url": "https://www.chemours.com/en/news-media-center/all-news/press-releases/2023/chemours-announces-development-of-new-specialty-fluid-for-two-phase-immersion-cooling-opteon-2p50",
+     "asOf": "2023-05"
+    },
+    {
+     "title": "新宙邦 2025 年报：营收 96.39 亿元、净利 +16.48%",
+     "url": "https://finance.ifeng.com/c/8rr79SWLXpc",
+     "asOf": "2026-04"
+    },
+    {
+     "title": "巨化股份 2025 年净利润同比增长 94.29%",
+     "url": "https://wap.eastmoney.com/a/202604223714235628.html",
+     "asOf": "2026-04"
+    },
+    {
+     "title": "新宙邦：半导体与数据中心含氟冷却液",
+     "url": "https://www.capchem.com/Products_1/32.html",
+     "asOf": "2026-01"
+    }
+   ]
+  },
+  {
+   "id": "ai-thermal",
+   "name": "导热界面材料/均热板/VC",
+   "nameEn": "Thermal Interface Materials, Vapor Chambers & Heat Pipes",
+   "layer": "L2",
+   "status": "key",
+   "chokepoint": 1,
+   "hub": false,
+   "summary": "导热界面材料、均热板（VC）与热管解决芯片级与机柜级散热。中石科技、飞荣达、思泉新材以石墨散热片、TIM 与 VC 切入 AI 服务器与光模块，莱尔德、信越化学提供高端导热凝胶与硅脂；2025 年国产厂商营收与净利普遍高增。",
+   "why": "芯片功耗提升使 TIM 与 VC 成为散热链基础材料，认证壁垒高、单机价值量随功率密度上升。",
+   "metrics": [
+    {
+     "label": "中石科技 2025 营收",
+     "value": "18.35 亿元，同比 +17.14%；归母净利 3.39 亿元，+68.12%"
+    },
+    {
+     "label": "飞荣达 2025 营收",
+     "value": "65.27 亿元，同比 +24.74%；归母净利 3.65 亿元，+59.97%"
+    },
+    {
+     "label": "思泉新材 2025 营收",
+     "value": "9.28 亿元，同比 +41.45%；归母净利 6025.99 万元，+14.88%"
+    },
+    {
+     "label": "信越化学 FY2025 净销售",
+     "value": "约 2.57 万亿日元（E）"
+    }
+   ],
+   "sources": [
+    {
+     "title": "中石科技 2025 年归母净利 3.39 亿元、同比 +68.12%",
+     "url": "https://news.qq.com/rain/a/20260429A05DYU00",
+     "asOf": "2026-04"
+    },
+    {
+     "title": "飞荣达 2025 年营收 65.27 亿元、净利 +59.97%",
+     "url": "https://wap.eastmoney.com/a/202604283722963677.html",
+     "asOf": "2026-04"
+    },
+    {
+     "title": "思泉新材 2025 年营收 9.28 亿元、增 41.45%",
+     "url": "https://news.qq.com/rain/a/20260428A064GB00",
+     "asOf": "2026-04"
+    },
+    {
+     "title": "Laird：导热界面材料与热管理",
+     "url": "https://www.laird.com/",
+     "asOf": "2026-01"
+    },
+    {
+     "title": "信越化学官网",
+     "url": "https://www.shinetsu.co.jp/en/",
+     "asOf": "2026-01"
+    }
+   ]
+  },
+  {
+   "id": "ai-idc",
+   "name": "AIDC 机柜/预制模块化/数据中心建设",
+   "nameEn": "AIDC Racks, Prefab Modules & Data Center Construction",
+   "layer": "L2",
+   "status": "key",
+   "chokepoint": 2,
+   "hub": false,
+   "summary": "AIDC 机柜、预制模块化与工程建设决定数据中心交付周期。Equinix 以全球托管与互联生态领跑，万国数据、润泽科技、世纪互联扩张高功率园区，科华数据、华为提供预制模块化方案；2026 年中国 AIDC 市场约 1778 亿元。",
+   "why": "电力、土地与建设周期是 AIDC 最硬约束，预制模块化与机柜集成能力成为缩短交付的关键。",
+   "metrics": [
+    {
+     "label": "Equinix 2025 全年营收",
+     "value": "约 92.2 亿美元，同比 +5.4%；2026E 101.2-102.2 亿美元"
+    },
+    {
+     "label": "润泽科技 2025 营收",
+     "value": "56.74 亿元，同比 +29.99%"
+    },
+    {
+     "label": "世纪互联 2025 营收",
+     "value": "99.5 亿元；2025Q4 同比 +19.6%"
+    },
+    {
+     "label": "中国 AIDC 市场规模",
+     "value": "2026E 约 1778 亿元（E）"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Equinix 2026 年展望及 2025 年业绩",
+     "url": "https://investor.equinix.com/news-events/press-releases/detail/1096/equinix-provides-robust-2026-outlook-driven-by-strong",
+     "asOf": "2026-02"
+    },
+    {
+     "title": "Equinix 2025 营收 92 亿美元",
+     "url": "https://capacityglobal.com/news/equinix-strong-revenue-growth-ai-data-centre-interconnection/",
+     "asOf": "2026-02"
+    },
+    {
+     "title": "润泽科技 2025 年报：AIDC 业务高速增长",
+     "url": "https://quote.cfi.cn/ybdata.aspx?id=20260514000006",
+     "asOf": "2026-05"
+    },
+    {
+     "title": "世纪互联 2025 年第四季度及全年财报",
+     "url": "https://www.21vbluecloud.com/vnet-group-releases-q4-and-full-year-2025-financial-report/",
+     "asOf": "2026-03"
+    },
+    {
+     "title": "2026 年中国 AIDC 市场规模预计 1778 亿元",
+     "url": "https://www.ithome.com/1/018/499.htm",
+     "asOf": "2026-08"
+    }
+   ]
   }
  ],
  "companies": [
@@ -545,7 +1238,9 @@
     }
    ],
    "nodes": [
-    "ai-gpu"
+    "ai-gpu",
+    "ai-switch-asic",
+    "ai-cpo"
    ],
    "sources": [
     {
@@ -595,7 +1290,8 @@
     }
    ],
    "nodes": [
-    "ai-gpu"
+    "ai-gpu",
+    "ai-cpu"
    ],
    "sources": [
     {
@@ -639,7 +1335,8 @@
     }
    ],
    "nodes": [
-    "ai-gpu"
+    "ai-gpu",
+    "ai-cpu"
    ],
    "sources": [
     {
@@ -686,7 +1383,9 @@
    "nodes": [
     "ai-gpu",
     "ai-net-switch",
-    "ai-power"
+    "ai-power",
+    "ai-cpu",
+    "ai-idc"
    ],
    "sources": [
     {
@@ -780,7 +1479,8 @@
     }
    ],
    "nodes": [
-    "ai-gpu"
+    "ai-gpu",
+    "ai-cpu"
    ],
    "sources": [
     {
@@ -831,7 +1531,10 @@
    ],
    "nodes": [
     "ai-asic",
-    "ai-net-switch"
+    "ai-net-switch",
+    "ai-switch-asic",
+    "ai-optical-chip",
+    "ai-cpo"
    ],
    "sources": [
     {
@@ -881,7 +1584,8 @@
     }
    ],
    "nodes": [
-    "ai-asic"
+    "ai-asic",
+    "ai-switch-asic"
    ],
    "sources": [
     {
@@ -1215,7 +1919,8 @@
     }
    ],
    "nodes": [
-    "ai-net-switch"
+    "ai-net-switch",
+    "ai-switch-system"
    ],
    "sources": [
     {
@@ -1260,7 +1965,9 @@
     }
    ],
    "nodes": [
-    "ai-net-switch"
+    "ai-net-switch",
+    "ai-switch-asic",
+    "ai-switch-system"
    ],
    "sources": [
     {
@@ -1344,7 +2051,8 @@
     }
    ],
    "nodes": [
-    "ai-net-switch"
+    "ai-net-switch",
+    "ai-switch-system"
    ],
    "sources": [
     {
@@ -1393,7 +2101,8 @@
     }
    ],
    "nodes": [
-    "ai-net-switch"
+    "ai-net-switch",
+    "ai-switch-system"
    ],
    "sources": [
     {
@@ -1437,7 +2146,8 @@
     }
    ],
    "nodes": [
-    "ai-net-switch"
+    "ai-net-switch",
+    "ai-switch-system"
    ],
    "sources": [
     {
@@ -1482,7 +2192,8 @@
     }
    ],
    "nodes": [
-    "ai-optical"
+    "ai-optical",
+    "ai-cpo"
    ],
    "sources": [
     {
@@ -1526,7 +2237,8 @@
     }
    ],
    "nodes": [
-    "ai-optical"
+    "ai-optical",
+    "ai-cpo"
    ],
    "sources": [
     {
@@ -1571,7 +2283,9 @@
     }
    ],
    "nodes": [
-    "ai-optical"
+    "ai-optical",
+    "ai-optical-chip",
+    "ai-cpo"
    ],
    "sources": [
     {
@@ -1616,7 +2330,9 @@
     }
    ],
    "nodes": [
-    "ai-optical"
+    "ai-optical",
+    "ai-optical-chip",
+    "ai-cpo"
    ],
    "sources": [
     {
@@ -1661,7 +2377,8 @@
     }
    ],
    "nodes": [
-    "ai-optical"
+    "ai-optical",
+    "ai-optical-chip"
    ],
    "sources": [
     {
@@ -1705,7 +2422,8 @@
     }
    ],
    "nodes": [
-    "ai-optical"
+    "ai-optical",
+    "ai-cpo"
    ],
    "sources": [
     {
@@ -1750,7 +2468,8 @@
     }
    ],
    "nodes": [
-    "ai-optical"
+    "ai-optical",
+    "ai-cpo"
    ],
    "sources": [
     {
@@ -2074,7 +2793,8 @@
     }
    ],
    "nodes": [
-    "ai-server"
+    "ai-server",
+    "ai-switch-system"
    ],
    "sources": [
     {
@@ -2249,7 +2969,8 @@
     }
    ],
    "nodes": [
-    "ai-datacenter"
+    "ai-datacenter",
+    "ai-idc"
    ],
    "sources": [
     {
@@ -2293,7 +3014,8 @@
     }
    ],
    "nodes": [
-    "ai-datacenter"
+    "ai-datacenter",
+    "ai-idc"
    ],
    "sources": [
     {
@@ -2338,7 +3060,8 @@
     }
    ],
    "nodes": [
-    "ai-datacenter"
+    "ai-datacenter",
+    "ai-idc"
    ],
    "sources": [
     {
@@ -2627,7 +3350,10 @@
    ],
    "nodes": [
     "ai-cooling",
-    "ai-power"
+    "ai-power",
+    "ai-hvdc",
+    "ai-ups",
+    "ai-cooling-equip"
    ],
    "sources": [
     {
@@ -2679,7 +3405,9 @@
    ],
    "nodes": [
     "ai-cooling",
-    "ai-power"
+    "ai-power",
+    "ai-hvdc",
+    "ai-cooling-equip"
    ],
    "sources": [
     {
@@ -2725,7 +3453,8 @@
     }
    ],
    "nodes": [
-    "ai-cooling"
+    "ai-cooling",
+    "ai-cooling-equip"
    ],
    "sources": [
     {
@@ -2770,7 +3499,8 @@
     }
    ],
    "nodes": [
-    "ai-cooling"
+    "ai-cooling",
+    "ai-cooling-equip"
    ],
    "sources": [
     {
@@ -2815,7 +3545,8 @@
     }
    ],
    "nodes": [
-    "ai-cooling"
+    "ai-cooling",
+    "ai-cooling-equip"
    ],
    "sources": [
     {
@@ -2860,7 +3591,8 @@
     }
    ],
    "nodes": [
-    "ai-cooling"
+    "ai-cooling",
+    "ai-cooling-equip"
    ],
    "sources": [
     {
@@ -2905,7 +3637,8 @@
     }
    ],
    "nodes": [
-    "ai-cooling"
+    "ai-cooling",
+    "ai-cooling-equip"
    ],
    "sources": [
     {
@@ -2946,7 +3679,8 @@
     }
    ],
    "nodes": [
-    "ai-power"
+    "ai-power",
+    "ai-ups"
    ],
    "sources": [
     {
@@ -2992,7 +3726,9 @@
     }
    ],
    "nodes": [
-    "ai-power"
+    "ai-power",
+    "ai-hvdc",
+    "ai-ups"
    ],
    "sources": [
     {
@@ -3041,7 +3777,9 @@
     }
    ],
    "nodes": [
-    "ai-power"
+    "ai-power",
+    "ai-ups",
+    "ai-idc"
    ],
    "sources": [
     {
@@ -3090,7 +3828,8 @@
     }
    ],
    "nodes": [
-    "ai-power"
+    "ai-power",
+    "ai-hvdc"
    ],
    "sources": [
     {
@@ -3135,7 +3874,8 @@
     }
    ],
    "nodes": [
-    "ai-power"
+    "ai-power",
+    "ai-hvdc"
    ],
    "sources": [
     {
@@ -3147,6 +3887,1530 @@
      "title": "麦格米特：参与英伟达 Blackwell 架构数据中心硬件设计",
      "url": "https://m.nbd.com.cn/articles/2025-08-31/4043571.html",
      "asOf": "2025-08"
+    }
+   ]
+  },
+  {
+   "id": "co-arm",
+   "name": "Arm 安谋",
+   "nameEn": "Arm Holdings",
+   "ticker": "ARM",
+   "exchange": "NASDAQ",
+   "hq": "英国 剑桥",
+   "founded": "1990",
+   "website": "https://www.arm.com",
+   "role": "处理器 IP 架构龙头",
+   "strength": "全球移动与嵌入式 CPU IP 核心供应商，以授权加版税模式覆盖 CPU、GPU、NPU 与 CSS 计算子系统；FY2025 营收超 40 亿美元、版税首破 20 亿美元，数据中心与 AI 定制芯片采用率快速提升。",
+   "focus": "推广面向数据中心的 Neoverse CSS 与 AI 计算子系统，借 Grace、Vera 等 Arm 服务器 CPU 抢占 x86 份额，2026 年 Arm 架构服务器 CPU 份额预计超 20%。",
+   "products": [
+    "Neoverse CSS",
+    "Cortex-X",
+    "Ethos-U NPU",
+    "Mali GPU",
+    "Armv9"
+   ],
+   "metrics": [
+    {
+     "label": "FY2025 营收",
+     "value": "超 40 亿美元"
+    },
+    {
+     "label": "版税收入",
+     "value": "20 亿美元（FY2025 首破）"
+    },
+    {
+     "label": "服务器 CPU 份额",
+     "value": "2026E 超 20%（E）"
+    }
+   ],
+   "nodes": [
+    "ai-cpu"
+   ],
+   "sources": [
+    {
+     "title": "Arm: FYE25 业绩",
+     "url": "https://newsroom.arm.com/news/arm-q4-fye25-results",
+     "asOf": "2026-05"
+    },
+    {
+     "title": "TrendForce：Arm 服务器 CPU 份额 2026 年超 20%",
+     "url": "https://www.trendforce.com/presscenter/news/20261022-13279.html",
+     "asOf": "2026-10"
+    }
+   ]
+  },
+  {
+   "id": "co-phytium",
+   "name": "飞腾信息",
+   "nameEn": "Phytium Technology",
+   "ticker": "未上市",
+   "exchange": "—",
+   "hq": "中国 天津",
+   "founded": "2014",
+   "website": "https://www.phytium.com.cn",
+   "role": "国产 ARM 架构服务器/桌面 CPU 国家队",
+   "strength": "中国电子（CEC）体系核心 CPU 企业，产品覆盖飞腾 S 系列服务器 CPU、D 系列桌面与 E 系列嵌入式芯片，2025 年企业营收超 25.5 亿元、累计 CPU 销量突破 1300 万片，并启动股改与上市辅导。",
+   "focus": "2025-2026 年推进新一代服务器 CPU 与腾云平台在政务、金融、运营商智算中心放量，依托 CEC 生态扩大信创份额。",
+   "products": [
+    "飞腾 S5000C 服务器 CPU",
+    "飞腾 D3000 桌面 CPU",
+    "腾云 S 系列",
+    "E 系列嵌入式 CPU",
+    "飞腾派"
+   ],
+   "metrics": [
+    {
+     "label": "2025 企业营收",
+     "value": "超 25.5 亿元"
+    },
+    {
+     "label": "累计 CPU 销量",
+     "value": "破 1300 万片（2025）"
+    }
+   ],
+   "nodes": [
+    "ai-cpu"
+   ],
+   "sources": [
+    {
+     "title": "飞腾信息：2025 年企业营收超 25.5 亿元",
+     "url": "https://www.phytium.com.cn/homepage/news/946/",
+     "asOf": "2026-01"
+    },
+    {
+     "title": "飞腾信息公司简介",
+     "url": "https://www.phytium.com.cn/homepage/about_us/",
+     "asOf": "2026-01"
+    }
+   ]
+  },
+  {
+   "id": "co-loongson",
+   "name": "龙芯中科",
+   "nameEn": "Loongson Technology",
+   "ticker": "688047.SH",
+   "exchange": "SSE",
+   "hq": "中国 北京",
+   "founded": "2008",
+   "website": "https://www.loongson.cn",
+   "role": "自主龙架构服务器 CPU",
+   "strength": "自主 LoongArch 指令集 CPU 代表，3C6000 系列单硅片 16 核 32 线程、可通过龙链多硅片封装支持最高 128 线程，性能对标 Intel 第三代至强；无需国外授权，在政务、能源与教育信创市场落地。",
+   "focus": "2025 年发布 3C6000 系列服务器 CPU 并进军服务器与 AI 处理器市场，推动 3A6000/3C6000 在国产化项目放量并完善龙架构生态。",
+   "products": [
+    "龙芯 3C6000",
+    "龙芯 3A6000",
+    "龙芯 3D6000",
+    "LoongArch 龙架构",
+    "龙芯 2K 系列"
+   ],
+   "metrics": [
+    {
+     "label": "3C6000 规格",
+     "value": "单硅片 16 核 32 线程，四路最高 128 线程（2025-06）"
+    },
+    {
+     "label": "3C6000 流片",
+     "value": "2024 年上半年（2025-06 发布）"
+    }
+   ],
+   "nodes": [
+    "ai-cpu"
+   ],
+   "sources": [
+    {
+     "title": "龙芯 3C6000 系列服务器处理器发布",
+     "url": "https://www.ithome.com/0/863/769.htm",
+     "asOf": "2025-06"
+    },
+    {
+     "title": "龙芯发布新一代处理器，进军服务器和 AI 处理器市场",
+     "url": "https://www.stcn.com/article/detail/2284911.html",
+     "asOf": "2025-06"
+    }
+   ]
+  },
+  {
+   "id": "co-groq",
+   "name": "Groq",
+   "nameEn": "Groq",
+   "ticker": "未上市",
+   "exchange": "—",
+   "hq": "美国 山景城",
+   "founded": "2016",
+   "website": "https://groq.com",
+   "role": "LPU 专用推理芯片与推理云",
+   "strength": "自研 LPU 以确定性低延迟和高吞吐见长，GroqCloud 提供开源模型秒级推理；2025 年完成 7.5 亿美元融资、投后估值约 69 亿美元，并获沙特约 15 亿美元投资扩建中东推理集群，是「非 GPU 推理」代表。",
+   "focus": "2025-2026 年扩建 GroqCloud 推理集群并拓展中东/欧洲主权 AI 项目，以单位 token 低成本切入 Agent 与实时语音推理。",
+   "products": [
+    "LPU 推理芯片",
+    "GroqCloud",
+    "GroqRack"
+   ],
+   "metrics": [
+    {
+     "label": "估值",
+     "value": "约 69 亿美元（2025 年 7.5 亿美元融资后）"
+    },
+    {
+     "label": "中东投资",
+     "value": "约 15 亿美元（2025，沙特）"
+    }
+   ],
+   "nodes": [
+    "ai-infer-asic"
+   ],
+   "sources": [
+    {
+     "title": "Groq 完成 7.5 亿美元融资、投后估值 69 亿美元",
+     "url": "https://www.stcn.com/article/detail/3346519.html",
+     "asOf": "2025-09"
+    },
+    {
+     "title": "Groq 获沙特 15 亿美元投资拓展推理集群",
+     "url": "https://cloud.tencent.com/developer/article/2643184",
+     "asOf": "2025-02"
+    }
+   ]
+  },
+  {
+   "id": "co-cerebras",
+   "name": "Cerebras",
+   "nameEn": "Cerebras Systems",
+   "ticker": "未上市",
+   "exchange": "—",
+   "hq": "美国 桑尼维尔",
+   "founded": "2016",
+   "website": "https://www.cerebras.ai",
+   "role": "晶圆级 AI 推理芯片",
+   "strength": "WSE 晶圆级引擎以单芯片超大 SRAM 容量和片上互联见长，主攻高速推理与训练；2025 年营收约 5.1 亿美元（+76%）、净利约 8790 万美元，2026 年 4 月重新递交 IPO，是晶圆级路线唯一商业化玩家。",
+   "focus": "2025-2026 年依托 Cerebras Cloud 与企业私有部署扩大推理份额，并借 IPO 补充产能与研发资金。",
+   "products": [
+    "WSE-3 晶圆级引擎",
+    "Cerebras Cloud",
+    "CS-3 系统",
+    "推理 API"
+   ],
+   "metrics": [
+    {
+     "label": "2025 营收",
+     "value": "约 5.1 亿美元，同比 +76%"
+    },
+    {
+     "label": "2025 净利",
+     "value": "约 8790 万美元"
+    },
+    {
+     "label": "IPO 进展",
+     "value": "2026-04 重新递交招股书"
+    }
+   ],
+   "nodes": [
+    "ai-infer-asic"
+   ],
+   "sources": [
+    {
+     "title": "Cerebras 重新递交 IPO 招股书",
+     "url": "https://www.cnbc.com/2026/04/17/cerebras-new-ipo-ai-chips.html",
+     "asOf": "2026-04"
+    },
+    {
+     "title": "Cerebras 撤回 IPO 并完成 11 亿美元融资",
+     "url": "https://siliconangle.com/2025/10/03/wafer-scale-chip-startup-cerebras-withdraws-ipo-filing-1-1b-round/",
+     "asOf": "2025-10"
+    }
+   ]
+  },
+  {
+   "id": "co-sambanova",
+   "name": "SambaNova",
+   "nameEn": "SambaNova Systems",
+   "ticker": "未上市",
+   "exchange": "—",
+   "hq": "美国 帕洛阿尔托",
+   "founded": "2017",
+   "website": "https://sambanova.ai",
+   "role": "可重构数据流 AI 芯片与一体机",
+   "strength": "以 RDU 可重构数据流架构和 SN40L 芯片切入企业私有推理，支持超长上下文模型；2026 年 7 月完成 F 轮首关 10 亿美元、估值约 110 亿美元，此前曾被传 Intel 拟以约 16 亿美元收购。",
+   "focus": "2025-2026 年聚焦政务、金融与主权 AI 推理一体机，借大额融资扩大企业推理云与软件生态。",
+   "products": [
+    "SN40L RDU",
+    "SambaNova Suite",
+    "数据流一体机",
+    "推理云服务"
+   ],
+   "metrics": [
+    {
+     "label": "最新估值",
+     "value": "约 110 亿美元（2026-07，F 轮首关 10 亿美元）"
+    },
+    {
+     "label": "2025 年营收（估）",
+     "value": "约 1 亿美元（E）"
+    }
+   ],
+   "nodes": [
+    "ai-infer-asic"
+   ],
+   "sources": [
+    {
+     "title": "SambaNova 完成 10 亿美元 F 轮首关",
+     "url": "https://techcrunch.com/2026/07/08/sambanova-draws-1b-at-11b-valuation-in-series-f-first-close/",
+     "asOf": "2026-07"
+    },
+    {
+     "title": "SambaNova 估值达 110 亿美元、年营收约 1 亿美元",
+     "url": "https://www.sourcery.vc/p/breaking-sambanova-hits-11b-valuation",
+     "asOf": "2026-07"
+    }
+   ]
+  },
+  {
+   "id": "co-graphcore",
+   "name": "Graphcore",
+   "nameEn": "Graphcore",
+   "ticker": "未上市",
+   "exchange": "—",
+   "hq": "英国 布里斯托",
+   "founded": "2016",
+   "website": "https://www.graphcore.ai",
+   "role": "IPU 智能处理器",
+   "strength": "以 IPU（智能处理单元）和 Poplar 软件栈切入 AI 训练推理，2024 年被软银收购后退居其 AI 芯片体系，2026 年软银再投入约 4.57 亿美元重启扩张；规模化商业化仍落后 Groq、Cerebras 等对手。",
+   "focus": "2025-2026 年在软银体系内收缩定制芯片项目、聚焦 IPU 技术研发与授权，探索与 Arm/软银生态协同。",
+   "products": [
+    "Bow IPU",
+    "IPU-M2000",
+    "Poplar 软件栈",
+    "GC200"
+   ],
+   "metrics": [
+    {
+     "label": "软银追加投资",
+     "value": "约 4.57 亿美元（2026-05）"
+    },
+    {
+     "label": "收购方",
+     "value": "软银（2024 年完成收购）"
+    }
+   ],
+   "nodes": [
+    "ai-infer-asic"
+   ],
+   "sources": [
+    {
+     "title": "软银向 Graphcore 追加 4.57 亿美元投资",
+     "url": "https://www.cnbc.com/2026/05/12/softbank-graphcore-ai-chip-investment.html",
+     "asOf": "2026-05"
+    },
+    {
+     "title": "Graphcore 联合创始人离职",
+     "url": "https://sifted.eu/articles/graphcore-cofounder-exits-company-one-year-on-from-softbank-acquisition",
+     "asOf": "2025-10"
+    }
+   ]
+  },
+  {
+   "id": "co-enflame",
+   "name": "燧原科技",
+   "nameEn": "Enflame Technology",
+   "ticker": "688801.SH",
+   "exchange": "SSE",
+   "hq": "中国 上海",
+   "founded": "2018",
+   "website": "https://www.enflame-tech.com",
+   "role": "国产云端 AI 训练/推理芯片",
+   "strength": "全栈自研云端 AI 芯片，云燧 T 系列训练与 i 系列推理加速卡覆盖智算中心，2026 年 9 月登陆科创板（688801.SH）；2026H1 营收 11.2 亿元（+279%），商业化明显提速。",
+   "focus": "2025-2026 年借科创板上市扩产，推进新一代训练/推理芯片在国产智算集群与政务、运营商项目中落地。",
+   "products": [
+    "云燧 T20/T21 训练芯片",
+    "云燧 i20 推理芯片",
+    "燧原智算集群",
+    "驭算软件平台"
+   ],
+   "metrics": [
+    {
+     "label": "2026H1 营收",
+     "value": "11.2 亿元，同比 +279.08%"
+    },
+    {
+     "label": "上市",
+     "value": "2026-09-11 科创板（688801.SH）"
+    }
+   ],
+   "nodes": [
+    "ai-infer-asic"
+   ],
+   "sources": [
+    {
+     "title": "燧原科技 2026H1 营收 11.2 亿元、同比 +279%",
+     "url": "https://www.zjfh.cn/newsDetail_6_1366",
+     "asOf": "2026-09"
+    },
+    {
+     "title": "上交所：燧原科技科创板上市公告",
+     "url": "http://www.sse.com.cn/ipo/bookbuilding/detail/index.shtml?securityCode=688801",
+     "asOf": "2026-09"
+    }
+   ]
+  },
+  {
+   "id": "co-hanbo",
+   "name": "瀚博半导体",
+   "nameEn": "Vastai Technologies",
+   "ticker": "未上市",
+   "exchange": "—",
+   "hq": "中国 上海",
+   "founded": "2018",
+   "website": "https://www.vastaitech.com",
+   "role": "国产 GPU 与推理加速卡",
+   "strength": "自研 SG100 7nm GPU 与载天系列推理加速卡（VA1/VA10/VE1S/VE1M/VS1000），兼具渲染、AI 推理与视频处理能力；已完成科创板上市辅导、拟申报科创板，估值超 105 亿元。",
+   "focus": "2025-2026 年推进载天系列在边缘与云端推理、视频处理场景放量，借 IPO 补齐研发与产能。",
+   "products": [
+    "载天 VA10 加速卡",
+    "载天 VE1S",
+    "SG100 GPU",
+    "VS1000",
+    "南禺显卡"
+   ],
+   "metrics": [
+    {
+     "label": "估值",
+     "value": "超 105 亿元人民币（2026，上市辅导期）"
+    },
+    {
+     "label": "制程",
+     "value": "SG100 采用 7nm（2025）"
+    }
+   ],
+   "nodes": [
+    "ai-infer-asic"
+   ],
+   "sources": [
+    {
+     "title": "瀚博半导体官网：载天系列与南禺显卡",
+     "url": "https://www.vastaitech.com/",
+     "asOf": "2026-01"
+    },
+    {
+     "title": "国产 GPU 厂商瀚博启动 IPO 辅导、估值超 100 亿元",
+     "url": "https://cloud.tencent.com/developer/article/2641297",
+     "asOf": "2025-12"
+    }
+   ]
+  },
+  {
+   "id": "co-centec",
+   "name": "盛科通信",
+   "nameEn": "Centec Communications",
+   "ticker": "688702.SH",
+   "exchange": "SSE",
+   "hq": "中国 苏州",
+   "founded": "2005",
+   "website": "https://www.centec.com",
+   "role": "国产以太网交换芯片",
+   "strength": "国内领先的以太网交换芯片设计企业，产品覆盖接入到核心层，芯片收入占比超 83%；2025 年营收 11.51 亿元（+6.35%），归母净利亏损 1.50 亿元，高端 51.2T 产品处于追赶期。",
+   "focus": "2025-2026 年推进 800G/51.2T 高端交换芯片量产，在运营商与云厂国产化招标中替代博通、Marvell。",
+   "products": [
+    "TsingMa 系列交换芯片",
+    "GoldenGATE 系列",
+    "51.2T 交换芯片",
+    "SDN 方案"
+   ],
+   "metrics": [
+    {
+     "label": "2025 营收",
+     "value": "11.51 亿元，同比 +6.35%"
+    },
+    {
+     "label": "2025 归母净利",
+     "value": "-1.50 亿元"
+    },
+    {
+     "label": "芯片收入占比",
+     "value": "超 83%（2025）"
+    }
+   ],
+   "nodes": [
+    "ai-switch-asic"
+   ],
+   "sources": [
+    {
+     "title": "盛科通信 2025 年年度报告",
+     "url": "http://money.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?stockid=688702&id=12142346",
+     "asOf": "2026-04"
+    },
+    {
+     "title": "盛科通信官网",
+     "url": "https://www.centec.com/",
+     "asOf": "2026-01"
+    }
+   ]
+  },
+  {
+   "id": "co-yuanjie",
+   "name": "源杰科技",
+   "nameEn": "Yuanjie Semiconductor",
+   "ticker": "688498.SH",
+   "exchange": "SSE",
+   "hq": "中国 陕西 西安",
+   "founded": "2013",
+   "website": "https://www.yj-semitech.com",
+   "role": "国产光通信激光器芯片",
+   "strength": "从半导体晶体生长到芯片设计与生产的 IDM 厂商，覆盖 2.5G/10G PON、DFB/EML 与 CW 大功率激光器芯片；2025 年营收 6.01 亿元（+138.5%）、归母净利 1.91 亿元扭亏，数通高速光芯片放量。",
+   "focus": "2025-2026 年加速 100G/200G EML 与 CW 激光器芯片产能扩张，切入 800G/1.6T 光模块供应链，替代海外供给。",
+   "products": [
+    "2.5G/10G PON 芯片",
+    "DFB 激光器芯片",
+    "100G EML",
+    "CW 大功率激光器",
+    "硅光光源"
+   ],
+   "metrics": [
+    {
+     "label": "2025 营收",
+     "value": "6.01 亿元，同比 +138.5%"
+    },
+    {
+     "label": "2025 归母净利",
+     "value": "1.91 亿元，扭亏为盈"
+    }
+   ],
+   "nodes": [
+    "ai-optical-chip"
+   ],
+   "sources": [
+    {
+     "title": "源杰科技 2025 年报：营收 6.01 亿元、同比 +138.5%",
+     "url": "https://wap.eastmoney.com/a/202603243682880924.html",
+     "asOf": "2026-03"
+    },
+    {
+     "title": "源杰科技官网",
+     "url": "https://www.yj-semitech.com/",
+     "asOf": "2026-01"
+    }
+   ]
+  },
+  {
+   "id": "co-changguang-xin",
+   "name": "长光华芯",
+   "nameEn": "Everbright Photonics",
+   "ticker": "688048.SH",
+   "exchange": "SSE",
+   "hq": "中国 江苏 苏州",
+   "founded": "2012",
+   "website": "https://www.everbrightphotonics.com",
+   "role": "高功率与高速光通信激光芯片",
+   "strength": "专注高功率半导体激光器芯片与高速光通信激光芯片，同时布局激光雷达芯片；2025 年营收 4.77 亿元（+75.09%）、归母净利 2176 万元，光通信芯片占比 84.22%，实现扭亏。",
+   "focus": "2025-2026 年加速高速光通信激光芯片（DFB/EML）在数通与硅光领域放量，并扩产高功率激光芯片。",
+   "products": [
+    "高功率激光器芯片",
+    "高速 DFB/EML 芯片",
+    "VCSEL",
+    "激光雷达芯片",
+    "光模块器件"
+   ],
+   "metrics": [
+    {
+     "label": "2025 营收",
+     "value": "4.77 亿元，同比 +75.09%"
+    },
+    {
+     "label": "2025 归母净利",
+     "value": "2176.41 万元，扭亏"
+    },
+    {
+     "label": "光通信芯片占比",
+     "value": "84.22%（2025）"
+    }
+   ],
+   "nodes": [
+    "ai-optical-chip"
+   ],
+   "sources": [
+    {
+     "title": "长光华芯 2025 年营收增长 75%、净利润扭亏",
+     "url": "https://wap.eastmoney.com/a/202604183709736962.html",
+     "asOf": "2026-04"
+    },
+    {
+     "title": "长光华芯官网",
+     "url": "https://www.everbrightphotonics.com/",
+     "asOf": "2026-01"
+    }
+   ]
+  },
+  {
+   "id": "co-wus",
+   "name": "沪电股份",
+   "nameEn": "WUS Printed Circuit",
+   "ticker": "002463.SZ",
+   "exchange": "SZSE",
+   "hq": "中国 江苏 昆山",
+   "founded": "1992",
+   "website": "https://www.wustec.com",
+   "role": "AI 服务器与交换机 PCB 龙头",
+   "strength": "专注中高端印制电路板，通信设备与数据中心板为增长引擎；2025 年营收 189.45 亿元（+42.00%）、归母净利 38.22 亿元（+47.74%），AI 交换机与服务器 PCB 翻倍增长。",
+   "focus": "2025-2026 年推进 800G/1.6T 交换机与 AI 服务器高多层板扩产，切入海外云厂与 NVIDIA 供应链。",
+   "products": [
+    "AI 服务器主板 PCB",
+    "800G/1.6T 交换机 PCB",
+    "企业通讯 PCB",
+    "汽车电子 PCB"
+   ],
+   "metrics": [
+    {
+     "label": "2025 营收",
+     "value": "189.45 亿元，同比 +42.00%"
+    },
+    {
+     "label": "2025 归母净利",
+     "value": "38.22 亿元，同比 +47.74%"
+    },
+    {
+     "label": "PCB 业务收入",
+     "value": "181.43 亿元（2025）"
+    }
+   ],
+   "nodes": [
+    "ai-pcb-ccl"
+   ],
+   "sources": [
+    {
+     "title": "沪电股份 2025 年营收 189.45 亿元、净利 +47.74%",
+     "url": "https://wallstreetcn.com/articles/3768270",
+     "asOf": "2026-03"
+    },
+    {
+     "title": "沪电股份 2025 年年度报告",
+     "url": "https://money.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?stockid=002463&id=12014866",
+     "asOf": "2026-03"
+    }
+   ]
+  },
+  {
+   "id": "co-shennan",
+   "name": "深南电路",
+   "nameEn": "Shennan Circuits",
+   "ticker": "002916.SZ",
+   "exchange": "SZSE",
+   "hq": "中国 广东 深圳",
+   "founded": "1984",
+   "website": "https://www.scc.com.cn",
+   "role": "PCB/载板/封装基板综合龙头",
+   "strength": "国内 PCB 与封装基板综合龙头，覆盖高速通信板、数据中心板、IC 载板与电子装联；2025 年营收 236.47 亿元（+32.05%）、归母净利 32.76 亿元（+74.47%），AI 服务器与交换机板高速增长。",
+   "focus": "2025-2026 年扩产高速多层 PCB 与 FCBGA 载板，承接 AI 服务器、交换机与存储封装需求。",
+   "products": [
+    "高速通信 PCB",
+    "数据中心服务器板",
+    "封装基板",
+    "电子装联"
+   ],
+   "metrics": [
+    {
+     "label": "2025 营收",
+     "value": "236.47 亿元，同比 +32.05%"
+    },
+    {
+     "label": "2025 归母净利",
+     "value": "32.76 亿元，同比 +74.47%"
+    }
+   ],
+   "nodes": [
+    "ai-pcb-ccl"
+   ],
+   "sources": [
+    {
+     "title": "深南电路 2025 年年度报告",
+     "url": "https://money.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?stockid=002916&id=11992852",
+     "asOf": "2026-03"
+    },
+    {
+     "title": "深南电路官网",
+     "url": "https://www.scc.com.cn/",
+     "asOf": "2026-01"
+    }
+   ]
+  },
+  {
+   "id": "co-shengyi",
+   "name": "生益科技",
+   "nameEn": "Shengyi Technology",
+   "ticker": "600183.SH",
+   "exchange": "SSE",
+   "hq": "中国 广东 东莞",
+   "founded": "1985",
+   "website": "https://www.syst.com.cn",
+   "role": "全球覆铜板（CCL）龙头",
+   "strength": "全球电子电路基材核心供应商，覆铜板产量居全球前列，高速高频 M6/M8 级材料切入 AI 服务器与交换机；2025 年营收 284.31 亿元（+39.45%）、归母净利 33.34 亿元（+91.75%），并加码 52 亿元高性能覆铜板投资。",
+   "focus": "2025-2026 年扩产高速覆铜板与低损耗材料，满足 800G/1.6T 交换机与 AI 服务器需求，推进 M9 等新一代产品验证。",
+   "products": [
+    "高速覆铜板 M6/M8",
+    "高频覆铜板",
+    "半固化片",
+    "粘结片",
+    "高速铜箔基材"
+   ],
+   "metrics": [
+    {
+     "label": "2025 营收",
+     "value": "284.31 亿元，同比 +39.45%"
+    },
+    {
+     "label": "2025 归母净利",
+     "value": "33.34 亿元，同比 +91.75%"
+    },
+    {
+     "label": "资本开支",
+     "value": "52 亿元加码高性能覆铜板（2026）"
+    }
+   ],
+   "nodes": [
+    "ai-pcb-ccl"
+   ],
+   "sources": [
+    {
+     "title": "生益科技 2025 年营收 284.31 亿元、净利 +91.75%",
+     "url": "https://www.stcn.com/article/detail/3809201.html",
+     "asOf": "2026-04"
+    },
+    {
+     "title": "生益科技官网",
+     "url": "https://www.syst.com.cn/",
+     "asOf": "2026-01"
+    }
+   ]
+  },
+  {
+   "id": "co-elite-material",
+   "name": "台光电（台光电子）",
+   "nameEn": "Elite Material",
+   "ticker": "2383.TW",
+   "exchange": "TWSE",
+   "hq": "中国台湾 桃园",
+   "founded": "1992",
+   "website": "https://www.emctw.com",
+   "role": "高速覆铜板（CCL）龙头",
+   "strength": "全球高速覆铜板与环保基板龙头，M8 等低损耗材料深度绑定 NVIDIA GB200/GB300 与 800G 交换机；2026 年 11 月合并营收 265.12 亿新台币（+226.1%），前 11 月累计 1922.12 亿新台币（+124.7%）。",
+   "focus": "2025-2026 年大幅扩产高速低损耗覆铜板以应对 AI 服务器与交换机需求，M9 材料送样验证。",
+   "products": [
+    "高速覆铜板 M8/M9",
+    "无卤素基板",
+    "FR-4 基板",
+    "半固化片",
+    "AI 服务器专用 CCL"
+   ],
+   "metrics": [
+    {
+     "label": "2026 年 11 月营收",
+     "value": "265.12 亿新台币，同比 +226.1%"
+    },
+    {
+     "label": "2026 年 1-11 月营收",
+     "value": "1922.12 亿新台币，同比 +124.7%"
+    },
+    {
+     "label": "2025Q3 营收",
+     "value": "608.9 亿新台币，同比 +142%（E）"
+    }
+   ],
+   "nodes": [
+    "ai-pcb-ccl"
+   ],
+   "sources": [
+    {
+     "title": "台光电 2026 年 11 月合并营收 265.12 亿新台币",
+     "url": "https://news.cnyes.com/news/id/6681057",
+     "asOf": "2026-12"
+    },
+    {
+     "title": "台光电子：成立沿革与高速基板",
+     "url": "https://www.emctw.com/zh-TW/about_milestone/index",
+     "asOf": "2026-01"
+    }
+   ]
+  },
+  {
+   "id": "co-kingboard",
+   "name": "建滔积层板",
+   "nameEn": "Kingboard Laminates",
+   "ticker": "1888.HK",
+   "exchange": "HKEX",
+   "hq": "中国香港",
+   "founded": "1988",
+   "website": "https://www.kblaminates.com",
+   "role": "全球覆铜板产能龙头",
+   "strength": "全球规模领先的覆铜板与上游铜箔、玻纤布、环氧树脂一体化厂商，2025 年收入 204 亿港元（+10.0%），持有人应占溢利 24.42 亿港元（+84.16%），受益 AI 服务器高端覆铜板涨价与需求回暖。",
+   "focus": "2025-2026 年提升高速低损耗覆铜板占比并推进上游铜箔/玻纤布产能扩张，承接 AI 服务器与交换机材料需求。",
+   "products": [
+    "覆铜板",
+    "高速低损耗 CCL",
+    "铜箔",
+    "玻纤布",
+    "环氧树脂"
+   ],
+   "metrics": [
+    {
+     "label": "2025 收入",
+     "value": "204 亿港元，同比 +10.0%"
+    },
+    {
+     "label": "2025 持有人应占溢利",
+     "value": "24.42 亿港元，同比 +84.16%"
+    }
+   ],
+   "nodes": [
+    "ai-pcb-ccl"
+   ],
+   "sources": [
+    {
+     "title": "建滔积层板 2025 年报：收入 204 亿港元",
+     "url": "https://www.moomoo.com/hans/news/notice/307002979/kb-laminates-annual-report-2025",
+     "asOf": "2026-03"
+    },
+    {
+     "title": "建滔积层板 2025 年度溢利同比增长 84.16%",
+     "url": "https://finance.sina.com.cn/stock/hkstock/marketalerts/2026-03-17/doc-inhrhavu5450651.shtml",
+     "asOf": "2026-03"
+    }
+   ]
+  },
+  {
+   "id": "co-panasonic",
+   "name": "松下",
+   "nameEn": "Panasonic",
+   "ticker": "6752.T",
+   "exchange": "TSE",
+   "hq": "日本 大阪",
+   "founded": "1918",
+   "website": "https://www.panasonic.com",
+   "role": "高速覆铜板与电子材料",
+   "strength": "旗下松下电工以 MEGTRON 系列高速低损耗覆铜板占据 AI 服务器与通信设备高端市场，同时提供电子元器件与电池；集团提出面向 AI 基础设施的元器件与材料事业 2028 年度营收目标约 1.4 万亿日元。",
+   "focus": "2025-2026 年扩产 MEGTRON 高速覆铜板并推进 AI 服务器/交换机用低损耗材料，强化 800G 以上高速互连材料供应。",
+   "products": [
+    "MEGTRON 高速覆铜板",
+    "MEGTRON 6/7/8",
+    "电子元器件",
+    "贴片材料",
+    "电池"
+   ],
+   "metrics": [
+    {
+     "label": "AI 基础设施材料目标",
+     "value": "2028 年度约 1.4 万亿日元（E）"
+    },
+    {
+     "label": "旗舰产品",
+     "value": "MEGTRON 系列高速低损耗 CCL"
+    }
+   ],
+   "nodes": [
+    "ai-pcb-ccl"
+   ],
+   "sources": [
+    {
+     "title": "松下集团：面向 AI 基础设施的元器件与材料事业",
+     "url": "https://www.panasonic.cn/about/group-strategy/business-segments/",
+     "asOf": "2026-03"
+    },
+    {
+     "title": "Panasonic 官网",
+     "url": "https://www.panasonic.com/",
+     "asOf": "2026-01"
+    }
+   ]
+  },
+  {
+   "id": "co-oult",
+   "name": "欧陆通",
+   "nameEn": "Honor Electronic",
+   "ticker": "300870.SZ",
+   "exchange": "SZSE",
+   "hq": "中国 广东 深圳",
+   "founded": "1996",
+   "website": "https://www.honor-cn.com",
+   "role": "服务器电源与适配器",
+   "strength": "国内领先的电源适配器与服务器电源厂商，产品覆盖 800-3600W 风冷 CRPS 与高功率数据中心电源；2025 年数据中心电源业务营收 20.15 亿元（+38.15%）首次成为第一大业务，高功率数据中心电源 12.99 亿元（+66.52%）。",
+   "focus": "2025-2026 年扩大高功率服务器电源与 HVDC 电源模块产能，切入北美云厂与 NVIDIA 机柜供电供应链。",
+   "products": [
+    "服务器电源 CRPS",
+    "高功率数据中心电源",
+    "电源适配器",
+    "HVDC 电源模块",
+    "网安电源"
+   ],
+   "metrics": [
+    {
+     "label": "2025 数据中心电源营收",
+     "value": "20.15 亿元，同比 +38.15%"
+    },
+    {
+     "label": "2025 高功率数据中心电源",
+     "value": "12.99 亿元，同比 +66.52%"
+    },
+    {
+     "label": "电源适配器营收",
+     "value": "17.80 亿元（2025）"
+    }
+   ],
+   "nodes": [
+    "ai-hvdc"
+   ],
+   "sources": [
+    {
+     "title": "欧陆通 2025 年报：高功率数据中心电源营收增长显著",
+     "url": "https://www.cnstock.com/commonDetail/688974",
+     "asOf": "2026-04"
+    },
+    {
+     "title": "欧陆通 2025 年报及 2026 一季报",
+     "url": "https://www.honor-cn.com/about-news-company/60",
+     "asOf": "2026-04"
+    }
+   ]
+  },
+  {
+   "id": "co-kstar",
+   "name": "科士达",
+   "nameEn": "KSTAR",
+   "ticker": "002518.SZ",
+   "exchange": "SZSE",
+   "hq": "中国 广东 深圳",
+   "founded": "1993",
+   "website": "https://kstar.com.cn",
+   "role": "UPS 与数据中心基础设施",
+   "strength": "深耕智慧能源三十年，覆盖 UPS、数据中心配电、光储充产品，拥有 2 大研发基地与 7 大生产基地；2025 年营收 52.70 亿元，数据中心业务 29.55 亿元（+13.76%），新能源光储充 20.69 亿元（+52.01%）。",
+   "focus": "2025-2026 年推进 UPS/HVDC、模块化数据中心与海外市场扩张，受益 AI 数据中心备电与配电需求增长。",
+   "products": [
+    "UPS",
+    "HVDC 电源",
+    "数据中心配电",
+    "微模块数据中心",
+    "光储充产品"
+   ],
+   "metrics": [
+    {
+     "label": "2025 营收",
+     "value": "52.70 亿元"
+    },
+    {
+     "label": "2025 数据中心业务",
+     "value": "29.55 亿元，同比 +13.76%"
+    },
+    {
+     "label": "2025 光储充业务",
+     "value": "20.69 亿元，同比 +52.01%"
+    }
+   ],
+   "nodes": [
+    "ai-ups"
+   ],
+   "sources": [
+    {
+     "title": "科士达 2025 年年度报告",
+     "url": "https://money.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?stockid=002518&id=12204290",
+     "asOf": "2026-04"
+    },
+    {
+     "title": "科士达官网",
+     "url": "https://kstar.com.cn/",
+     "asOf": "2026-01"
+    }
+   ]
+  },
+  {
+   "id": "co-cummins",
+   "name": "康明斯",
+   "nameEn": "Cummins",
+   "ticker": "CMI",
+   "exchange": "NYSE",
+   "hq": "美国 印第安纳州 哥伦布",
+   "founded": "1919",
+   "website": "https://www.cummins.com",
+   "role": "柴油发电机组与数据中心备电",
+   "strength": "全球动力系统龙头，数据中心用柴油发电机组与备用电源需求随 AI 建设高增，抵消卡车市场疲软；2025 年全年营收约 337 亿美元（-1%），净利润约 28.4 亿美元，发电业务成为增长引擎。",
+   "focus": "2025-2026 年扩大数据中心柴发机组与备用电源产能，推进天然气与低碳备电方案，应对 AI 数据中心交付周期。",
+   "products": [
+    "数据中心柴发机组",
+    "备用电源系统",
+    "天然气发电机组",
+    "发动机与零部件"
+   ],
+   "metrics": [
+    {
+     "label": "2025 全年营收",
+     "value": "约 337 亿美元，同比 -1%"
+    },
+    {
+     "label": "2025 净利润",
+     "value": "约 28.4 亿美元"
+    }
+   ],
+   "nodes": [
+    "ai-ups"
+   ],
+   "sources": [
+    {
+     "title": "Cummins 2025Q4 及全年业绩",
+     "url": "https://investor.cummins.com/news/detail/689/cummins-reports-strong-fourth-quarter-and-full-year-2025",
+     "asOf": "2026-02"
+    },
+    {
+     "title": "Cummins 2025 年业绩新闻稿",
+     "url": "https://www.cummins.com/en-na/news/releases/2026/02/05/cummins-reports-strong-fourth-quarter-and-full-year-2025-results-records",
+     "asOf": "2026-02"
+    }
+   ]
+  },
+  {
+   "id": "co-caterpillar",
+   "name": "卡特彼勒",
+   "nameEn": "Caterpillar",
+   "ticker": "CAT",
+   "exchange": "NYSE",
+   "hq": "美国 得克萨斯州 欧文",
+   "founded": "1925",
+   "website": "https://www.caterpillar.com",
+   "role": "数据中心柴发与燃气发电机组",
+   "strength": "全球工程机械与动力龙头，数据中心主供/备用柴油与天然气发电机组订单爆发；2025 年全年销售收入 676 亿美元（+4%），2026Q3 动力与能源板块销售额 87.84 亿美元（+18%），并与 AIP 签署 2GW 快速响应燃气机组订单。",
+   "focus": "2025-2026 年扩产数据中心用大功率发电机组，承接 AI 数据中心 2GW 级燃气发电项目，交付排期至 2027 年。",
+   "products": [
+    "柴油发电机组",
+    "天然气发电机组",
+    "数据中心备电方案",
+    "电力与能源系统"
+   ],
+   "metrics": [
+    {
+     "label": "2025 全年销售收入",
+     "value": "676 亿美元，同比 +4%"
+    },
+    {
+     "label": "2026Q3 动力与能源销售额",
+     "value": "87.84 亿美元，同比 +18%"
+    },
+    {
+     "label": "AIP 燃气机组订单",
+     "value": "2GW（2026-2027 交付）"
+    }
+   ],
+   "nodes": [
+    "ai-ups"
+   ],
+   "sources": [
+    {
+     "title": "Caterpillar 2025Q4 及全年业绩",
+     "url": "https://investors.caterpillar.com/news/news-details/2026/Caterpillar-Reports-Fourth-Quarter-and-Full-Year-2025-Results/default.aspx",
+     "asOf": "2026-02"
+    },
+    {
+     "title": "AIP 与卡特彼勒签署 2GW 燃气发电机组协议",
+     "url": "https://www.caterpillar.com/zh/news/corporate-press-releases/h/american-intelligence-and-power-alliance.html",
+     "asOf": "2026-06"
+    }
+   ]
+  },
+  {
+   "id": "co-3m",
+   "name": "3M",
+   "nameEn": "3M",
+   "ticker": "MMM",
+   "exchange": "NYSE",
+   "hq": "美国 明尼苏达州 圣保罗",
+   "founded": "1902",
+   "website": "https://www.3m.com",
+   "role": "氟化液（PFAS）与热管理材料",
+   "strength": "曾以 Novec 氟化液主导浸没式液冷介质市场，2022 年宣布 2025 年底前全面退出 PFAS 制造（相关年净销售约 13 亿美元），为全球数据中心两相浸没冷却供给带来缺口，同时提供导热与绝缘材料。",
+   "focus": "2025 年完成 PFAS 业务退出并聚焦电子、汽车与工业材料，冷却液客户转向科慕与国产替代厂商。",
+   "products": [
+    "Novec 氟化液（已退出）",
+    "两相浸没冷却液",
+    "导热材料",
+    "电子胶带与绝缘材料"
+   ],
+   "metrics": [
+    {
+     "label": "退出 PFAS 时间",
+     "value": "2025 年底前全面退出（2022-12 宣布）"
+    },
+    {
+     "label": "退出业务规模",
+     "value": "PFAS 年净销售约 13 亿美元"
+    },
+    {
+     "label": "2025 全年销售",
+     "value": "249 亿美元，同比 +1.5%"
+    }
+   ],
+   "nodes": [
+    "ai-coolant"
+   ],
+   "sources": [
+    {
+     "title": "3M 宣布 2025 年底前退出 PFAS 制造",
+     "url": "https://news.3m.com/2022-12-20-3M-to-Exit-PFAS-Manufacturing-by-the-End-of-2025",
+     "asOf": "2022-12"
+    },
+    {
+     "title": "3M 2025Q4 及全年业绩",
+     "url": "https://investors.3m.com/news-events/press-releases/detail/1914/3m-reports-fourth-quarter-and-full-year-2025-results",
+     "asOf": "2026-01"
+    }
+   ]
+  },
+  {
+   "id": "co-chemours",
+   "name": "科慕",
+   "nameEn": "Chemours",
+   "ticker": "CC",
+   "exchange": "NYSE",
+   "hq": "美国 特拉华州 威尔明顿",
+   "founded": "2015",
+   "website": "https://www.chemours.com",
+   "role": "两相浸没冷却液与含氟材料",
+   "strength": "杜邦分拆的钛白粉与含氟化学品公司，Opteon 2P50 两相浸没冷却液 GWP 仅 10（AR6），与 NTT DATA 等合作推进数据中心液冷；2025 年净销售 58.08 亿美元基本持平，热管理与专业解决方案（TSS）业务增长。",
+   "focus": "2025-2026 年扩大 Opteon 2P50 产能并推进两相冷却在 AI 数据中心商用，承接 3M 退出后的氟化液供给缺口。",
+   "products": [
+    "Opteon 2P50 两相冷却液",
+    "Opteon 两相浸没液",
+    "制冷剂",
+    "含氟聚合物",
+    "钛白粉"
+   ],
+   "metrics": [
+    {
+     "label": "2025 净销售",
+     "value": "58.08 亿美元，同比基本持平"
+    },
+    {
+     "label": "Opteon 2P50 GWP",
+     "value": "10（AR6）"
+    }
+   ],
+   "nodes": [
+    "ai-coolant"
+   ],
+   "sources": [
+    {
+     "title": "Chemours 2025Q4 及全年业绩",
+     "url": "https://investors.chemours.com/news-releases/news-release-details/chemours-company-reports-fourth-quarter-and-full-year-2025",
+     "asOf": "2026-02"
+    },
+    {
+     "title": "Chemours 推出两相浸没冷却液 Opteon 2P50",
+     "url": "https://www.chemours.com/en/news-media-center/all-news/press-releases/2023/chemours-announces-development-of-new-specialty-fluid-for-two-phase-immersion-cooling-opteon-2p50",
+     "asOf": "2023-05"
+    }
+   ]
+  },
+  {
+   "id": "co-capchem",
+   "name": "新宙邦",
+   "nameEn": "Capchem",
+   "ticker": "300037.SZ",
+   "exchange": "SZSE",
+   "hq": "中国 广东 深圳",
+   "founded": "2002",
+   "website": "https://www.capchem.com",
+   "role": "电子化学品与含氟冷却液",
+   "strength": "国内电子化学品龙头，业务覆盖电池化学品、有机氟化学品与电容器化学品，含氟冷却液可用于数据中心浸没式冷却与半导体冷却；2025 年营收 96.39 亿元（+22.84%）、归母净利 10.97 亿元（+16.48%）。",
+   "focus": "2025-2026 年推进数据中心浸没式含氟冷却液与半导体冷却液放量，借 3M 退出 PFAS 填补国产替代空间。",
+   "products": [
+    "含氟冷却液",
+    "数据中心浸没冷却液",
+    "半导体冷却液",
+    "电池电解液",
+    "有机氟化学品"
+   ],
+   "metrics": [
+    {
+     "label": "2025 营收",
+     "value": "96.39 亿元，同比 +22.84%"
+    },
+    {
+     "label": "2025 归母净利",
+     "value": "10.97 亿元，同比 +16.48%"
+    }
+   ],
+   "nodes": [
+    "ai-coolant"
+   ],
+   "sources": [
+    {
+     "title": "新宙邦：半导体与数据中心含氟冷却液",
+     "url": "https://www.capchem.com/Products_1/32.html",
+     "asOf": "2026-01"
+    },
+    {
+     "title": "新宙邦 2025 年报：营收 96.39 亿元、净利 +16.48%",
+     "url": "https://finance.ifeng.com/c/8rr79SWLXpc",
+     "asOf": "2026-04"
+    }
+   ]
+  },
+  {
+   "id": "co-juhua",
+   "name": "巨化股份",
+   "nameEn": "Juhua",
+   "ticker": "600160.SH",
+   "exchange": "SSE",
+   "hq": "中国 浙江 衢州",
+   "founded": "1998",
+   "website": "http://www.jhgf.com.cn",
+   "role": "氟化工与含氟冷却液",
+   "strength": "国内氟化工龙头，制冷剂与含氟材料一体化，布局数据中心浸没式冷却液与含氟精细化学品；2025 年营收 269.91 亿元（+10.33%）、归母净利 37.83 亿元（+94.29%），受益制冷剂高景气与含氟新材料放量。",
+   "focus": "2025-2026 年推进数据中心冷却液等含氟新材料放量，依托制冷剂高盈利扩产含氟聚合物与精细化学品。",
+   "products": [
+    "含氟冷却液",
+    "制冷剂",
+    "含氟聚合物",
+    "电子化学品",
+    "氯碱化工"
+   ],
+   "metrics": [
+    {
+     "label": "2025 营收",
+     "value": "269.91 亿元，同比 +10.33%"
+    },
+    {
+     "label": "2025 归母净利",
+     "value": "37.83 亿元，同比 +94.29%"
+    }
+   ],
+   "nodes": [
+    "ai-coolant"
+   ],
+   "sources": [
+    {
+     "title": "巨化股份 2025 年净利润同比增长 94.29%",
+     "url": "https://wap.eastmoney.com/a/202604223714235628.html",
+     "asOf": "2026-04"
+    },
+    {
+     "title": "巨化股份 2025 年年度报告",
+     "url": "https://money.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?stockid=600160&id=12143333",
+     "asOf": "2026-04"
+    }
+   ]
+  },
+  {
+   "id": "co-yonghe",
+   "name": "永和股份",
+   "nameEn": "Yonghe",
+   "ticker": "605020.SH",
+   "exchange": "SSE",
+   "hq": "中国 浙江 衢州",
+   "founded": "1998",
+   "website": "https://www.qhyh.com",
+   "role": "氟化工与制冷剂/含氟材料",
+   "strength": "浙江衢州氟化工企业，以冰龙制冷剂起家，覆盖氟碳化学品、含氟聚合物与含氟精细化学品；2025 年归母净利 5.62 亿元，受益制冷剂配额高景气，并布局含氟冷却液等数据中心材料。",
+   "focus": "2025-2026 年推进制冷剂配额红利与含氟聚合物扩产，探索含氟冷却液在数据中心液冷场景的应用。",
+   "products": [
+    "冰龙制冷剂",
+    "含氟聚合物",
+    "含氟精细化学品",
+    "含氟冷却液"
+   ],
+   "metrics": [
+    {
+     "label": "2025 归母净利",
+     "value": "5.62 亿元"
+    },
+    {
+     "label": "2025 合并净利润",
+     "value": "5.62 亿元"
+    }
+   ],
+   "nodes": [
+    "ai-coolant"
+   ],
+   "sources": [
+    {
+     "title": "永和股份 2025 年年度报告",
+     "url": "https://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?stockid=605020&id=12059350",
+     "asOf": "2026-04"
+    },
+    {
+     "title": "永和股份官网",
+     "url": "https://www.qhyh.com/",
+     "asOf": "2026-01"
+    }
+   ]
+  },
+  {
+   "id": "co-zhongshi",
+   "name": "中石科技",
+   "nameEn": "Jones Tech",
+   "ticker": "300684.SZ",
+   "exchange": "SZSE",
+   "hq": "中国 北京",
+   "founded": "1997",
+   "website": "https://www.jones-corp.com",
+   "role": "导热材料与电磁屏蔽",
+   "strength": "国内导热材料与 EMI 屏蔽材料领先厂商，产品覆盖导热垫片、导热凝胶、石墨散热片与热管 VC，切入 AI 服务器、光模块与汽车电子；2025 年营收 18.35 亿元（+17.14%）、归母净利 3.39 亿元（+68.12%），毛利率 36.22%。",
+   "focus": "2025-2026 年扩大导热界面材料与 VC 均热板在 AI 服务器、光模块与交换机领域的应用，泰国基地达产推动外销增长。",
+   "products": [
+    "导热垫片",
+    "导热凝胶",
+    "石墨散热片",
+    "VC 均热板",
+    "EMI 屏蔽材料"
+   ],
+   "metrics": [
+    {
+     "label": "2025 营收",
+     "value": "18.35 亿元，同比 +17.14%"
+    },
+    {
+     "label": "2025 归母净利",
+     "value": "3.39 亿元，同比 +68.12%"
+    },
+    {
+     "label": "2025 毛利率",
+     "value": "36.22%，同比 +5.99pct"
+    }
+   ],
+   "nodes": [
+    "ai-thermal"
+   ],
+   "sources": [
+    {
+     "title": "中石科技 2025 年归母净利 3.39 亿元、同比 +68.12%",
+     "url": "https://news.qq.com/rain/a/20260429A05DYU00",
+     "asOf": "2026-04"
+    },
+    {
+     "title": "中石科技 2025 年报：外销收入首超内销",
+     "url": "https://cj.sina.cn/articles/view/5617041192/14ecd3f2802001m8v8",
+     "asOf": "2026-04"
+    }
+   ]
+  },
+  {
+   "id": "co-frd",
+   "name": "飞荣达",
+   "nameEn": "FRD",
+   "ticker": "300602.SZ",
+   "exchange": "SZSE",
+   "hq": "中国 广东 深圳",
+   "founded": "1993",
+   "website": "https://www.frd.cn",
+   "role": "电磁屏蔽与导热材料/器件",
+   "strength": "1993 年创立于深圳，主营电磁屏蔽材料、导热材料与器件，产品用于 AI 服务器、通信设备、消费电子与新能源汽车；2025 年营收 65.27 亿元（+24.74%）、归母净利 3.65 亿元（+59.97%）。",
+   "focus": "2025-2026 年推进导热材料与液冷部件（冷板、VC 均热板）在 AI 服务器与通信客户放量，扩产深圳与华东基地。",
+   "products": [
+    "导热垫片",
+    "导热凝胶",
+    "电磁屏蔽材料",
+    "VC 均热板",
+    "液冷散热模组"
+   ],
+   "metrics": [
+    {
+     "label": "2025 营收",
+     "value": "65.27 亿元，同比 +24.74%"
+    },
+    {
+     "label": "2025 归母净利",
+     "value": "3.65 亿元，同比 +59.97%"
+    }
+   ],
+   "nodes": [
+    "ai-thermal"
+   ],
+   "sources": [
+    {
+     "title": "飞荣达 2025 年营收 65.27 亿元、净利 +59.97%",
+     "url": "https://wap.eastmoney.com/a/202604283722963677.html",
+     "asOf": "2026-04"
+    },
+    {
+     "title": "飞荣达官网",
+     "url": "https://www.frd.cn/",
+     "asOf": "2026-01"
+    }
+   ]
+  },
+  {
+   "id": "co-siquan",
+   "name": "思泉新材",
+   "nameEn": "Siquan New Materials",
+   "ticker": "301489.SZ",
+   "exchange": "SZSE",
+   "hq": "中国 广东 东莞",
+   "founded": "2011",
+   "website": "https://www.siquan.com",
+   "role": "石墨散热膜/片与热界面材料",
+   "strength": "主营人工合成石墨散热膜/片、热界面材料（TIM）、VC 均热板与液冷/风冷散热模组，客户覆盖消费电子与 AI 服务器；2025 年营收 9.28 亿元（+41.45%）、归母净利 6025.99 万元（+14.88%）。",
+   "focus": "2025-2026 年扩产石墨散热膜、TIM 与 VC 均热板，拓展 AI 服务器、光模块与新能源热管理客户。",
+   "products": [
+    "合成石墨散热膜",
+    "石墨散热片",
+    "热界面材料 TIM",
+    "VC 均热板",
+    "液冷/风冷散热模组"
+   ],
+   "metrics": [
+    {
+     "label": "2025 营收",
+     "value": "9.28 亿元，同比 +41.45%"
+    },
+    {
+     "label": "2025 归母净利",
+     "value": "6025.99 万元，同比 +14.88%"
+    }
+   ],
+   "nodes": [
+    "ai-thermal"
+   ],
+   "sources": [
+    {
+     "title": "思泉新材 2025 年营收 9.28 亿元、增 41.45%",
+     "url": "https://news.qq.com/rain/a/20260428A064GB00",
+     "asOf": "2026-04"
+    },
+    {
+     "title": "思泉新材公司资料",
+     "url": "https://basic.10jqka.com.cn/301489/company.html",
+     "asOf": "2026-01"
+    }
+   ]
+  },
+  {
+   "id": "co-laird",
+   "name": "莱尔德",
+   "nameEn": "Laird / Tark Thermal Solutions",
+   "ticker": "未上市",
+   "exchange": "—",
+   "hq": "美国 北卡罗来纳州",
+   "founded": "1959",
+   "website": "https://www.laird.com",
+   "role": "导热界面材料与热管理系统",
+   "strength": "全球导热界面材料与热管理方案供应商，产品覆盖导热垫片、导热凝胶、相变材料与热电温控；热管理业务已更名 Tark Thermal Solutions（原 Laird Thermal Systems），在数据中心、光模块与工业热管理布局深厚。",
+   "focus": "2025-2026 年以 Tark 品牌拓展 AI 服务器与光模块的热管理方案，推进导热材料与主动温控产品组合升级。",
+   "products": [
+    "导热垫片",
+    "导热凝胶",
+    "相变材料",
+    "热电温控器",
+    "热管理模组"
+   ],
+   "metrics": [
+    {
+     "label": "品牌更名",
+     "value": "Tark Thermal Solutions（原 Laird Thermal Systems，2025）"
+    },
+    {
+     "label": "成立时间",
+     "value": "热管理业务可追溯至 1959 年"
+    }
+   ],
+   "nodes": [
+    "ai-thermal"
+   ],
+   "sources": [
+    {
+     "title": "Laird：导热界面材料与电磁屏蔽",
+     "url": "https://www.laird.com/",
+     "asOf": "2026-01"
+    },
+    {
+     "title": "Tark Thermal Solutions（原 Laird Thermal Systems）",
+     "url": "https://tark-solutions.com/",
+     "asOf": "2026-01"
+    }
+   ]
+  },
+  {
+   "id": "co-shin-etsu",
+   "name": "信越化学",
+   "nameEn": "Shin-Etsu Chemical",
+   "ticker": "4063.T",
+   "exchange": "TSE",
+   "hq": "日本 东京",
+   "founded": "1926",
+   "website": "https://www.shinetsu.co.jp",
+   "role": "半导体材料与有机硅/导热材料龙头",
+   "strength": "全球最大半导体硅片供应商（份额 30% 以上），在有机硅、导热硅脂与散热材料领域占据领先地位；FY2025 合并净销售额约 2.57 万亿日元，电子材料与有机硅为数据中心热管理提供关键导热界面材料。",
+   "focus": "2025-2026 年扩产半导体硅片与先进封装材料，同时推进有机硅导热材料在 AI 服务器与功率器件中的应用。",
+   "products": [
+    "12 英寸硅片",
+    "EUV/ArF 光刻胶",
+    "导热硅脂",
+    "有机硅",
+    "导热灌封胶"
+   ],
+   "metrics": [
+    {
+     "label": "全球硅片份额",
+     "value": "约 30%+（2025E）"
+    },
+    {
+     "label": "FY2025 净销售",
+     "value": "约 2.57 万亿日元（E）"
+    }
+   ],
+   "nodes": [
+    "ai-thermal"
+   ],
+   "sources": [
+    {
+     "title": "Shin-Etsu Chemical 官网",
+     "url": "https://www.shinetsu.co.jp/en/",
+     "asOf": "2026-01"
+    },
+    {
+     "title": "GEP：全球半导体硅片行业格局",
+     "url": "https://www.gep.com/mind/blog/outlook-for-the-global-semiconductor-silicon-wafer-industry",
+     "asOf": "2025-12"
+    }
+   ]
+  },
+  {
+   "id": "co-equinix",
+   "name": "Equinix",
+   "nameEn": "Equinix",
+   "ticker": "EQIX",
+   "exchange": "NASDAQ",
+   "hq": "美国 加州 雷德伍德城",
+   "founded": "1998",
+   "website": "https://www.equinix.com",
+   "role": "全球数据中心与互联托管龙头",
+   "strength": "全球最大数据中心与互联托管运营商之一，运营 260+ 个 IBX 数据中心，2025 年营收约 92.2 亿美元（+5.4%），2026 年指引 101.2-102.2 亿美元（+10-11%）；以互连生态和 xScale 超大规模园区承接 AI 需求。",
+   "focus": "2025-2026 年加速 xScale 与新建 AIDC 园区，扩大液冷与高功率机柜供给，承接主权 AI 与云厂部署需求。",
+   "products": [
+    "IBX 数据中心",
+    "xScale 超大规模园区",
+    "Equinix Fabric 互联",
+    "托管与互联服务",
+    "液冷机柜"
+   ],
+   "metrics": [
+    {
+     "label": "2025 全年营收",
+     "value": "约 92.2 亿美元，同比 +5.4%"
+    },
+    {
+     "label": "2026 营收指引",
+     "value": "101.2-102.2 亿美元，同比约 +10-11%（E）"
+    },
+    {
+     "label": "2025 年化总订单",
+     "value": "约 16 亿美元，同比 +27%"
+    }
+   ],
+   "nodes": [
+    "ai-idc"
+   ],
+   "sources": [
+    {
+     "title": "Equinix 2026 年展望及 2025 年业绩",
+     "url": "https://investor.equinix.com/news-events/press-releases/detail/1096/equinix-provides-robust-2026-outlook-driven-by-strong",
+     "asOf": "2026-02"
+    },
+    {
+     "title": "Equinix 2025 营收 92 亿美元",
+     "url": "https://capacityglobal.com/news/equinix-strong-revenue-growth-ai-data-centre-interconnection/",
+     "asOf": "2026-02"
     }
    ]
   }
@@ -3276,6 +5540,319 @@
    "label": "通用 GPU vs 自研 ASIC",
    "rel": "compete",
    "why": "云厂以 ASIC 替代部分 GPU 训练推理"
+  },
+  {
+   "from": "ai-cpu",
+   "to": "ai-server",
+   "label": "服务器 CPU",
+   "rel": "supply",
+   "why": "CPU 是 AI 服务器的机头与调度核心"
+  },
+  {
+   "from": "ai-server",
+   "to": "ai-cpu",
+   "label": "整机 CPU 采购",
+   "rel": "demand"
+  },
+  {
+   "from": "ai-gpu",
+   "to": "ai-cpu",
+   "label": "GPU 机头 CPU 配比",
+   "rel": "demand",
+   "why": "每颗 GPU 需配 1-2 颗服务器 CPU 作机头"
+  },
+  {
+   "from": "ai-pcb-ccl",
+   "to": "ai-server",
+   "label": "AI 服务器 PCB/覆铜板",
+   "rel": "supply",
+   "why": "GPU 主板是 AI 服务器 PCB 价值量最高环节"
+  },
+  {
+   "from": "ai-server",
+   "to": "ai-pcb-ccl",
+   "label": "高阶 PCB 需求",
+   "rel": "demand"
+  },
+  {
+   "from": "ai-pcb-ccl",
+   "to": "ai-switch-system",
+   "label": "高速交换机 PCB",
+   "rel": "supply"
+  },
+  {
+   "from": "ai-switch-asic",
+   "to": "ai-switch-system",
+   "label": "交换芯片",
+   "rel": "supply",
+   "why": "交换芯片约占交换机 BOM 三成"
+  },
+  {
+   "from": "ai-switch-system",
+   "to": "ai-net-switch",
+   "label": "整机/白盒方案",
+   "rel": "supply"
+  },
+  {
+   "from": "ai-switch-system",
+   "to": "ai-datacenter",
+   "label": "数据中心网络设备",
+   "rel": "enables"
+  },
+  {
+   "from": "ai-net-switch",
+   "to": "ai-switch-asic",
+   "label": "交换机升级拉动芯片",
+   "rel": "demand"
+  },
+  {
+   "from": "ai-switch-asic",
+   "to": "ai-net-switch",
+   "label": "以太网/IB/PCIe 交换芯片",
+   "rel": "supply"
+  },
+  {
+   "from": "ai-switch-asic",
+   "to": "ai-cpo",
+   "label": "CPO 交换芯片集成光引擎",
+   "rel": "enables"
+  },
+  {
+   "from": "ai-optical",
+   "to": "ai-switch-system",
+   "label": "交换机光模块",
+   "rel": "supply"
+  },
+  {
+   "from": "ai-switch-system",
+   "to": "ai-pcb-ccl",
+   "label": "交换机 PCB 需求",
+   "rel": "demand"
+  },
+  {
+   "from": "ai-optical-chip",
+   "to": "ai-optical",
+   "label": "EML/VCSEL/DFB 光芯片",
+   "rel": "supply",
+   "why": "光芯片约占光模块成本四成"
+  },
+  {
+   "from": "ai-optical",
+   "to": "ai-optical-chip",
+   "label": "光模块放量拉动光芯片",
+   "rel": "demand"
+  },
+  {
+   "from": "ai-optical-chip",
+   "to": "ai-cpo",
+   "label": "硅光/激光器芯片",
+   "rel": "supply"
+  },
+  {
+   "from": "ai-cpo",
+   "to": "ai-optical",
+   "label": "CPO/硅光技术升级",
+   "rel": "enables",
+   "why": "CPO 把光引擎移入交换芯片封装，长期重塑光模块形态"
+  },
+  {
+   "from": "ai-cpo",
+   "to": "ai-datacenter",
+   "label": "光互联带宽升级",
+   "rel": "enables"
+  },
+  {
+   "from": "ai-datacenter",
+   "to": "ai-cpo",
+   "label": "AI 集群光互联需求",
+   "rel": "demand"
+  },
+  {
+   "from": "ai-cpo",
+   "to": "ai-switch-system",
+   "label": "CPO 交换机光引擎",
+   "rel": "supply"
+  },
+  {
+   "from": "ai-datacenter",
+   "to": "ai-infer-asic",
+   "label": "推理算力需求",
+   "rel": "demand"
+  },
+  {
+   "from": "ai-neocloud",
+   "to": "ai-infer-asic",
+   "label": "推理云部署",
+   "rel": "demand"
+  },
+  {
+   "from": "ai-infer-asic",
+   "to": "ai-gpu",
+   "label": "推理市场替代通用 GPU",
+   "rel": "compete",
+   "why": "专用推理 ASIC 以能效与单位 token 成本挑战 GPU"
+  },
+  {
+   "from": "ai-infer-asic",
+   "to": "ai-asic",
+   "label": "独立推理 ASIC 与云厂自研竞合",
+   "rel": "compete"
+  },
+  {
+   "from": "ai-infer-asic",
+   "to": "ai-server",
+   "label": "推理加速卡/整机",
+   "rel": "supply"
+  },
+  {
+   "from": "ai-hvdc",
+   "to": "ai-power",
+   "label": "HVDC/电源架/BBU 设备",
+   "rel": "supply"
+  },
+  {
+   "from": "ai-hvdc",
+   "to": "ai-datacenter",
+   "label": "800V 直流供电",
+   "rel": "feed"
+  },
+  {
+   "from": "ai-hvdc",
+   "to": "ai-server",
+   "label": "机柜电源架/BBU",
+   "rel": "supply"
+  },
+  {
+   "from": "ai-power",
+   "to": "ai-hvdc",
+   "label": "HVDC 架构拉动设备",
+   "rel": "demand"
+  },
+  {
+   "from": "ai-datacenter",
+   "to": "ai-hvdc",
+   "label": "800V HVDC 改造需求",
+   "rel": "demand"
+  },
+  {
+   "from": "ai-ups",
+   "to": "ai-power",
+   "label": "UPS/柴发备电",
+   "rel": "supply"
+  },
+  {
+   "from": "ai-ups",
+   "to": "ai-datacenter",
+   "label": "备电与柴发",
+   "rel": "feed"
+  },
+  {
+   "from": "ai-power",
+   "to": "ai-ups",
+   "label": "备电架构需求",
+   "rel": "demand"
+  },
+  {
+   "from": "ai-datacenter",
+   "to": "ai-ups",
+   "label": "UPS/柴发采购",
+   "rel": "demand"
+  },
+  {
+   "from": "ai-cooling-equip",
+   "to": "ai-cooling",
+   "label": "冷板/CDU/快接头",
+   "rel": "supply"
+  },
+  {
+   "from": "ai-cooling-equip",
+   "to": "ai-datacenter",
+   "label": "液冷设备交付",
+   "rel": "feed"
+  },
+  {
+   "from": "ai-cooling-equip",
+   "to": "ai-server",
+   "label": "整柜液冷装配",
+   "rel": "supply"
+  },
+  {
+   "from": "ai-cooling",
+   "to": "ai-cooling-equip",
+   "label": "液冷方案拉动设备",
+   "rel": "demand"
+  },
+  {
+   "from": "ai-server",
+   "to": "ai-cooling-equip",
+   "label": "整柜液冷装配需求",
+   "rel": "demand"
+  },
+  {
+   "from": "ai-coolant",
+   "to": "ai-cooling",
+   "label": "氟化液/冷却液",
+   "rel": "supply"
+  },
+  {
+   "from": "ai-coolant",
+   "to": "ai-datacenter",
+   "label": "浸没/冷板冷却液",
+   "rel": "feed"
+  },
+  {
+   "from": "ai-cooling",
+   "to": "ai-coolant",
+   "label": "冷却液需求",
+   "rel": "demand"
+  },
+  {
+   "from": "ai-cooling-equip",
+   "to": "ai-coolant",
+   "label": "液冷系统介质需求",
+   "rel": "demand"
+  },
+  {
+   "from": "ai-thermal",
+   "to": "ai-cooling",
+   "label": "导热界面材料/均热板",
+   "rel": "supply"
+  },
+  {
+   "from": "ai-thermal",
+   "to": "ai-server",
+   "label": "芯片级导热材料",
+   "rel": "supply"
+  },
+  {
+   "from": "ai-thermal",
+   "to": "ai-datacenter",
+   "label": "数据中心热管理材料",
+   "rel": "supply"
+  },
+  {
+   "from": "ai-cooling",
+   "to": "ai-thermal",
+   "label": "TIM/均热板需求",
+   "rel": "demand"
+  },
+  {
+   "from": "ai-server",
+   "to": "ai-thermal",
+   "label": "芯片导热材料需求",
+   "rel": "demand"
+  },
+  {
+   "from": "ai-idc",
+   "to": "ai-datacenter",
+   "label": "机柜/预制模块化交付",
+   "rel": "supply"
+  },
+  {
+   "from": "ai-datacenter",
+   "to": "ai-idc",
+   "label": "AIDC 建设与机柜需求",
+   "rel": "demand"
   }
  ],
  "events": [
