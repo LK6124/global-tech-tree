@@ -3,7 +3,7 @@
   "name": "人工智能",
   "nameEn": "Artificial Intelligence",
   "tagline": "从硅片到智能体，算力时代的全栈科技树",
-  "summary": "人工智能科技树以底层半导体制造为起点：EDA 与 IP 定义芯片设计，前道设备与材料支撑先进制程代工，先进封装与 HBM 决定算力芯片的带宽与集成度，存储供给支撑数据中心规模扩张；向上延伸至 GPU/ASIC、光互联、服务器与数据中心（L1-L2），再到大模型、推理服务、Agent、数据与企业/消费软件（L3），最终落地于具身智能与机器人、自动驾驶与 Robotaxi、AI for Science 与 AI 终端（L4）。当前（2026 年）AI 资本开支处于高位，先进制程、CoWoS 先进封装与 HBM 仍是三大硬卡点，模型竞争从参数规模转向长程 Agent 与推理成本，具身智能与 Robotaxi 进入量产与商业闭环验证期。",
+  "summary": "人工智能科技树以底层半导体制造为起点：EDA 与 IP 定义芯片设计，前道设备与材料支撑先进制程，先进封装与 HBM 决定算力芯片带宽，存储支撑数据中心扩张；向上延伸至 GPU/ASIC、光互联、服务器与数据中心（L1-L2），再到大模型、推理服务、Agent、数据与企业/消费软件（L3），最终落地于具身智能与机器人、自动驾驶、AI for Science 与 AI 终端（L4）。2026 年 AI 资本开支处于高位，先进制程、CoWoS 与 HBM 仍是硬卡点，模型竞争转向长程 Agent 与推理成本，具身智能与 Robotaxi 进入量产与商业闭环验证期。",
   "accent": "#4cc9f0",
   "layers": [
     {
@@ -25,7 +25,7 @@
       "layer": "L3",
       "status": "core",
       "chokepoint": 2,
-      "summary": "以 Transformer 为底座的前沿通用大模型（文本、多模态、推理与代码），是整棵 AI 树的价值中枢：向下消耗算力与数据，向上通过 API、Agent 与终端分发；2026 年竞争焦点从参数规模转向长程 Agent、推理成本与开源生态。",
+      "summary": "以 Transformer 为底座的前沿通用大模型（文本、多模态、推理与代码），是 AI 树的价值中枢：向下消耗算力与数据，向上经 API、Agent 与终端分发；2026 年竞争焦点从参数规模转向长程 Agent、推理成本与开源生态。",
       "why": "基座模型能力决定所有应用与 Agent 的能力上限，也直接牵引推理算力需求、应用付费意愿与全球算力军备竞赛节奏。",
       "metrics": [
         {
@@ -130,12 +130,12 @@
       "layer": "L3",
       "status": "key",
       "chokepoint": 1,
-      "summary": "以大模型为决策核心、可自主规划并调用工具完成多步任务的软件形态，配套 MCP（工具与上下文）、A2A（Agent 互通）与 AGENTS.md 等协议；2026 年从 Copilot 助手迈向企业“数字员工”，治理、可观测性与可靠性成为落地关键。",
+      "summary": "以大模型为决策核心、可自主规划并调用工具完成多步任务的软件形态，配套 MCP、A2A 与 AGENTS.md 等协议；2026 年从 Copilot 助手迈向企业“数字员工”，治理、可观测性与可靠性成为落地关键。",
       "why": "Agent 是模型 token 消耗与订阅付费的主要放大器，也是企业 SaaS 被重构的核心变量；协议与平台标准决定生态入口归属。",
       "metrics": [
         {
           "label": "企业渗透",
-          "value": "Gartner：仅 17% 组织已部署 AI Agent，42% 计划 12 个月内落地"
+          "value": "2026 年 Gartner：仅 17% 组织已部署 AI Agent，42% 计划 12 个月内落地"
         },
         {
           "label": "员工采用率",
@@ -235,12 +235,12 @@
       "layer": "L3",
       "status": "key",
       "chokepoint": 1,
-      "summary": "面向企业流程的 AI 原生软件与平台：Copilot/Agent 平台、数据智能、ERP/CRM 内嵌 Agent 及行业解决方案；2026 年从“加 AI 功能”转向按结果计费的 Agent 劳动力，数据治理、权限与 ROI 验证决定续费与扩张。",
+      "summary": "面向企业流程的 AI 原生软件与平台：Copilot/Agent 平台、数据智能、ERP/CRM 内嵌 Agent 与行业方案；2026 年从“加 AI 功能”转向按结果计费的 Agent 劳动力，数据治理、权限与 ROI 验证决定续费。",
       "why": "企业软件是 AI 商业化最大的付费池，SaaS 巨头与 AI 原生公司正面竞争，重构约 6500 亿美元的企业应用市场（IDC，E）。",
       "metrics": [
         {
           "label": "Salesforce",
-          "value": "FY26Q1 营收约 111 亿美元；Data Cloud+Agentforce 合计 ARR 约 12 亿美元，同比 +120%"
+          "value": "2026 财年 Q1 营收约 111 亿美元；Data Cloud+Agentforce 合计 ARR 约 12 亿美元，同比 +120%"
         },
         {
           "label": "Palantir",
@@ -252,7 +252,7 @@
         },
         {
           "label": "企业应用软件存量",
-          "value": "IDC 估约 6500 亿美元市场将被 Agent 重构（E）"
+          "value": "2026 年 IDC 估约 6500 亿美元市场将被 Agent 重构（E）"
         }
       ],
       "sources": [
@@ -390,7 +390,7 @@
       "layer": "L4",
       "status": "core",
       "chokepoint": 2,
-      "summary": "人形与具身机器人的硬件子链：关节执行器（谐波/RV/行星减速器、行星滚柱丝杠、无框力矩电机、空心杯电机与伺服驱动）、灵巧手与微型传动、六维力/力矩与 IMU 传感器、3D 视觉与激光雷达、电池与电源管理，以及轻量化材料；执行器系统约占 BOM 的 40-50%，降本与量产良率决定整机商业化。",
+      "summary": "人形机器人硬件子链：关节执行器（谐波/RV/行星减速器、行星滚柱丝杠、无框力矩电机、空心杯电机与伺服驱动）、灵巧手、六维力/IMU 传感器、3D 视觉与激光雷达、电池与轻量化材料；执行器约占 BOM 的 40-50%，降本与良率决定商业化。",
       "why": "零部件是人形机器人成本与性能的主战场，丝杠、减速器、灵巧手与力控传感器是国产替代与产能卡位的关键赛道。",
       "metrics": [
         {
@@ -403,7 +403,7 @@
         },
         {
           "label": "三花智控",
-          "value": "市场传获特斯拉 Optimus 线性执行器订单约 6.85 亿美元（未经证实，E）"
+          "value": "2026 年市场传获特斯拉 Optimus 线性执行器订单约 6.85 亿美元（未经证实，E）"
         },
         {
           "label": "速腾聚创",
@@ -508,7 +508,7 @@
       "layer": "L4",
       "status": "core",
       "chokepoint": 2,
-      "summary": "以端到端/世界模型算法、车端 AI 芯片、激光雷达与云仿真构成的 L4 自动驾驶体系，Robotaxi 进入规模化商业运营：Waymo 周付费订单超 45 万并已融资 160 亿美元、百度萝卜快跑周订单峰值约 35 万、小马智行/文远知行在多地实现全无人收费；2026 年核心是单位经济模型转正与车队扩张。",
+      "summary": "以端到端/世界模型算法、车端 AI 芯片、激光雷达与云仿真构成的 L4 自动驾驶体系；Robotaxi 规模化运营：Waymo 周订单超 45 万并融资 160 亿美元、萝卜快跑周峰值约 35 万；2026 年核心是单车经济转正与车队扩张。",
       "why": "自动驾驶是物理世界 AI 最大规模的商业化场景，拉动车端算力、传感器与仿真训练；Robotaxi 单车盈利是行业拐点指标。",
       "metrics": [
         {
@@ -517,7 +517,7 @@
         },
         {
           "label": "百度萝卜快跑",
-          "value": "周订单峰值破 35 万、日均最高 5 万；全球 27 城；部分城市单车盈亏平衡"
+          "value": "2026 年周订单峰值破 35 万、日均最高 5 万；全球 27 城；部分城市单车盈亏平衡"
         },
         {
           "label": "文远知行",
@@ -572,7 +572,7 @@
       "metrics": [
         {
           "label": "Isomorphic Labs",
-          "value": "融资约 6 亿美元，推进 AlphaFold 3 引擎驱动临床前管线（E）"
+          "value": "2026 年融资约 6 亿美元，推进 AlphaFold 3 引擎驱动临床前管线（E）"
         },
         {
           "label": "晶泰科技",
@@ -626,7 +626,7 @@
       "layer": "L4",
       "status": "key",
       "chokepoint": 1,
-      "summary": "承载端侧大模型与多模态交互的硬件入口：AI 手机（系统级助手）、AI PC、智能眼镜（音频拍摄/AR 显示）与可穿戴；2026 年智能眼镜成为增速最快的 AI 硬件（中国上半年出货约 50.5 万台同比 +75.7%、全球全年预计超 2368 万台），但内存涨价压制手机与 PC 换机需求。",
+      "summary": "承载端侧大模型与多模态交互的硬件入口：AI 手机、AI PC、智能眼镜与可穿戴；2026 年智能眼镜成为增速最快的 AI 硬件（中国上半年约 50.5 万台同比 +75.7%、全球全年预计超 2368 万台），内存涨价压制手机/PC 换机。",
       "why": "AI 终端是模型触达十亿级用户的分发入口，端侧推理芯片、麦克风阵列/光学模组与操作系统助手决定生态黏性。",
       "metrics": [
         {
@@ -685,7 +685,7 @@
       "layer": "L3",
       "status": "key",
       "chokepoint": 1,
-      "summary": "面向开发者的 AI 编程工具与代码智能体：IDE 补全、代码生成、代码审查与端到端任务执行（Cursor、Devin、Claude Code、Copilot、Trae、通义灵码、CodeBuddy），以代码大模型为底座，按订阅席位与 token 用量收费，是企业 AI 落地最快的场景之一。",
+      "summary": "AI 编程工具与代码智能体：IDE 补全、代码生成、审查与端到端执行（Cursor、Devin、Claude Code、Copilot、通义灵码），以代码大模型为底座，按席位与 token 用量收费，是企业 AI 落地最快场景。",
       "why": "编程高频、结果可验证、付费意愿强，是模型能力最先规模化变现的场景，既消耗推理算力又反向加速模型迭代。",
       "metrics": [
         {
@@ -740,7 +740,7 @@
       "layer": "L3",
       "status": "key",
       "chokepoint": 1,
-      "summary": "以扩散模型与自回归视频模型为核心的生成式媒体层：文生图、文生视频、音乐与语音合成、3D 资产生成，代表产品有 Sora、Veo、可灵、即梦、Vidu、Midjourney、Suno、ElevenLabs，面向内容创作、广告营销与影视工业交付。",
+      "summary": "以扩散模型与自回归视频模型为核心的生成式媒体层：文生图、文生视频、音乐与语音合成、3D 资产生成，代表产品有 Sora、Veo、可灵、即梦、Vidu、Midjourney、Suno，面向内容创作、广告营销与影视工业交付。",
       "why": "多模态生成是模型能力变现最快的 C 端与内容工业入口，直接拉动 GPU 推理需求，并牵动版权与内容合规格局。",
       "metrics": [
         {
@@ -795,7 +795,7 @@
       "layer": "L3",
       "status": "key",
       "chokepoint": 1,
-      "summary": "大模型训练与评测所需的数据供应链：人工标注、专家数据、RLHF 偏好数据、合成数据与数据治理服务，代表公司有 Scale AI、Surge AI、Snorkel AI、Appen、Mercor、Labelbox、海天瑞声、龙猫数据、数据堂，按项目制与平台化交付。",
+      "summary": "大模型训练与评测所需的数据供应链：人工标注、专家数据、RLHF 偏好数据、合成数据与数据治理服务，代表公司有 Scale AI、Surge AI、Snorkel AI、Appen、Mercor、海天瑞声、数据堂，按项目制与平台化交付。",
       "why": "预训练语料与后训练 RLHF 数据直接决定模型能力上限，专家数据与合成数据是 2026 年模型竞赛的隐性卡点。",
       "metrics": [
         {
@@ -855,7 +855,7 @@
       "layer": "L3",
       "status": "key",
       "chokepoint": 1,
-      "summary": "把算力与模型组织成生产系统的软件层：数据湖仓与特征平台、向量数据库与检索、训练与推理编排、MLOps 与可观测、Agent 记忆与评测工具，代表公司有 Databricks、MongoDB、Pinecone、Zilliz、星环科技、智源研究院，按云消费与订阅收费。",
+      "summary": "把算力与模型组织成生产系统的软件层：数据湖仓、向量数据库与检索、训练与推理编排、MLOps 与可观测、Agent 记忆与评测，代表公司有 Databricks、Pinecone、Zilliz、星环科技，按云消费与订阅收费。",
       "why": "企业 AI 的隐性门槛在数据与工程栈，向量检索与 MLOps 决定模型能否稳定上线，是云厂与数据库厂商争夺的下一层入口。",
       "metrics": [
         {
@@ -982,7 +982,7 @@
         },
         {
           "label": "工艺壁垒",
-          "value": "行星滚柱丝杠磨削精度需达微米级，良率约 50-70%（E）"
+          "value": "行星滚柱丝杠磨削精度需达微米级，良率约 50-70%（2026E）"
         }
       ],
       "sources": [
@@ -1089,7 +1089,7 @@
         },
         {
           "label": "六维力价格",
-          "value": "六维力矩传感器单价约 1-3 万元，占单机成本约 10%（E）"
+          "value": "六维力矩传感器单价约 1-3 万元，占单机成本约 10%（2026E）"
         },
         {
           "label": "国产进度",
@@ -1405,7 +1405,7 @@
       "layer": "L4",
       "status": "key",
       "chokepoint": 1,
-      "summary": "自动驾驶的“大脑”：英伟达 Orin/Thor、高通 Snapdragon Ride、Mobileye EyeQ、地平线征程、黑芝麻智能华山等车规 AI 芯片，以及德赛西威、经纬恒润等域控制器集成商，算力从数十 TOPS 向千 TOPS 演进。",
+      "summary": "自动驾驶的“大脑”：英伟达 Orin/Thor、高通 Snapdragon Ride、Mobileye EyeQ、地平线征程、黑芝麻华山等车规 AI 芯片，以及德赛西威、经纬恒润等域控集成商，算力从数十 TOPS 向千 TOPS 演进。",
       "why": "域控与芯片是自动驾驶成本与能力上限的核心，国产芯片在中阶智驾市场加速替代，域控制器单车价值约 3000-10000 元。",
       "metrics": [
         {
@@ -1488,7 +1488,7 @@
         },
         {
           "title": "采埃孚官网",
-          "url": "https://www.zf.com/mobile/en/homepage/",
+          "url": "https://www.zf.com/",
           "asOf": "2026-12"
         },
         {
@@ -1510,7 +1510,7 @@
       "layer": "L4",
       "status": "key",
       "chokepoint": 2,
-      "summary": "手机/PC/眼镜/AIoT 的算力底座：高通骁龙、苹果 A/M 系列、联发科天玑、紫光展锐、瑞芯微 RK 系列与恒玄 BES 系列，集成 CPU/GPU/NPU/基带，AI 算力从 30 TOPS 向 100+ TOPS 演进，是端侧大模型落地的关键。",
+      "summary": "端侧算力底座：高通骁龙、苹果 A/M 系列、联发科天玑、紫光展锐、瑞芯微 RK 与恒玄 BES 系列，集成 CPU/GPU/NPU/基带，AI 算力从 30 TOPS 向 100+ TOPS 演进，是端侧大模型落地关键。",
       "why": "端侧 AI 能力由 SoC 的 NPU 算力与内存带宽决定，旗舰芯片决定 AI 手机/PC/眼镜的体验上限，也是高通的利润池。",
       "metrics": [
         {
@@ -1620,7 +1620,7 @@
       "layer": "L4",
       "status": "key",
       "chokepoint": 1,
-      "summary": "端侧大模型手机：苹果 Apple Intelligence、三星 Galaxy AI、华为小艺、小米澎湃 AI、OPPO 小布、vivo 蓝心，通过系统级 Agent 与 NPU 实现本地推理、通话摘要与跨应用操作，2026 年中国新一代 AI 手机出货预计 1.47 亿台。",
+      "summary": "端侧大模型手机：苹果 Apple Intelligence、三星 Galaxy AI、华为小艺、小米澎湃 AI 等以系统级 Agent 与 NPU 实现本地推理和跨应用操作，2026 年中国新一代 AI 手机出货预计 1.47 亿台。",
       "why": "AI 手机是端侧模型最大的出货载体，换机周期与 NPU 升级带动 SoC、存储与散热价值量提升。",
       "metrics": [
         {
@@ -1680,7 +1680,7 @@
       "layer": "L4",
       "status": "key",
       "chokepoint": 1,
-      "summary": "具备 NPU 的 PC：联想、惠普、戴尔、苹果、宏碁、华硕推动 AI PC 渗透，芯片端由英特尔酷睿 Ultra、AMD Ryzen AI、高通骁龙 X 与苹果 M 系列提供 40-50 TOPS 算力，支持本地大模型、会议摘要与端侧 Agent。",
+      "summary": "具备 NPU 的 PC：联想、惠普、戴尔、苹果、宏碁、华硕推动 AI PC 渗透，芯片由英特尔酷睿 Ultra、AMD Ryzen AI、高通骁龙 X 与苹果 M 系列提供 40-50 TOPS 算力，支持本地大模型与端侧 Agent。",
       "why": "AI PC 是办公与企业场景的端侧入口，2026-2027 年渗透率快速提升，带动存储、散热与整机 ASP 上行。",
       "metrics": [
         {
@@ -1697,7 +1697,7 @@
         },
         {
           "label": "算力门槛",
-          "value": "AI PC NPU 算力门槛约 40 TOPS（微软 Copilot+ 标准）"
+          "value": "2025-2026 年 AI PC NPU 算力门槛约 40 TOPS（微软 Copilot+ 标准）"
         }
       ],
       "sources": [
@@ -1735,7 +1735,7 @@
       "layer": "L4",
       "status": "key",
       "chokepoint": 1,
-      "summary": "轻量 AI 眼镜与 AR 眼镜：Meta Ray-Ban 带摄像头与语音助手，Rokid、XREAL、雷鸟创新、华为、字节 PICO 以光波导/Birdbath 方案切入；2026Q3 国内消费级 AI/AR 份额雷鸟 34%、Rokid 14%、XREAL 11%。",
+      "summary": "AI 眼镜与 AR 眼镜：Meta Ray-Ban 带摄像头与助手，Rokid、XREAL、雷鸟、华为、字节以光波导/Birdbath 切入；2026Q3 国内消费级 AI/AR 份额雷鸟 34%、Rokid 14%、XREAL 11%。",
       "why": "AI 眼镜是继手机之后最被看好的随身 AI 入口，摄像头+语音+显示带动光学、SoC 与电池价值量，2026 年出货开始放量。",
       "metrics": [
         {
@@ -1845,7 +1845,7 @@
       "layer": "L4",
       "status": "key",
       "chokepoint": 1,
-      "summary": "AI 可穿戴：TWS 耳机（苹果 AirPods、字节 Oladance、韶音）、智能戒指（Oura、RingConn）、智能手表与手环，集成语音助手、健康监测与 AI 摘要；Oura 2025 年出货预计突破 400 万枚，智能戒指成为增长最快的品类。",
+      "summary": "AI 可穿戴：TWS 耳机（苹果 AirPods、字节 Oladance、韶音）、智能戒指（Oura、RingConn）、手表与手环，集成语音助手与健康监测；Oura 2025 年出货预计破 400 万枚，智能戒指成为增长最快的品类。",
       "why": "可穿戴是全天候的 AI 交互与健康数据入口，低功耗 SoC、传感器与语音模型共同决定体验，戒指/耳机形态率先放量。",
       "metrics": [
         {
@@ -1899,6 +1899,8 @@
       "id": "co-openai",
       "name": "OpenAI",
       "nameEn": "OpenAI",
+      "ticker": "未上市",
+      "exchange": "—",
       "hq": "美国 旧金山",
       "founded": "2015",
       "website": "https://openai.com",
@@ -1945,6 +1947,8 @@
       "id": "co-anthropic",
       "name": "Anthropic",
       "nameEn": "Anthropic",
+      "ticker": "未上市",
+      "exchange": "—",
       "hq": "美国 旧金山",
       "founded": "2021",
       "website": "https://www.anthropic.com",
@@ -2095,6 +2099,8 @@
       "id": "co-xai",
       "name": "xAI",
       "nameEn": "xAI",
+      "ticker": "未上市",
+      "exchange": "—",
       "hq": "美国 帕洛阿尔托 / 孟菲斯",
       "founded": "2023",
       "website": "https://x.ai",
@@ -2136,6 +2142,8 @@
       "id": "co-deepseek",
       "name": "DeepSeek 深度求索",
       "nameEn": "DeepSeek",
+      "ticker": "未上市",
+      "exchange": "—",
       "hq": "中国 杭州",
       "founded": "2023",
       "website": "https://www.deepseek.com",
@@ -2224,6 +2232,8 @@
       "id": "co-bytedance",
       "name": "字节跳动（豆包）",
       "nameEn": "ByteDance (Doubao)",
+      "ticker": "未上市",
+      "exchange": "—",
       "hq": "中国 北京",
       "founded": "2012",
       "website": "https://www.volcengine.com/product/doubao",
@@ -2278,7 +2288,7 @@
       "founded": "1975",
       "website": "https://www.microsoft.com",
       "role": "企业 AI 平台与 Copilot 生态龙头",
-      "strength": "Azure AI Foundry 聚合 OpenAI、Anthropic、开源模型并提供 Agent 服务，Copilot 嵌入 Windows/Office/Teams 触达数亿企业席位；Azure 云与自研 Maia 芯片、大规模 OpenAI 算力合作构成基础设施壁垒，企业合规与渠道能力最强。",
+      "strength": "Azure AI Foundry 聚合 OpenAI、Anthropic 与开源模型并提供 Agent 服务，Copilot 嵌入 Windows/Office/Teams 触达数亿席位；Azure 云、自研 Maia 芯片与 OpenAI 算力合作构成基础设施壁垒。",
       "focus": "2026 年推进 Copilot 从助手向 Agent 劳动力升级，Azure AI Foundry 强化多模型与 Agent 治理，企业版按席位/用量混合计费放量。",
       "products": [
         "Azure AI Foundry",
@@ -2326,7 +2336,7 @@
       "founded": "1994",
       "website": "https://aws.amazon.com",
       "role": "全球最大云厂商与模型分发平台",
-      "strength": "Amazon Bedrock 聚合 Anthropic、Meta、Mistral 等模型，AgentCore 提供 Agent 运行时、记忆、网关与可观测性的全托管服务；AWS 自研 Trainium/Inferentia 芯片与 SageMaker 降低推理成本，企业客户基数全球第一。",
+      "strength": "Amazon Bedrock 聚合 Anthropic、Meta、Mistral 等模型，AgentCore 提供 Agent 运行时、记忆与可观测性全托管服务；AWS 自研 Trainium/Inferentia 芯片与 SageMaker 降低推理成本，客户基数全球第一。",
       "focus": "2026 年以 Bedrock AgentCore（2025-10 正式可用）抢占企业 Agent 平台，扩大 Anthropic 合作与自研芯片部署，推进行业级 Agent 解决方案。",
       "products": [
         "Amazon Bedrock",
@@ -2411,6 +2421,8 @@
       "id": "co-fireworks-ai",
       "name": "Fireworks AI",
       "nameEn": "Fireworks AI",
+      "ticker": "未上市",
+      "exchange": "—",
       "hq": "美国 旧金山",
       "founded": "2022",
       "website": "https://fireworks.ai",
@@ -2452,6 +2464,8 @@
       "id": "co-groq",
       "name": "Groq",
       "nameEn": "Groq",
+      "ticker": "未上市",
+      "exchange": "—",
       "hq": "美国 山景城",
       "founded": "2016",
       "website": "https://groq.com",
@@ -2488,6 +2502,8 @@
       "id": "co-siliconflow",
       "name": "硅基流动",
       "nameEn": "SiliconFlow",
+      "ticker": "未上市",
+      "exchange": "—",
       "hq": "中国 北京",
       "founded": "2023",
       "website": "https://www.siliconflow.cn",
@@ -2530,7 +2546,7 @@
       "founded": "1999",
       "website": "https://www.salesforce.com",
       "role": "CRM 龙头与 Agentforce 企业 Agent 平台",
-      "strength": "Agentforce 将销售、客服、营销流程重构为自主 Agent，依托 Data Cloud 打通企业数据；FY26Q1 营收约 111 亿美元、Data Cloud+Agentforce 合计 ARR 约 12 亿美元同比 +120%，拥有全球最大企业客户渠道之一，是 SaaS 巨头转型 AI 的样本。",
+      "strength": "Agentforce 将销售、客服、营销流程重构为自主 Agent，依托 Data Cloud 打通企业数据；FY26Q1 营收约 111 亿美元、Agentforce 等 AI ARR 约 12 亿美元同比 +120%，是 SaaS 巨头转型 AI 的样本。",
       "focus": "2026 年以 Agentforce 按结果/对话计费模式扩张，推动“数字劳动力”与 Slack/Tableau 协同，同时应对 Copilot Studio 等竞争。",
       "products": [
         "Agentforce",
@@ -2609,6 +2625,8 @@
       "id": "co-langchain",
       "name": "LangChain",
       "nameEn": "LangChain",
+      "ticker": "未上市",
+      "exchange": "—",
       "hq": "美国 旧金山",
       "founded": "2022",
       "website": "https://www.langchain.com",
@@ -2645,6 +2663,8 @@
       "id": "co-sierra",
       "name": "Sierra",
       "nameEn": "Sierra",
+      "ticker": "未上市",
+      "exchange": "—",
       "hq": "美国 旧金山",
       "founded": "2023",
       "website": "https://sierra.ai",
@@ -2677,6 +2697,8 @@
       "id": "co-scale-ai",
       "name": "Scale AI",
       "nameEn": "Scale AI",
+      "ticker": "未上市",
+      "exchange": "—",
       "hq": "美国 旧金山",
       "founded": "2016",
       "website": "https://scale.com",
@@ -2720,6 +2742,8 @@
       "id": "co-surge-ai",
       "name": "Surge AI",
       "nameEn": "Surge AI",
+      "ticker": "未上市",
+      "exchange": "—",
       "hq": "美国 旧金山",
       "founded": "2020",
       "website": "https://www.surgehq.ai",
@@ -2763,6 +2787,8 @@
       "id": "co-snorkel-ai",
       "name": "Snorkel AI",
       "nameEn": "Snorkel AI",
+      "ticker": "未上市",
+      "exchange": "—",
       "hq": "美国 帕洛阿尔托",
       "founded": "2019",
       "website": "https://snorkel.ai",
@@ -2802,6 +2828,8 @@
       "id": "co-lmarena",
       "name": "LMArena",
       "nameEn": "LMArena",
+      "ticker": "未上市",
+      "exchange": "—",
       "hq": "美国 伯克利",
       "founded": "2024",
       "website": "https://lmarena.ai",
@@ -2838,11 +2866,13 @@
       "id": "co-databricks",
       "name": "Databricks",
       "nameEn": "Databricks",
+      "ticker": "未上市",
+      "exchange": "—",
       "hq": "美国 旧金山",
       "founded": "2013",
       "website": "https://www.databricks.com",
       "role": "数据智能与 AI 平台龙头",
-      "strength": "以湖仓一体（Delta Lake/Unity Catalog）承接企业数据与 AI，Mosaic AI 提供模型训练、微调与 Agent 部署；2026 年营收 run-rate 超 70 亿美元、同比增速超 80%，以约 1900 亿美元估值完成 50 亿美元融资，是企业 AI 数据层最大 player。",
+      "strength": "以湖仓一体（Delta Lake/Unity Catalog）承接企业数据与 AI，Mosaic AI 提供训练、微调与 Agent 部署；2026 年营收 run-rate 超 70 亿美元、增速超 80%，以约 1900 亿美元估值完成 50 亿美元融资。",
       "focus": "2026 年推 Mosaic AI Agent 与 AI/BI 产品，强化数据治理与实时数据，拓展金融、医疗、政府等行业并推进 IPO 预期（媒体传估值约 2320 亿美元，E）。",
       "products": [
         "Lakehouse",
@@ -3112,6 +3142,8 @@
       "id": "co-moonshot",
       "name": "月之暗面（Kimi）",
       "nameEn": "Moonshot AI",
+      "ticker": "未上市",
+      "exchange": "—",
       "hq": "中国 北京",
       "founded": "2023",
       "website": "https://www.kimi.com",
@@ -3242,11 +3274,13 @@
       "id": "co-stepfun",
       "name": "阶跃星辰",
       "nameEn": "StepFun",
+      "ticker": "未上市",
+      "exchange": "—",
       "hq": "中国 上海",
       "founded": "2023",
       "website": "https://www.stepfun.com",
       "role": "多模态与终端智能体模型公司",
-      "strength": "Step 系列覆盖语言、多模态与推理，多模态模型长期开源；2026 年 9 月发布 Step 5 Preview（600B 总参/27B 激活 MoE、100 万 token 上下文、原生文本+视觉），单任务成本约为头部闭源的八分之一；与终端厂商深度合作，主打“AI 终端智能体”。",
+      "strength": "Step 系列覆盖语言、多模态与推理并长期开源；2026 年 9 月发布 Step 5 Preview（600B 总参/27B 激活 MoE、100 万 token 上下文），单任务成本约为头部闭源的八分之一；与终端厂商深度合作，主打 AI 终端智能体。",
       "focus": "2026 年推进 Step 5 开源与企业 API，聚焦 Agentic 编程、金融与专业知识工作，同时强化手机/汽车/穿戴终端端云协同。",
       "products": [
         "Step 5 Preview",
@@ -3285,6 +3319,8 @@
       "id": "co-01ai",
       "name": "零一万物",
       "nameEn": "01.AI",
+      "ticker": "未上市",
+      "exchange": "—",
       "hq": "中国 北京",
       "founded": "2023",
       "website": "https://www.01.ai",
@@ -3327,11 +3363,13 @@
       "id": "co-huawei",
       "name": "华为",
       "nameEn": "Huawei",
+      "ticker": "未上市",
+      "exchange": "—",
       "hq": "中国 深圳",
       "founded": "1987",
       "website": "https://www.huawei.com",
       "role": "中国全栈 AI 与终端/智驾龙头",
-      "strength": "昇腾芯片+昇腾云+盘古大模型全栈自研，覆盖政企、制造、矿山、电力等场景；终端侧鸿蒙 AI 与 Mate 系列、车端乾崑智驾（搭载量约 51.53 万辆、份额约 18.5%）构成多入口；2025 年开源盘古大模型并推出 CloudMatrix 超节点，是国产算力与 AI 应用最大生态。",
+      "strength": "昇腾芯片+昇腾云+盘古大模型全栈自研，覆盖政企、制造、矿山、电力；终端鸿蒙 AI、车端乾崑智驾（搭载约 51.53 万辆、份额约 18.5%）构成多入口；2025 年开源盘古并推出 CloudMatrix 超节点，是国产算力最大生态。",
       "focus": "2026 年推进昇腾与 CloudMatrix 超节点扩容，盘古/鸿蒙 AI 深度落地政企，乾崑智驾与鸿蒙座舱规模化上车，终端推进 AI 眼镜与折叠/三折叠产品线。",
       "products": [
         "昇腾 910B/950PR/950DT",
@@ -3375,9 +3413,7 @@
           "url": "https://www.toutiao.com/a7505452669785571840",
           "asOf": "2025-06"
         }
-      ],
-      "ticker": "未上市",
-      "exchange": "—"
+      ]
     },
     {
       "id": "co-tencent",
@@ -3479,6 +3515,8 @@
       "id": "co-perplexity",
       "name": "Perplexity",
       "nameEn": "Perplexity AI",
+      "ticker": "未上市",
+      "exchange": "—",
       "hq": "美国 旧金山",
       "founded": "2022",
       "website": "https://www.perplexity.ai",
@@ -3498,7 +3536,7 @@
         },
         {
           "label": "ARR",
-          "value": "1996 年营收约 6.5 亿美元（媒体，E）"
+          "value": "2026 年营收约 6.5 亿美元（媒体，E）"
         }
       ],
       "nodes": [
@@ -3521,6 +3559,8 @@
       "id": "co-anysphere",
       "name": "Anysphere（Cursor）",
       "nameEn": "Anysphere (Cursor)",
+      "ticker": "未上市",
+      "exchange": "—",
       "hq": "美国 旧金山",
       "founded": "2022",
       "website": "https://cursor.com",
@@ -3560,6 +3600,8 @@
       "id": "co-character-ai",
       "name": "Character.AI",
       "nameEn": "Character.AI",
+      "ticker": "未上市",
+      "exchange": "—",
       "hq": "美国 帕洛阿尔托",
       "founded": "2021",
       "website": "https://character.ai",
@@ -3601,6 +3643,8 @@
       "id": "co-suno",
       "name": "Suno",
       "nameEn": "Suno",
+      "ticker": "未上市",
+      "exchange": "—",
       "hq": "美国 剑桥",
       "founded": "2022",
       "website": "https://suno.com",
@@ -3774,6 +3818,8 @@
       "id": "co-physical-intelligence",
       "name": "Physical Intelligence",
       "nameEn": "Physical Intelligence",
+      "ticker": "未上市",
+      "exchange": "—",
       "hq": "美国 旧金山",
       "founded": "2024",
       "website": "https://www.physicalintelligence.company/",
@@ -3816,6 +3862,8 @@
       "id": "co-skild-ai",
       "name": "Skild AI",
       "nameEn": "Skild AI",
+      "ticker": "未上市",
+      "exchange": "—",
       "hq": "美国 匹兹堡",
       "founded": "2023",
       "website": "https://www.skild.ai/",
@@ -3857,6 +3905,8 @@
       "id": "co-galbot",
       "name": "银河通用",
       "nameEn": "Galbot",
+      "ticker": "未上市",
+      "exchange": "—",
       "hq": "中国 北京",
       "founded": "2023",
       "website": "https://www.galbot.com/",
@@ -3899,11 +3949,13 @@
       "id": "co-agibot",
       "name": "智元机器人",
       "nameEn": "AGIBOT",
+      "ticker": "未上市",
+      "exchange": "—",
       "hq": "中国 上海",
       "founded": "2023",
       "website": "https://www.agibot.com/",
       "role": "全栈具身智能与人形机器人量产商",
-      "strength": "由彭志辉创立，构建远征/精灵/灵犀产品线与 AGIBOT World 数据体系；2026 年 3 月第 10000 台产品下线（此前一季约 5000 台），发布 GO-3 具身基座模型预览与 Worken 生产力评测，G2 在便利店场景完成 24 小时连续任务验证，是中国人形量产节奏最快的公司之一。",
+      "strength": "彭志辉创立，构建远征/精灵/灵犀产品线与 AGIBOT World 数据体系；2026 年 3 月第 10000 台产品下线，发布 GO-3 具身基座模型与 Worken 评测，G2 在便利店完成 24 小时连续任务验证，是中国人形量产最快公司之一。",
       "focus": "2026 年推进 G2/A3 Ultra/X2 等产品在商业零售、工业与家庭场景的规模交付，迭代 GO-3 具身基座模型并量化“有效工作时长”，同时拓展海外市场（目标收入占比 30%+，E）。",
       "products": [
         "远征 A2",
@@ -3943,6 +3995,8 @@
       "id": "co-robotera",
       "name": "星动纪元",
       "nameEn": "Robot Era",
+      "ticker": "未上市",
+      "exchange": "—",
       "hq": "中国 北京",
       "founded": "2023",
       "website": "https://www.robotera.com/",
@@ -4453,7 +4507,7 @@
       "founded": "2003",
       "website": "https://www.tesla.com",
       "role": "人形机器人（Optimus）与端到端自动驾驶引领者",
-      "strength": "以 FSD 视觉端到端、自研 AI 芯片与超算能力复用到 Optimus，V3 设计面向量产、目标单台成本约 2-3 万美元（E）；2026 年 Fremont 产线启动、Optimus 在自家工厂承担物料搬运等任务，车端与机器人共享数据闭环，规模制造与一体化压铸经验是其独特优势。",
+      "strength": "以 FSD 视觉端到端、自研 AI 芯片与超算复用到 Optimus，V3 面向量产、目标单台成本约 2-3 万美元（E）；2026 年 Fremont 产线启动、Optimus 在自家工厂承担搬运，车端与机器人共享数据闭环，规模制造与一体化压铸是独特优势。",
       "focus": "2026 年推进 Optimus V3 量产与产线爬坡，Robotaxi 自 2026-01 奥斯汀无安全员运营扩展至多城，Cybercab 于 2026-09 开始载客，全面转向 AI 与机器人公司定位。",
       "products": [
         "Optimus V3",
@@ -4497,11 +4551,13 @@
       "id": "co-figure",
       "name": "Figure AI",
       "nameEn": "Figure AI",
+      "ticker": "未上市",
+      "exchange": "—",
       "hq": "美国 圣何塞",
       "founded": "2022",
       "website": "https://www.figure.ai/",
       "role": "通用人形机器人头部独角兽",
-      "strength": "Figure 03 面向家庭与仓储，自研 Helix VLA 模型实现“快慢双系统”控制，BotQ 产线 2026 年下线第 1000 台 Figure 03、设计年产能约 1.2 万台；2025 年 9 月 C 轮超 10 亿美元、投后估值约 390 亿美元，是估值最高的人形机器人公司。",
+      "strength": "Figure 03 面向家庭与仓储，自研 Helix VLA 实现“快慢双系统”控制，BotQ 产线 2026 年下线第 1000 台、设计年产能约 1.2 万台；2025 年 9 月 C 轮超 10 亿美元、投后估值约 390 亿美元，是估值最高的人形公司。",
       "focus": "2026 年推进 BotQ 产能爬坡与 Figure 03 在物流、家庭场景商用部署，迭代 Helix 模型降低远程遥操作依赖并扩大真实数据采集。",
       "products": [
         "Figure 03",
@@ -4550,7 +4606,7 @@
       "founded": "2016",
       "website": "https://www.unitree.com/",
       "role": "四足与人形机器人量产龙头",
-      "strength": "全球四足机器人销量领先，G1/H2 人形凭高性价比与自研关节电机/驱动一体化快速放量；2025 年营收 16.99 亿元（+332.6%）、扣非净利约 5.9 亿元，2026-08-19 科创板上市（688836）首日高开 629%、市值 4449 亿元，2026H1 营收 11.52 亿元同比 +48.5%。",
+      "strength": "全球四足机器人销量领先，G1/H2 人形凭高性价比与自研关节电机快速放量；2025 年营收 16.99 亿元（+332.6%）、扣非净利约 5.9 亿元，2026-08-19 科创板上市（688836）首日高开 629%，2026H1 营收 11.52 亿元同比 +48.5%。",
       "focus": "2026 年推进 H2 等新品量产与产能扩张，强化机器人大模型（UnifoLM）与教育、工业、商业场景落地，Q3 单季营收 6.65 亿元同比 +69.9%。",
       "products": [
         "G1",
@@ -4636,6 +4692,8 @@
       "id": "co-boston-dynamics",
       "name": "波士顿动力",
       "nameEn": "Boston Dynamics",
+      "ticker": "未上市",
+      "exchange": "—",
       "hq": "美国 沃尔瑟姆",
       "founded": "1992",
       "website": "https://boston-dynamics.com/",
@@ -4682,6 +4740,8 @@
       "id": "co-1x",
       "name": "1X Technologies",
       "nameEn": "1X Technologies",
+      "ticker": "未上市",
+      "exchange": "—",
       "hq": "挪威 莫斯 / 美国 旧金山",
       "founded": "2014",
       "website": "https://www.1x.tech/",
@@ -4713,6 +4773,8 @@
       "id": "co-agility-robotics",
       "name": "Agility Robotics",
       "nameEn": "Agility Robotics",
+      "ticker": "未上市",
+      "exchange": "—",
       "hq": "美国 俄勒冈",
       "founded": "2015",
       "website": "https://www.agilityrobotics.com/",
@@ -4745,6 +4807,8 @@
       "id": "co-neura-robotics",
       "name": "NEURA Robotics",
       "nameEn": "NEURA Robotics",
+      "ticker": "未上市",
+      "exchange": "—",
       "hq": "德国 梅青根",
       "founded": "2023",
       "website": "https://www.neura-robotics.com/",
@@ -4822,6 +4886,8 @@
       "id": "co-fourier",
       "name": "傅利叶智能",
       "nameEn": "Fourier Intelligence",
+      "ticker": "未上市",
+      "exchange": "—",
       "hq": "中国 上海",
       "founded": "2015",
       "website": "https://www.fftai.com/",
@@ -4859,13 +4925,13 @@
       "id": "co-waymo",
       "name": "Waymo",
       "nameEn": "Waymo",
-      "ticker": "",
-      "exchange": "未上市",
+      "ticker": "未上市",
+      "exchange": "—",
       "hq": "美国 山景城",
       "founded": "2016",
       "website": "https://waymo.com",
       "role": "全球 Robotaxi 规模化运营龙头",
-      "strength": "Alphabet 旗下 L4 自动驾驶公司， Waymo Driver 采用多传感器冗余与端到端世界模型；截至 2026 年已在全美约 14 座城市提供付费无人驾驶 Robotaxi 服务，周付费订单超过 45 万单、全美车队约 2500 辆，是唯一实现大规模全无人商业收费的玩家。",
+      "strength": "Alphabet 旗下 L4 自动驾驶公司，Waymo Driver 采用多传感器冗余与端到端世界模型；截至 2026 年已在全美约 14 城提供付费无人驾驶 Robotaxi，周付费订单超 45 万单、车队约 2500 辆，是唯一大规模全无人商业收费玩家。",
       "focus": "2026-2027 年向更多城市扩张并冲刺周订单 100 万单目标，持续降低单车成本与远程协助比例；2026-02 完成约 160 亿美元融资、估值约 1260 亿美元（E），加码车队与仿真/算力投入。",
       "products": [
         "Waymo Driver",
@@ -4975,7 +5041,7 @@
       "founded": "2017",
       "website": "https://www.weride.ai",
       "role": "全球多国落地的 L4 自动驾驶公司",
-      "strength": "WeRide One 通用自动驾驶平台覆盖 Robotaxi、Robobus、Robovan、Robosweeper 与 L2++ 量产方案；截至 2026-07-31 全球 L4 车队约 3400 辆（其中 Robotaxi 超 1800 辆），业务进入 13 国 60+ 城市，并在广州、北京、阿布扎比、迪拜实现纯无人运营；与 Uber 等平台合作出海。",
+      "strength": "WeRide One 平台覆盖 Robotaxi、Robobus、Robovan 与 L2++ 量产方案；截至 2026-07 全球 L4 车队约 3400 辆（Robotaxi 超 1800 辆），进入 13 国 60+ 城市，并在广州、北京、阿布扎比纯无人运营。",
       "focus": "2026 年推进中东、东南亚与欧洲的 Robotaxi 规模化运营，扩大纯无人车队与海外合作网络；同时以 Robobus/Robovan 等多元车型摊薄研发成本。",
       "products": [
         "WeRide One 平台",
@@ -5143,8 +5209,8 @@
       "id": "co-rayneo",
       "name": "雷鸟创新",
       "nameEn": "RayNeo",
-      "ticker": "",
-      "exchange": "未上市",
+      "ticker": "未上市",
+      "exchange": "—",
       "hq": "中国 深圳",
       "founded": "2021",
       "website": "https://www.rayneo.com",
@@ -5192,8 +5258,8 @@
       "id": "co-rokid",
       "name": "Rokid",
       "nameEn": "Rokid",
-      "ticker": "",
-      "exchange": "未上市",
+      "ticker": "未上市",
+      "exchange": "—",
       "hq": "中国 杭州",
       "founded": "2014",
       "website": "https://www.rokid.com",
@@ -5233,7 +5299,7 @@
       "founded": "1976",
       "website": "https://www.apple.com",
       "role": "端侧 AI 与空间计算生态龙头",
-      "strength": "Apple Intelligence 依托自研 M/A 系列芯片与私有云计算实现端云协同，Siri 与系统级 AI 能力覆盖 iPhone、Mac、iPad 与 Vision Pro；拥有 App Store 与 visionOS 生态，是高端 AI 终端与空间计算体验的定义者；2026 年 10 月国行 Apple Intelligence 接入阿里千问（据报）。",
+      "strength": "Apple Intelligence 依托自研 M/A 系列芯片与私有云实现端云协同，Siri 与系统级 AI 覆盖 iPhone、Mac、iPad 与 Vision Pro；拥有 App Store 与 visionOS 生态，2026 年 10 月国行接入阿里千问（据报）。",
       "focus": "2026 年推动 Apple Intelligence 多语言与中国区落地（接入阿里千问，E），同步迭代 visionOS 与轻量 AI 眼镜/AirPods 等新形态，强化端侧模型与隐私计算壁垒。",
       "products": [
         "Apple Intelligence",
@@ -5271,8 +5337,8 @@
       "id": "co-pico",
       "name": "字节跳动 PICO",
       "nameEn": "PICO (ByteDance)",
-      "ticker": "",
-      "exchange": "未上市",
+      "ticker": "未上市",
+      "exchange": "—",
       "hq": "中国 北京",
       "founded": "2015",
       "website": "https://www.picoxr.com",
@@ -5311,8 +5377,8 @@
       "id": "co-xreal",
       "name": "XREAL",
       "nameEn": "XREAL",
-      "ticker": "",
-      "exchange": "未上市",
+      "ticker": "未上市",
+      "exchange": "—",
       "hq": "中国 北京/美国",
       "founded": "2017",
       "website": "https://www.xreal.com",
@@ -5419,7 +5485,7 @@
       "founded": "2014",
       "website": "https://www.insilico.com/",
       "role": "生成式 AI 制药领跑者",
-      "strength": "Pharma.AI 平台（PandaOmics、Chemistry42 等）驱动端到端药物发现，自研 rentosertib（TNIK 抑制剂，特发性肺纤维化）进入 III 期，与 Servier 达成至多 8.88 亿美元肿瘤合作；2025-12-30 港交所上市（03696.HK），成为港股「AI 制药第一股」。",
+      "strength": "Pharma.AI 平台（PandaOmics、Chemistry42 等）驱动端到端药物发现，自研 rentosertib（TNIK 抑制剂）进入 III 期，与 Servier 达成至多 8.88 亿美元合作；2025-12 港交所上市（03696.HK），AI 制药第一股。",
       "focus": "2026 年推进 rentosertib III 期临床与 AI 管线出海授权，扩大 Pharma.AI 平台对外商业化，并探索 AI 驱动的纤维化/肿瘤/免疫疾病管线。",
       "products": [
         "Pharma.AI 平台",
@@ -5509,7 +5575,7 @@
       "name": "Isomorphic Labs",
       "nameEn": "Isomorphic Labs",
       "ticker": "未上市",
-      "exchange": "未上市",
+      "exchange": "—",
       "hq": "英国 伦敦",
       "founded": "2021",
       "website": "https://www.isomorphiclabs.com/",
@@ -5968,7 +6034,7 @@
       "id": "co-baai",
       "name": "智源研究院",
       "nameEn": "BAAI (Beijing Academy of AI)",
-      "ticker": "非营利机构",
+      "ticker": "未上市",
       "exchange": "—",
       "hq": "中国 北京",
       "founded": "2018",
@@ -6117,7 +6183,7 @@
       "website": "https://www.harmonicdrive.net/",
       "role": "谐波减速器全球龙头",
       "strength": "全球谐波减速器开创者与龙头，柔轮/刚轮/波发生器一体化设计，精度与寿命领先，广泛用于工业机器人、协作机器人与半导体设备，在高端人形机器人关节中占据核心供应地位。",
-      "focus": "扩产人形机器人专用谐波减速器并推进小型化、一体化关节模组。",
+      "focus": "2026 年扩产人形机器人专用谐波减速器并推进小型化、一体化关节模组。",
       "products": [
         "谐波减速器",
         "精密行星减速器",
@@ -6155,8 +6221,8 @@
       "founded": "1928",
       "website": "https://www.nabtesco.com/",
       "role": "RV 减速器全球龙头",
-      "strength": "全球 RV 减速器龙头，产品用于工业机器人基座与重载关节，精度保持性与寿命领先，同时经营液压控制与铁道设备业务。",
-      "focus": "扩产人形机器人用 RV 与精密减速器，巩固重载关节份额。",
+      "strength": "全球 RV 减速器龙头，RV-E/N 系列用于工业机器人基座与重载关节，精度保持性与寿命领先；同时经营液压控制与铁道设备，是人形机器人腰髋重载关节减速器的主要候选供应商。",
+      "focus": "2026 年扩产人形机器人用 RV 与精密减速器，巩固重载关节份额。",
       "products": [
         "RV 减速器",
         "精密减速机",
@@ -6234,7 +6300,7 @@
       "website": "https://www.laifual.com/",
       "role": "国产谐波减速器厂商",
       "strength": "国产谐波减速器代表企业之一，产品包括谐波减速器、一体化关节模组与精密传动部件，主攻协作机器人、SCARA 与人形机器人关节，近年产能与出货快速提升。",
-      "focus": "扩产谐波减速器并切入人形机器人关节模组供应链。",
+      "focus": "2026 年扩产谐波减速器并切入人形机器人关节模组供应链。",
       "products": [
         "谐波减速器",
         "一体化关节模组"
@@ -6264,7 +6330,7 @@
       "exchange": "XETRA",
       "hq": "德国 赫尔佐根奥拉赫",
       "founded": "1946",
-      "website": "https://www.schaeffler.com/",
+      "website": "https://www.schaeffler.com.cn/",
       "role": "轴承与线性传动龙头",
       "strength": "全球轴承与精密传动巨头，旗下 INA/F-AG 品牌覆盖滚珠丝杠、行星滚柱丝杠、精密轴承与直线导轨，在人形机器人线性执行器与关节轴承领域具备全套方案。",
       "focus": "2026 年推进人形机器人行星滚柱丝杠与轴承的量产配套。",
@@ -6286,7 +6352,7 @@
       "sources": [
         {
           "title": "舍弗勒官网",
-          "url": "https://www.schaeffler.com/",
+          "url": "https://www.schaeffler.com.cn/",
           "asOf": "2026-12"
         }
       ]
@@ -6301,8 +6367,8 @@
       "founded": "1971",
       "website": "https://www.thk.com/",
       "role": "直线运动导轨与滚珠丝杠龙头",
-      "strength": "全球直线运动系统龙头，滚珠丝杠、直线导轨与行星滚柱丝杠产品线齐全，在半导体设备、工业机器人与机床领域市占率领先。",
-      "focus": "拓展人形机器人用小型化丝杠与高负载滚柱丝杠。",
+      "strength": "全球直线运动系统龙头，滚珠丝杠、直线导轨与行星滚柱丝杠产品线齐全，在半导体设备、工业机器人与机床领域市占率领先；行星滚柱丝杠已送样人形机器人客户，并扩建中国产能。",
+      "focus": "2026 年拓展人形机器人用小型化丝杠与高负载滚柱丝杠。",
       "products": [
         "滚珠丝杠",
         "直线导轨",
@@ -6335,8 +6401,8 @@
       "founded": "1916",
       "website": "https://www.nsk.com/",
       "role": "轴承与精密传动龙头",
-      "strength": "日本精密轴承龙头，产品覆盖精密轴承、滚珠丝杠、直线导轨与转向系统，在机器人关节轴承与滚柱丝杠上具备深厚工艺积累。",
-      "focus": "推进人形机器人用精密轴承与丝杠的产能建设。",
+      "strength": "日本精密轴承龙头，产品覆盖精密轴承、滚珠丝杠、直线导轨与转向系统，在机器人关节轴承与滚柱丝杠上具备深厚工艺积累，并布局人形机器人用小型化丝杠与轴承。",
+      "focus": "2026 年推进人形机器人用精密轴承与丝杠的产能建设。",
       "products": [
         "精密轴承",
         "滚珠丝杠",
@@ -6409,8 +6475,8 @@
       "founded": "1997",
       "website": "http://www.wxbest.com/",
       "role": "精密零部件厂商切入丝杠",
-      "strength": "涡轮增压器精密零部件起家，布局滚珠丝杠、行星滚柱丝杠与直线执行器，依托精密磨削与热处理工艺切入人形机器人传动件。",
-      "focus": "推进行星滚柱丝杠产线建设与客户验证。",
+      "strength": "涡轮增压器精密零部件起家，布局滚珠丝杠、行星滚柱丝杠与直线执行器，依托精密磨削与热处理工艺切入人形机器人传动件，丝杠产线已进入客户送样验证阶段。",
+      "focus": "2026 年推进行星滚柱丝杠产线建设与客户验证。",
       "products": [
         "滚珠丝杠",
         "行星滚柱丝杠",
@@ -6446,7 +6512,7 @@
       "exchange": "SSE",
       "hq": "中国 绍兴",
       "founded": "2002",
-      "website": "https://www.wzxc.cn/",
+      "website": "https://quote.eastmoney.com/sh603667.html",
       "role": "轴承套圈与丝杠厂商",
       "strength": "轴承套圈与精密轴承起家，延伸至滚珠丝杠、行星滚柱丝杠与机器人关节轴承，具备轴承全工序加工能力，是人形机器人丝杠国产化参与者。",
       "focus": "2026 年推进丝杠与关节轴承产能扩张。",
@@ -6467,7 +6533,7 @@
       "sources": [
         {
           "title": "五洲新春官网",
-          "url": "https://www.wzxc.cn/",
+          "url": "https://quote.eastmoney.com/sh603667.html",
           "asOf": "2026-12"
         },
         {
@@ -6485,10 +6551,10 @@
       "exchange": "SSE",
       "hq": "中国 上海",
       "founded": "2002",
-      "website": "",
+      "website": "http://www.beite.net.cn",
       "role": "汽车零部件厂商切入丝杠",
       "strength": "汽车转向与底盘精密零部件厂商，依托精密加工能力布局滚珠丝杠、行星滚柱丝杠与机器人关节部件，2025 年起推进人形机器人丝杠产线。",
-      "focus": "推进行星滚柱丝杠量产与客户送样。",
+      "focus": "2026 年推进行星滚柱丝杠量产与客户送样。",
       "products": [
         "滚珠丝杠",
         "行星滚柱丝杠",
@@ -6521,8 +6587,8 @@
       "founded": "1915",
       "website": "https://www.yaskawa.com.cn/",
       "role": "伺服电机与工业机器人龙头",
-      "strength": "全球伺服电机与变频器龙头，Σ 系列伺服、无框力矩电机与工业机器人市占率领先，是机器人关节动力与运动控制的核心供应商。",
-      "focus": "推进人形机器人用无框力矩电机与一体化关节模组。",
+      "strength": "全球伺服电机与变频器龙头，Σ 系列伺服、无框力矩电机与工业机器人市占率领先，是机器人关节动力与运动控制的核心供应商，并推出协作机器人与一体化关节模组。",
+      "focus": "2026 年推进人形机器人用无框力矩电机与一体化关节模组。",
       "products": [
         "伺服电机",
         "无框力矩电机",
@@ -6596,10 +6662,10 @@
       "exchange": "BSE",
       "hq": "中国 常州",
       "founded": "2008",
-      "website": "",
+      "website": "https://www.dingsmotion.com",
       "role": "空心杯电机与线性执行器厂商",
       "strength": "微特电机与线性执行器厂商，产品包括空心杯电机、丝杆步进电机与精密直线执行器，应用于医疗器械、工业自动化与人形机器人灵巧手。",
-      "focus": "推进空心杯电机与微型丝杠在灵巧手上的量产配套。",
+      "focus": "2026 年推进空心杯电机与微型丝杠在灵巧手上的量产配套。",
       "products": [
         "空心杯电机",
         "丝杆步进电机",
@@ -6637,8 +6703,8 @@
       "founded": "2005",
       "website": "https://www.veichi.com/",
       "role": "变频器与伺服系统厂商",
-      "strength": "工业自动化厂商，产品覆盖变频器、伺服系统、运动控制与空心杯电机，近年切入人形机器人关节电机与驱动模组。",
-      "focus": "推进人形机器人无框力矩电机、空心杯电机与关节模组。",
+      "strength": "工业自动化厂商，产品覆盖变频器、伺服系统、运动控制与空心杯电机，近年切入人形机器人关节电机与驱动模组，无框力矩电机与关节模组已向客户送样。",
+      "focus": "2026 年推进人形机器人无框力矩电机、空心杯电机与关节模组。",
       "products": [
         "伺服系统",
         "变频器",
@@ -6676,8 +6742,8 @@
       "founded": "1973",
       "website": "https://www.nidec.com/en/",
       "role": "综合电机龙头",
-      "strength": "全球综合电机龙头，产品覆盖精密小型电机、无刷直流电机、减速机与伺服系统，在机器人关节电机与灵巧手微型电机领域布局完整。",
-      "focus": "推进人形机器人关节与灵巧手电机模组量产。",
+      "strength": "全球综合电机龙头，产品覆盖精密小型电机、无刷直流电机、减速机与伺服系统，在机器人关节电机与灵巧手微型电机领域布局完整，微型减速机与空心杯电机市占率领先。",
+      "focus": "2026 年推进人形机器人关节与灵巧手电机模组量产。",
       "products": [
         "无刷电机",
         "精密减速机",
@@ -6708,10 +6774,10 @@
       "exchange": "TSE",
       "hq": "日本 大阪",
       "founded": "1918",
-      "website": "https://www.panasonic.com/global/",
+      "website": "https://panasonic.cn/",
       "role": "伺服电机与电池巨头",
       "strength": "旗下松下机电的伺服电机、无框力矩电机与传感器在工业机器人与协作机器人领域广泛应用，同时为机器人与终端提供电池与电子元件。",
-      "focus": "推进人形机器人用伺服与无框力矩电机配套。",
+      "focus": "2026 年推进人形机器人用伺服与无框力矩电机配套。",
       "products": [
         "伺服电机",
         "无框力矩电机",
@@ -6730,7 +6796,7 @@
       "sources": [
         {
           "title": "松下官网",
-          "url": "https://www.panasonic.com/global/",
+          "url": "https://panasonic.cn/",
           "asOf": "2026-12"
         }
       ]
@@ -6784,8 +6850,8 @@
       "founded": "1995",
       "website": "https://www.kelichina.com/index.html",
       "role": "称重与力传感器厂商",
-      "strength": "国内称重传感器龙头，延伸至六维力矩传感器、扭矩传感器与机器人关节力传感模组，具备应变式传感器规模化制造能力。",
-      "focus": "推进六维力/力矩传感器送样与人形机器人客户验证。",
+      "strength": "国内称重传感器龙头，延伸至六维力矩传感器、扭矩传感器与机器人关节力传感模组，具备应变式传感器规模化制造与成本优势，六维力产品已送样人形机器人客户。",
+      "focus": "2026 年推进六维力/力矩传感器送样与人形机器人客户验证。",
       "products": [
         "六维力矩传感器",
         "称重传感器",
@@ -6821,10 +6887,10 @@
       "exchange": "SSE",
       "hq": "中国 上海",
       "founded": "2001",
-      "website": "",
+      "website": "https://www.w-ibeda.com",
       "role": "汽车测试与惯导/IMU 厂商",
-      "strength": "汽车动力总成测试设备起家，布局高精度惯性导航与 IMU 产品，面向自动驾驶与机器人姿态感知，具备车规级标定与量产能力。",
-      "focus": "推进机器人用高精度 IMU 与惯导模组量产。",
+      "strength": "汽车动力总成测试设备起家，布局高精度惯性导航与 IMU 产品，面向自动驾驶与机器人姿态感知，具备车规级标定与量产能力，惯导产品已在智驾与机器人客户量产配套。",
+      "focus": "2026 年推进机器人用高精度 IMU 与惯导模组量产。",
       "products": [
         "IMU",
         "惯性导航",
@@ -6858,7 +6924,7 @@
       "website": "https://www.keyence.com.cn/",
       "role": "工业传感器与视觉龙头",
       "strength": "全球工业传感器与机器视觉龙头，产品覆盖视觉系统、激光位移传感器、安全光栅与测量仪器，是机器人视觉引导与工业检测的高端方案供应商。",
-      "focus": "推进机器人 3D 视觉与 AI 视觉检测方案。",
+      "focus": "2026 年推进机器人 3D 视觉与 AI 视觉检测方案。",
       "products": [
         "机器视觉系统",
         "激光位移传感器",
@@ -6891,8 +6957,8 @@
       "founded": "1989",
       "website": "https://www.ati-ia.com/",
       "role": "六维力矩传感器与机器人末端工具龙头",
-      "strength": "全球机器人末端工具与六维力矩传感器龙头，产品用于力控打磨、装配与人形机器人腕部力传感，精度与可靠性被行业广泛采用。",
-      "focus": "推进人形机器人用小型化六维力传感器与力控方案。",
+      "strength": "全球机器人末端工具与六维力矩传感器龙头，产品用于力控打磨、装配与人形机器人腕部力传感，精度与可靠性被行业广泛采用，并推出小型化六维力传感器与力控打磨方案。",
+      "focus": "2026 年推进人形机器人用小型化六维力传感器与力控方案。",
       "products": [
         "六维力矩传感器",
         "机器人末端工具",
@@ -6925,8 +6991,8 @@
       "founded": "2023",
       "website": "https://www.linkerbot.cn/",
       "role": "灵巧手与灵巧操作方案厂商",
-      "strength": "专注高自由度灵巧手与灵巧操作方案，产品覆盖连杆/腱绳驱动多指灵巧手与遥操作数据采集，面向人形机器人精细作业与科研场景。",
-      "focus": "推进灵巧手量产与触觉反馈、数据采集方案落地。",
+      "strength": "专注高自由度灵巧手与灵巧操作方案，产品覆盖连杆/腱绳驱动多指灵巧手与遥操作数据采集，面向人形机器人精细作业与科研场景，并推出灵巧手+触觉反馈+数据采集一体化方案。",
+      "focus": "2026 年推进灵巧手量产与触觉反馈、数据采集方案落地。",
       "products": [
         "多指灵巧手",
         "遥操作数据采集系统"
@@ -6959,7 +7025,7 @@
       "website": "https://www.inspire-robots.com/",
       "role": "微型伺服电缸与灵巧手厂商",
       "strength": "微型伺服电缸与灵巧手厂商，产品包括微型电缸、夹爪与多指灵巧手，以高集成度与小型化见长，广泛用于医疗、工业与人形机器人末端。",
-      "focus": "推进微型电缸与灵巧手在人形机器人上的批量配套。",
+      "focus": "2026 年推进微型电缸与灵巧手在人形机器人上的批量配套。",
       "products": [
         "微型伺服电缸",
         "多指灵巧手",
@@ -6992,8 +7058,8 @@
       "founded": "2015",
       "website": "https://www.oymotion.com/",
       "role": "肌电与灵巧手厂商",
-      "strength": "以肌电传感器与仿生灵巧手起家，产品覆盖肌电假肢手、机器人灵巧手与触觉感知模组，在灵巧手自由度与抓握控制上有差异化方案。",
-      "focus": "推进机器人灵巧手与触觉模组量产。",
+      "strength": "以肌电传感器与仿生灵巧手起家，产品覆盖肌电假肢手、机器人灵巧手与触觉感知模组，在灵巧手自由度与抓握控制上有差异化方案，并切入人形机器人灵巧手供应链。",
+      "focus": "2026 年推进机器人灵巧手与触觉模组量产。",
       "products": [
         "仿生灵巧手",
         "肌电传感器",
@@ -7024,10 +7090,10 @@
       "exchange": "—",
       "hq": "中国 深圳",
       "founded": "2016",
-      "website": "https://www.dh-robotics.com/",
+      "website": "https://aiqicha.baidu.com/company_basic_19271300555016",
       "role": "工业与协作夹爪厂商",
-      "strength": "专注电动夹爪、伺服夹爪与灵巧手执行器，产品覆盖工业自动化、3C 与机器人末端，是国内电动夹爪出货领先的厂商之一。",
-      "focus": "推进灵巧手执行器与机器人夹爪在具身智能场景落地。",
+      "strength": "专注电动夹爪、伺服夹爪与灵巧手执行器，产品覆盖工业自动化、3C 与机器人末端，是国内电动夹爪出货领先的厂商之一，并推出音圈执行器与智能柔性运动系统。",
+      "focus": "2026 年推进灵巧手执行器与机器人夹爪在具身智能场景落地。",
       "products": [
         "电动夹爪",
         "伺服夹爪",
@@ -7044,8 +7110,13 @@
       ],
       "sources": [
         {
-          "title": "大寰机器人官网",
-          "url": "https://www.dh-robotics.com/",
+          "title": "36氪：大寰机器人相关报道",
+          "url": "https://www.36kr.com/search/articles/%E5%A4%A7%E5%AF%B0%E6%9C%BA%E5%99%A8%E4%BA%BA",
+          "asOf": "2026-12"
+        },
+        {
+          "title": "爱企查：大寰机器人科技股份有限公司工商信息",
+          "url": "https://aiqicha.baidu.com/company_basic_19271300555016",
           "asOf": "2026-12"
         }
       ]
@@ -7061,7 +7132,7 @@
       "website": "https://www.leisai.com/",
       "role": "运动控制与伺服系统厂商",
       "strength": "国内运动控制卡、步进/伺服驱动与电机龙头，产品用于工业机器人、3C 设备与物流自动化，具备控制器+驱动+电机一体化能力。",
-      "focus": "推进人形机器人关节伺服与运动控制方案。",
+      "focus": "2026 年推进人形机器人关节伺服与运动控制方案。",
       "products": [
         "运动控制卡",
         "伺服驱动器",
@@ -7099,8 +7170,8 @@
       "founded": "1999",
       "website": "http://www.googoltech.com/",
       "role": "运动控制技术厂商",
-      "strength": "由香港科技大学团队创办，专注运动控制器、伺服驱动与工业软件，是国产运动控制领域的技术型代表企业。",
-      "focus": "推进机器人运动控制与具身智能控制平台。",
+      "strength": "由香港科技大学团队创办，专注运动控制器、伺服驱动与工业软件，是国产运动控制领域的技术型代表企业，产品用于工业机器人、3C 设备与人形机器人关节控制。",
+      "focus": "2026 年推进机器人运动控制与具身智能控制平台。",
       "products": [
         "运动控制器",
         "伺服驱动器",
@@ -7136,10 +7207,10 @@
       "exchange": "SZSE",
       "hq": "中国 南京",
       "founded": "1993",
-      "website": "",
+      "website": "https://www.estun.com/",
       "role": "工业机器人与伺服系统厂商",
-      "strength": "国产工业机器人龙头，具备伺服系统、运动控制与机器人本体全产业链能力，出货量居国产第一梯队，并布局人形机器人关节与整机。",
-      "focus": "推进人形机器人关节模组与整机研发。",
+      "strength": "国产工业机器人龙头，具备伺服系统、运动控制与机器人本体全产业链能力，出货量居国产第一梯队，并布局人形机器人关节模组与整机，收购德国 Cloos 拓展焊接。",
+      "focus": "2026 年推进人形机器人关节模组与整机研发。",
       "products": [
         "工业机器人",
         "伺服系统",
@@ -7173,8 +7244,8 @@
       "founded": "1995",
       "website": "https://www.stepelectric.com/",
       "role": "电梯控制与机器人厂商",
-      "strength": "电梯控制与工业机器人厂商，拥有伺服驱动、运动控制与机器人本体业务，近年布局人形机器人关节与控制系统。",
-      "focus": "推进人形机器人控制与关节模组。",
+      "strength": "电梯控制与工业机器人厂商，拥有伺服驱动、运动控制与机器人本体业务，近年布局人形机器人关节与控制系统，并推出自研伺服驱动器与一体化关节。",
+      "focus": "2026 年推进人形机器人控制与关节模组。",
       "products": [
         "工业机器人",
         "伺服驱动器",
@@ -7210,10 +7281,10 @@
       "exchange": "SSE",
       "hq": "中国 长春",
       "founded": "2006",
-      "website": "",
+      "website": "https://www.zypeek.cn",
       "role": "PEEK 工程塑料厂商",
       "strength": "国内 PEEK 纯树脂龙头，产品用于机器人关节、齿轮、壳体与半导体部件，具备从单体到聚合的产业链能力，受益于人形机器人以塑代钢趋势。",
-      "focus": "推进 PEEK 在机器人关节与结构件的应用验证。",
+      "focus": "2026 年推进 PEEK 在机器人关节与结构件的应用验证。",
       "products": [
         "PEEK 纯树脂",
         "PEEK 复合材料",
@@ -7244,10 +7315,10 @@
       "exchange": "SSE",
       "hq": "中国 宁波",
       "founded": "2003",
-      "website": "",
+      "website": "https://www.nbxus.com",
       "role": "铝压铸与轻量化结构件厂商",
-      "strength": "汽车铝压铸件龙头，具备一体化压铸与精密加工能力，布局机器人镁铝合金结构件、关节壳体与轻量化骨架。",
-      "focus": "推进人形机器人镁铝合金结构件与壳体量产。",
+      "strength": "汽车铝压铸件龙头，具备一体化压铸与精密加工能力，布局机器人镁铝合金结构件、关节壳体与轻量化骨架，并已向人形机器人客户送样结构件。",
+      "focus": "2026 年推进人形机器人镁铝合金结构件与壳体量产。",
       "products": [
         "铝压铸件",
         "镁合金结构件",
@@ -7278,10 +7349,10 @@
       "exchange": "SSE",
       "hq": "中国 广州",
       "founded": "1993",
-      "website": "",
+      "website": "https://www.kingfa.com.cn",
       "role": "改性塑料与特种工程塑料龙头",
-      "strength": "全球改性塑料龙头，产品覆盖 PEEK、PA、PC 等特种工程塑料与碳纤维复合材料，为机器人与终端提供轻量化材料方案。",
-      "focus": "推进机器人用特种工程塑料与复合材料。",
+      "strength": "全球改性塑料龙头，产品覆盖 PEEK、PA、PC 等特种工程塑料与碳纤维复合材料，为机器人与终端提供轻量化材料方案，改性 PEEK 已用于关节与结构件验证。",
+      "focus": "2026 年推进机器人用特种工程塑料与复合材料。",
       "products": [
         "改性塑料",
         "PEEK",
@@ -7314,8 +7385,8 @@
       "founded": "2006",
       "website": "https://www.zfsycf.com.cn/",
       "role": "碳纤维复合材料厂商",
-      "strength": "国产碳纤维龙头，干喷湿纺高性能碳纤维用于风电、航空与机器人轻量化结构，受益于人形机器人臂杆与骨架的碳纤维替代。",
-      "focus": "推进机器人用碳纤维预浸料与结构件验证。",
+      "strength": "国产碳纤维龙头，干喷湿纺高性能碳纤维用于风电、航空与机器人轻量化结构，受益于人形机器人臂杆与骨架的碳纤维替代，并推进机器人用预浸料与结构件验证。",
+      "focus": "2026 年推进机器人用碳纤维预浸料与结构件验证。",
       "products": [
         "碳纤维",
         "碳纤维预浸料",
@@ -7348,8 +7419,8 @@
       "founded": "1992",
       "website": "https://www.gwcfc.com/",
       "role": "碳纤维与复合材料厂商",
-      "strength": "国内碳纤维与复合材料龙头，产品覆盖军品碳纤维、风电碳梁与工业预浸料，布局机器人轻量化结构件。",
-      "focus": "推进机器人用碳纤维复合材料与预浸料。",
+      "strength": "国内碳纤维与复合材料龙头，产品覆盖军品碳纤维、风电碳梁与工业预浸料，布局机器人轻量化结构件，具备 T700/T800 级碳纤维与预浸料量产能力。",
+      "focus": "2026 年推进机器人用碳纤维复合材料与预浸料。",
       "products": [
         "碳纤维",
         "碳梁",
@@ -7382,8 +7453,8 @@
       "founded": "2001",
       "website": "https://www.sinomatech.com/",
       "role": "复合材料与风电叶片厂商",
-      "strength": "中国建材旗下复合材料平台，业务覆盖风电叶片、玻璃纤维、锂电隔膜与高压气瓶，具备机器人复合材料结构件供应能力。",
-      "focus": "推进机器人轻量化复合材料结构件。",
+      "strength": "中国建材旗下复合材料平台，业务覆盖风电叶片、玻璃纤维、锂电隔膜与高压气瓶，具备机器人复合材料结构件供应能力，并布局碳纤维与热塑性复合材料。",
+      "focus": "2026 年推进机器人轻量化复合材料结构件。",
       "products": [
         "风电叶片",
         "玻璃纤维",
@@ -7417,8 +7488,8 @@
       "founded": "1972",
       "website": "https://www.fanuc.com/",
       "role": "工业机器人与数控系统龙头",
-      "strength": "全球工业机器人与 CNC 数控系统龙头，机器人产品覆盖搬运、焊接、装配与协作场景，黄色机器人全球装机量领先。",
-      "focus": "推进协作机器人与 AI 视觉、力控集成。",
+      "strength": "全球工业机器人与 CNC 数控系统龙头，机器人产品覆盖搬运、焊接、装配与协作场景，黄色机器人全球装机量领先，并推出 CRX 协作系列与 AI 视觉/力控方案。",
+      "focus": "2026 年推进协作机器人与 AI 视觉、力控集成。",
       "products": [
         "工业机器人",
         "协作机器人",
@@ -7445,14 +7516,14 @@
       "id": "co-kuka",
       "name": "库卡",
       "nameEn": "KUKA",
-      "ticker": "未上市（美的集团控股）",
+      "ticker": "未上市",
       "exchange": "—",
       "hq": "德国 奥格斯堡",
       "founded": "1898",
       "website": "https://www.kuka.cn/zh-cn",
       "role": "工业机器人与自动化龙头",
       "strength": "德国工业机器人与自动化龙头，2017 年被美的集团收购，产品覆盖六轴机器人、协作机器人 LBR iisy 与自动化产线。",
-      "focus": "推进 AI 视觉与协作机器人在中国市场的落地。",
+      "focus": "2026 年推进 AI 视觉与协作机器人在中国市场的落地。",
       "products": [
         "六轴工业机器人",
         "协作机器人",
@@ -7485,8 +7556,8 @@
       "founded": "1988",
       "website": "https://www.abb.com/",
       "role": "工业机器人与电气自动化龙头",
-      "strength": "全球工业机器人与电气自动化龙头，机器人产品覆盖焊接、搬运、协作与喷涂，OmniCore 控制器与 AI 视觉方案领先。",
-      "focus": "推进协作机器人与 AI 自主移动机器人。",
+      "strength": "全球工业机器人与电气自动化龙头，机器人产品覆盖焊接、搬运、协作与喷涂，OmniCore 控制器与 AI 视觉方案领先，GoFa/SWIFTI 协作系列并集成 AI 视觉与力控。",
+      "focus": "2026 年推进协作机器人与 AI 自主移动机器人。",
       "products": [
         "工业机器人",
         "协作机器人",
@@ -7513,14 +7584,14 @@
       "id": "co-universal-robots",
       "name": "优傲机器人",
       "nameEn": "Universal Robots",
-      "ticker": "未上市（泰瑞达旗下）",
+      "ticker": "未上市",
       "exchange": "—",
       "hq": "丹麦 欧登塞",
       "founded": "2005",
       "website": "https://www.universal-robots.com/",
       "role": "协作机器人开创者",
-      "strength": "全球协作机器人开创者与龙头，UR 系列协作机械臂以易用性与安全性著称，出货量长期居全球协作机器人首位。",
-      "focus": "推进 AI 视觉与力控生态，拓展码垛、焊接等场景。",
+      "strength": "全球协作机器人开创者与龙头（泰瑞达旗下），UR 系列协作机械臂以易用性与安全性著称，出货量长期居全球协作机器人首位，并推出 UR AI Accelerator 视觉/力控套件。",
+      "focus": "2026 年推进 AI 视觉与力控生态，拓展码垛、焊接等场景。",
       "products": [
         "UR 系列协作机械臂",
         "协作机器人套件"
@@ -7552,8 +7623,8 @@
       "founded": "2015",
       "website": "https://www.dobot-robots.com/",
       "role": "协作机器人与桌面机器人厂商",
-      "strength": "协作机器人与桌面级机械臂厂商，2024 年港交所上市，产品覆盖教育、工业与商业服务场景，并布局人形机器人。",
-      "focus": "推进协作机器人+AI 与具身智能产品线。",
+      "strength": "协作机器人与桌面级机械臂厂商，2024 年港交所上市（02432.HK），产品覆盖教育、工业与商业服务场景，并布局人形机器人 Atom 与具身智能产品线。",
+      "focus": "2026 年推进协作机器人+AI 与具身智能产品线。",
       "products": [
         "协作机械臂",
         "桌面机器人",
@@ -7591,8 +7662,8 @@
       "founded": "2014",
       "website": "https://www.jaka.com/zh",
       "role": "协作机器人厂商",
-      "strength": "国产协作机器人代表企业，JAKA Zu/Mini 系列覆盖工业、商业与服务场景，具备一体化关节与图形化编程能力。",
-      "focus": "推进 AI 视觉与协作机器人场景落地。",
+      "strength": "国产协作机器人代表企业，JAKA Zu/Mini 系列覆盖工业、商业与服务场景，具备一体化关节、图形化编程与力控能力，并布局人形机器人关节模组。",
+      "focus": "2026 年推进 AI 视觉与协作机器人场景落地。",
       "products": [
         "协作机器人",
         "一体化关节"
@@ -7624,8 +7695,8 @@
       "founded": "2015",
       "website": "https://www.aubo-robotics.cn/",
       "role": "协作机器人厂商",
-      "strength": "国产协作机器人厂商，AUBO i 系列覆盖 3-20kg 负载，产品用于工业、医疗与服务场景，具备核心零部件自研能力。",
-      "focus": "推进协作机器人与具身智能场景应用。",
+      "strength": "国产协作机器人厂商，AUBO i 系列覆盖 3-20kg 负载，产品用于工业、医疗与服务场景，具备核心零部件自研能力，并推出复合机器人与具身智能方案。",
+      "focus": "2026 年推进协作机器人与具身智能场景应用。",
       "products": [
         "协作机器人",
         "一体化关节"
@@ -7658,7 +7729,7 @@
       "website": "https://www.mobileye.com/",
       "role": "ADAS 视觉芯片与自动驾驶方案龙头",
       "strength": "全球 ADAS 视觉芯片龙头，EyeQ 系列累计出货超亿颗，提供从 L2 到 Robotaxi 的全栈方案，2022 年纳斯达克上市。",
-      "focus": "推进 EyeQ6/7 与 SuperVision/Chauffeur 方案量产。",
+      "focus": "2026 年推进 EyeQ6/7 与 SuperVision/Chauffeur 方案量产。",
       "products": [
         "EyeQ 芯片",
         "SuperVision",
@@ -7692,8 +7763,8 @@
       "founded": "1946",
       "website": "https://www.sony.com.cn/",
       "role": "CMOS 图像传感器龙头",
-      "strength": "全球 CMOS 图像传感器龙头，车载与手机 CIS 份额领先，为自动驾驶摄像头与 AI 眼镜提供高动态范围传感器。",
-      "focus": "推进车载高像素 CIS 与 AI 视觉传感器。",
+      "strength": "全球 CMOS 图像传感器龙头，车载与手机 CIS 份额领先，为自动驾驶摄像头与 AI 眼镜提供高动态范围传感器，并推出 IMX 系列车载 CIS 与事件视觉传感器。",
+      "focus": "2026 年推进车载高像素 CIS 与 AI 视觉传感器。",
       "products": [
         "CMOS 图像传感器",
         "车载摄像头模组"
@@ -7725,8 +7796,8 @@
       "founded": "2007",
       "website": "https://www.omnivision-group.com/",
       "role": "CIS 与车载视觉芯片厂商",
-      "strength": "旗下豪威科技为全球第三大 CMOS 图像传感器厂商，车载 CIS 出货领先，产品覆盖手机、汽车与安防。",
-      "focus": "推进车载高像素 CIS 与 ADAS 视觉方案。",
+      "strength": "旗下豪威科技为全球第三大 CMOS 图像传感器厂商，车载 CIS 出货领先，产品覆盖手机、汽车与安防，并布局车载 8MP 前视与舱内 CIS。",
+      "focus": "2026 年推进车载高像素 CIS 与 ADAS 视觉方案。",
       "products": [
         "CMOS 图像传感器",
         "车载 CIS",
@@ -7764,8 +7835,8 @@
       "founded": "1984",
       "website": "https://www.sunnyoptical.com/",
       "role": "光学镜头与车载镜头龙头",
-      "strength": "全球车载镜头与手机镜头龙头，产品覆盖车载摄像头模组、激光雷达光学件与 VR/AR 光学，是自动驾驶视觉链核心供应商。",
-      "focus": "推进高阶智驾车载镜头与激光雷达光学件。",
+      "strength": "全球车载镜头与手机镜头龙头，产品覆盖车载摄像头模组、激光雷达光学件与 VR/AR 光学，是自动驾驶视觉链核心供应商，车载镜头市占率全球领先。",
+      "focus": "2026 年推进高阶智驾车载镜头与激光雷达光学件。",
       "products": [
         "车载镜头",
         "手机镜头",
@@ -7798,8 +7869,8 @@
       "founded": "1986",
       "website": "https://www.desaysv.com/",
       "role": "智能座舱与智驾域控龙头",
-      "strength": "国内智能座舱与智能驾驶域控制器龙头，配套理想、小鹏、奇瑞等车企，高算力智驾域控出货领先，并布局舱驾一体与机器人域控。",
-      "focus": "推进高算力智驾域控与舱驾一体平台量产。",
+      "strength": "国内智能座舱与智能驾驶域控制器龙头，配套理想、小鹏、奇瑞等车企，高算力智驾域控出货领先，并布局舱驾一体与机器人域控，基于英伟达/高通/地平线平台量产。",
+      "focus": "2026 年推进高算力智驾域控与舱驾一体平台量产。",
       "products": [
         "智能驾驶域控制器",
         "智能座舱",
@@ -7838,7 +7909,7 @@
       "website": "https://www.bosch-mobility.com/en/",
       "role": "汽车零部件与线控底盘龙头",
       "strength": "全球最大汽车零部件供应商，线控制动 iBooster/IPB、线控转向与底盘域控份额领先，是 L3 自动驾驶执行层核心供应商。",
-      "focus": "推进线控制动与线控转向的量产配套。",
+      "focus": "2026 年推进线控制动与线控转向的量产配套。",
       "products": [
         "iBooster/IPB 线控制动",
         "线控转向",
@@ -7871,8 +7942,8 @@
       "founded": "1871",
       "website": "https://www.continental.com/en/",
       "role": "汽车零部件与底盘系统供应商",
-      "strength": "全球汽车零部件巨头，产品覆盖线控制动 MK C1、底盘电子与自动驾驶传感器，在制动与底盘领域具备系统集成能力。",
-      "focus": "推进线控制动与底盘域控业务分拆后的独立运营。",
+      "strength": "全球汽车零部件巨头，产品覆盖线控制动 MK C1、底盘电子与自动驾驶传感器，在制动与底盘领域具备系统集成能力，并推出底盘域控与软件定义汽车方案。",
+      "focus": "2026 年推进线控制动与底盘域控业务分拆后的独立运营。",
       "products": [
         "MK C1 线控制动",
         "底盘电子",
@@ -7903,10 +7974,10 @@
       "exchange": "—",
       "hq": "德国 腓特烈港",
       "founded": "1915",
-      "website": "https://www.zf.com/mobile/en/homepage/",
+      "website": "https://www.zf.com/",
       "role": "传动与底盘系统巨头",
-      "strength": "全球传动与底盘系统巨头，产品覆盖线控转向、线控制动、空气悬架与底盘域控，2024 年推出线控底盘全栈方案。",
-      "focus": "推进线控转向与底盘域控量产。",
+      "strength": "全球传动与底盘系统巨头，产品覆盖线控转向、线控制动、空气悬架与底盘域控，2024 年推出线控底盘全栈方案，并布局 Robotaxi 底盘执行层。",
+      "focus": "2026 年推进线控转向与底盘域控量产。",
       "products": [
         "线控转向",
         "线控制动",
@@ -7924,7 +7995,7 @@
       "sources": [
         {
           "title": "采埃孚官网",
-          "url": "https://www.zf.com/mobile/en/homepage/",
+          "url": "https://www.zf.com/",
           "asOf": "2026-12"
         }
       ]
@@ -7939,8 +8010,8 @@
       "founded": "2004",
       "website": "https://www.btl-auto.com/",
       "role": "线控制动与底盘系统厂商",
-      "strength": "国产线控制动龙头，WCBS 线控制动系统与 EPB 电子驻车批量配套自主品牌，并布局线控转向与空气悬架。",
-      "focus": "推进 WCBS 线控制动与线控转向放量。",
+      "strength": "国产线控制动龙头，WCBS 线控制动系统与 EPB 电子驻车批量配套自主品牌，并布局线控转向、空气悬架与底盘域控，线控制动出货居国产前列。",
+      "focus": "2026 年推进 WCBS 线控制动与线控转向放量。",
       "products": [
         "WCBS 线控制动",
         "EPB 电子驻车",
@@ -7978,8 +8049,8 @@
       "founded": "1906",
       "website": "https://www.nexteer.com/",
       "role": "转向系统供应商",
-      "strength": "全球转向系统供应商，产品覆盖 EPS 电动助力转向、线控转向与转向管柱，客户包括通用、福特、宝马与多家中国车企。",
-      "focus": "推进线控转向量产与自动驾驶执行层配套。",
+      "strength": "全球转向系统供应商，产品覆盖 EPS 电动助力转向、线控转向与转向管柱，客户包括通用、福特、宝马与多家中国车企，并推进线控转向量产配套。",
+      "focus": "2026 年推进线控转向量产与自动驾驶执行层配套。",
       "products": [
         "EPS 电动助力转向",
         "线控转向",
@@ -8018,7 +8089,7 @@
       "website": "https://www.mediatek.com/",
       "role": "手机与边缘 SoC 龙头",
       "strength": "全球手机 SoC 与 Wi-Fi/电视芯片龙头，天玑系列旗舰芯片与 Genio 边缘 AI 平台覆盖手机、AI PC 与 AIoT，端侧 NPU 算力持续提升。",
-      "focus": "推进天玑旗舰与 Genio 边缘 AI 平台。",
+      "focus": "2026 年推进天玑旗舰与 Genio 边缘 AI 平台。",
       "products": [
         "天玑手机 SoC",
         "Genio 边缘 AI 平台",
@@ -8056,8 +8127,8 @@
       "founded": "2013",
       "website": "https://www.unisoc.com/",
       "role": "手机与物联网 SoC 厂商",
-      "strength": "国产手机与物联网芯片厂商，5G SoC 覆盖中低端手机与平板，并布局智能穿戴与 AIoT 芯片。",
-      "focus": "推进 5G SoC 与端侧 AI 能力升级。",
+      "strength": "国产手机与物联网芯片厂商，5G SoC 覆盖中低端手机与平板，并布局智能穿戴与 AIoT 芯片，唐古拉系列集成 NPU 支持端侧 AI 与影像算法。",
+      "focus": "2026 年推进 5G SoC 与端侧 AI 能力升级。",
       "products": [
         "5G 手机 SoC",
         "AIoT 芯片",
@@ -8090,8 +8161,8 @@
       "founded": "2001",
       "website": "https://www.rock-chips.com/",
       "role": "AIoT SoC 厂商",
-      "strength": "国内 AIoT SoC 龙头，RK 系列芯片集成 NPU，广泛用于 AI 眼镜、机器人、平板与边缘计算设备。",
-      "focus": "推进 RK 系列端侧 AI 芯片与机器人/眼镜方案。",
+      "strength": "国内 AIoT SoC 龙头，RK 系列芯片集成 NPU，广泛用于 AI 眼镜、机器人、平板与边缘计算设备，旗舰 RK3588 提供约 6 TOPS 端侧算力。",
+      "focus": "2026 年推进 RK 系列端侧 AI 芯片与机器人/眼镜方案。",
       "products": [
         "RK 系列 AIoT SoC",
         "边缘计算芯片"
@@ -8128,8 +8199,8 @@
       "founded": "2015",
       "website": "https://www.bestechnic.com/",
       "role": "智能音频与可穿戴 SoC 厂商",
-      "strength": "智能音频 SoC 龙头，产品用于 TWS 耳机、智能手表与 AI 眼镜，低功耗无线计算与端侧 AI 能力领先。",
-      "focus": "推进 AI 眼镜与可穿戴 SoC 量产。",
+      "strength": "智能音频 SoC 龙头，产品用于 TWS 耳机、智能手表与 AI 眼镜，低功耗无线计算与端侧 AI 能力领先，BES 系列已进入主流 AI 眼镜与可穿戴供应链。",
+      "focus": "2026 年推进 AI 眼镜与可穿戴 SoC 量产。",
       "products": [
         "智能音频 SoC",
         "智能手表芯片",
@@ -8169,7 +8240,7 @@
       "website": "https://www.murata.com/",
       "role": "被动元件与无线通信模组龙头",
       "strength": "全球 MLCC 与无线通信模组龙头，产品覆盖 Wi-Fi/蓝牙/UWB 模组、滤波器与传感器，是 AI 终端与机器人的核心元件供应商。",
-      "focus": "推进 WiFi 7/UWB 模组与车载通信模组。",
+      "focus": "2026 年推进 WiFi 7/UWB 模组与车载通信模组。",
       "products": [
         "Wi-Fi/蓝牙模组",
         "UWB 模组",
@@ -8203,7 +8274,7 @@
       "website": "https://www.broadcom.com/",
       "role": "无线连接与网络芯片龙头",
       "strength": "全球无线连接与网络芯片龙头，Wi-Fi/蓝牙/GPS 组合芯片在手机与终端中份额领先，同时供应 AI 交换芯片与定制 ASIC。",
-      "focus": "推进 WiFi 7 与 AI 终端连接芯片。",
+      "focus": "2026 年推进 WiFi 7 与 AI 终端连接芯片。",
       "products": [
         "Wi-Fi/蓝牙组合芯片",
         "交换芯片",
@@ -8237,7 +8308,7 @@
       "website": "https://www.espressif.com.cn/",
       "role": "Wi-Fi/蓝牙 MCU 与 AIoT 芯片厂商",
       "strength": "全球 Wi-Fi/蓝牙 MCU 龙头，ESP32 系列广泛用于 AI 玩具、智能家居与可穿戴，2024 年推出端侧 AI 芯片 ESP32-S3/P4。",
-      "focus": "推进 AI 玩具与端侧 AI 芯片方案。",
+      "focus": "2026 年推进 AI 玩具与端侧 AI 芯片方案。",
       "products": [
         "ESP32 系列 MCU",
         "Wi-Fi/蓝牙芯片",
@@ -8275,8 +8346,8 @@
       "founded": "2010",
       "website": "https://www.quectel.com/",
       "role": "蜂窝物联网模组龙头",
-      "strength": "全球蜂窝物联网模组龙头，2026Q2 出货份额 41%，产品覆盖 5G/4G/LPWA、车载与 AI 边缘计算模组。",
-      "focus": "推进 5G RedCap、车载与 AI 模组放量。",
+      "strength": "全球蜂窝物联网模组龙头，2026Q2 出货份额 41%，产品覆盖 5G/4G/LPWA、车载与 AI 边缘计算模组，并推出面向机器人与 AI 眼镜的模组方案。",
+      "focus": "2026 年推进 5G RedCap、车载与 AI 模组放量。",
       "products": [
         "蜂窝物联网模组",
         "车载模组",
@@ -8314,8 +8385,8 @@
       "founded": "1999",
       "website": "https://www.fibocom.com/",
       "role": "无线通信模组与 AI 解决方案厂商",
-      "strength": "国内无线通信模组龙头之一，产品覆盖蜂窝模组、Wi-Fi 模组与 AI 边缘计算方案，客户包括全球运营商与终端厂商。",
-      "focus": "推进 AI 模组与机器人/终端通信方案。",
+      "strength": "国内无线通信模组龙头之一，产品覆盖蜂窝模组、Wi-Fi 模组与 AI 边缘计算方案，客户包括全球运营商与终端厂商，并推出 5G RedCap 与 AI 模组。",
+      "focus": "2026 年推进 AI 模组与机器人/终端通信方案。",
       "products": [
         "蜂窝通信模组",
         "Wi-Fi 模组",
@@ -8354,7 +8425,7 @@
       "website": "https://www.oppo.com/cn/",
       "role": "智能手机厂商",
       "strength": "全球前五智能手机厂商，ColorOS 集成 AndesGPT 与 AI 助手小布，推动端侧大模型在影像、办公与系统交互落地。",
-      "focus": "推进 AI 手机与端侧 Agent 体验。",
+      "focus": "2026 年推进 AI 手机与端侧 Agent 体验。",
       "products": [
         "Find/X 系列手机",
         "ColorOS",
@@ -8387,8 +8458,8 @@
       "founded": "2009",
       "website": "https://www.vivo.com/",
       "role": "智能手机厂商",
-      "strength": "中国智能手机头部厂商，蓝心大模型与 OriginOS 集成端侧 AI 能力，覆盖影像、办公与智能助手场景。",
-      "focus": "推进蓝心大模型与端侧 AI 手机体验。",
+      "strength": "中国智能手机头部厂商，蓝心大模型与 OriginOS 集成端侧 AI 能力，覆盖影像、办公与智能助手场景，并推出 AI 手机与 MR 头显等 AI 终端。",
+      "focus": "2026 年推进蓝心大模型与端侧 AI 手机体验。",
       "products": [
         "X 系列手机",
         "OriginOS",
@@ -8422,7 +8493,7 @@
       "website": "https://www.samsung.com.cn/",
       "role": "综合电子与终端巨头",
       "strength": "全球最大存储与手机厂商，Galaxy AI 与 Exynos/骁龙旗舰覆盖 AI 手机，同时在 HBM、AI 眼镜与可穿戴布局完整。",
-      "focus": "推进 Galaxy AI 与端侧 AI 生态。",
+      "focus": "2026 年推进 Galaxy AI 与端侧 AI 生态。",
       "products": [
         "Galaxy 手机",
         "Galaxy AI",
@@ -8457,8 +8528,8 @@
       "founded": "1939",
       "website": "https://www.hp.com/cn-zh/home.html",
       "role": "PC 与打印设备龙头",
-      "strength": "全球 PC 前三厂商，AI PC 产品线覆盖消费与商用，与英特尔/AMD/高通合作推进本地 AI 体验。",
-      "focus": "推进 AI PC 产品线与商用换机。",
+      "strength": "全球 PC 前三厂商，AI PC 产品线覆盖消费与商用，与英特尔/AMD/高通合作推进本地 AI 体验，并推出 AI 工作站与 Poly 会议 AI 方案。",
+      "focus": "2026 年推进 AI PC 产品线与商用换机。",
       "products": [
         "AI PC",
         "笔记本",
@@ -8491,8 +8562,8 @@
       "founded": "1976",
       "website": "https://www.acer.com.cn/",
       "role": "PC 厂商",
-      "strength": "全球主要 PC 厂商之一，AI PC 产品线覆盖消费与电竞，与高通/英特尔合作推出 Copilot+ PC。",
-      "focus": "推进 AI PC 与电竞产品线。",
+      "strength": "全球主要 PC 厂商之一，AI PC 产品线覆盖消费与电竞，与高通/英特尔合作推出 Copilot+ PC，并布局 AI 服务器与智能医疗/眼镜等 AI 终端。",
+      "focus": "2026 年推进 AI PC 与电竞产品线。",
       "products": [
         "AI PC",
         "笔记本",
@@ -8525,8 +8596,8 @@
       "founded": "1989",
       "website": "https://www.asus.com/",
       "role": "PC 与主板厂商",
-      "strength": "全球 PC 与主板龙头之一，AI PC 产品线覆盖 ProArt、Zenbook 与 ROG，并布局 AI 服务器。",
-      "focus": "推进 AI PC 与端侧 AI 创作场景。",
+      "strength": "全球 PC 与主板龙头之一，AI PC 产品线覆盖 ProArt、Zenbook 与 ROG，并布局 AI 服务器与 AI 眼镜（AirVision），端侧 AI 场景覆盖创作与电竞。",
+      "focus": "2026 年推进 AI PC 与端侧 AI 创作场景。",
       "products": [
         "AI PC",
         "主板",
@@ -8560,7 +8631,7 @@
       "website": "https://www.lenovo.com.cn/",
       "role": "全球 PC 龙头",
       "strength": "全球 PC 出货第一，AI PC 产品线覆盖 ThinkPad、小新与 Yoga，2025 年 AI PC 出货环比增长 228%，并布局 AI 服务器与端侧 AI 助手。",
-      "focus": "推进 AI PC 渗透与混合式 AI 战略。",
+      "focus": "2026 年推进 AI PC 渗透与混合式 AI 战略。",
       "products": [
         "AI PC",
         "ThinkPad",
@@ -8598,8 +8669,8 @@
       "founded": "1984",
       "website": "https://www.dell.com/zh-cn",
       "role": "PC 与服务器厂商",
-      "strength": "全球 PC 前三与 AI 服务器头部厂商，AI PC 产品线覆盖商用与消费，并受益于 AI 服务器订单增长。",
-      "focus": "推进 AI PC 与 AI 服务器业务。",
+      "strength": "全球 PC 前三与 AI 服务器头部厂商，AI PC 产品线覆盖商用与消费，并受益于 AI 服务器订单增长，与英伟达/AMD 合作交付 AI 工厂方案。",
+      "focus": "2026 年推进 AI PC 与 AI 服务器业务。",
       "products": [
         "AI PC",
         "商用笔记本",
@@ -8633,7 +8704,7 @@
       "website": "https://www.popmart.com.cn/",
       "role": "潮流玩具与 IP 龙头",
       "strength": "中国潮流玩具龙头，拥有 LABUBU、MOLLY 等 IP，2025 年起与 AI 玩具/陪伴硬件结合探索 AI 潮玩与 IP 互动。",
-      "focus": "推进 AI 潮玩与 IP 互动产品。",
+      "focus": "2026 年推进 AI 潮玩与 IP 互动产品。",
       "products": [
         "盲盒",
         "LABUBU/MOLLY IP",
@@ -8672,7 +8743,7 @@
       "website": "https://www.haivivi.cn/",
       "role": "AI 玩具厂商",
       "strength": "AI 玩具代表企业，BubblePal 挂件接入大模型实现语音对话与角色扮演，2024 年出货放量，是 AI 陪伴硬件的先行者。",
-      "focus": "推进 AI 玩具产品迭代与 IP 合作。",
+      "focus": "2026 年推进 AI 玩具产品迭代与 IP 合作。",
       "products": [
         "BubblePal AI 挂件",
         "AI 陪伴玩具"
@@ -8702,16 +8773,17 @@
     {
       "id": "co-mengyou",
       "name": "萌友智能",
-      "nameEn": "Mengyou",
+      "nameEn": "Mengyou (Ropet)",
       "ticker": "未上市",
       "exchange": "—",
       "hq": "中国 北京",
       "founded": "2023",
-      "website": "",
+      "website": "https://ropetai.com/",
       "role": "AI 陪伴机器人厂商",
-      "strength": "AI 陪伴机器人初创企业，主打情感陪伴桌面机器人，接入大模型语音交互与情绪识别，获得多轮融资。",
-      "focus": "推进 AI 陪伴机器人量产。",
+      "strength": "AI 陪伴机器人初创企业，主打 Ropet 毛绒桌面陪伴机器人，接入大模型语音交互与情绪识别，2025 年 CES 走红并完成多轮融资。",
+      "focus": "2026 年推进 Ropet 陪伴机器人量产与新品迭代。",
       "products": [
+        "Ropet 毛绒陪伴机器人",
         "AI 陪伴机器人"
       ],
       "metrics": [
@@ -8728,6 +8800,11 @@
           "title": "东方财富：AI 玩具报告",
           "url": "https://pdf.dfcfw.com/pdf/H3_AP202507241714883032_1.pdf",
           "asOf": "2025-07"
+        },
+        {
+          "title": "Ropet 官网：AI Companion Robot",
+          "url": "https://ropetai.com/",
+          "asOf": "2026-12"
         }
       ]
     },
@@ -8741,8 +8818,8 @@
       "founded": "2010",
       "website": "https://www.alilo.com.cn/",
       "role": "儿童早教故事机与 AI 玩具厂商",
-      "strength": "儿童早教故事机龙头，推出接入大模型的 AI 故事机与对话玩具，渠道覆盖线上线下母婴市场。",
-      "focus": "推进 AI 早教玩具与内容生态。",
+      "strength": "儿童早教故事机龙头，推出接入大模型的 AI 故事机与对话玩具，渠道覆盖线上线下母婴市场，并布局 AI 陪伴与儿童内容生态。",
+      "focus": "2026 年推进 AI 早教玩具与内容生态。",
       "products": [
         "早教故事机",
         "AI 对话玩具"
@@ -8774,8 +8851,8 @@
       "founded": "2007",
       "website": "https://www.jinkeculture.com/",
       "role": "IP 与 AI 玩具厂商",
-      "strength": "拥有“会说话的汤姆猫”IP，推出 AI 语音陪伴玩具与儿童 AI 产品，依托 IP 与内容生态切入 AI 陪伴硬件。",
-      "focus": "推进 AI 玩具与 IP 互动产品。",
+      "strength": "拥有“会说话的汤姆猫”IP，推出 AI 语音陪伴玩具与儿童 AI 产品，依托 IP 与内容生态切入 AI 陪伴硬件，并与大模型厂商合作升级语音交互。",
+      "focus": "2026 年推进 AI 玩具与 IP 互动产品。",
       "products": [
         "AI 语音玩具",
         "汤姆猫 IP",
@@ -8813,8 +8890,8 @@
       "founded": "1993",
       "website": "https://www.gdalpha.com/",
       "role": "动漫 IP 与玩具厂商",
-      "strength": "国内动漫玩具龙头，拥有喜羊羊、超级飞侠等 IP，布局 AI 玩具与智能陪伴产品。",
-      "focus": "推进 AI 玩具与 IP 授权合作。",
+      "strength": "国内动漫玩具龙头，拥有喜羊羊、超级飞侠、巴啦啦小魔仙等 IP，布局 AI 玩具与智能陪伴产品，依托 IP 授权与渠道推进 AI 玩具量产。",
+      "focus": "2026 年推进 AI 玩具与 IP 授权合作。",
       "products": [
         "动漫玩具",
         "IP 授权",
@@ -8852,8 +8929,8 @@
       "founded": "2021",
       "website": "https://ringconn.com/",
       "role": "智能戒指厂商",
-      "strength": "国产智能戒指代表企业，产品支持心率、血氧、睡眠与压力监测，续航与轻量化见长，2025 年出货快速增长。",
-      "focus": "推进 AI 健康分析与戒指产品迭代。",
+      "strength": "国产智能戒指代表企业，产品支持心率、血氧、睡眠与压力监测，续航与轻量化见长，2025 年出货快速增长，并推出 AI 健康分析与戒指新品。",
+      "focus": "2026 年推进 AI 健康分析与戒指产品迭代。",
       "products": [
         "智能戒指",
         "健康监测"
@@ -8886,7 +8963,7 @@
       "website": "https://ouraring.com/",
       "role": "智能戒指全球龙头",
       "strength": "智能戒指品类开创者与全球龙头，产品覆盖睡眠、恢复与健康监测，2023/2024/2025 出货 85 万/180 万/预计 400 万枚，并推出 AI 健康助手。",
-      "focus": "推进 AI 健康洞察与新品迭代。",
+      "focus": "2026 年推进 AI 健康洞察与新品迭代。",
       "products": [
         "Oura Ring",
         "AI 健康助手"
@@ -8923,8 +9000,8 @@
       "founded": "2011",
       "website": "https://www.shokz.com/",
       "role": "开放式耳机厂商",
-      "strength": "开放式耳机（骨传导/气传导）龙头，产品用于运动与办公场景，并集成 AI 语音助手与实时翻译功能。",
-      "focus": "推进 AI 耳机与运动健康场景。",
+      "strength": "开放式耳机（骨传导/气传导）龙头，产品用于运动与办公场景，并集成 AI 语音助手与实时翻译功能，OpenRun/OpenFit 系列出货领先。",
+      "focus": "2026 年推进 AI 耳机与运动健康场景。",
       "products": [
         "开放式耳机",
         "骨传导耳机",
@@ -8946,6 +9023,389 @@
           "asOf": "2026-12"
         }
       ]
+    },
+    {
+      "id": "co-shadow-robot",
+      "name": "Shadow Robot",
+      "nameEn": "Shadow Robot Company",
+      "ticker": "未上市",
+      "exchange": "—",
+      "hq": "英国 伦敦",
+      "founded": "1987",
+      "website": "https://www.shadowrobot.com/",
+      "role": "灵巧手与遥操作方案厂商",
+      "strength": "全球灵巧手先驱，Shadow Dexterous Hand 拥有 24 个自由度、指尖集成触觉传感，长期供货 OpenAI、DeepMind 等科研机构；近年推出面向 AI 训练的高性价比灵巧手与遥操作系统，是人形机器人手部研究与数据采集的标杆平台。",
+      "focus": "2026 年推进下一代高性价比灵巧手与遥操作数据采集方案，服务人形机器人量产与具身智能训练。",
+      "products": [
+        "Shadow Dexterous Hand",
+        "遥操作臂与数据采集系统",
+        "触觉传感模块"
+      ],
+      "metrics": [
+        {
+          "label": "自由度",
+          "value": "Dexterous Hand 24 自由度（2026）"
+        }
+      ],
+      "nodes": [
+        "ai-robot-hand"
+      ],
+      "sources": [
+        {
+          "title": "Shadow Robot 官网",
+          "url": "https://www.shadowrobot.com/",
+          "asOf": "2026-12"
+        }
+      ]
+    },
+    {
+      "id": "co-schunk",
+      "name": "雄克",
+      "nameEn": "SCHUNK",
+      "ticker": "未上市",
+      "exchange": "—",
+      "hq": "德国 劳芬",
+      "founded": "1945",
+      "website": "https://www.schunk.com/us/en",
+      "role": "抓取系统与夹爪/灵巧手龙头",
+      "strength": "全球抓取与夹持技术龙头，产品覆盖气动/电动夹爪、伺服电爪、仿人五指灵巧手与快换系统，在汽车、3C 与工业自动化装机量领先；其仿生灵巧手与电动夹爪为人形机器人末端执行器提供成熟供应链。",
+      "focus": "2026 年推进电动夹爪与五指灵巧手在人形机器人、协作机器人上的标准化配套与量产交付。",
+      "products": [
+        "电动夹爪",
+        "五指灵巧手",
+        "快换系统",
+        "伺服电爪"
+      ],
+      "metrics": [
+        {
+          "label": "成立时间",
+          "value": "1945 年（2026）"
+        }
+      ],
+      "nodes": [
+        "ai-robot-hand"
+      ],
+      "sources": [
+        {
+          "title": "SCHUNK 官网",
+          "url": "https://www.schunk.com/us/en",
+          "asOf": "2026-12"
+        }
+      ]
+    },
+    {
+      "id": "co-beckhoff",
+      "name": "倍福",
+      "nameEn": "Beckhoff Automation",
+      "ticker": "未上市",
+      "exchange": "—",
+      "hq": "德国 费尔",
+      "founded": "1980",
+      "website": "https://www.beckhoff.com/en-en/",
+      "role": "PC 控制与伺服驱动厂商",
+      "strength": "以基于 PC 的工业自动化著称，TwinCAT 控制平台、EtherCAT 实时总线与 AX 系列伺服驱动/电机形成完整运动控制栈，在半导体、光伏与机器人等高速高精度场景被广泛采用，是机器人控制器与实时运动总线的核心供应商之一。",
+      "focus": "2026 年推进 TwinCAT 与 EtherCAT 在机器人/人形关节控制及边缘 AI 算力上的集成。",
+      "products": [
+        "TwinCAT 控制平台",
+        "EtherCAT 总线",
+        "AX 系列伺服驱动",
+        "工业 PC"
+      ],
+      "metrics": [
+        {
+          "label": "成立时间",
+          "value": "1980 年（2026）"
+        }
+      ],
+      "nodes": [
+        "ai-robot-ctrl"
+      ],
+      "sources": [
+        {
+          "title": "Beckhoff 官网",
+          "url": "https://www.beckhoff.com/en-en/",
+          "asOf": "2026-12"
+        }
+      ]
+    },
+    {
+      "id": "co-mitsubishi-electric",
+      "name": "三菱电机",
+      "nameEn": "Mitsubishi Electric",
+      "ticker": "6503.T",
+      "exchange": "TSE",
+      "hq": "日本 东京",
+      "founded": "1921",
+      "website": "https://www.mitsubishielectric.com/en/",
+      "role": "伺服系统/PLC/工业机器人综合厂商",
+      "strength": "全球伺服系统与 PLC 市占率领先，MELSERVO 伺服驱动、MELFA 工业机器人与 CNC 数控系统构成完整工厂自动化体系，在半导体设备与精密运动控制领域积累深厚，正将伺服与运动控制技术延伸至人形机器人关节。",
+      "focus": "2026 年推进 MELSERVO 伺服与 MELFA 机器人在具身智能/人形机器人关节及半导体设备中的高端配套。",
+      "products": [
+        "MELSERVO 伺服",
+        "MELFA 工业机器人",
+        "MELSEC PLC",
+        "CNC 数控系统"
+      ],
+      "metrics": [
+        {
+          "label": "成立时间",
+          "value": "1921 年（2026）"
+        }
+      ],
+      "nodes": [
+        "ai-robot-ctrl",
+        "ai-robot-motor"
+      ],
+      "sources": [
+        {
+          "title": "Mitsubishi Electric 官网",
+          "url": "https://www.mitsubishielectric.com/en/",
+          "asOf": "2026-12"
+        }
+      ]
+    },
+    {
+      "id": "co-toray",
+      "name": "东丽",
+      "nameEn": "Toray Industries",
+      "ticker": "3402.T",
+      "exchange": "TSE",
+      "hq": "日本 东京",
+      "founded": "1926",
+      "website": "https://www.toray.com/",
+      "role": "碳纤维与先进材料龙头",
+      "strength": "全球碳纤维龙头（TORAYCA 系列），航空级小丝束与工业级大丝束均居领先地位，产品覆盖高强/高模碳纤维、预浸料与复合材料成型件，是人形机器人轻量化骨架、机械臂与壳体减重的关键材料供应方。",
+      "focus": "2026 年推进 TORAYCA 碳纤维在机器人轻量化结构件、低空经济与压力容器上的扩产与验证。",
+      "products": [
+        "TORAYCA 碳纤维",
+        "预浸料",
+        "复合材料结构件"
+      ],
+      "metrics": [
+        {
+          "label": "全球地位",
+          "value": "碳纤维全球份额领先（2025，E）"
+        }
+      ],
+      "nodes": [
+        "ai-robot-struct"
+      ],
+      "sources": [
+        {
+          "title": "东丽官网",
+          "url": "https://www.toray.com/",
+          "asOf": "2026-12"
+        }
+      ]
+    },
+    {
+      "id": "co-teijin",
+      "name": "帝人",
+      "nameEn": "Teijin",
+      "ticker": "3401.T",
+      "exchange": "TSE",
+      "hq": "日本 东京",
+      "founded": "1918",
+      "website": "https://www.teijin.com/",
+      "role": "碳纤维/芳纶与高性能材料厂商",
+      "strength": "旗下 Tenax 碳纤维与 Twaron 芳纶双线布局，碳纤维在航空、风电与工业轻量化领域应用广泛，并延伸至热塑性复合材料与碳纤维回收；其材料用于机器人结构件、机械臂与高性能复合壳体。",
+      "focus": "2026 年推进 Tenax 碳纤维在机器人与工业轻量化结构件的应用及热塑性复材扩产。",
+      "products": [
+        "Tenax 碳纤维",
+        "Twaron 芳纶",
+        "热塑性复合材料"
+      ],
+      "metrics": [
+        {
+          "label": "成立时间",
+          "value": "1918 年（2026）"
+        }
+      ],
+      "nodes": [
+        "ai-robot-struct"
+      ],
+      "sources": [
+        {
+          "title": "帝人官网",
+          "url": "https://www.teijin.com/",
+          "asOf": "2026-12"
+        }
+      ]
+    },
+    {
+      "id": "co-mattel",
+      "name": "美泰",
+      "nameEn": "Mattel",
+      "ticker": "MAT",
+      "exchange": "NASDAQ",
+      "hq": "美国 埃尔塞贡多",
+      "founded": "1945",
+      "website": "https://corporate.mattel.com/",
+      "role": "玩具巨头与 AI 玩具探索者",
+      "strength": "全球玩具巨头，拥有芭比、风火轮、费雪等 IP，正将 AI 语音交互与陪伴能力引入智能玩具：与 OpenAI 合作开发 AI 玩具，并推出接入大模型的对话玩偶，凭借 IP 与渠道优势成为 AI 玩具规模化落地的重要推手。",
+      "focus": "2026 年推进 AI 玩具产品线与 IP 合作，探索大模型驱动的互动玩法与订阅服务。",
+      "products": [
+        "芭比",
+        "风火轮",
+        "费雪",
+        "AI 互动玩具"
+      ],
+      "metrics": [
+        {
+          "label": "全球地位",
+          "value": "全球玩具份额前三（2025，E）"
+        }
+      ],
+      "nodes": [
+        "ai-ai-toy"
+      ],
+      "sources": [
+        {
+          "title": "Mattel 官网",
+          "url": "https://corporate.mattel.com/",
+          "asOf": "2026-12"
+        }
+      ]
+    },
+    {
+      "id": "co-hasbro",
+      "name": "孩之宝",
+      "nameEn": "Hasbro",
+      "ticker": "HAS",
+      "exchange": "NASDAQ",
+      "hq": "美国 波塔基特",
+      "founded": "1923",
+      "website": "https://corporate.hasbro.com/en-us",
+      "role": "玩具与游戏巨头",
+      "strength": "拥有变形金刚、小猪佩奇、大富翁等 IP，通过“玩具+游戏+数字娱乐”组合推进 AI 互动玩具与智能陪伴产品，与 AI 语音/大模型厂商合作探索联网玩偶与角色扮演玩法。",
+      "focus": "2026 年推进 AI 玩具与数字游戏结合，拓展智能陪伴与订阅变现。",
+      "products": [
+        "变形金刚",
+        "小猪佩奇",
+        "大富翁",
+        "智能玩具"
+      ],
+      "metrics": [
+        {
+          "label": "成立时间",
+          "value": "1923 年（2026）"
+        }
+      ],
+      "nodes": [
+        "ai-ai-toy"
+      ],
+      "sources": [
+        {
+          "title": "Hasbro 官网",
+          "url": "https://corporate.hasbro.com/en-us",
+          "asOf": "2026-12"
+        }
+      ]
+    },
+    {
+      "id": "co-maxon",
+      "name": "maxon",
+      "nameEn": "maxon",
+      "ticker": "未上市",
+      "exchange": "—",
+      "hq": "瑞士 萨克瑟恩",
+      "founded": "1961",
+      "website": "https://www.maxon.net/en",
+      "role": "精密电机与关节模组厂商",
+      "strength": "全球高精度微型电机龙头，空心杯电机、无刷直流电机与行星/谐波减速箱广泛应用于医疗、航空与工业机器人；其高扭矩密度无框力矩电机与关节模组是人形机器人灵巧手与关节执行器的标杆供应商。",
+      "focus": "2026 年推进人形机器人关节模组与灵巧手微型电机的量产配套。",
+      "products": [
+        "空心杯电机",
+        "无框力矩电机",
+        "行星减速箱",
+        "关节模组"
+      ],
+      "metrics": [
+        {
+          "label": "成立时间",
+          "value": "1961 年（2026）"
+        }
+      ],
+      "nodes": [
+        "ai-robot-core",
+        "ai-robot-motor"
+      ],
+      "sources": [
+        {
+          "title": "maxon 官网",
+          "url": "https://www.maxon.net/en",
+          "asOf": "2026-12"
+        }
+      ]
+    },
+    {
+      "id": "co-snap",
+      "name": "Snap",
+      "nameEn": "Snap Inc.",
+      "ticker": "SNAP",
+      "exchange": "NYSE",
+      "hq": "美国 圣莫尼卡",
+      "founded": "2011",
+      "website": "https://www.snap.com/",
+      "role": "AR 眼镜与社交平台",
+      "strength": "旗下 Spectacles 系列 AR 眼镜已迭代至第五代，集成独立处理器、SLAM 与手势交互，并通过 Specs 面向开发者开放；依托 Snapchat 的 AR 滤镜生态与年轻用户群，是消费级 AR 眼镜与空间交互的重要探索者。",
+      "focus": "2026 年推进新一代 Spectacles 与开发者生态，将多模态 AI 助手接入眼镜端。",
+      "products": [
+        "Spectacles AR 眼镜",
+        "Snapchat",
+        "AR 滤镜平台"
+      ],
+      "metrics": [
+        {
+          "label": "产品迭代",
+          "value": "Spectacles 第五代（2025）"
+        }
+      ],
+      "nodes": [
+        "ai-ai-glasses"
+      ],
+      "sources": [
+        {
+          "title": "Snap 官网",
+          "url": "https://www.snap.com/",
+          "asOf": "2026-12"
+        }
+      ]
+    },
+    {
+      "id": "co-essilorluxottica",
+      "name": "依视路陆逊梯卡",
+      "nameEn": "EssilorLuxottica",
+      "ticker": "EL.PA",
+      "exchange": "Euronext Paris",
+      "hq": "法国 巴黎 / 意大利 米兰",
+      "founded": "2018",
+      "website": "https://www.essilorluxottica.com/en/",
+      "role": "眼镜制造与零售巨头（Ray-Ban 制造商）",
+      "strength": "全球眼镜制造与零售龙头，拥有 Ray-Ban、Oakley 等品牌与全球渠道网络；与 Meta 合作打造 Ray-Ban Meta 智能眼镜并负责设计制造与分销，是 AI 眼镜从产品到规模化出货的关键落地伙伴。",
+      "focus": "2026 年推进 Ray-Ban Meta 等智能眼镜产能扩张与多品牌 AI 眼镜矩阵。",
+      "products": [
+        "Ray-Ban Meta 智能眼镜",
+        "Oakley",
+        "处方镜片",
+        "太阳镜"
+      ],
+      "metrics": [
+        {
+          "label": "合作产品",
+          "value": "Ray-Ban Meta 智能眼镜（2025-2026）"
+        }
+      ],
+      "nodes": [
+        "ai-ai-glasses"
+      ],
+      "sources": [
+        {
+          "title": "EssilorLuxottica 官网",
+          "url": "https://www.essilorluxottica.com/en/",
+          "asOf": "2026-12"
+        }
+      ]
     }
   ],
   "edges": [
@@ -8954,14 +9414,14 @@
       "to": "ai-inference",
       "label": "模型权重与 API",
       "rel": "enables",
-      "why": "基座模型是推理服务与 MaaS 的供给源头，模型能力决定推理定价与吞吐需求"
+      "why": "基座模型是推理与 MaaS 的供给源头，决定定价与吞吐"
     },
     {
       "from": "ai-llm",
       "to": "ai-agent",
       "label": "推理与工具调用能力",
       "rel": "enables",
-      "why": "Agent 的规划、工具调用与多步执行均以基座模型的推理与代码能力为前提"
+      "why": "Agent 规划与工具调用以基座模型推理与代码能力为前提"
     },
     {
       "from": "ai-llm",
@@ -8975,7 +9435,7 @@
       "to": "ai-enterprise",
       "label": "企业级模型与行业微调",
       "rel": "feed",
-      "why": "Copilot、Agent 平台以基座模型为核心引擎，企业软件按 token/席位收费"
+      "why": "Copilot 以基座模型为引擎，按 token/席位收费"
     },
     {
       "from": "ai-llm",
@@ -8996,7 +9456,7 @@
       "to": "ai-term",
       "label": "端侧/云端模型供给",
       "rel": "enables",
-      "why": "AI 手机、AI PC 与智能眼镜依赖端侧小模型与云端大模型协同"
+      "why": "AI 手机/PC/眼镜依赖端侧小模型与云端大模型协同"
     },
     {
       "from": "ai-llm",
@@ -9017,7 +9477,7 @@
       "to": "ai-agent",
       "label": "低延迟推理与长上下文",
       "rel": "feed",
-      "why": "Agent 多步调用对推理延迟与 token 成本高度敏感，推理优化决定其经济性"
+      "why": "Agent 多步调用依赖低延迟低成本推理，优化决定经济性"
     },
     {
       "from": "ai-inference",
@@ -9031,7 +9491,7 @@
       "to": "ai-autonomy",
       "label": "车端/云端推理",
       "rel": "feed",
-      "why": "Robotaxi 车端模型推理与云端仿真训练均依赖推理基础设施"
+      "why": "Robotaxi 车端推理与云端仿真训练依赖推理基础设施"
     },
     {
       "from": "ai-inference",
@@ -9045,7 +9505,7 @@
       "to": "ai-enterprise",
       "label": "数字员工与流程自动化",
       "rel": "feed",
-      "why": "Agent 平台直接重构 CRM/ERP/ITSM 等企业软件的工作流"
+      "why": "Agent 平台重构 CRM/ERP 等企业软件工作流"
     },
     {
       "from": "ai-agent",
@@ -9066,28 +9526,28 @@
       "to": "ai-humanoid",
       "label": "VLA 控制大脑",
       "rel": "enables",
-      "why": "具身大模型把语言指令映射为全身/手部动作，是人形机器人脱离预编程的核心"
+      "why": "具身模型将语言映射为全身动作，是人形脱离预编程核心"
     },
     {
       "from": "ai-embodied-model",
       "to": "ai-autonomy",
       "label": "端到端驾驶模型与仿真",
       "rel": "enables",
-      "why": "世界模型与端到端算法逐步替代模块化智驾栈，驱动 Robotaxi 泛化"
+      "why": "世界模型与端到端算法替代模块化智驾栈，驱动泛化"
     },
     {
       "from": "ai-robot-core",
       "to": "ai-humanoid",
       "label": "执行器/灵巧手/传感器/电池",
       "rel": "supply",
-      "why": "关节执行器、减速器、丝杠、力传感器与电池占人形 BOM 的主要部分，供给与成本决定量产节奏"
+      "why": "执行器/减速器/丝杠/力传感占 BOM 大头，决定量产节奏"
     },
     {
       "from": "ai-robot-core",
       "to": "ai-autonomy",
       "label": "激光雷达/智驾芯片/传感器",
       "rel": "supply",
-      "why": "车规激光雷达与智驾 SoC 是 L4 自动驾驶感知与算力的硬件基础"
+      "why": "车规激光雷达与智驾 SoC 是 L4 感知与算力硬件基础"
     },
     {
       "from": "ai-agent",
@@ -9101,14 +9561,14 @@
       "to": "ai-llm",
       "label": "训练与推理算力",
       "rel": "feed",
-      "why": "大模型预训练与推理集群的规模与稳定性直接决定模型迭代速度与成本"
+      "why": "训练与推理集群规模与稳定性直接决定模型迭代速度与成本"
     },
     {
       "from": "ai-gpu",
       "to": "ai-llm",
       "label": "GPU/加速器算力",
       "rel": "supply",
-      "why": "GPU 与自研 ASIC 是模型训练与推理的核心算力，供给决定算力军备竞赛节奏"
+      "why": "GPU/自研 ASIC 是训练推理核心算力，供给决定竞赛节奏"
     },
     {
       "from": "ai-gpu",
@@ -9123,20 +9583,6 @@
       "label": "云端推理集群",
       "rel": "feed",
       "why": "AIDC 与云区域布局决定推理服务的交付时延与合规能力"
-    },
-    {
-      "from": "ai-hbm",
-      "to": "ai-gpu",
-      "label": "HBM 供给",
-      "rel": "supply",
-      "why": "HBM 容量与带宽决定大模型训练与长上下文推理的可行性"
-    },
-    {
-      "from": "ai-server",
-      "to": "ai-datacenter",
-      "label": "AI 服务器与整机柜交付",
-      "rel": "supply",
-      "why": "服务器 ODM 与整机柜方案是数据中心算力扩容的物理载体"
     },
     {
       "from": "ai-llm",
@@ -9211,7 +9657,7 @@
     {
       "from": "ai-data-label",
       "to": "ai-llm",
-      "label": "预训练语料与 RLHF 数据",
+      "label": "后训练专家数据",
       "rel": "feed",
       "why": "后训练与对齐依赖专家数据"
     },
@@ -9627,6 +10073,69 @@
       "label": "健康/语音 Agent 入口",
       "rel": "feed",
       "why": "可穿戴承载健康管理与语音助手 Agent"
+    },
+    {
+      "from": "ai-enterprise",
+      "to": "ai-coding",
+      "label": "企业研发提效与代码资产采购",
+      "rel": "demand",
+      "why": "企业为研发团队采购编程席位与代码 Agent，是主要付费方"
+    },
+    {
+      "from": "ai-enterprise",
+      "to": "ai-ai-infra",
+      "label": "企业数据平台与 MLOps 采购",
+      "rel": "demand",
+      "why": "企业数据治理与模型运维预算直接拉动 AI 基础设施需求"
+    },
+    {
+      "from": "ai-enterprise",
+      "to": "ai-ai4science",
+      "label": "医药/材料/化工研发的 AI 科学计算采购",
+      "rel": "demand",
+      "why": "药企与材料企业采购 AI 科学计算平台，推动 AI4S 落地"
+    },
+    {
+      "from": "ai-consumer",
+      "to": "ai-aigc-media",
+      "label": "C 端内容创作与娱乐消费",
+      "rel": "demand",
+      "why": "创作者与娱乐用户付费，支撑订阅与 token 消耗"
+    },
+    {
+      "from": "ai-consumer",
+      "to": "ai-term",
+      "label": "消费级 AI 硬件换机需求",
+      "rel": "demand",
+      "why": "消费者换机与内容需求拉动 AI 手机/PC/眼镜出货"
+    },
+    {
+      "from": "ai-consumer",
+      "to": "ai-ai-toy",
+      "label": "儿童陪伴与情感消费",
+      "rel": "demand",
+      "why": "家庭与儿童消费需求推动 AI 陪伴玩具放量，是主要买单方"
+    },
+    {
+      "from": "ai-ai4science",
+      "to": "ai-enterprise",
+      "label": "科研模型与新材料/药物发现成果",
+      "rel": "feed",
+      "why": "AI 科学计算输出分子、材料与研发方案，反哺企业研发与生产"
+    },
+    {
+      "from": "ai-ai4science",
+      "to": "ai-ai-infra",
+      "label": "科学计算数据平台与算力编排采购",
+      "rel": "demand",
+      "why": "科研机构与实验室采购数据湖、实验编排与算力平台"
+    },
+    {
+      "from": "ai-ai4science",
+      "to": "ai-llm",
+      "label": "科学数据与评测基准反哺基座模型",
+      "rel": "feed",
+      "why": "科学实验数据、评测基准与推理链反哺基座模型训练"
     }
   ],
   "events": [
