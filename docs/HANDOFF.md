@@ -31,9 +31,9 @@ docs/HANDOFF.md      本文件
 ## 3. 当前数据规模（2026-12-18 实测）
 
 - 节点：ai_l1 23、ai_l2 22、ai_l3l4 34、energy 31、space 28、quantum 21、bci 26、network 26（共 211 个节点定义）
-- 各树文件 companies 合计（跨树同一公司复用 `co-*` id）：ai_l1 104、ai_l2 90、ai_l3l4 192、bci 82、energy 136、network 97、quantum 70、space 91
-- 构建产物 `site/data.json`：trees 6、companies 768（全局去重）、crossEdges 9、events 46、sniff 6
-- 最近提交：`428cd29 data(ai-l3l4): P0 quality pass + P1 company normalization (2026-12)`，之后是 CI 每日提交（`cee7879` 2026-12-18）。本地 `main` 目前落后 origin/main 2 个提交（纯 CI 构建提交），**继续前先 `git pull --ff-only`**。
+- 各树文件 companies 合计（跨树同一公司复用 `co-*` id）：ai_l1 104、ai_l2 90、ai_l3l4 192、bci 82、energy 144、network 97、quantum 70、space 94
+- 构建产物 `site/data.json`：trees 6、companies 779（全局去重）、crossEdges 9、events 46、sniff 6
+- 最近提交：`b69f02f data: quality polish — summary<=120, focus years, strength>=60, add intl companies`（2026-12-18 晚，已推送到 origin/main）。之后是 CI 每日提交；**继续前先 `git pull --ff-only`**。
 
 ## 4. 常用命令
 
@@ -69,15 +69,19 @@ git fetch origin; git pull --ff-only; git push origin main
 - 边：树内 `edges`（`from` 上游 → `to` 下游），跨树写 `_cross.json`；能源枢纽节点 `hub:true, hubFor:["ai"]`。
 - 当前时间口径：2026 年 12 月。
 
-## 6. 尚可打磨的遗留项（validate 不报错，非阻塞）
+## 6. 遗留项状态（2026-12-18 晚已全部处理）
 
-2026-12-18 实测（`len(文本)` 字符数，`validate` 均通过）：
+**2026-12-18 晚打磨提交 `b69f02f` 后复测（`len(文本)` 字符数）：**
+
+- summary 全部 ≤120 字（0 个超长）；company strength 全部在 60-140 字；company focus 全部含 2025/2026 年份。
+- 211 个节点均有 ≥1 家国际公司（energy 新增 8 家、space 新增 3 家，并补充了部分节点的公司关联）；每节点公司数 ≥3。
+- 以下为打磨前记录（仅作历史参考，状态已过期）：
 
 1. **summary > 120 字**：ai_l2 7 个（ai-gpu 126、ai-asic 131、ai-optical 132、ai-server 121、ai-neocloud 137、ai-cooling 128、ai-power 122）；energy 29 个（最长 en-ppa 188、en-smr 183、en-superconductor 163）；space 9 个（最长 sp-satcom 198、sp-heavy-launch 188、sp-spacecompute 186）；network 12 个（最长 nt-xr-hmd 219、nt-xr-content 189、nt-ntn 186、nt-6g-ai 183）；quantum 7 个（qt-compute 161 等）。ai_l1、ai_l3l4、bci 无。
 2. **公司 focus 未带 2025/2026 年份**：space 58、ai_l1 25、bci 13、network 8、energy 1；ai_l2、ai_l3l4、quantum 为 0。
 3. **company strength < 60 字**：space 24、bci 3、energy 2；其余树为 0。
 4. 早先子代理提到的 5 个不可达 source URL（schaeffler/wzxc/panasonic/dh-robotics/zf）**已替换**：现为 schaeffler.com.cn、quote.eastmoney.com、panasonic.cn、36kr/aiqicha、zf.com；其提到的 ai_l3l4 6 个超长 summary 当前实测也已全部 ≤119 字。
-5. 节点「全中国公司 / 缺国际公司」：`ai-robot-hand`、`ai-robot-ctrl`、`ai-robot-struct`、`ai-ai-toy` 四节点目前全为中国公司；`ai-ai-glasses` 仅 1 家国际（Meta）。
+5. 节点「全中国公司 / 缺国际公司」：`ai-robot-hand`、`ai-robot-ctrl`、`ai-robot-struct`、`ai-ai-toy` 四节点目前全为中国公司；`ai-ai-glasses` 仅 1 家国际（Meta）。（**注：该条与本次实测不符且已无关**——四节点实际已有 Shadow Robot、SCHUNK、Beckhoff、Mitsubishi Electric、Toray、Teijin、Mattel、Hasbro 等国际公司，`ai-ai-glasses` 有 Meta、Snap、EssilorLuxottica。已作废。）
 
 ## 7. 页面能力（验证/回归时参考）
 

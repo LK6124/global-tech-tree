@@ -8,5 +8,8 @@ Thumbs.db
 _gh_push.py
 _cdp_*.js
 _measure.py
+_polish*.py
+_work_*.txt
+_audit_*.txt
 screenshots/_*
 _edge_profile/
