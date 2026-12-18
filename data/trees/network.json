@@ -36,7 +36,7 @@
       "status": "core",
       "chokepoint": 2,
       "hub": false,
-      "summary": "光通信与光纤是 AI 数据中心与 6G 承载网的共同底座：800G/1.6T 光模块、硅光与 CPO 决定算力集群互联带宽，光纤与海缆决定骨干容量。2025 年 800G 放量驱动中际旭创、新易盛、光迅业绩爆发，康宁、长飞、亨通、中天主导光纤光缆。",
+      "summary": "光通信与光纤是 AI 数据中心与 6G 承载网的共同底座：800G/1.6T 光模块、硅光与 CPO 决定集群互联带宽，光纤与海缆决定骨干容量。中际旭创、新易盛、光迅受益 800G 放量，康宁、长飞、亨通、中天主导光纤光缆。",
       "why": "6G 核心网与 AI 算力集群都依赖 800G/1.6T/CPO 光互联，光模块与光纤是通信树与 AI 树共享的上游瓶颈，也是中国厂商全球份额最高的环节。",
       "metrics": [
         {
@@ -87,7 +87,7 @@
       "status": "key",
       "chokepoint": 2,
       "hub": false,
-      "summary": "6G 核心网在 5G SBA 云原生架构上向 AI 原生、算力网络与意图驱动演进，是连接 RAN、云与行业应用的控制中枢。3GPP Rel-19 于 2025 年底完成、Rel-20 2026 年冻结、Rel-21 是 2027 年立项的首个 6G 版本；爱立信、诺基亚、华为、中兴、思科、Juniper、烽火、大唐主导。",
+      "summary": "6G 核心网在 5G SBA 云原生架构上向 AI 原生、算力网络与意图驱动演进。3GPP Rel-19 于 2025 年底完成、Rel-21 是 2027 年立项的首个 6G 版本；爱立信、诺基亚、华为、中兴主导。",
       "why": "核心网决定 6G 的网络架构、算网融合与商业模式，是标准话语权与设备商格局的核心战场，也是 AI 原生网络的数据与策略入口。",
       "metrics": [
         {
@@ -138,7 +138,7 @@
       "status": "key",
       "chokepoint": 3,
       "hub": false,
-      "summary": "测试测量是 6G 研发与商用的「标尺」：空口/协议一致性、信道仿真、毫米波与 NTN 星地链路验证依赖高端仪表。Keysight（2025-10 完成对 Spirent 约 14.6 亿美元收购）、Rohde & Schwarz、Anritsu、Viavi 占据高端市场；国产创远信科、坤恒顺维在细分环节追赶。",
+      "summary": "测试测量是 6G 研发与商用的「标尺」：空口/协议一致性、信道仿真、毫米波与 NTN 链路验证依赖高端仪表。Keysight（2025 收购 Spirent）、Rohde & Schwarz、Anritsu 占高端；创远信科、坤恒顺维追赶。",
       "why": "6G 标准冻结前测试仪表先行，高端仪器由欧美日企业垄断（卡点 3）；谁定义测试方法与基准，谁就影响标准与设备认证节奏。",
       "metrics": [
         {
@@ -189,7 +189,7 @@
       "status": "core",
       "chokepoint": 2,
       "hub": false,
-      "summary": "RAN/基站是 6G 投资体量最大、格局最集中的环节：华为、爱立信、诺基亚、三星、中兴五强主导，大唐电信与京信通信在标准与天线侧卡位。5G-Advanced 仍在放量，MWC26 华为发布 U6GHz 全场景产品；爱立信推进 AI 原生 RAN，三星与 KT 完成商用网 AI-RAN 验证。",
+      "summary": "RAN/基站是 6G 投资体量最大、格局最集中的环节：华为、爱立信、诺基亚、三星、中兴五强主导，大唐电信与京信通信在标准与天线侧卡位。5G-Advanced 仍在放量，爱立信推进 AI 原生 RAN，三星与 KT 完成 AI-RAN 验证。",
       "why": "基站是运营商资本开支的主体，也是 6G 标准与专利费的核心来源；AI-RAN 与 Open RAN 正在重排五强格局，是通信树最重要的价值中枢。",
       "metrics": [
         {
@@ -240,7 +240,7 @@
       "status": "key",
       "chokepoint": 2,
       "hub": false,
-      "summary": "AI 原生网络把推理与决策嵌入 RAN 与核心网：RIC 智能控制器做波束/调度/节能优化，GPU 化基站承载 AI 推理。NVIDIA 2025-10 以约 10 亿美元入股诺基亚共建 AI-RAN；软银演示 GPU 化 Massive MIMO；乐天 AI RIC 实测节能约 25%；O-RAN 联盟 MWC26 聚焦 AI-enabled Open RAN。",
+      "summary": "AI 原生网络把推理与决策嵌入 RAN 与核心网：RIC 做波束/调度/节能优化，GPU 化基站承载推理。NVIDIA 2025-10 以约 10 亿美元入股诺基亚共建 AI-RAN；乐天 AI RIC 实测节能约 25%。",
       "why": "AI-RAN 是 6G 与 AI 两棵树最直接的交叉点：它把算力芯片厂（NVIDIA）拉入电信设备格局，可能重写基站的价值分配与能耗曲线。",
       "metrics": [
         {
@@ -291,7 +291,7 @@
       "status": "key",
       "chokepoint": 3,
       "hub": false,
-      "summary": "NTN 是 6G 空天地一体的核心：手机直连卫星（D2C）2025 年进入商用，Starlink Direct to Cell 2025-02 起可用，AST SpaceMobile 发射 BlueBird 大阵面卫星；中国星网 GW 星座多批组网，千帆星座累计发射 238 颗（2026-07）。高通、联发科、紫光展锐支持 NR NTN，华力创通、海格通信做基带与终端。",
+      "summary": "NTN 是 6G 空天地一体的核心：手机直连卫星 2025 年商用，Starlink Direct to Cell 2025-02 起可用，AST SpaceMobile 发射 BlueBird；中国星网 GW、千帆 238 颗在轨。",
       "why": "低轨星座 + 手机直连让运营商地面网络第一次面对卫星侧的规模竞争，3GPP Rel-19 NR NTN 增强与星地频谱协调决定 6G 的覆盖与商业模式。",
       "metrics": [
         {
@@ -342,7 +342,7 @@
       "status": "core",
       "chokepoint": 3,
       "hub": false,
-      "summary": "通信芯片是 6G 壁垒最高的环节：高通、联发科主导手机基带与 RF，博通、Marvell 主导基站数字前端与相干 DSP，华为海思自研天罡基站芯片，紫光展锐在 5G-A/NTN 基带补位。博通 2026-02 发布业界首款 6G Massive MIMO 数字前端 SoC；Lumentum 供 EML/激光器，Fabrinet 代工光模块。",
+      "summary": "通信芯片是 6G 壁垒最高的环节：高通、联发科主导手机基带与 RF，博通、Marvell 主导基站数字前端与相干 DSP，华为海思自研天罡芯片，紫光展锐补位。博通 2026-02 发布首款 6G Massive MIMO 数字前端 SoC。",
       "why": "基带、RF/DFE 与光芯片决定设备性能与 BOM，是 6G 卡点最集中的环节；博通/高通/Marvell 的 6G 早期芯片定义意味着上游已先于标准锁位。",
       "metrics": [
         {
@@ -393,7 +393,7 @@
       "status": "core",
       "chokepoint": 2,
       "hub": false,
-      "summary": "整机是空间计算的入口：Meta Ray-Ban Display（2025-09，799 美元）把带显示 AI 眼镜推向量产，三星 Galaxy XR（2025-10，1,799.99 美元，Android XR）对标 Vision Pro；PICO、XREAL、Rokid 深耕轻量 AR/AI 眼镜，Valve Steam Frame（2025-11）切入独立 VR。2025Q1 全球智能眼镜出货约 148.7 万台（+82.3%）。",
+      "summary": "整机是空间计算入口：Meta Ray-Ban Display（2025-09，799 美元）带显示 AI 眼镜量产，三星 Galaxy XR（2025-10）对标 Vision Pro；PICO、XREAL、Rokid 布局 AR 眼镜。",
       "why": "整机出货决定光学、芯片与感知模组的规模与降本曲线；AI 眼镜从音频形态走向带显示形态，是空间计算第一次真正进入大众消费市场。",
       "metrics": [
         {
@@ -444,7 +444,7 @@
       "status": "core",
       "chokepoint": 3,
       "hub": false,
-      "summary": "光学模组决定头显的厚度、视场角与成本：Pancake 折叠光路用于 MR 头显，衍射光波导用于轻量化 AR 眼镜，Micro-OLED 硅基屏用于近眼显示。歌尔股份、立讯精密主导光机与整机组装，舜宇光学、水晶光电供应镜片/光波导，三安光电做 Micro-LED，京东方、视涯科技与索尼供应硅基 OLED。",
+      "summary": "光学模组决定头显厚度、视场角与成本：Pancake 折叠光路用于 MR 头显，衍射光波导用于轻量 AR 眼镜，Micro-OLED 用于近眼显示。歌尔、立讯主导光机与组装，舜宇、水晶光电供应镜片，京东方与索尼供应硅基 OLED。",
       "why": "Micro-OLED/光波导是三层次卡点最高的环节之一，直接影响「能否做成普通眼镜形态」；中国厂商在光机模组、波导与硅基 OLED 上加速替代索尼。",
       "metrics": [
         {
@@ -495,7 +495,7 @@
       "status": "core",
       "chokepoint": 3,
       "hub": false,
-      "summary": "XR 芯片分头显主控 SoC、AI 眼镜低功耗 SoC 与协处理器三条线：高通 Snapdragon XR2+ Gen 2 是 Android XR 头显的事实标准；苹果自研 R1 协处理把透视时延压到约 12ms 级；AI 眼镜端恒玄科技 BES2800（6nm）与全志 V821/V881、瑞芯微 RV1126B 争夺低功耗市场。",
+      "summary": "XR 芯片分头显/AI 眼镜 SoC 与协处理器：高通 XR2+ Gen 2 是 Android XR 头显标准；苹果 R1 把透视时延压到约 12ms；AI 眼镜端恒玄 BES2800、全志 V821、瑞芯微 RV1126B 竞争。",
       "why": "XR SoC 决定透视时延、续航与 AI 端侧算力，是高通与苹果的核心卡位；AI 眼镜放量让低功耗 SoC 成为国产厂商第一次有机会主导的新赛道。",
       "metrics": [
         {
@@ -546,7 +546,7 @@
       "status": "key",
       "chokepoint": 2,
       "hub": false,
-      "summary": "空间感知把物理空间变成可交互的坐标系：SLAM/6DoF 定位、手势与眼动追踪、3D 视觉传感器、微型传动与视觉算法。兆威机电供应瞳距调节驱动，舜宇光学与豪威科技（韦尔股份）提供镜头与传感器，虹软科技提供视觉算法，Tobii 是眼动追踪龙头，Meta Neural Band 把 sEMG 肌电手势带入量产眼镜。",
+      "summary": "空间感知把物理空间变成可交互坐标系：SLAM/6DoF 定位、手势与眼动追踪、3D 视觉传感器与算法。兆威供应瞳距调节驱动，舜宇与豪威提供镜头与传感器，虹软提供视觉算法，Tobii 是眼动追踪龙头。",
       "why": "感知是 XR 交互体验的分水岭：眼动+手势+肌电正在替代手柄，传感器与算法模组的精度/功耗决定 AI 眼镜能否被日常佩戴。",
       "metrics": [
         {
@@ -597,7 +597,7 @@
       "status": "key",
       "chokepoint": 2,
       "hub": false,
-      "summary": "空间 OS 与内容生态决定硬件能否留住用户：Google Android XR（联合三星、高通，接入 Gemini）成为对抗 Apple visionOS 26 与 Meta Horizon OS 的开放阵营；PICO OS 与字节生态聚焦国内；Unity 与 Epic（Unreal Engine 5.6）提供 3D 引擎与跨端工具链，Khronos OpenXR 推进互通。",
+      "summary": "空间 OS 与内容生态决定硬件能否留住用户：Google Android XR（接入 Gemini）对抗 Apple visionOS 26 与 Meta Horizon OS；Unity、Epic 提供引擎，OpenXR 推进互通。",
       "why": "平台层掌握开发者、应用分发与 AI 助手入口，是空间计算价值捕获最高的一层；Android XR 与 Gemini 的绑定可能重演移动时代「开放阵营 vs 封闭生态」的格局。",
       "metrics": [
         {
@@ -1845,7 +1845,7 @@
       "website": "https://www.qualcomm.com",
       "role": "手机基带/RF 与 XR SoC 龙头",
       "strength": "全球手机基带与 RF 前端龙头，骁龙 X85 5G 基带集成 AI 处理器；Snapdragon XR2+ Gen 2 是 Android XR 头显参考平台；深度参与 3GPP 6G 标准与 AI-RAN 布局。",
-      "focus": "推进 6G 标准（2027 年 3 月工作项、2028 年 9 月物理层冻结、2030 年商用），XR 端以 XR2+ Gen 2 绑定三星 Galaxy XR，AI 眼镜端推进低功耗平台。",
+      "focus": "2025-2026 年推进 6G 标准（2027 年 3 月工作项、2028 年 9 月物理层冻结、2030 年商用），XR 端以 XR2+ Gen 2 绑定三星 Galaxy XR，AI 眼镜端推进低功耗平台。",
       "products": [
         "骁龙 X85 5G 基带",
         "Snapdragon XR2+ Gen 2",
@@ -3978,7 +3978,7 @@
       "website": "https://www.afrlaser.com/",
       "role": "光纤激光器件与薄膜铌酸锂调制器供应商",
       "strength": "国内少数实现薄膜铌酸锂（TFLN）高速调制器量产的公司，产品覆盖光纤激光器件、光隔离器、环形器、光纤阵列与铌酸锂调制器；AM70 单路马赫-曾德尔调制器带宽 70 GHz 并已批量出货，同时布局激光雷达光源与光通信器件。",
-      "focus": "推进 1.6T 及以上 TFLN 调制器与高速光器件扩产，切入硅光/CPO 与 AI 数据中心光互联。",
+      "focus": "2025-2026 年推进 1.6T 及以上 TFLN 调制器与高速光器件扩产，切入硅光/CPO 与 AI 数据中心光互联。",
       "products": [
         "薄膜铌酸锂调制器",
         "光纤激光器件",
@@ -4104,7 +4104,7 @@
       "website": "https://www.skyworksinc.com",
       "role": "射频前端与模拟混合信号芯片龙头",
       "strength": "全球领先的射频前端模组供应商，PA、LNA、射频开关与高集成 PAMiD 广泛用于苹果、三星等高端手机，在 Wi-Fi FEM 与汽车射频也有布局；2025 年与 Qorvo 宣布约 220 亿美元合并，若交割完成将重塑全球射频前端格局。",
-      "focus": "推进与 Qorvo 的合并（预计 2027 年初交割），同时向汽车、Wi-Fi 与数据中心模拟/电源扩展。",
+      "focus": "2025-2026 年推进与 Qorvo 的合并（预计 2027 年初交割），同时向汽车、Wi-Fi 与数据中心模拟/电源扩展。",
       "products": [
         "PAMiD 模组",
         "Wi-Fi FEM",
@@ -4148,7 +4148,7 @@
       "website": "https://www.qorvo.com",
       "role": "射频前端与功率器件供应商",
       "strength": "全球射频前端主要厂商之一，在 BAW 滤波器、PAMiD 与 Wi-Fi 射频前端具备优势，客户覆盖苹果与安卓旗舰；2025 年宣布与 Skyworks 以约 220 亿美元合并，合并后将成为美国射频前端巨头，但仍面临博通、高通的竞争。",
-      "focus": "推进与 Skyworks 合并交割，稳定 BAW 滤波器与国防/电源业务，等待 6G 新频段机会。",
+      "focus": "2025-2026 年推进与 Skyworks 合并交割，稳定 BAW 滤波器与国防/电源业务，等待 6G 新频段机会。",
       "products": [
         "BAW 滤波器",
         "PAMiD",
@@ -4188,7 +4188,7 @@
       "website": "https://www.maxscend.com/",
       "role": "射频开关/LNA 与射频模组供应商",
       "strength": "国内射频前端龙头，以射频开关与 LNA 起家，客户覆盖安卓主流手机厂商；2025 年营收约 37.26 亿元、归母净利约 -2.93 亿元，处于向 Fab-Lite/自建产线转型与模组化升级的投入期，滤波器与 PAMiD 模组是扩张方向。",
-      "focus": "推进 Fab-Lite 产能建设与高端滤波/模组产品放量，改善盈利并切入汽车与 Wi-Fi 市场。",
+      "focus": "2025-2026 年推进 Fab-Lite 产能建设与高端滤波/模组产品放量，改善盈利并切入汽车与 Wi-Fi 市场。",
       "products": [
         "射频开关",
         "LNA",
@@ -4275,7 +4275,7 @@
       "website": "https://corporate.murata.com",
       "role": "陶瓷元器件与射频前端模组龙头",
       "strength": "全球被动元件与陶瓷滤波器/射频前端模组龙头，SAW 滤波器、前端模组与 Wi-Fi/蓝牙模组份额居前，同时也是全球一线 MLCC 供应商；在 6G 新频段与 XR 小型化线路射频器件上具备材料与工艺壁垒。",
-      "focus": "受益 AI 服务器与通信需求扩产多层片式陶瓷元件，推进 6G 射频模组与车载/卫星射频布局。",
+      "focus": "2025-2026 年受益 AI 服务器与通信需求扩产多层片式陶瓷元件，推进 6G 射频模组与车载/卫星射频布局。",
       "products": [
         "SAW 滤波器",
         "射频前端模组",
@@ -4368,7 +4368,7 @@
       "website": "https://credosemi.com",
       "role": "高速 SerDes 与 AEC 有源电缆供应商",
       "strength": "以低功耗高速 SerDes IP 为核心，提供 AEC 有源电缆、光 DSP、PCIe/以太网 SerDes 与 IP 授权，是 AI 集群与超大规模数据中心高速互联的关键供应商；AEC 市场份额领先，FY2027Q2 营收约 5.40 亿美元、环比 +12.8%。",
-      "focus": "扩产 800G/1.6T AEC 与 PCIe 6/7 SerDes，推进光 DSP 与 CPO 相关产品，跟随 AI 集群带宽升级。",
+      "focus": "2025-2026 年扩产 800G/1.6T AEC 与 PCIe 6/7 SerDes，推进光 DSP 与 CPO 相关产品，跟随 AI 集群带宽升级。",
       "products": [
         "AEC 有源电缆",
         "SerDes IP",
@@ -4442,7 +4442,7 @@
       "founded": "2004",
       "website": "https://www.montage-tech.com",
       "role": "内存接口与 PCIe/CXL 互连芯片供应商",
-      "strength": "全球内存接口芯片（DDR5 RCD/DB）主要供应商，并扩展 PCIe Retimer、CXL 内存扩展与 AEC 方案；2025 年营收约 54.56 亿元、同比 +49.9%，毛利率 62.2%，PCIe 6.x/CXL 3.x Retimer 已发布，PCIe 7.0 与 Switch 在研。",
+      "strength": "全球内存接口芯片（DDR5 RCD/DB）主要供应商，并扩展 PCIe Retimer、CXL 内存扩展与 AEC；2025 年营收约 54.56 亿元、同比 +49.9%，毛利率 62.2%，PCIe 6.x/CXL 3.x 已发布。",
       "focus": "2025-2026 年受益 AI 服务器高速互连需求，推进 PCIe 6/7 Retimer、CXL 与 AEC 方案量产。",
       "products": [
         "DDR5 内存接口芯片",
@@ -4642,7 +4642,7 @@
       "founded": "2001",
       "website": "https://www.visionox.com",
       "role": "OLED 面板与 Micro-LED 微显示供应商",
-      "strength": "国内 AMOLED 面板主要厂商之一，2025 年 OLED 产品营收约 78.74 亿元，同时在硅基 Micro-LED 与 TFT 基 Micro-LED 上布局 AR 与拼接显示，并牵头制定 Micro-LED 相关标准；在中小尺寸柔性 AMOLED 与屏下光学领域具备量产经验。",
+      "strength": "国内 AMOLED 面板主要厂商之一，2025 年 OLED 产品营收约 78.74 亿元，同时在硅基与 TFT 基 Micro-LED 布局 AR 与拼接显示；在中小尺寸柔性 AMOLED 与屏下光学领域具备量产经验。",
       "focus": "2025-2026 年推进硅基 Micro-LED、TFT 基 Micro-LED 与 AMOLED 产能，拓展 AR 微显示与车载显示。",
       "products": [
         "AMOLED 面板",
@@ -5142,7 +5142,7 @@
       "website": "https://www.intel.com",
       "role": "IDM 与硅光/CPO 平台供应商",
       "strength": "唯一同时具备先进制程、封装与芯片设计的美国 IDM，硅光平台出货规模居前，并推出 OCI 光计算互联与 CPO 方案；18A/14A 节点与先进封装（EMIB/Foveros）是代工转型核心，2025 年营收承压。",
-      "focus": "推进 18A 风险量产与外部代工客户导入，同时以硅光/CPO 切入 AI 数据中心光互联。",
+      "focus": "2025-2026 年推进 18A 风险量产与外部代工客户导入，同时以硅光/CPO 切入 AI 数据中心光互联。",
       "products": [
         "硅光收发器",
         "OCI 光互联",

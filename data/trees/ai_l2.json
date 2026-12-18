@@ -21,7 +21,7 @@
    "status": "core",
    "chokepoint": 3,
    "hub": false,
-   "summary": "AI 加速卡是算力资本开支的核心，GPU 占 AI 服务器价值量约六至七成。NVIDIA 以 CUDA 生态与 NVLink 机柜级系统（GB200/NVL72、Rubin）主导，AMD、Intel 与中国昇腾、寒武纪、海光在训练/推理国产替代中追赶。",
+   "summary": "AI 加速卡是算力资本开支核心，GPU 约占 AI 服务器价值六七成。NVIDIA 凭 CUDA 与 NVLink 机柜级系统（GB200/NVL72、Rubin）主导，AMD、Intel 及昇腾、寒武纪、海光在国产替代中追赶。",
    "why": "AI 训练与推理算力的核心载体，直接决定有效算力供给，也是 HBM、先进封装、光互联与电力需求的源头。",
    "metrics": [
     {
@@ -72,7 +72,7 @@
    "status": "key",
    "chokepoint": 2,
    "hub": false,
-   "summary": "云厂自研 ASIC 以更低成本与功耗切入训练/推理，Google TPU Ironwood、AWS Trainium、Meta MTIA、微软 Maia 已规模部署；Broadcom、Marvell、联发科、世芯提供定制设计与 IP，形成 GPU 之外第二供给。",
+   "summary": "云厂自研 ASIC 以更低成本与功耗切入训练/推理，TPU、Trainium、MTIA、Maia 已规模部署；博通、Marvell、联发科、世芯提供定制设计与 IP，构成 GPU 之外的第二供给。",
    "why": "超大规模云厂为摆脱单一 GPU 依赖、压低算力成本而垂直自研，改变 AI 加速器格局与网络/光互联需求结构。",
    "metrics": [
     {
@@ -169,7 +169,7 @@
    "status": "core",
    "chokepoint": 2,
    "hub": false,
-   "summary": "光模块是 AI 集群 Scale-out 的「神经」，800G 于 2025 年放量、1.6T 2026 年起量，CPO/硅光/LPO 并进。中际旭创、新易盛、光迅、天孚占据份额优势，Coherent、Lumentum 掌控激光器芯片，Fabrinet 承接代工。",
+   "summary": "光模块是 AI 集群 Scale-out 的「神经」，800G 于 2025 年放量、1.6T 2026 年起量，CPO/硅光/LPO 并进。中际旭创、新易盛、光迅、天孚份额领先，Coherent、Lumentum 掌控激光器芯片。",
    "why": "GPU 集群带宽每代翻倍，光模块速率与数量同步升级，是算力网络价值量增长最快环节之一，也是出口管制敏感领域。",
    "metrics": [
     {
@@ -220,7 +220,7 @@
    "status": "core",
    "chokepoint": 2,
    "hub": false,
-   "summary": "AI 服务器把 GPU/ASIC、CPU、HBM、液冷与电源集成为整机/整柜。工业富联、广达、纬创、超微承接北美云厂与 NVIDIA GB200/GB300 代工，浪潮、新华三主导国内；2025 年全球 AI 服务器市场约 2980 亿美元。",
+   "summary": "AI 服务器把 GPU/ASIC、CPU、HBM、液冷与电源集成为整机/整柜。工业富联、广达、纬创、超微承接北美云厂与 NVIDIA GB200/GB300 代工，浪潮、新华三主导国内；2025 年全球市场约 2980 亿美元。",
    "why": "算力芯片必须经服务器/机柜集成才能交付，ODM 产能与整柜装配是 NVIDIA 机柜级系统放量的现实瓶颈之一。",
    "metrics": [
     {
@@ -350,7 +350,7 @@
    "status": "key",
    "chokepoint": 1,
    "hub": false,
-   "summary": "Neocloud 以 GPU 为核心提供训练/推理云服务，按租约向云厂与大模型公司供货。CoreWeave 2025 营收约 51 亿美元、积压 668 亿美元，Nebius、Crusoe、Lambda 与 Oracle 借 Stargate 扩张，高杠杆与客户集中是风险。",
+   "summary": "Neocloud 以 GPU 为核心提供训练/推理云。CoreWeave 2025 营收约 51 亿美元、积压 668 亿美元；Nebius、Crusoe、Lambda 借 Stargate 扩张，高杠杆与客户集中是风险。",
    "why": "算力供需错配下，专业 GPU 云成为超大规模云厂与大模型公司的「第二供给」，扩张更快但融资与折旧风险高。",
    "metrics": [
     {
@@ -401,7 +401,7 @@
    "status": "core",
    "chokepoint": 2,
    "hub": false,
-   "summary": "单机柜功率从 20kW 升至 GB200 NVL72 的约 120kW，风冷触及上限，冷板式液冷成为必选，浸没式仍在探索。Vertiv、台达、英维克、申菱、高澜与双鸿/奇鋐提供 CDU、冷板、快接头与系统集成，2025 年 AI 液冷市场约 28 亿美元。",
+   "summary": "单机柜功率从 20kW 升至约 120kW，风冷触及上限，冷板式液冷成为必选，浸没式仍在探索。Vertiv、台达、英维克、申菱、高澜提供 CDU、冷板与集成，2025 年 AI 液冷市场约 28 亿美元。",
    "why": "高功率密度决定 AI 集群能否稳定运行与 PUE 达标，液冷渗透是 2025-2027 年确定性最强的配套升级。",
    "metrics": [
     {
@@ -456,7 +456,7 @@
    "status": "core",
    "chokepoint": 3,
    "hub": false,
-   "summary": "AI 机柜功率攀升使传统供电架构吃紧，800V HVDC、BBU 与固态变压器成为下一代方案。Vertiv、Eaton、Schneider、台达、华为数字能源与科华、中恒、麦格米特竞争电源与 UPS/HVDC；电力接入与变压器交付是更上游瓶颈。",
+   "summary": "AI 机柜功率攀升使传统供电架构吃紧，800V HVDC、BBU 与固态变压器成为下一代方案。Vertiv、Eaton、Schneider、台达、华为数字能源与科华、中恒、麦格米特竞争电源与 UPS/HVDC；电力接入是更上游瓶颈。",
    "why": "供电架构决定单机柜可承载功率与能效，电力接入/变压器交期长达数年，是 2026-2027 年数据中心建设的首要约束。",
    "metrics": [
     {

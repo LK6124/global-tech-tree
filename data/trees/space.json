@@ -35,7 +35,7 @@
       "layer": "L1",
       "status": "core",
       "chokepoint": 3,
-      "summary": "低轨星座组网的主力运力层，核心是可重复使用液体火箭（一级回收/复用）把单位入轨成本持续压低。国际由 SpaceX Falcon 9 主导，Rocket Lab、Firefly、Relativity 追赶；中国形成蓝箭朱雀三号、星际荣耀双曲线三号、星河动力智神星一号、中科宇航力箭、东方空间引力、航天科工快舟等梯队。",
+      "summary": "低轨星座组网的主力运力层，核心是可重复使用液体火箭（一级回收/复用）压低单位入轨成本。SpaceX Falcon 9 主导，Rocket Lab、Firefly 追赶；中国形成蓝箭朱雀三号、星际荣耀双曲线三号等梯队。",
       "why": "发射成本与频次直接决定星座组网节奏与单星入轨成本，可回收火箭是 2025-2026 年商业航天最硬的产能与成本瓶颈。",
       "metrics": [
         { "label": "朱雀三号 LEO 运力", "value": "一次性约 21.3 吨 / 航区回收约 18.3 吨 / 返场回收约 12.5 吨" },
@@ -60,7 +60,7 @@
       "layer": "L1",
       "status": "core",
       "chokepoint": 3,
-      "summary": "百吨级 LEO 运力的超重型火箭，用于巨型星座大批量部署、月球/深空与在轨基础设施。SpaceX Starship 进入 Flight 13 验证（在轨加注、星链 V3 部署）；Blue Origin New Glenn 2025-01 首飞、2026 年 NG-3 首次复用回收一级；Rocket Lab Neutron 推迟至 2026；中国航天科技推进长征系列重型运力。",
+      "summary": "百吨级 LEO 运力的超重型火箭，服务巨型星座部署与深空探测。Starship 进入 Flight 13 验证；Blue Origin New Glenn 2025-01 首飞、2026 年 NG-3 复用回收；中国推进长征重型运力。",
       "why": "超重型运力决定单位质量入轨成本与巨型星座、太空算力等新场景的可行性，是商业航天从「小卫星」走向「基建级」运力的分水岭。",
       "metrics": [
         { "label": "Starship Flight 13", "value": "2026-07-16 首飞尝试因飞行软件中止，继续推进在轨加注验证（E）" },
@@ -107,7 +107,7 @@
       "layer": "L2",
       "status": "core",
       "chokepoint": 3,
-      "summary": "卫星平台与核心载荷：星载相控阵 T/R 芯片与组件、宇航级 FPGA、星敏感器、射频/电源管理芯片、通信载荷与测控电子。国际由传统宇航承包商主导；中国 A 股形成铖昌科技（T/R 芯片）、臻镭科技、国博电子、复旦微电（宇航 FPGA）、天银机电（星敏感器）、航天电子、上海瀚讯等配套集群。",
+      "summary": "卫星平台与核心载荷：星载相控阵 T/R 芯片与组件、宇航级 FPGA、星敏感器、射频与电源管理芯片、通信载荷与测控电子。国际由宇航承包商主导；中国有铖昌科技、臻镭科技、国博电子、复旦微电、天银机电等配套集群。",
       "why": "相控阵 T/R 芯片、宇航 FPGA、星敏感器等核心部件壁垒高、国产化率提升空间大，是卫星互联网放量中价值量与利润率最高的一层。",
       "metrics": [
         { "label": "铖昌科技", "value": "星载相控阵 T/R 芯片毛利率约 70%+（E）" },
@@ -131,7 +131,7 @@
       "layer": "L2",
       "status": "key",
       "chokepoint": 2,
-      "summary": "低轨窄带物联网星座与手机直连卫星（D2D）。国际：AST SpaceMobile 以 BlueBird 大相控阵直连普通手机，Iridium/Globalstar 提供存量 LEO 移动通信与 IoT；中国：国电高科天启星座 2025-05 一期组网、时空道宇吉利星座 2025-09 一期 64 颗在轨，银河航天验证手机直连试验星。",
+      "summary": "低轨窄带 IoT 星座与手机直连卫星。国际：AST SpaceMobile 以 BlueBird 直连手机，Iridium/Globalstar 提供 LEO 通信与 IoT；中国：天启星座 2025 一期组网、吉利星座 64 颗在轨。",
       "why": "手机直连与卫星物联网把卫星通信从「专用终端」扩展到十亿级手机与亿级物联网终端，是 2025-2026 年卫星通信最大增量场景。",
       "metrics": [
         { "label": "天启星座", "value": "2025-05-19 第 34-37 星发射，一期全球组网完成" },
@@ -154,7 +154,7 @@
       "layer": "L3",
       "status": "core",
       "chokepoint": 2,
-      "summary": "低轨宽带星座与高/中轨传统运营商的竞合层。Starlink 2026-03 订户约 1030 万、覆盖 155 国；中国星网 GW 2026-09 在轨约 246 颗、垣信千帆 2026-07 在轨约 218 颗；存量运营商 Eutelsat/OneWeb、SES（2025 完成收购 Intelsat）、Viasat、Iridium、中国卫通（2025 营收 26.45 亿元）加速整合与转型。",
+      "summary": "低轨宽带星座与高/中轨运营商的竞合层。Starlink 2026-03 订户约 1030 万；中国星网 GW 在轨约 246 颗、千帆约 218 颗；Eutelsat/OneWeb、SES（收购 Intelsat）、Viasat 加速整合。",
       "why": "星座运营是商业航天收入与现金流的来源，Starlink 已跑通「发射-制造-运营」闭环，中国两大星座进入组网竞赛，传统 GEO 运营商被迫并购整合。",
       "metrics": [
         { "label": "Starlink 订户", "value": "约 1030 万、覆盖约 155 国（2026-03-31）；2025 年收入约 114 亿美元（E）" },
@@ -179,7 +179,7 @@
       "layer": "L3",
       "status": "key",
       "chokepoint": 2,
-      "summary": "光学与 SAR 遥感星座及数据/分析服务。Planet Labs 以每日覆盖全球的 Dove/SkySat 星座+分析平台领跑，BlackSky 以 Gen-3 做战术级实时观测，Maxar 主攻 30cm 级政府 GEOINT，ICEYE 专注 SAR；中国长光卫星（吉林一号）、航天宏图（女娲 SAR）、中科星图（数字地球）构成遥感「星座+应用」梯队。",
+      "summary": "光学与 SAR 遥感星座及数据服务。Planet Labs 以每日覆盖全球的 Dove/SkySat 领跑，BlackSky 的 Gen-3 做战术级观测，Maxar 主攻 30cm 级 GEOINT；中国有长光卫星、航天宏图、中科星图。",
       "why": "遥感数据是商业航天最先规模化变现的下游，政府/国防与保险、农业、应急等需求推动「星座+AI 分析」订阅模式。",
       "metrics": [
         { "label": "Planet Labs", "value": "2026 财年营收约 3.17 亿美元；2026 Q3 约 1.07 亿美元（+32% YoY）" },
@@ -204,7 +204,7 @@
       "layer": "L3",
       "status": "key",
       "chokepoint": 2,
-      "summary": "地面段包括测控与地面站网络、网关/关口站、用户终端（相控阵平板天线、手机直连模组）与导航定位。国际由 Hughes（JUPITER 网关）、Comtech（地面站）、Viasat、Trimble（GNSS）等主导；中国有航天驭星（商业测控）、海格通信、华力创通（卫星直连芯片/终端）、上海瀚讯等。",
+      "summary": "地面段包括测控与地面站网络、网关/关口站、用户终端（相控阵平板天线、手机直连模组）与导航定位。国际由 Hughes、Comtech、Viasat、Trimble 主导；中国有航天驭星、海格通信、华力创通、上海瀚讯等。",
       "why": "星座建成后地面段与终端是用户触达和运营收入的必经环节，地面站网络与低成本相控阵终端决定星座利用率与 ARPU。",
       "metrics": [
         { "label": "上海瀚讯", "value": "2025 前三季度营收 3.05 亿元，同比 +72.72%（低轨卫星业务拉动）" },
@@ -229,7 +229,7 @@
       "layer": "L4",
       "status": "watch",
       "chokepoint": 2,
-      "summary": "在轨服务（延寿、加注、碎片清除）、在轨制造与再入返回、太空飞机与商业空间站。Astroscale 与 Northrop Grumman SpaceLogistics 提供在轨延寿/清除服务，Varda 验证在轨制造+返回舱回收，Sierra Space 的 Dream Chaser 目标 2026 Q4 首飞 CRS-2。",
+      "summary": "在轨服务（延寿、加注、碎片清除）、在轨制造与再入返回、太空飞机与空间站。Astroscale 与 Northrop SpaceLogistics 提供延寿/清除，Varda 验证制造+返回，Dream Chaser 2026Q4 首飞。",
       "why": "在轨服务与太空制造是商业航天从「发射与观测」向「太空工业」延伸的前沿，长期决定卫星寿命、残骸治理与在轨生产经济性。",
       "metrics": [
         { "label": "Varda", "value": "2025-02-28 返回舱在澳大利亚 Koonibba 成功着陆" },
@@ -252,7 +252,7 @@
       "layer": "L4",
       "status": "watch",
       "chokepoint": 1,
-      "summary": "把 GPU/AI 加速器送入轨道，用太阳能与真空散热提供在轨推理与数据预处理。Starcloud-1 于 2025-11 搭载 NVIDIA H100 入轨，Google 公布 Project Suncatcher（与 Planet 合作 650km 轨道 TPU 集群）；中国国星宇航「星算」计划 2800 颗、之江实验室「三体计算星座」2025-05 首发 12 颗。",
+      "summary": "把 GPU/AI 加速器送入轨道，用太阳能与真空散热提供在轨推理。Starcloud-1 于 2025-11 搭载 NVIDIA H100 入轨，Google 公布 Suncatcher；中国国星宇航「星算」计划 2800 颗。",
       "why": "太空算力把「通信+算力+能源」合为轨道基础设施，可降低偏远地区/遥感数据回传成本，是 AI 时代商业航天与算力产业的新交叉前沿（watch）。",
       "metrics": [
         { "label": "Starcloud-1", "value": "2025-11 发射，搭载 NVIDIA H100 GPU" },
@@ -706,7 +706,7 @@
       "website": "https://www.blueorigin.com",
       "role": "超重型可复用运载与轨道基础设施",
       "strength": "New Glenn 大直径箭体+BE-4 液氧甲烷发动机，2025-01 首飞入轨，2026 年 NG-3 首次复用回收的一级；同时运营 New Shepard 亚轨道与 Blue Moon 月球着陆器。",
-      "focus": "提升 New Glenn 复用与发射频次，承接 AST SpaceMobile BlueBird 等商业与政府任务。",
+      "focus": "2025-2026 年提升 New Glenn 复用与发射频次，承接 AST SpaceMobile BlueBird 等商业与政府任务。",
       "products": ["New Glenn", "New Shepard", "Blue Moon"],
       "metrics": [
         { "label": "New Glenn 首飞", "value": "2025-01-16 入轨" },
@@ -753,7 +753,7 @@
       "website": "https://fireflyspace.com",
       "role": "小型/中型运载与月球着陆器",
       "strength": "Alpha 小火箭 + Blue Ghost 月球着陆器，2025 年 NASDAQ 上市（FLY），7 月底在手订单约 13 亿美元；FAA 已批准 Alpha 复飞。",
-      "focus": "提升 Alpha 发射频次，Blue Ghost 月面任务，拓展政府与商业订单。",
+      "focus": "2025-2026 年提升 Alpha 发射频次，Blue Ghost 月面任务，拓展政府与商业订单。",
       "products": ["Alpha", "Blue Ghost", "Elytra"],
       "metrics": [
         { "label": "在手订单", "value": "约 13 亿美元（2025-07，IPO 后）" }
@@ -793,7 +793,7 @@
       "website": "https://astra.com",
       "role": "小型发射服务（已私有化）",
       "strength": "曾以「每日一箭」低成本小火箭为定位；2024-03 被创始人牵头私有化退市，商业发射业务收缩，转向航天器推进与防务相关业务。",
-      "focus": "私有化后重组，是否恢复商业发射仍待观察（watch）。",
+      "focus": "2025-2026 年私有化后重组，是否恢复商业发射仍待观察（watch）。",
       "products": ["Rocket 3"],
       "metrics": [
         { "label": "私有化", "value": "2024-03 宣布被创始人牵头私有化" }
@@ -813,7 +813,7 @@
       "website": "https://www.landspace.com",
       "role": "中国民营液氧甲烷可回收火箭领先者",
       "strength": "朱雀三号不锈钢箭体+液氧甲烷，一次性 LEO 运力约 21.3 吨、航区回收约 18.3 吨、返场回收约 12.5 吨，设计复用 ≥20 次；2025-12-03 首飞入轨（一级回收失败），2026-08-19 遥二实现中国首次火箭一子级陆地回收。",
-      "focus": "朱雀三号复用迭代与高频次发射，承接千帆/星网等星座组网订单。",
+      "focus": "2025-2026 年朱雀三号复用迭代与高频次发射，承接千帆/星网等星座组网订单。",
       "products": ["朱雀二号改进型", "朱雀三号"],
       "metrics": [
         { "label": "朱雀三号 LEO 运力", "value": "一次性约 21.3 吨 / 航区回收约 18.3 吨 / 返场约 12.5 吨" },
@@ -855,7 +855,7 @@
       "founded": "2018",
       "role": "固体小火箭 + 液体可复用",
       "strength": "谷神星一号固体火箭高频商业发射（截至 2025-07 已 19 次商业发射、入轨 81 颗卫星）；智神星一号液氧煤油可复用，LEO 约 7 吨，2026-09-01 首飞入轨。",
-      "focus": "智神星一号复用验证与产能爬坡，固液并举覆盖小卫星与星座组网。",
+      "focus": "2025-2026 年智神星一号复用验证与产能爬坡，固液并举覆盖小卫星与星座组网。",
       "products": ["谷神星一号", "智神星一号"],
       "metrics": [
         { "label": "谷神星一号累计", "value": "商业发射 19 次、入轨 81 颗卫星（截至 2025-07，公司口径）" },
@@ -877,7 +877,7 @@
       "website": "https://www.cas-space.com",
       "role": "中大型固体/液体火箭",
       "strength": "力箭一号固体火箭（第 10 次飞行、累计载荷破 10 吨）；力箭二号液体火箭 2026-03-30 遥一首飞，发射轻舟初样试飞船。",
-      "focus": "力箭二号进入商业发射，形成「力箭一号+二号」梯队。",
+      "focus": "2025-2026 年力箭二号进入商业发射，形成「力箭一号+二号」梯队。",
       "products": ["力箭一号", "力箭二号"],
       "metrics": [
         { "label": "力箭一号", "value": "第 10 次飞行，累计载荷总质量破 10 吨" },
@@ -899,7 +899,7 @@
       "website": "https://www.orienspace.com",
       "role": "全球最大固体运载火箭 + 中型液体可回收",
       "strength": "引力一号全固体捆绑中型火箭，2025-10-11 遥二、2026-07-22 遥四发射成功，遥四搭载微纳星空「东坡」系列；引力二号中大型液体可回收预计 2026 年中首飞（E）。",
-      "focus": "引力系列高频化，拓展遥感/物联网卫星组网发射。",
+      "focus": "2025-2026 年引力系列高频化，拓展遥感/物联网卫星组网发射。",
       "products": ["引力一号", "引力二号"],
       "metrics": [
         { "label": "引力一号", "value": "全固体捆绑中型火箭，2025-10 遥二、2026-07 遥四成功" },
@@ -920,7 +920,7 @@
       "website": "http://www.casic.com.cn",
       "role": "快舟系列商业发射 + 卫星/防务电子",
       "strength": "快舟一号甲/快舟十一号固体火箭「快速响应」发射，快舟系列累计第 23 次飞行（2025 年计划 8~10 次）；同时在卫星平台、测控与防务电子布局。",
-      "focus": "快舟系列商业化发射与卫星批产。",
+      "focus": "2025-2026 年快舟系列商业化发射与卫星批产。",
       "products": ["快舟一号甲", "快舟十一号"],
       "metrics": [
         { "label": "快舟系列飞行", "value": "累计第 23 次飞行（2025 年计划 8~10 次）" }
@@ -941,7 +941,7 @@
       "website": "http://www.spacechina.com",
       "role": "国家队航天主体（长征火箭 / 卫星 / 载人深空）",
       "strength": "长征系列运载火箭与五院/八院卫星总体，承担星网 GW 星座批量发射（长五 B/长八甲/长十二等）与国家队卫星研制，是商业航天基础设施的国家队底座。",
-      "focus": "长征系列高频发射+可复用火箭研制+卫星批产，支撑星网组网。",
+      "focus": "2025-2026 年长征系列高频发射+可复用火箭研制+卫星批产，支撑星网组网。",
       "products": ["长征系列运载火箭", "东方红卫星平台", "载人航天/探月工程"],
       "metrics": [
         { "label": "星网组网发射", "value": "2026 年长八甲/长十二多次一箭 18-19 星" }
@@ -1005,7 +1005,7 @@
       "founded": "2001",
       "role": "中国高轨卫星通信运营唯一上市平台",
       "strength": "国内卫星通信运营市场份额约 80%+（E），拥有自主可控高轨通信广播卫星资源；2025 年营收 26.45 亿元（+4.08%）、归母净利 4.41 亿元（-2.92%），境外业务受星链冲击。",
-      "focus": "高通量卫星与低轨融合、航空/航海/应急行业应用，应对低轨竞争。",
+      "focus": "2025-2026 年高通量卫星与低轨融合、航空/航海/应急行业应用，应对低轨竞争。",
       "products": ["中星系列", "高通量卫星", "卫星通信服务"],
       "metrics": [
         { "label": "2025 营收", "value": "26.45 亿元（+4.08%）" },
@@ -1026,8 +1026,8 @@
       "hq": "中国 北京",
       "founded": "1997",
       "role": "小卫星/微小卫星研制（航天五院）",
-      "strength": "航天科技五院旗下小卫星总体，具备遥感/通信/科学试验卫星研制能力；2025 上半年预亏，行业竞争与订单节奏承压。",
-      "focus": "星网/遥感批产订单与成本管控。",
+      "strength": "航天科技五院旗下小卫星总体，具备遥感、通信与科学试验卫星研制能力，长期承担国家低轨项目；2025 上半年预亏，反映行业价格竞争与订单节奏压力，但批产能力仍具基础。",
+      "focus": "2025-2026 年星网/遥感批产订单与成本管控。",
       "products": ["小卫星平台", "遥感/通信卫星"],
       "metrics": [
         { "label": "2025 上半年业绩预告", "value": "预亏约 4120 万~2120 万元" }
@@ -1046,7 +1046,7 @@
       "founded": "2018",
       "role": "民营卫星互联网/手机直连卫星制造商",
       "strength": "已发射约 25 颗卫星（含 2 颗手机直连技术试验星，2025-06），具备平板卫星批产与星上载荷能力，与中科宇航签署力箭二号首飞发射意向。",
-      "focus": "手机直连卫星与 6G 卫星互联网。",
+      "focus": "2025-2026 年手机直连卫星与 6G 卫星互联网。",
       "products": ["平板卫星", "手机直连试验星", "卫星互联网解决方案"],
       "metrics": [
         { "label": "已发射卫星", "value": "约 25 颗（2025-06，含 2 颗手机直连试验星）" }
@@ -1066,7 +1066,7 @@
       "founded": "2017",
       "role": "商业遥感/试验卫星研制",
       "strength": "2022-02 一箭五星；2026-07-22 引力一号遥四搭载「东坡」系列，1.5 小时回传首批遥感影像，验证快速遥感响应。",
-      "focus": "批量小卫星制造与遥感星座。",
+      "focus": "2025-2026 年批量小卫星制造与遥感星座。",
       "products": ["东坡系列", "小卫星平台"],
       "metrics": [
         { "label": "东坡系列发射", "value": "2026-07-22 由引力一号遥四送入轨道，1.5 小时回传影像" }
@@ -1085,7 +1085,7 @@
       "founded": "2014",
       "role": "吉林一号遥感星座研制与运营",
       "strength": "吉林一号光学遥感星座（全球较大亚米级商业遥感星座之一），2025 年计划一箭 41 星、全年 50+ 颗、年底在轨约 140 颗；自研卫星+数据服务一体化。",
-      "focus": "吉林一号组网扩容与遥感数据服务。",
+      "focus": "2025-2026 年吉林一号组网扩容与遥感数据服务。",
       "products": ["吉林一号", "遥感数据服务"],
       "metrics": [
         { "label": "2025 年发射计划", "value": "全年 50+ 颗、年底在轨约 140 颗（计划/E）" }
@@ -1103,7 +1103,7 @@
       "founded": "2018",
       "role": "吉利旗下卫星制造与物联网星座",
       "strength": "吉利星座 2025-09-24 一期组网完成、在轨 64 颗，除南北极实现全球通信覆盖（物联网+手机直连），自有卫星超级工厂。",
-      "focus": "车联网/物联网全球连接与手机直连星座运营。",
+      "focus": "2025-2026 年车联网/物联网全球连接与手机直连星座运营。",
       "products": ["吉利星座", "卫星超级工厂"],
       "metrics": [
         { "label": "吉利星座在轨", "value": "64 颗（2025-09-24 一期组网完成）" }
@@ -1122,7 +1122,7 @@
       "founded": "2015",
       "role": "天启物联网星座运营",
       "strength": "天启星座（低轨窄带物联网）2025-05-19 第 34-37 星由谷神星一号海射型遥五发射、一期全球组网完成；面向资产追踪、应急、海洋等场景。",
-      "focus": "天启星座商业化运营与终端生态。",
+      "focus": "2025-2026 年天启星座商业化运营与终端生态。",
       "products": ["天启星座", "卫星物联网终端"],
       "metrics": [
         { "label": "天启星座", "value": "2025-05-19 一期全球组网完成（第 34-37 星）" }
@@ -1142,7 +1142,7 @@
       "website": "https://oneweb.net",
       "role": "低轨宽带星座（Eutelsat 旗下）",
       "strength": "约 600+ 颗 LEO 星座（估/E），面向政府/企业/航空航海批发；Eutelsat 投资 22.3 亿欧元参与 IRIS²，并订购 229 颗额外 OneWeb 卫星（交付延至 2034）。",
-      "focus": "欧洲主权星座 IRIS² 与 OneWeb 二代升级。",
+      "focus": "2025-2026 年欧洲主权星座 IRIS² 与 OneWeb 二代升级。",
       "products": ["LEO 宽带星座", "OneWeb 企业/政府服务"],
       "metrics": [
         { "label": "OneWeb 收入", "value": "半年收入同比 +59.7%（截至 12-31 的 6 个月）" },
@@ -1166,7 +1166,7 @@
       "website": "https://www.eutelsat.com",
       "role": "高轨+低轨（OneWeb）卫星运营商",
       "strength": "GEO 广播/宽带+LEO OneWeb 双轨资产，牵头欧洲 IRIS² 主权星座；OneWeb 半年收入 +59.7%。",
-      "focus": "IRIS² 与 OneWeb 融合、政府与批发市场。",
+      "focus": "2025-2026 年IRIS² 与 OneWeb 融合、政府与批发市场。",
       "products": ["GEO 广播/宽带", "OneWeb LEO", "IRIS²"],
       "metrics": [
         { "label": "IRIS² 投资", "value": "约 22.3 亿欧元（Eutelsat 出资规模）" }
@@ -1187,8 +1187,8 @@
       "founded": "1985",
       "website": "https://www.ses.com",
       "role": "全球最大 GEO 卫星运营商之一 + O3b mPOWER MEO",
-      "strength": "2025-07 完成收购 Intelsat，形成 GEO+MEO 规模优势；O3b mPOWER 面向政府/云/海事。",
-      "focus": "整合 Intelsat 资产与债务，推进 mPOWER 部署。",
+      "strength": "2025 年 7 月完成收购 Intelsat，整合 GEO 与 MEO 资产形成规模优势；O3b mPOWER 中轨星座面向政府、云服务商与海事客户提供低时延宽带，但高负债与整合复杂度仍需消化。",
+      "focus": "2025-2026 年整合 Intelsat 资产与债务，推进 mPOWER 部署。",
       "products": ["GEO 卫星", "O3b mPOWER", "Intelsat 资产"],
       "metrics": [
         { "label": "收购 Intelsat", "value": "2025-07 完成交割" }
@@ -1206,8 +1206,8 @@
       "founded": "1964",
       "website": "https://www.intelsat.com",
       "role": "GEO 卫星通信运营商（SES 旗下）",
-      "strength": "大量 GEO 卫星与政府/航空/海事客户；2025 年被 SES 收购完成，成为 SES 全球网络的一部分。",
-      "focus": "并入 SES 后的整合。",
+      "strength": "拥有大量 GEO 卫星及政府、航空、海事客户资源，是企业与运营商批发市场的重要供应商；2025 年被 SES 收购完成后成为其全球网络的一部分，品牌与资产正处于整合期。",
+      "focus": "2025-2026 年并入 SES 后的整合。",
       "products": ["GEO 卫星通信", "航空/海事宽带"],
       "metrics": [
         { "label": "并入 SES", "value": "2025-07 完成交割" }
@@ -1227,8 +1227,8 @@
       "founded": "1986",
       "website": "https://www.viasat.com",
       "role": "卫星宽带与通信设备",
-      "strength": "GEO 宽带+ViaSat-3 星座+航空/政府通信与终端设备（已收购 Inmarsat）。",
-      "focus": "ViaSat-3 星座部署与航空/政府宽带。",
+      "strength": "以 GEO 宽带、ViaSat-3 星座与航空/政府通信终端为主业，已收购 Inmarsat 获取全球 L 波段与航空海事资源；但卫星部署延期与债务压力较大，转型取决于新星座投运。",
+      "focus": "2025-2026 年ViaSat-3 星座部署与航空/政府宽带。",
       "products": ["ViaSat-3", "航空/海事宽带", "卫星终端"],
       "metrics": [
         { "label": "业务组合", "value": "GEO 宽带 + Inmarsat 航空/海事通信" }
@@ -1249,7 +1249,7 @@
       "website": "https://www.iridium.com",
       "role": "低轨移动卫星通信（Iridium 星座）",
       "strength": "66+ 颗 LEO 极轨卫星，全球覆盖的语音/数据/IoT，NTN 与手机直连合作；2026-06 被 Rocket Lab 约 80 亿美元收购，股东已批准。",
-      "focus": "被收购后的整合与 NTN/IoT 业务扩张。",
+      "focus": "2025-2026 年被收购后的整合与 NTN/IoT 业务扩张。",
       "products": ["Iridium 星座", "卫星 IoT", "NTN 服务"],
       "metrics": [
         { "label": "收购交易", "value": "约 80 亿美元，2026-06 宣布，股东已批准" }
@@ -1272,7 +1272,7 @@
       "website": "https://www.globalstar.com",
       "role": "低轨卫星通信（Apple 卫星服务合作方）",
       "strength": "Apple 2025 年至少投资/取得约 20% 股权（约 15 亿美元+2.52 亿美元贷款），支撑其 LEO 星座扩容与 iPhone 卫星紧急通信。",
-      "focus": "为 Apple 扩容卫星与地面站，探索 IoT/NTN 新收入。",
+      "focus": "2025-2026 年为 Apple 扩容卫星与地面站，探索 IoT/NTN 新收入。",
       "products": ["LEO 移动通信", "Apple 卫星服务", "IoT"],
       "metrics": [
         { "label": "Apple 股权", "value": "约 20%（2025，含约 15 亿美元投资与 2.52 亿美元贷款）" }
@@ -1316,7 +1316,7 @@
       "website": "https://www.planet.com",
       "role": "每日遥感影像数据服务",
       "strength": "约 200 颗 Dove/SkySat 卫星（估/E）每日覆盖全球，AI 分析平台；2026 财年营收约 3.17 亿美元，Q3 约 1.07 亿美元（+32% YoY）。",
-      "focus": "政府/防务大单 + 与 Google Project Suncatcher 合作在轨算力验证。",
+      "focus": "2025-2026 年政府/防务大单 + 与 Google Project Suncatcher 合作在轨算力验证。",
       "products": ["Dove/SkySat 星座", "Planet Insights", "高频影像数据"],
       "metrics": [
         { "label": "2026 财年营收", "value": "约 3.17 亿美元（E）" },
@@ -1339,8 +1339,8 @@
       "founded": "2013",
       "website": "https://blacksky.com",
       "role": "实时对地观测（Gen-3）",
-      "strength": "Gen-3 高分辨率卫星+战术级实时分析，2026 Q2 营收 +50% YoY，国际收入 +200%。",
-      "focus": "Gen-3 星座扩容与国防/国际客户。",
+      "strength": "运营 Gen-3 高分辨率卫星并构建战术级实时分析与 GEOINT 服务，2026Q2 营收同比 +50%、国际收入同比 +200%；客户以国防与情报机构为主，星座扩容与政府合同是增长核心。",
+      "focus": "2025-2026 年Gen-3 星座扩容与国防/国际客户。",
       "products": ["Gen-3 卫星", "Spectra AI 分析"],
       "metrics": [
         { "label": "2026 Q2 营收", "value": "同比 +50%" },
@@ -1358,8 +1358,8 @@
       "nameEn": "Maxar Intelligence",
       "hq": "美国 科罗拉多",
       "role": "高分辨率光学遥感与地理空间情报",
-      "strength": "30cm-1.2m 级全球商业光学影像，政府/国防 GEOINT 主要供应商，WorldView/Legion 星座。",
-      "focus": "政府 GEOINT 合同与 AI 地理空间分析。",
+      "strength": "提供 30cm-1.2m 级全球商业光学影像，是美欧政府与国防 GEOINT 主要供应商，运营 WorldView 与 Legion 星座，并叠加 AI 地理空间分析；合同集中度高，受政府预算周期影响明显。",
+      "focus": "2025-2026 年政府 GEOINT 合同与 AI 地理空间分析。",
       "products": ["WorldView/Legion 星座", "30cm 影像", "GEOINT 分析"],
       "metrics": [
         { "label": "影像分辨率", "value": "约 30cm-1.2m 级（E）" }
@@ -1378,7 +1378,7 @@
       "website": "https://www.iceye.com",
       "role": "SAR 合成孔径雷达星座与卫星制造",
       "strength": "全球最大 SAR 卫星星座（估/E），全天候成像+自有微卫星制造；2024 年累计融资约 1.58 亿美元（含 6500 万美元延伸轮）。",
-      "focus": "SAR 星座扩容与保险/防务/海事服务。",
+      "focus": "2025-2026 年SAR 星座扩容与保险/防务/海事服务。",
       "products": ["SAR 微卫星", "全天候雷达影像"],
       "metrics": [
         { "label": "2024 年融资", "value": "约 1.58 亿美元（含 6500 万美元延伸轮）" }
@@ -1398,8 +1398,8 @@
       "hq": "中国 北京",
       "founded": "2008",
       "role": "遥感应用软件 + 女娲星座 SAR",
-      "strength": "遥感/北斗应用软件平台，自建女娲星座（首批 12 颗 SAR 卫星，2025-01 一箭 12 星）。",
-      "focus": "女娲星座组网与遥感数据服务转型。",
+      "strength": "以遥感与北斗空间信息软件平台为主业，自建女娲星座 SAR 遥感星座（首批 12 颗于 2025 年 1 月一箭 12 星发射），从软件应用向「星座+数据+平台」转型，需持续投入卫星制造与组网。",
+      "focus": "2025-2026 年女娲星座组网与遥感数据服务转型。",
       "products": ["女娲星座", "PIE 遥感软件", "北斗应用"],
       "metrics": [
         { "label": "女娲星座", "value": "首批 12 颗 SAR 卫星（2025-01 一箭 12 星）" }
@@ -1419,7 +1419,7 @@
       "founded": "2006",
       "role": "空天信息平台（数字地球）",
       "strength": "数字地球+空天信息应用，2025 营收 26.81 亿元（-17.7%）、净利 3109 万元（-91.16%），向低空与卫星数据服务延伸。",
-      "focus": "数字地球平台与低空经济/卫星应用。",
+      "focus": "2025-2026 年数字地球平台与低空经济/卫星应用。",
       "products": ["GEOVIS 数字地球", "空天信息应用"],
       "metrics": [
         { "label": "2025 营收", "value": "26.81 亿元（-17.7%）" },
@@ -1439,8 +1439,8 @@
       "founded": "1971",
       "website": "http://www.hughes.com",
       "role": "卫星宽带与地面段设备",
-      "strength": "JUPITER 系统（HTS 网关/终端）、卫星宽带用户与 VSAT 网络；EchoStar 旗下。",
-      "focus": "JUPITER 系统升级（JUPITER 3/4）与企业/政府网络。",
+      "strength": "EchoStar 旗下卫星宽带与地面设备供应商，JUPITER 系统提供 HTS 网关、调制解调器与 VSAT 终端，服务企业、政府与运营商；在低轨星座冲击下正推动系统升级与业务重组。",
+      "focus": "2025-2026 年JUPITER 系统升级（JUPITER 3/4）与企业/政府网络。",
       "products": ["JUPITER 系统", "VSAT 网关/终端"],
       "metrics": [
         { "label": "JUPITER 系统", "value": "高吞吐卫星网关与终端，服务企业/政府网络" }
@@ -1461,8 +1461,8 @@
       "founded": "1967",
       "website": "https://comtech.com",
       "role": "地面站/卫星网络设备与 911 应急",
-      "strength": "卫星地面站解决方案、调制解调与网络设备，服务政府/运营商。",
-      "focus": "地面段数字化与军方订单。",
+      "strength": "提供卫星地面站、调制解调器与网络设备及公共安全通信系统，客户覆盖美国政府机构、国防承包商与运营商；地面段数字化与军方订单是主要增长点，但传统 VSAT 硬件业务承压。",
+      "focus": "2025-2026 年地面段数字化与军方订单。",
       "products": ["卫星地面站", "调制解调器", "应急通信"],
       "metrics": [
         { "label": "地面段能力", "value": "卫星地球站解决方案与网络设备" }
@@ -1482,8 +1482,8 @@
       "founded": "1978",
       "website": "https://www.trimble.com",
       "role": "GNSS 高精度定位与测绘",
-      "strength": "GNSS 接收机/增强定位（RTK/PPP）与测绘、农机、建筑应用，是卫星导航地面应用龙头。",
-      "focus": "高精度定位云服务与多星座 GNSS 应用。",
+      "strength": "全球 GNSS 高精度接收机与定位增强服务龙头，产品覆盖 RTK/PPP、测绘、农机自动驾驶与建筑施工，拥有自有参考站网与云端校正服务；下游分散、订阅化服务提升经常性收入。",
+      "focus": "2025-2026 年高精度定位云服务与多星座 GNSS 应用。",
       "products": ["GNSS 接收机", "RTK/PPP 定位服务"],
       "metrics": [
         { "label": "GNSS 应用", "value": "高精度 RTK/PPP 定位与测绘/农机/建筑" }
@@ -1501,8 +1501,8 @@
       "hq": "中国 北京",
       "founded": "2017",
       "role": "商业测控与地面站服务",
-      "strength": "商业卫星测控/地面站网络与在轨管理服务，国内商业测控服务商之一。",
-      "focus": "地面站网络扩容与星座测控运营。",
+      "strength": "国内商业卫星测控与地面站网络运营商，提供在轨管理、TT&C 与数据接收服务，服务多家商业卫星星座与遥感客户；随着低轨星座组网带来测控需求，但行业价格竞争激烈、资本开支较重。",
+      "focus": "2025-2026 年地面站网络扩容与星座测控运营。",
       "products": ["测控地面站", "在轨管理服务"],
       "metrics": [
         { "label": "业务定位", "value": "商业测控与地面站服务，覆盖星座在轨管理（E）" }
@@ -1522,8 +1522,8 @@
       "hq": "中国 广州",
       "founded": "2000",
       "role": "无线通信/北斗/卫星通信终端",
-      "strength": "军用无线通信+北斗导航+卫星通信，覆盖终端、芯片与系统；卫星互联网新机遇。",
-      "focus": "北斗三号换代与卫星通信终端放量。",
+      "strength": "以军用无线通信、北斗导航与卫星通信为核心，覆盖终端、芯片、系统集成，客户以军方与行业部门为主；受益卫星互联网与低轨终端需求，但订单受国防预算与验收节奏影响，业绩波动大。",
+      "focus": "2025-2026 年北斗三号换代与卫星通信终端放量。",
       "products": ["北斗终端", "卫星通信终端", "无线通信系统"],
       "metrics": [
         { "label": "业务组合", "value": "无线通信+北斗+卫星通信终端与芯片" }
@@ -1542,8 +1542,8 @@
       "hq": "中国 北京",
       "founded": "2001",
       "role": "卫星直连芯片/终端 + 仿真测试",
-      "strength": "卫星通信基带芯片与手机直连终端，北斗三号换代+卫星/机电仿真/轨交业务增长。",
-      "focus": "卫星直连手机终端与芯片量产。",
+      "strength": "国产卫星通信基带芯片与手机直连终端供应商，覆盖天通、北斗短报文与低轨卫星通信；受益北斗三号换代与卫星互联网终端放量，同时机电仿真、轨交等业务补充收入，但芯片研发投入高、客户集中。",
+      "focus": "2025-2026 年卫星直连手机终端与芯片量产。",
       "products": ["卫星通信基带芯片", "手机直连终端", "北斗终端"],
       "metrics": [
         { "label": "业务增长", "value": "卫星直连+北斗三号换代驱动，卫星/机电仿真/轨交增长" }
@@ -1563,7 +1563,7 @@
       "founded": "2006",
       "role": "宽带移动通信/卫星载荷与终端",
       "strength": "宽带通信系统与卫星有效载荷/终端，2025 前三季度营收 3.05 亿元（+72.72%），低轨卫星业务收入明显增长，归母净利 -0.48 亿元。",
-      "focus": "低轨卫星通信载荷/终端与特种通信订单。",
+      "focus": "2025-2026 年低轨卫星通信载荷/终端与特种通信订单。",
       "products": ["卫星通信载荷", "宽带通信终端", "特种通信"],
       "metrics": [
         { "label": "2025 前三季度营收", "value": "3.05 亿元（+72.72%）" }
@@ -1582,8 +1582,8 @@
       "exchange": "SZSE",
       "hq": "中国 成都",
       "role": "星载相控阵 T/R 芯片",
-      "strength": "民营星载/地面相控阵 T/R 芯片，卫星领域规模应用，毛利率约 70%+（E）。",
-      "focus": "星载 T/R 芯片批量交付（星网/千帆）。",
+      "strength": "民营相控阵 T/R 芯片与组件供应商，产品覆盖星载与地面终端，在卫星领域实现规模应用；高集成度、低成本芯片是核心竞争力，毛利率约 70%+（E），但受星座招标节奏与订单确认影响。",
+      "focus": "2025-2026 年星载 T/R 芯片批量交付（星网/千帆）。",
       "products": ["星载 T/R 芯片", "相控阵组件"],
       "metrics": [
         { "label": "星载 T/R 芯片毛利率", "value": "约 70%+（E）" }
@@ -1604,7 +1604,7 @@
       "founded": "2015",
       "role": "射频收发/电源管理/微系统芯片",
       "strength": "卫星通信射频与电源管理芯片，2025 预计归母净利 1.23-1.45 亿元，同比 +529.64%~642.26%，卫星通信项目交付提升。",
-      "focus": "卫星通信芯片批产与产品矩阵扩张。",
+      "focus": "2025-2026 年卫星通信芯片批产与产品矩阵扩张。",
       "products": ["射频收发芯片", "电源管理芯片", "微系统"],
       "metrics": [
         { "label": "2025 预计归母净利", "value": "1.23-1.45 亿元，同比 +529.64%~642.26%" }
@@ -1623,8 +1623,8 @@
       "exchange": "SSE",
       "hq": "中国 南京",
       "role": "有源相控阵 T/R 组件/射频芯片",
-      "strength": "有源相控阵 T/R 组件与基站射频器件，覆盖星载/弹载/基站。",
-      "focus": "星载相控阵与卫星互联网订单。",
+      "strength": "中电科体系内有源相控阵 T/R 组件与射频器件供应商，产品覆盖星载、弹载与通信基站，具备从芯片到组件的集成能力；受益卫星互联网与有源相控阵雷达需求，但客户高度集中于军工与运营商招标。",
+      "focus": "2025-2026 年星载相控阵与卫星互联网订单。",
       "products": ["T/R 组件", "射频芯片"],
       "metrics": [
         { "label": "产品定位", "value": "有源相控阵 T/R 组件与基站射频器件" }
@@ -1645,8 +1645,8 @@
       "founded": "1998",
       "website": "https://www.fmsh.com",
       "role": "宇航级 FPGA/安全芯片",
-      "strength": "宇航级 FPGA 国内主要供应商，覆盖卫星通信/导航/控制；FPGA+MCU+安全芯片产品线。",
-      "focus": "宇航 FPGA 批产与高可靠芯片。",
+      "strength": "国产宇航级 FPGA 主要供应商，产品用于卫星通信、导航与星载控制，并布局 MCU 与安全芯片；技术壁垒高、认证周期长，受益星网与国产替代，但宇航级收入占比较小、主要收入仍来自民用芯片。",
+      "focus": "2025-2026 年宇航 FPGA 批产与高可靠芯片。",
       "products": ["宇航级 FPGA", "安全芯片", "MCU"],
       "metrics": [
         { "label": "宇航 FPGA", "value": "国内主要供应商，覆盖卫星通信/导航/控制（E）" }
@@ -1665,8 +1665,8 @@
       "exchange": "SZSE",
       "hq": "中国 江苏",
       "role": "星敏感器等星载部件（天银星际）",
-      "strength": "子公司天银星际星敏感器国内率先批量化生产，产能约 2000 台/年（估/E），配套低轨星座。",
-      "focus": "星敏感器产能扩张与星座配套。",
+      "strength": "子公司天银星际是国内较早实现星敏感器批量化生产的企业，产能约 2000 台/年（估/E），配套低轨星座姿态测量；星敏感器是高价值载荷，受益卫星批产，但客户集中于国内星座项目、订单波动明显。",
+      "focus": "2025-2026 年星敏感器产能扩张与星座配套。",
       "products": ["星敏感器", "星载姿态部件"],
       "metrics": [
         { "label": "星敏感器产能", "value": "约 2000 台/年（E）" }
@@ -1685,8 +1685,8 @@
       "exchange": "SSE",
       "hq": "中国 北京",
       "role": "航天测控/电子配套",
-      "strength": "航天科技集团旗下航天电子/测控通信/惯性导航配套，覆盖火箭与卫星电子系统。",
-      "focus": "航天配套订单与卫星互联网电子系统。",
+      "strength": "航天科技集团旗下航天电子、测控通信与惯性导航配套企业，产品覆盖运载火箭与卫星电子系统；背靠集团体系承担国家任务，但市场化程度与毛利率相对有限，股权激励与资产整合是关注点。",
+      "focus": "2025-2026 年航天配套订单与卫星互联网电子系统。",
       "products": ["测控通信", "惯性导航", "航天电子配套"],
       "metrics": [
         { "label": "业务定位", "value": "航天科技集团旗下测控通信/惯导/电子配套" }
@@ -1704,8 +1704,8 @@
       "founded": "2013",
       "website": "https://astroscale.com",
       "role": "在轨服务与碎片清除",
-      "strength": "商业在轨服务先驱（ELSA-d 演示、ADRAS-J 交会观测），推进在轨延寿与碎片清除。",
-      "focus": "日本/英国政府订单与在轨服务商业化。",
+      "strength": "商业在轨服务先驱，完成 ELSA-d 磁对接演示与 ADRAS-J 碎片交会观测，并推进在轨延寿与碎片清除商业化；获日本与英国政府订单，技术验证领先，但商业模式与批量订单仍处早期。",
+      "focus": "2025-2026 年日本/英国政府订单与在轨服务商业化。",
       "products": ["在轨延寿", "碎片清除", "交会观测"],
       "metrics": [
         { "label": "在轨演示", "value": "ELSA-d 与 ADRAS-J 交会/清除验证" }
@@ -1723,8 +1723,8 @@
       "hq": "美国 弗吉尼亚",
       "website": "https://www.northropgrumman.com",
       "role": "在轨服务（MEV 任务延寿）",
-      "strength": "MEV 系列任务延寿飞行器，为 GEO 卫星提供在轨延寿/检查，SpaceLogistics 业务。",
-      "focus": "下一代在轨服务与太空制造。",
+      "strength": "旗下 SpaceLogistics 运营 MEV 系列任务延寿飞行器，为 GEO 卫星提供在轨延寿、检查与升级服务；背靠诺格航天系统集成能力，客户为大型卫星运营商与政府，但在轨服务市场尚需培育。",
+      "focus": "2025-2026 年下一代在轨服务与太空制造。",
       "products": ["MEV 任务延寿飞行器", "在轨检查服务"],
       "metrics": [
         { "label": "在轨服务", "value": "MEV 系列 GEO 卫星延寿/检查" }
@@ -1743,8 +1743,8 @@
       "founded": "2021",
       "website": "https://www.varda.com",
       "role": "在轨制造+再入返回",
-      "strength": "在轨制药/材料制造+返回舱再入回收，2025-02-28 返回舱在澳大利亚 Koonibba 成功着陆。",
-      "focus": "在轨制药商业化与返回服务。",
+      "strength": "太空制药与材料制造公司，2025-02-28 其返回舱在澳大利亚 Koonibba 成功着陆，验证在轨制造+再入回收闭环；获 NASA 与商业机构支持，商业模式取决于在轨制药产出与发射/回收成本。",
+      "focus": "2025-2026 年在轨制药商业化与返回服务。",
       "products": ["在轨制造舱", "再入返回舱"],
       "metrics": [
         { "label": "返回舱回收", "value": "2025-02-28 澳大利亚 Koonibba 成功着陆" }
@@ -1763,8 +1763,8 @@
       "founded": "2021",
       "website": "https://www.sierraspace.com",
       "role": "太空飞机/商业空间站",
-      "strength": "Dream Chaser 太空飞机目标 2026 Q4 首飞 CRS-2；LIFE 充气舱段。",
-      "focus": "Dream Chaser 首飞与商业空间站。",
+      "strength": "Neo 航天飞机 Dream Chaser 目标 2026Q4 执行 CRS-2 首飞，并开发 LIFE 充气商业空间站舱段；具备复用式太空运输与在轨基础设施布局，但项目多次延期、资金需求大。",
+      "focus": "2025-2026 年Dream Chaser 首飞与商业空间站。",
       "products": ["Dream Chaser", "LIFE 充气舱", "商业空间站"],
       "metrics": [
         { "label": "Dream Chaser 首飞", "value": "目标 2026 Q4（CRS-2，计划/E）" }
@@ -1782,7 +1782,7 @@
       "hq": "美国",
       "role": "轨道数据中心",
       "strength": "Starcloud-1 于 2025-11 由 Falcon 9 发射，搭载 NVIDIA H100 GPU，完成在轨 AI 推理演示（估/E）。",
-      "focus": "扩大轨道算力集群，验证太阳能+真空散热经济性。",
+      "focus": "2025-2026 年扩大轨道算力集群，验证太阳能+真空散热经济性。",
       "products": ["Starcloud-1", "轨道 AI 数据中心"],
       "metrics": [
         { "label": "Starcloud-1", "value": "2025-11 发射，搭载 NVIDIA H100" }
@@ -1805,7 +1805,7 @@
       "website": "https://about.google",
       "role": "轨道 AI 数据中心计划（Project Suncatcher）",
       "strength": "2025-11 公布 Project Suncatcher，与 Planet 合作计划 650km 轨道 TPU 集群，利用太阳能与自由空间光互联。",
-      "focus": "2027 年前后与 Planet 发射试验星（E）。",
+      "focus": "2025-2026 年推进 Project Suncatcher 试验星设计与发射准备，目标 2027 年前后与 Planet 发射试验星（E）。",
       "products": ["TPU", "Project Suncatcher"],
       "metrics": [
         { "label": "Project Suncatcher", "value": "2025-11 公布，650km 轨道 TPU 集群（与 Planet 合作）" }
@@ -1826,8 +1826,8 @@
       "founded": "1993",
       "website": "https://www.nvidia.com",
       "role": "在轨 AI 计算芯片",
-      "strength": "H100/Blackwell 等 GPU 被 Starcloud 等用于在轨 AI 演示；提供太空边缘计算算力基础。",
-      "focus": "与 Starcloud 等合作验证轨道数据中心。",
+      "strength": "H100/Blackwell 等 GPU 被 Starcloud、Google Suncatcher 等用于在轨 AI 演示，提供太空边缘计算算力基础；通过耐辐照改造与热管理方案探索轨道数据中心，但真实太空环境验证仍处于早期。",
+      "focus": "2025-2026 年与 Starcloud 等合作验证轨道数据中心。",
       "products": ["H100", "Blackwell GPU"],
       "metrics": [
         { "label": "在轨 GPU", "value": "H100 随 Starcloud-1 入轨（2025-11）" }
@@ -1846,7 +1846,7 @@
       "founded": "2018",
       "role": "商业遥感卫星 + 太空算力（星算计划）",
       "strength": "「星算」计划规划 2800 颗计算卫星、2030 前千星商用，2026-01 披露全球首次在轨部署通用大模型，2026-10-14 星算 02 组 8 星发射。",
-      "focus": "星算星座组网与在轨 AI 推理。",
+      "focus": "2025-2026 年星算星座组网与在轨 AI 推理。",
       "products": ["星算计划", "AI 遥感卫星"],
       "metrics": [
         { "label": "星算计划", "value": "规划 2800 颗计算卫星、2030 前千星商用（计划/E）" },
@@ -1865,8 +1865,8 @@
       "hq": "中国 杭州",
       "founded": "2017",
       "role": "三体计算星座",
-      "strength": "2025-05-14 首发一箭 12 颗计算卫星，构建整轨互联的在轨计算星座。",
-      "focus": "三体计算星座扩星与太空计算标准。",
+      "strength": "2025 年 5 月 14 日以一箭 12 星首发计算卫星，构建整轨互联的「三体计算星座」，探索星上 AI 推理与在轨数据处理；主导单位之江实验室具科研背景，商业化路径需依赖星座扩容与算力客户落地。",
+      "focus": "2025-2026 年三体计算星座扩星与太空计算标准。",
       "products": ["三体计算星座", "在轨计算载荷"],
       "metrics": [
         { "label": "三体计算星座", "value": "2025-05-14 首发一箭 12 颗计算卫星" }
@@ -1911,7 +1911,7 @@
       "website": "https://www.sinomatech.com",
       "role": "复合材料平台（风电叶片/玻纤/锂膜/高压气瓶）",
       "strength": "中国建材旗下新材料平台，业务覆盖风电叶片、玻璃纤维及制品、锂电池隔膜与高压复合气瓶；子公司中材科技（苏州）制造加氢站储氢容器、复合材料移动储运装备与气瓶，大型复合材料缠绕与贮运容器能力可向火箭贮箱、整流罩等航天结构件延伸（E）。",
-      "focus": "特种玻纤布与高端复合材料产能扩张，探索商业航天贮运与结构件应用（E）。",
+      "focus": "2025-2026 年特种玻纤布与高端复合材料产能扩张，探索商业航天贮运与结构件应用（E）。",
       "products": ["风电叶片", "玻璃纤维", "锂电隔膜", "复合材料气瓶"],
       "metrics": [
         { "label": "氢能储运产品", "value": "加氢站固定式储氢容器、复合材料移动储运装备、储氢瓶组（子公司口径）" },
@@ -1933,7 +1933,7 @@
       "website": "https://www.gwcfc.com",
       "role": "高性能碳纤维及复合材料龙头",
       "strength": "国内碳纤维领军企业，产品覆盖 T300/T700/T800/T1000 级碳纤维、预浸料、复合材料制件与风电碳梁；2025 年报披露大直径 T1000 级碳纤维制备及商业航天应用研发，主体性能达标并推进界面与力学性能验证，是火箭贮箱/整流罩国产碳纤维主力（E）。",
-      "focus": "T1000 级碳纤维在商业航天结构件上的验证与放量，高端碳纤维产能释放。",
+      "focus": "2025-2026 年T1000 级碳纤维在商业航天结构件上的验证与放量，高端碳纤维产能释放。",
       "products": ["碳纤维", "预浸料", "复合材料制件", "风电碳梁"],
       "metrics": [
         { "label": "T1000 级进展", "value": "2025 年报：大直径 T1000 级碳纤维制备及商业航天应用研发推进" }
@@ -2083,7 +2083,7 @@
       "website": "https://www.ygkjgroup.com",
       "role": "微波射频电子 + 船用电子/智能船艇",
       "strength": "2003 年创立、2010 年创业板上市，主营微波射频电子（微波单片集成电路、T/R 组件、天线与微系统）与船用电子/智能船艇两大板块；微波器件配套雷达、通信与航天电子（E）。",
-      "focus": "微波射频器件在卫星互联网与相控阵天线领域的配套拓展（E）。",
+      "focus": "2025-2026 年微波射频器件在卫星互联网与相控阵天线领域的配套拓展（E）。",
       "products": ["微波单片集成电路", "T/R 组件", "微波天线", "智能船艇"],
       "metrics": [
         { "label": "上市与业务", "value": "2010 年创业板上市（300123），微波射频电子 + 船用电子双主业（公司口径）" }
@@ -2188,12 +2188,12 @@
       "website": "https://www.amd.com",
       "role": "GPU 与自适应计算（Xilinx FPGA/自适应 SoC）",
       "strength": "通过 2022 年收购 Xilinx 获得 FPGA/自适应 SoC 产品线，Kintex UltraScale+ 等器件用于星载信号处理、图像处理与在轨 AI 推理，Versal 平台面向高性能边缘计算；GPU 产品亦被用于轨道数据中心与太空算力试验（E）。",
-      "focus": "自适应计算与宇航级 FPGA 在卫星载荷、星上 AI 与轨道数据中心的应用。",
+      "focus": "2025-2026 年自适应计算与宇航级 FPGA 在卫星载荷、星上 AI 与轨道数据中心的应用。",
       "products": ["Kintex UltraScale+", "Versal 自适应 SoC", "Instinct GPU"],
       "metrics": [
         { "label": "宇航 FPGA", "value": "Kintex UltraScale+ 16nm 器件提供双工作电压与高逻辑密度（厂商口径）" }
       ],
-      "nodes": ["sp-sat-chip", "sp-space-chip"],
+      "nodes": ["sp-sat-chip", "sp-space-chip", "sp-sat-parts"],
       "sources": [
         { "title": "AMD Kintex UltraScale+ FPGAs", "url": "https://www.amd.com/en/products/adaptive-socs-and-fpgas/fpga/kintex-ultrascale-plus.html", "asOf": "2026-12" },
         { "title": "AMD 官网", "url": "https://www.amd.com", "asOf": "2026-12" }
@@ -2210,12 +2210,12 @@
       "website": "https://www.microchip.com",
       "role": "抗辐照 FPGA 与宇航级微控制器",
       "strength": "RTG4 抗辐照 FPGA 通过设计加固抵抗单粒子翻转，提供最高约 151,824 个寄存器与 24 通道高速串行接口，配套 PolarFire 与宇航级 MCU/存储器，长期供应卫星与深空任务。",
-      "focus": "RTG4 及下一代抗辐照 FPGA 在 LEO 星座、星上 AI 与深空任务的应用。",
+      "focus": "2025-2026 年RTG4 及下一代抗辐照 FPGA 在 LEO 星座、星上 AI 与深空任务的应用。",
       "products": ["RTG4 FPGA", "PolarFire FPGA", "宇航级 MCU"],
       "metrics": [
         { "label": "RTG4 规模", "value": "最高约 151,824 个寄存器、24 通道高速串行接口（厂商口径）" }
       ],
-      "nodes": ["sp-sat-chip", "sp-space-chip"],
+      "nodes": ["sp-sat-chip", "sp-space-chip", "sp-sat-parts"],
       "sources": [
         { "title": "Microchip RTG4 Radiation-Tolerant FPGAs", "url": "https://www.microchip.com/en-us/products/fpgas-and-plds/radiation-tolerant-fpgas/rtg4-radiation-tolerant-fpgas", "asOf": "2026-12" }
       ]
@@ -2234,7 +2234,7 @@
       "metrics": [
         { "label": "定位", "value": "宇航级处理器、成像传感器与微波器件供应商（官网）" }
       ],
-      "nodes": ["sp-sat-chip"],
+      "nodes": ["sp-sat-chip", "sp-sat-parts"],
       "sources": [
         { "title": "Teledyne e2v 官网", "url": "https://www.teledyne-e2v.com/", "asOf": "2026-12" }
       ]
@@ -2326,7 +2326,7 @@
       "website": "https://www.azurspace.com",
       "role": "欧洲空间太阳能电池龙头",
       "strength": "欧洲领先的空间太阳能电池供应商，3G30 三结砷化镓空间电池效率约 30%，产品覆盖裸电池、带旁路二极管与覆盖玻璃组件，供应欧空局与全球通信、科学与深空卫星（产品手册）。",
-      "focus": "高效三结与新一代空间电池产能扩张，承接星座批量供应（E）。",
+      "focus": "2025-2026 年高效三结与新一代空间电池产能扩张，承接星座批量供应（E）。",
       "products": ["3G30 三结空间电池", "空间电池组件", "旁路二极管"],
       "metrics": [
         { "label": "3G30 电池效率", "value": "约 30%（产品手册）" }
@@ -2452,7 +2452,7 @@
       "website": "https://www.thalesaleniaspace.com",
       "role": "欧洲卫星平台与载荷（通信/导航/科学）",
       "strength": "泰雷兹与莱昂纳多合资的欧洲航天公司，业务覆盖通信卫星平台（Spacebus）、导航载荷、对地观测与空间站舱段；2026 年获 Eutelsat IRIS2 330 颗 LEO 卫星数字安全载荷合同。",
-      "focus": "IRIS2 主权星座载荷、Spacebus 平台与空间站项目交付。",
+      "focus": "2025-2026 年IRIS2 主权星座载荷、Spacebus 平台与空间站项目交付。",
       "products": ["Spacebus 平台", "IRIS2 数字安全载荷", "空间站舱段", "导航载荷"],
       "metrics": [
         { "label": "IRIS2 载荷合同", "value": "为 330 颗 LEO 卫星提供数字安全载荷（2026）" }
@@ -2567,6 +2567,73 @@
       "sources": [
         { "title": "超图软件：SuperMap GIS", "url": "https://www.supermap.com/zh-cn/", "asOf": "2026-12" },
         { "title": "超图软件 2025 年年度报告（新浪）", "url": "https://money.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?stockid=300036&id=12100106", "asOf": "2026-12" }
+      ]
+    },
+    {
+      "id": "co-safran",
+      "name": "赛峰",
+      "nameEn": "Safran",
+      "ticker": "SAF.PA",
+      "exchange": "Euronext Paris",
+      "hq": "法国 巴黎",
+      "founded": "2005",
+      "website": "https://www.safran-group.com",
+      "role": "航空与航天电子（惯性导航/光电/飞控）",
+      "strength": "法国航空航天与防务集团，旗下 Safran Electronics & Defense 提供惯性导航、飞控系统、光电与航天电子设备，服务民用航空、国防与航天客户；在高端惯导与飞行控制领域技术壁垒高，但航天电子业务占集团收入比例较小（E）。",
+      "focus": "2025-2026 年推进新一代惯导与光电载荷研制，扩大航天与防务电子订单。",
+      "products": ["惯性导航系统", "飞控系统", "光电吊舱", "航天电子"],
+      "metrics": [
+        { "label": "业务定位", "value": "全球高端惯导与航电主要供应商之一（E）" },
+        { "label": "航天电子", "value": "惯导、光电与飞控系统（官网/E）" }
+      ],
+      "nodes": ["sp-avionics"],
+      "sources": [
+        { "title": "Safran 官网", "url": "https://www.safran-group.com/", "asOf": "2026-12" }
+      ]
+    },
+    {
+      "id": "co-moog",
+      "name": "穆格",
+      "nameEn": "Moog Inc.",
+      "ticker": "MOG.A",
+      "exchange": "NYSE",
+      "hq": "美国 纽约州东奥罗拉",
+      "founded": "1951",
+      "website": "https://www.moog.com",
+      "role": "航天作动器/阀门与卫星推进组件",
+      "strength": "精密运动控制与流体控制供应商，航天业务提供卫星推进阀门、作动器、太阳翼驱动机构与运载火箭液压系统，服务商业航天与国防客户；具备高可靠性设计与在轨飞行验证记录，2025-2026 年受益星座与导弹防御需求（E）。",
+      "focus": "2025-2026 年扩大卫星与运载火箭作动/推进组件交付，承接商业星座与国防订单。",
+      "products": ["卫星推进阀门", "太阳翼驱动机构", "运载作动系统"],
+      "metrics": [
+        { "label": "航天业务", "value": "卫星与运载领域核心部件供应商（E）" },
+        { "label": "产品能力", "value": "精密作动、阀门与流体控制（官网）" }
+      ],
+      "nodes": ["sp-avionics"],
+      "sources": [
+        { "title": "Moog: Space", "url": "https://www.moog.com/markets/space.html", "asOf": "2026-12" }
+      ]
+    },
+    {
+      "id": "co-mda-space",
+      "name": "MDA Space",
+      "nameEn": "MDA Space",
+      "ticker": "MDA.TO",
+      "exchange": "TSX",
+      "hq": "加拿大 布兰普顿",
+      "founded": "1969",
+      "website": "https://mda.space",
+      "role": "卫星天线/载荷与空间机器人",
+      "strength": "加拿大航天系统供应商，业务覆盖卫星天线与相控阵载荷、空间机器人与对地观测系统；2026 年 4 月获 Airbus 重复订单、为 OneWeb 供应超过 1300 面天线，具备大型可展开天线与空间机械臂技术积累（E）。",
+      "focus": "2025-2026 年扩大 OneWeb 等星座天线交付，推进 Canadarm3 与月球/火星任务项目。",
+      "products": ["卫星天线", "相控阵载荷", "空间机械臂"],
+      "metrics": [
+        { "label": "OneWeb 天线订单", "value": "累计超 1300 面（2026-04 报道）" },
+        { "label": "空间机器人", "value": "Canadarm 系列技术积累（E）" }
+      ],
+      "nodes": ["sp-antenna"],
+      "sources": [
+        { "title": "MDA Space News", "url": "https://mda.space/news", "asOf": "2026-12" },
+        { "title": "MDA Space 官网", "url": "https://mda.space", "asOf": "2026-12" }
       ]
     }
   ],
