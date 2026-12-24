@@ -1,13 +1,13 @@
 {
  "date": "2026-12-24",
  "generatedAt": "2026-12-24T06:51:38+00:00",
- "note": "每日嗅探候选：待人工确认后并入 data/events.json；只有「重大方向革新 / 重要公司进入 / 新重要方向」才应写入科技树。",
+ "note": "每日嗅探候选：待人工确认后并入 data/events.json。确认方式：python tools/confirm_sniff.py <编号>（页面列表 #编号；可多个编号或 --all），再 python tools/build.py 并提交推送；静态站不会写回数据。只有「重大方向革新 / 重要公司进入 / 新重要方向」才应写入科技树。",
  "count": 24,
  "candidates": [
   {
    "date": "2026-12-23",
    "title": "SpaceX Achieves Historic, Double-Catch Milestone in Starship Launch - Defense Daily",
-   "summary": "SpaceX Achieves Historic, Double-Catch Milestone in Starship Launch&nbsp;&nbsp;Defense Daily",
+   "summary": "SpaceX Achieves Historic, Double-Catch Milestone in Starship Launch Defense Daily",
    "treeIds": [
     "space"
    ],
@@ -28,12 +28,14 @@
     }
    ],
    "pending": true,
-   "_scan": "2026-12-24"
+   "_scan": "2026-12-24",
+   "titleZh": "SpaceX在星舰发射中实现历史性双重回收里程碑——《防务日报》",
+   "summaryZh": "SpaceX在星际飞船发射中实现历史性双重回收里程碑《防务日报》"
   },
   {
    "date": "2026-12-23",
    "title": "SpaceX Has Returned Both Stages of Starship to the Launch Tower After a Single Flight for the First Time - SFG Media",
-   "summary": "SpaceX Has Returned Both Stages of Starship to the Launch Tower After a Single Flight for the First Time&nbsp;&nbsp;SFG Media",
+   "summary": "SpaceX Has Returned Both Stages of Starship to the Launch Tower After a Single Flight for the First Time SFG Media",
    "treeIds": [
     "space"
    ],
@@ -53,12 +55,14 @@
     }
    ],
    "pending": true,
-   "_scan": "2026-12-24"
+   "_scan": "2026-12-24",
+   "titleZh": "SpaceX首次在一次飞行后将星舰的两级火箭送回发射塔——SFG Media",
+   "summaryZh": "SpaceX首次在一次飞行后将星舰的两级火箭送回发射塔 SFG Media"
   },
   {
    "date": "2026-12-23",
    "title": "Best of 2026: SpaceX Catches Starship With Giant Launchpad Arms In Dramatic First - The Daily Wire",
-   "summary": "Best of 2026: SpaceX Catches Starship With Giant Launchpad Arms In Dramatic First&nbsp;&nbsp;The Daily Wire",
+   "summary": "Best of 2026: SpaceX Catches Starship With Giant Launchpad Arms In Dramatic First The Daily Wire",
    "treeIds": [
     "space"
    ],
@@ -78,12 +82,14 @@
     }
    ],
    "pending": true,
-   "_scan": "2026-12-24"
+   "_scan": "2026-12-24",
+   "titleZh": "2026年最佳：SpaceX首次以壮观方式用巨型发射台机械臂捕获星际飞船 - The Daily Wire",
+   "summaryZh": "2026年最佳：SpaceX首次以壮观方式用巨型发射台机械臂捕获星际飞船 The Daily Wire"
   },
   {
    "date": "2026-12-22",
    "title": "Mitsui Fudosan to Share Automated Warehouse at Taiwan's First Logistics Facility, Targeting 2030 Launch - BigGo Finance",
-   "summary": "Mitsui Fudosan to Share Automated Warehouse at Taiwan's First Logistics Facility, Targeting 2030 Launch&nbsp;&nbsp;BigGo Finance",
+   "summary": "Mitsui Fudosan to Share Automated Warehouse at Taiwan's First Logistics Facility, Targeting 2030 Launch BigGo Finance",
    "treeIds": [
     "space"
    ],
@@ -101,12 +107,14 @@
     }
    ],
    "pending": true,
-   "_scan": "2026-12-24"
+   "_scan": "2026-12-24",
+   "titleZh": "三井不动产计划在台湾首个物流设施中共享自动化仓库，目标于2030年投入使用 - BigGo Finance",
+   "summaryZh": "三井不动产将在台湾首个物流设施中共享自动化仓库，目标是2030年推出BigGo Finance"
   },
   {
    "date": "2026-12-22",
    "title": "Double catch: historic milestone for SpaceX’s revolutionary Starship launcher - Spaceflight Now",
-   "summary": "Double catch: historic milestone for SpaceX’s revolutionary Starship launcher&nbsp;&nbsp;Spaceflight Now",
+   "summary": "Double catch: historic milestone for SpaceX’s revolutionary Starship launcher Spaceflight Now",
    "treeIds": [
     "space"
    ],
@@ -127,12 +135,14 @@
     }
    ],
    "pending": true,
-   "_scan": "2026-12-24"
+   "_scan": "2026-12-24",
+   "titleZh": "双重捕捉：SpaceX 革命性星际飞船发射器的历史性里程碑 - Spaceflight Now",
+   "summaryZh": "双重捕捉：SpaceX 革命性星际飞船发射器的历史性里程碑 Spaceflight Now"
   },
   {
    "date": "2026-12-22",
    "title": "448th Supply Chain Management Wing, Quantum Research Sciences and IBM Achieve Historic Milestone: Deployment of the Worl",
-   "summary": "448th Supply Chain Management Wing, Quantum Research Sciences and IBM Achieve Historic Milestone: Deployment of the World’s First Commercial Quantum Computing Solution&nbsp;&nbsp;Quantum Computing Report",
+   "summary": "448th Supply Chain Management Wing, Quantum Research Sciences and IBM Achieve Historic Milestone: Deployment of the World’s First Commercial Quantum Computing Solution Quantum Computing Report",
    "treeIds": [
     "quantum"
    ],
@@ -152,12 +162,14 @@
     }
    ],
    "pending": true,
-   "_scan": "2026-12-24"
+   "_scan": "2026-12-24",
+   "titleZh": "第448供应链管理联队、Quantum Research Sciences和IBM取得历史性里程碑：部署全球首个",
+   "summaryZh": "第448供应链管理联队、Quantum Research Sciences和IBM取得历史性里程碑：部署全球首个"
   },
   {
    "date": "2026-12-24",
    "title": "STMicroelectronics Unveils AI Data Center Optical Engine Platform - THE ELEC, Korea Electronics Industry Media",
-   "summary": "STMicroelectronics Unveils AI Data Center Optical Engine Platform&nbsp;&nbsp;THE ELEC, Korea Electronics Industry Media",
+   "summary": "STMicroelectronics Unveils AI Data Center Optical Engine Platform THE ELEC, Korea Electronics Industry Media",
    "treeIds": [
     "ai"
    ],
@@ -177,12 +189,14 @@
     }
    ],
    "pending": true,
-   "_scan": "2026-12-24"
+   "_scan": "2026-12-24",
+   "titleZh": "意法半导体推出人工智能数据中心光引擎平台 - THE ELEC，韩国电子行业媒体",
+   "summaryZh": "意法半导体推出人工智能数据中心光引擎平台 THE ELEC，韩国电子行业媒体"
   },
   {
    "date": "2026-12-24",
    "title": "NANO Nuclear Energy reports $563 million in liquidity and targets first reactor construction in 2027 - Energies Media",
-   "summary": "NANO Nuclear Energy reports $563 million in liquidity and targets first reactor construction in 2027&nbsp;&nbsp;Energies Media",
+   "summary": "NANO Nuclear Energy reports $563 million in liquidity and targets first reactor construction in 2027 Energies Media",
    "treeIds": [
     "energy"
    ],
@@ -200,12 +214,14 @@
     }
    ],
    "pending": true,
-   "_scan": "2026-12-24"
+   "_scan": "2026-12-24",
+   "titleZh": "NANO Nuclear Energy报告拥有5.63亿美元的流动资金，并计划于2027年建造首座反应堆 - Energies Media",
+   "summaryZh": "NANO Nuclear Energy报告拥有5.63亿美元的流动资金，并计划于2027年建造首座反应堆 Energies Media"
   },
   {
    "date": "2026-12-24",
    "title": "New angle shows SpaceX first double catch of Starship - NBC News",
-   "summary": "New angle shows SpaceX first double catch of Starship&nbsp;&nbsp;NBC News",
+   "summary": "New angle shows SpaceX first double catch of Starship NBC News",
    "treeIds": [
     "space"
    ],
@@ -225,12 +241,14 @@
     }
    ],
    "pending": true,
-   "_scan": "2026-12-24"
+   "_scan": "2026-12-24",
+   "titleZh": "新角度展示了SpaceX首次双重捕捉星际飞船的画面 - NBC新闻",
+   "summaryZh": "新角度展示了SpaceX首次双重捕捉星际飞船的画面 NBC News"
   },
   {
    "date": "2026-12-24",
    "title": "SpaceX Just Recovered an Entire Starship for the First Time. Here's What I Think It's Worth to the Stock. - The Motley F",
-   "summary": "SpaceX Just Recovered an Entire Starship for the First Time. Here's What I Think It's Worth to the Stock.&nbsp;&nbsp;The Motley Fool",
+   "summary": "SpaceX Just Recovered an Entire Starship for the First Time. Here's What I Think It's Worth to the Stock. The Motley Fool",
    "treeIds": [
     "space"
    ],
@@ -250,12 +268,14 @@
     }
    ],
    "pending": true,
-   "_scan": "2026-12-24"
+   "_scan": "2026-12-24",
+   "titleZh": "SpaceX 刚刚首次成功回收了一艘完整的星际飞船。我认为这对股票的价值在于…… - The Motley Fool",
+   "summaryZh": "SpaceX刚刚首次成功回收了一艘完整的星际飞船。我认为这对股价有以下影响。The Motley Fool"
   },
   {
    "date": "2026-12-24",
    "title": "New angle shows SpaceX first double catch of Starship - Modern Ghana",
-   "summary": "New angle shows SpaceX first double catch of Starship&nbsp;&nbsp;Modern Ghana",
+   "summary": "New angle shows SpaceX first double catch of Starship Modern Ghana",
    "treeIds": [
     "space"
    ],
@@ -275,12 +295,14 @@
     }
    ],
    "pending": true,
-   "_scan": "2026-12-24"
+   "_scan": "2026-12-24",
+   "titleZh": "新角度展示了SpaceX首次双重捕捉星际飞船 - Modern Ghana",
+   "summaryZh": "新视角展示了SpaceX首次双臂接住星际飞船的壮观场面"
   },
   {
    "date": "2026-12-24",
    "title": "In a first, Starship executes flawless catch landing in Texas - The Mary Sue",
-   "summary": "In a first, Starship executes flawless catch landing in Texas&nbsp;&nbsp;The Mary Sue",
+   "summary": "In a first, Starship executes flawless catch landing in Texas The Mary Sue",
    "treeIds": [
     "space"
    ],
@@ -298,12 +320,14 @@
     }
    ],
    "pending": true,
-   "_scan": "2026-12-24"
+   "_scan": "2026-12-24",
+   "titleZh": "星际飞船首次在德克萨斯州完美实现着陆捕捉——The Mary Sue",
+   "summaryZh": "星际飞船首次在德克萨斯州完美实现着陆捕捉 The Mary Sue"
   },
   {
    "date": "2026-12-24",
    "title": "SpaceX's Starship breakthrough rewrites the economics of space access, but its rivals face a growing infrastructure dile",
-   "summary": "SpaceX's Starship breakthrough rewrites the economics of space access, but its rivals face a growing infrastructure dilemma&nbsp;&nbsp;digitimes",
+   "summary": "SpaceX's Starship breakthrough rewrites the economics of space access, but its rivals face a growing infrastructure dilemma digitimes",
    "treeIds": [
     "space"
    ],
@@ -323,12 +347,14 @@
     }
    ],
    "pending": true,
-   "_scan": "2026-12-24"
+   "_scan": "2026-12-24",
+   "titleZh": "SpaceX的星际飞船取得突破，重塑了进入太空的经济模式，但其竞争对手正面临日益严峻的基础设施难题。",
+   "summaryZh": "SpaceX的星际飞船取得突破，重塑了进入太空的经济模式，但其竞争对手正面临日益严峻的基础设施难题。"
   },
   {
    "date": "2026-12-24",
    "title": "Astronauts Are Shaking Bottles in Zero Gravity to Brew Japan’s First ‘Space Beer’ - Infomance",
-   "summary": "Astronauts Are Shaking Bottles in Zero Gravity to Brew Japan’s First ‘Space Beer’&nbsp;&nbsp;Infomance",
+   "summary": "Astronauts Are Shaking Bottles in Zero Gravity to Brew Japan’s First ‘Space Beer’ Infomance",
    "treeIds": [
     "space"
    ],
@@ -346,12 +372,14 @@
     }
    ],
    "pending": true,
-   "_scan": "2026-12-24"
+   "_scan": "2026-12-24",
+   "titleZh": "宇航员在失重状态下摇晃酒瓶，酿造日本首款“太空啤酒” - Infomance",
+   "summaryZh": "宇航员在失重状态下摇晃酒瓶，酿造日本首款“太空啤酒”"
   },
   {
    "date": "2026-12-24",
    "title": "Groups Call on FCC to Reconsider Approval for SpaceX to Launch One Million Data Centers into Space - Public Employees fo",
-   "summary": "Groups Call on FCC to Reconsider Approval for SpaceX to Launch One Million Data Centers into Space&nbsp;&nbsp;Public Employees for Environmental Responsibility - PEER",
+   "summary": "Groups Call on FCC to Reconsider Approval for SpaceX to Launch One Million Data Centers into Space Public Employees for Environmental Responsibility - PEER",
    "treeIds": [
     "ai",
     "space"
@@ -372,12 +400,14 @@
     }
    ],
    "pending": true,
-   "_scan": "2026-12-24"
+   "_scan": "2026-12-24",
+   "titleZh": "多个团体呼吁联邦通信委员会（FCC）重新考虑批准SpaceX将一百万个数据中心发射到太空的申请——公共事业雇员",
+   "summaryZh": "多个团体呼吁FCC重新考虑批准SpaceX将一百万个数据中心发射到太空 公共雇员环境责任组织 - PEER"
   },
   {
    "date": "2026-12-24",
    "title": "Red Hat Launches No-Cost PQC Readiness Review to Help Enterprises Prepare for Quantum Computing Threats - The Fast Mode",
-   "summary": "Red Hat Launches No-Cost PQC Readiness Review to Help Enterprises Prepare for Quantum Computing Threats&nbsp;&nbsp;The Fast Mode",
+   "summary": "Red Hat Launches No-Cost PQC Readiness Review to Help Enterprises Prepare for Quantum Computing Threats The Fast Mode",
    "treeIds": [
     "space",
     "quantum"
@@ -396,12 +426,14 @@
     }
    ],
    "pending": true,
-   "_scan": "2026-12-24"
+   "_scan": "2026-12-24",
+   "titleZh": "Red Hat 推出免费的 PQC 准备情况评估，帮助企业应对量子计算威胁 - The Fast Mode",
+   "summaryZh": "Red Hat 推出免费的 PQC 准备情况评估，帮助企业应对量子计算威胁 The Fast Mode"
   },
   {
    "date": "2026-12-24",
    "title": "Elon Musk’s Neuralink's Blindsight brain implant awaits first human use, can it help blind people see? - Education Times",
-   "summary": "Elon Musk’s Neuralink's Blindsight brain implant awaits first human use, can it help blind people see?&nbsp;&nbsp;Education Times",
+   "summary": "Elon Musk’s Neuralink's Blindsight brain implant awaits first human use, can it help blind people see? Education Times",
    "treeIds": [
     "bci"
    ],
@@ -421,12 +453,14 @@
     }
    ],
    "pending": true,
-   "_scan": "2026-12-24"
+   "_scan": "2026-12-24",
+   "titleZh": "埃隆·马斯克的Neuralink盲视脑植入物正等待首次在人体上使用，它能帮助盲人重见光明吗？-《教育时报》",
+   "summaryZh": "埃隆·马斯克的Neuralink公司开发的Blindsight脑植入物正等待首次在人体上使用，它能帮助盲人重见光明吗？《教育时报》"
   },
   {
    "date": "2026-12-24",
    "title": "Colossal Disputes Reports First ‘Dire Wolves’ Had Only Five Gene Edits - findarticles.com",
-   "summary": "Colossal Disputes Reports First ‘Dire Wolves’ Had Only Five Gene Edits&nbsp;&nbsp;findarticles.com",
+   "summary": "Colossal Disputes Reports First ‘Dire Wolves’ Had Only Five Gene Edits findarticles.com",
    "treeIds": [
     "bci"
    ],
@@ -444,12 +478,14 @@
     }
    ],
    "pending": true,
-   "_scan": "2026-12-24"
+   "_scan": "2026-12-24",
+   "titleZh": "Colossal的争议报告称，首批“冰原狼”仅有五个基因编辑——findarticles.com",
+   "summaryZh": "Colossal的争议报告称，首批“冰原狼”仅有五个基因编辑 findarticles.com"
   },
   {
    "date": "2026-12-24",
    "title": "Pitt-Hopkins Syndrome Market 2026: First Gene Therapy Enters the Clinic as Pipeline Momentum Builds | Thelansis - openPR",
-   "summary": "Pitt-Hopkins Syndrome Market 2026: First Gene Therapy Enters the Clinic as Pipeline Momentum Builds | Thelansis&nbsp;&nbsp;openPR.com",
+   "summary": "Pitt-Hopkins Syndrome Market 2026: First Gene Therapy Enters the Clinic as Pipeline Momentum Builds | Thelansis openPR.com",
    "treeIds": [
     "bci"
    ],
@@ -467,12 +503,14 @@
     }
    ],
    "pending": true,
-   "_scan": "2026-12-24"
+   "_scan": "2026-12-24",
+   "titleZh": "2026年皮特-霍普金斯综合征市场：随着产品线势头的增强，首款基因疗法进入临床 | Thelansis - openPR",
+   "summaryZh": "2026年皮特-霍普金斯综合征市场：随着产品管线势头的增强，首款基因疗法进入临床 | Thelansis openPR.com"
   },
   {
    "date": "2026-12-24",
    "title": "Can Meta's Smart Glasses Secretly Record You? Dutch Court To Decide On Ban - NDTV",
-   "summary": "Can Meta's Smart Glasses Secretly Record You? Dutch Court To Decide On Ban&nbsp;&nbsp;NDTV",
+   "summary": "Can Meta's Smart Glasses Secretly Record You? Dutch Court To Decide On Ban NDTV",
    "treeIds": [
     "network"
    ],
@@ -490,12 +528,14 @@
     }
    ],
    "pending": true,
-   "_scan": "2026-12-24"
+   "_scan": "2026-12-24",
+   "titleZh": "Meta的智能眼镜是否可以秘密录制您？荷兰法院将就禁令作出裁决 - NDTV",
+   "summaryZh": "Meta的智能眼镜是否会秘密录制您的影像？荷兰法院将就禁令作出裁决 NDTV"
   },
   {
    "date": "2026-12-24",
    "title": "Meta Smart Glasses Face Possible Dutch Ban Over Secret Recording Concerns - The 420.in",
-   "summary": "Meta Smart Glasses Face Possible Dutch Ban Over Secret Recording Concerns&nbsp;&nbsp;The 420.in",
+   "summary": "Meta Smart Glasses Face Possible Dutch Ban Over Secret Recording Concerns The 420.in",
    "treeIds": [
     "network"
    ],
@@ -513,12 +553,14 @@
     }
    ],
    "pending": true,
-   "_scan": "2026-12-24"
+   "_scan": "2026-12-24",
+   "titleZh": "Meta智能眼镜可能因秘密录音问题在荷兰被禁 - The 420.in",
+   "summaryZh": "出于秘密录音方面的担忧，Meta智能眼镜可能在荷兰被禁The 420.in"
   },
   {
    "date": "2026-12-23",
    "title": "US Congress approves new AI chip restrictions for China amid controversy over the Nvidia case - El Constitucional",
-   "summary": "US Congress approves new AI chip restrictions for China amid controversy over the Nvidia case&nbsp;&nbsp;El Constitucional",
+   "summary": "US Congress approves new AI chip restrictions for China amid controversy over the Nvidia case El Constitucional",
    "treeIds": [
     "ai"
    ],
@@ -538,12 +580,14 @@
     }
    ],
    "pending": true,
-   "_scan": "2026-12-24"
+   "_scan": "2026-12-24",
+   "titleZh": "在美国国会批准对中国实施新的AI芯片限制之际，Nvidia一案引发争议 - El Constitucional",
+   "summaryZh": "在美国国会批准对中国实施新的人工智能芯片限制之际，围绕英伟达一案的争议仍在继续 El Constitucional"
   },
   {
    "date": "2026-12-23",
    "title": "Forget Nvidia: Welltower, the Stock That Rents to Grandma, Just Closed at Another Record - 24/7 Wall St.",
-   "summary": "Forget Nvidia: Welltower, the Stock That Rents to Grandma, Just Closed at Another Record&nbsp;&nbsp;24/7 Wall St.",
+   "summary": "Forget Nvidia: Welltower, the Stock That Rents to Grandma, Just Closed at Another Record 24/7 Wall St.",
    "treeIds": [
     "ai",
     "network"
@@ -564,12 +608,14 @@
     }
    ],
    "pending": true,
-   "_scan": "2026-12-24"
+   "_scan": "2026-12-24",
+   "titleZh": "别再盯着英伟达了：向老太太出租房产的Welltower刚刚创下又一个收盘纪录——24/7 Wall St.",
+   "summaryZh": "别再盯着英伟达了：向奶奶们出租房产的Welltower刚刚创下又一个收盘纪录 24/7 Wall St."
   },
   {
    "date": "2026-12-23",
-   "title": "Samsung, Broadcom Validate 12-High HBM AI Chip Packaging; Square-Panel Tech Faces First Real Test at Cheonan C5 - BigGo ",
-   "summary": "Samsung, Broadcom Validate 12-High HBM AI Chip Packaging; Square-Panel Tech Faces First Real Test at Cheonan C5&nbsp;&nbsp;BigGo Finance",
+   "title": "Samsung, Broadcom Validate 12-High HBM AI Chip Packaging; Square-Panel Tech Faces First Real Test at Cheonan C5 - BigGo",
+   "summary": "Samsung, Broadcom Validate 12-High HBM AI Chip Packaging; Square-Panel Tech Faces First Real Test at Cheonan C5 BigGo Finance",
    "treeIds": [
     "ai"
    ],
@@ -589,7 +635,9 @@
     }
    ],
    "pending": true,
-   "_scan": "2026-12-24"
+   "_scan": "2026-12-24",
+   "titleZh": "三星、博通验证 12-High HBM AI 芯片封装；方形面板技术在天安 C5 面临首次真正考验 - BigGo",
+   "summaryZh": "三星、博通验证12层堆叠HBM AI芯片封装；方形面板技术在天安C5 BigGo Finance首次接受实际测试"
   }
  ],
  "scanned": 1654

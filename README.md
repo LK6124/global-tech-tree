@@ -49,7 +49,7 @@ cd site && python -m http.server 8123 # 打开 http://127.0.0.1:8123
 ## 更新流程
 
 1. **每日嗅探**：`python tools/sniff.py --days 2` 抓取候选事件 → `data/sniff/latest.json`。嗅探只产出候选（`pending: true`），不自动改写节点/公司/边。
-2. **人工确认**：在页面侧栏「每日嗅探」里查看候选；确认属于「重大方向革新 / 重要公司进入 / 新重要方向」的，把事件并入 `data/events.json`（或直接改对应 `data/trees/*.json` 的 `events`）。
+2. **人工确认**：在页面侧栏「每日嗅探」里查看候选（已自动翻译成中文，保留英文原标题；列表带 `#编号`）。确认属于「重大方向革新 / 重要公司进入 / 新重要方向」的，运行 `python tools/confirm_sniff.py 1 3`（多个编号；`--all` 全部；`--drop 2` 丢弃）把候选合入 `data/events.json`（也可手工并入 `data/events.json` 或对应 `data/trees/*.json` 的 `events`）。网页是静态站，没有写回按钮。
 3. **重建**：`python tools/build.py`。
 4. **部署**：GitHub Actions 每日 07:30（北京）自动嗅探、构建、提交并部署到 GitHub Pages；`site/` 为发布目录。
 

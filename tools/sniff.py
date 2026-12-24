@@ -10,8 +10,10 @@
   python tools/sniff.py --offline       # 不联网，仅读 data/sniff/inbox.json 手工录入
   python tools/sniff.py --days 3        # 只保留近 N 天的条目（默认 7）
   python tools/sniff.py --no-merge      # 不合并上一份 latest.json 里未处理的候选
+  python tools/sniff.py --translate-only # 不抓取，仅给 latest.json 里缺中文的候选补翻译
+  python tools/sniff.py --no-translate  # 关闭候选标题/摘要的中文翻译
 """
-import json, os, sys, re, time, urllib.request, urllib.parse, xml.etree.ElementTree as ET
+import json, os, sys, re, time, html, urllib.request, urllib.parse, xml.etree.ElementTree as ET
 from datetime import datetime, timedelta, timezone
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -21,6 +23,10 @@ OUT = os.path.join(SNIFF_DIR, "latest.json")
 INBOX = os.path.join(SNIFF_DIR, "inbox.json")
 
 UA = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) GlobalTechTree-Sniff/1.0"
+SNIFF_NOTE = ("每日嗅探候选：待人工确认后并入 data/events.json。"
+              "确认方式：python tools/confirm_sniff.py <编号>（页面列表 #编号；可多个编号或 --all），"
+              "再 python tools/build.py 并提交推送；静态站不会写回数据。"
+              "只有「重大方向革新 / 重要公司进入 / 新重要方向」才应写入科技树。")
 
 # 每棵树：中文查询与关键词（用于匹配与归属）
 TREE_QUERIES = {
@@ -58,6 +64,72 @@ def fetch(url, timeout=12):
         return r.read()
 
 
+_TR = {"google_ok": True, "cache": {}}
+
+
+def translate_zh(text, timeout=8):
+    """把英文标题/摘要翻译成简体中文；Google 优先，失败自动切 MyMemory。失败返回空串。"""
+    text = re.sub(r"\s+", " ", html.unescape(str(text or ""))).strip()
+    if not text or not re.search(r"[A-Za-z]", text):
+        return ""
+    if text in _TR["cache"]:
+        return _TR["cache"][text]
+    q = urllib.parse.quote(text)
+    providers = (["google"] if _TR["google_ok"] else []) + ["mymemory"]
+    for p in providers:
+        try:
+            if p == "google":
+                url = "https://translate.googleapis.com/translate_a/single?client=gtx&sl=auto&tl=zh-CN&dt=t&q=" + q
+            else:
+                url = "https://api.mymemory.translated.net/get?q=%s&langpair=en|zh-CN" % q
+            req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept": "application/json,*/*"})
+            with urllib.request.urlopen(req, timeout=timeout) as r:
+                d = json.loads(r.read().decode("utf-8", "ignore"))
+            if p == "google":
+                zh = "".join(seg[0] for seg in d[0] if seg and seg[0]).strip()
+            else:
+                zh = (((d.get("responseData") or {}).get("translatedText")) or "").strip()
+                if zh.lower().startswith("mymemory warning"):
+                    zh = ""
+            zh = html.unescape(zh)
+            if zh:
+                _TR["cache"][text] = zh
+                return zh
+        except Exception as e:
+            if p == "google":
+                _TR["google_ok"] = False
+            print("  ! translate(%s) failed: %s" % (p, e))
+    return ""
+
+
+def normalize_candidates(cands):
+    for c in cands:
+        c["title"] = re.sub(r"\s+", " ", html.unescape(str(c.get("title") or ""))).strip()
+        c["summary"] = re.sub(r"\s+", " ", html.unescape(str(c.get("summary") or ""))).strip()
+
+
+def localize_candidates(cands):
+    n = 0
+    for c in cands:
+        title = c.get("title") or ""
+        summary = c.get("summary") or ""
+        if title and not c.get("titleZh"):
+            zh = translate_zh(title)
+            if zh:
+                c["titleZh"] = zh
+                n += 1
+        title_zh = c.get("titleZh") or ""
+        if title_zh and summary and summary.startswith(title):
+            # 摘要常是「标题 + 媒体名」，标题已含媒体名，直接复用标题译文，避免中英混杂
+            c["summaryZh"] = title_zh
+        elif summary and not c.get("summaryZh"):
+            zh = translate_zh(summary)
+            if zh:
+                c["summaryZh"] = zh
+                n += 1
+    return n
+
+
 def parse_rss(xml_bytes):
     out = []
     try:
@@ -65,9 +137,9 @@ def parse_rss(xml_bytes):
     except Exception:
         return out
     for item in root.iter("item"):
-        title = (item.findtext("title") or "").strip()
+        title = html.unescape((item.findtext("title") or "").strip())
         link = (item.findtext("link") or "").strip()
-        desc = re.sub(r"<[^>]+>", "", item.findtext("description") or "").strip()
+        desc = html.unescape(re.sub(r"<[^>]+>", "", item.findtext("description") or "")).strip()
         pub = (item.findtext("pubDate") or "").strip()
         dt = None
         for fmt in ("%a, %d %b %Y %H:%M:%S %Z", "%a, %d %b %Y %H:%M:%S %z", "%Y-%m-%dT%H:%M:%SZ", "%Y-%m-%dT%H:%M:%S%z"):
@@ -90,11 +162,11 @@ def parse_rss(xml_bytes):
         for ch in entry:
             nm = local(ch.tag)
             if nm == "title":
-                title = (ch.text or "").strip()
+                title = html.unescape((ch.text or "").strip())
             elif nm == "link":
                 link = (ch.get("href") or "").strip() or link
             elif nm in ("summary", "content") and not desc:
-                desc = re.sub(r"<[^>]+>", "", ch.text or "").strip()
+                desc = html.unescape(re.sub(r"<[^>]+>", "", ch.text or "")).strip()
             elif nm in ("published", "updated") and not pub:
                 pub = (ch.text or "").strip()
         if not title:
@@ -189,6 +261,8 @@ def match_companies(text):
 
 def main():
     offline = "--offline" in sys.argv
+    translate_only = "--translate-only" in sys.argv
+    no_translate = "--no-translate" in sys.argv
     days = 7
     for i, a in enumerate(sys.argv):
         if a == "--days" and i + 1 < len(sys.argv):
@@ -197,6 +271,17 @@ def main():
             except Exception:
                 pass
     os.makedirs(SNIFF_DIR, exist_ok=True)
+    if translate_only:
+        payload = load(OUT, {})
+        cands = payload.get("candidates", []) or []
+        normalize_candidates(cands)
+        n = localize_candidates(cands) if not no_translate else 0
+        payload["count"] = len(cands)
+        payload["note"] = SNIFF_NOTE
+        with open(OUT, "w", encoding="utf-8") as f:
+            json.dump(payload, f, ensure_ascii=False, indent=1)
+        print("[sniff] translate-only: translated=%d candidates=%d -> %s" % (n, len(cands), OUT))
+        return
     now = datetime.now(timezone.utc)
     cutoff = now - timedelta(days=days + 2)
 
@@ -291,10 +376,14 @@ def main():
                     seen.add(k)
                     cands.append(p); cands = cands[:30]
 
+    normalize_candidates(cands)
+    if not no_translate:
+        localize_candidates(cands)
+
     payload = {
         "date": now.strftime("%Y-%m-%d"),
         "generatedAt": now.strftime("%Y-%m-%dT%H:%M:%S+00:00"),
-        "note": "每日嗅探候选：待人工确认后并入 data/events.json；只有「重大方向革新 / 重要公司进入 / 新重要方向」才应写入科技树。",
+        "note": SNIFF_NOTE,
         "count": len(cands),
         "candidates": cands,
         "scanned": len(raw),

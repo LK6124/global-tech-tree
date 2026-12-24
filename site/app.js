@@ -966,9 +966,11 @@
     else if (STATE.side === 'sniff') body.innerHTML = sideSniffHtml(sniff, cands);
     else body.innerHTML = sideMetaHtml();
   }
-  function eventItemHtml(e, isSniff) {
+  function eventItemHtml(e, isSniff, idx) {
     var tree = e.tree || (e.treeIds && e.treeIds[0]) || '';
     var tt = treeById(tree);
+    var evTitle = e.titleZh || e.title || '';
+    var evSummary = e.summaryZh || e.summary || '';
     var tags = '';
     if (tt) tags += '<span class="tag tree" data-tree="' + esc(tree) + '" style="border-color:' + hexA(tt.accent, .4) + ';color:' + hexA(tt.accent, 1) + '">' + esc(tt.name) + '</span>';
     (e.treeIds || []).forEach(function (tid) {
@@ -990,9 +992,9 @@
       return '<a href="' + esc(sx.url || '#') + '" target="_blank" rel="noopener noreferrer">↗ ' + esc(sx.title || '来源') + '</a>';
     }).join('');
     return '<div class="ev" data-ev>' +
-      '<div class="ev-date">' + esc(fmtDate(e.date)) + '</div>' +
-      '<div class="ev-body"><div class="ev-title">' + esc(e.title || '') + '</div>' +
-      '<div class="ev-sum">' + esc(e.summary || '') + '</div>' +
+      '<div class="ev-date">' + (isSniff && idx ? '#' + idx + ' · ' : '') + esc(fmtDate(e.date)) + '</div>' +
+      '<div class="ev-body"><div class="ev-title" title="' + esc(e.title || '') + '">' + esc(evTitle) + '</div>' +
+      '<div class="ev-sum">' + esc(evSummary) + '</div>' +
       '<div class="ev-meta">' + tags + '</div>' +
       (srcs ? '<div class="ev-src">' + srcs + '</div>' : '') +
       '</div></div>';
@@ -1011,13 +1013,13 @@
     return head + list.map(function (e) { return eventItemHtml(e, false); }).join('');
   }
   function sideSniffHtml(sniff, cands) {
-    var head = '<div class="sniff-head"><strong>「每日嗅探」</strong>：每日全网扫描重大技术/公司/方向变化，产出<span class="warn">候选</span>，经人工确认后合入树数据。' +
+    var head = '<div class="sniff-head"><strong>「每日嗅探」</strong>：每日全网扫描重大技术/公司/方向变化，产出<span class="warn">候选</span>（附中文翻译），经人工确认后合入树数据。' +
       (sniff.date ? ' <span style="font-family:var(--mono);font-size:10.5px;color:var(--txt3)">最近扫描 ' + esc(sniff.date) + '</span>' : '') +
       (sniff.note ? '<br>' + esc(sniff.note) : '') +
       (sniff.count ? '<br><span style="font-family:var(--mono);font-size:10.5px;color:var(--txt3)">本次扫描 ' + sniff.count + ' 条候选</span>' : '') +
       '</div>';
     if (!cands.length) return head + '<div class="side-note">当前扫描暂无候选。运行 <code>python tools/sniff.py</code> 手动触发一次嗅探；候选需人工确认，不自动改写节点与公司档案。</div>';
-    return head + cands.map(function (e) { return eventItemHtml(e, true); }).join('');
+    return head + cands.map(function (e, i) { return eventItemHtml(e, true, i + 1); }).join('');
   }
   function sideMetaHtml() {
     var st = DATA.stats || {};
@@ -1116,7 +1118,9 @@
       idx.push({ kind: 'company', title: c.name, sub: (c.nameEn || '') + ' · ' + (c.role || '').slice(0, 40), keys: [c.name, c.nameEn || '', c.role || '', c.strength || '', c.id, (c.products || []).join(' ')].join(' '), data: c });
     });
     (DATA.events || []).forEach(function (e) {
-      idx.push({ kind: 'event', title: e.title || '', sub: fmtDate(e.date) + ' · ' + (e.summary || '').slice(0, 40), keys: [e.title || '', e.summary || '', (e.tags || []).join(' ')].join(' '), data: e });
+      var et = e.titleZh || e.title || '';
+      var es = e.summaryZh || e.summary || '';
+      idx.push({ kind: 'event', title: et, sub: fmtDate(e.date) + ' · ' + es.slice(0, 40), keys: [e.title || '', e.titleZh || '', e.summary || '', e.summaryZh || '', (e.tags || []).join(' ')].join(' '), data: e });
     });
     return idx;
   }
