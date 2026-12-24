@@ -1,8 +1,596 @@
 {
- "date": "2026-12-16",
- "generatedAt": "2026-12-16T05:48:37+00:00",
+ "date": "2026-12-24",
+ "generatedAt": "2026-12-24T06:51:38+00:00",
  "note": "每日嗅探候选：待人工确认后并入 data/events.json；只有「重大方向革新 / 重要公司进入 / 新重要方向」才应写入科技树。",
- "count": 0,
- "candidates": [],
- "scanned": 0
+ "count": 24,
+ "candidates": [
+  {
+   "date": "2026-12-23",
+   "title": "SpaceX Achieves Historic, Double-Catch Milestone in Starship Launch - Defense Daily",
+   "summary": "SpaceX Achieves Historic, Double-Catch Milestone in Starship Launch&nbsp;&nbsp;Defense Daily",
+   "treeIds": [
+    "space"
+   ],
+   "tree": "space",
+   "nodeIds": [],
+   "companyIds": [
+    "co-spacex",
+    "co-estone"
+   ],
+   "importance": 3,
+   "tags": [
+    "sniff"
+   ],
+   "sources": [
+    {
+     "title": "rss / SpaceX Achieves Historic, Double-Catch M",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNVlpSVUkyVV95c0EtV3N2WERSZ0I1VjlfdGlMazlkOUNaRy1iR0VzdURfZFQybnpWdGZLQi1tNlEySU5CQTc2TjI1R0RBQnk3UWo2X0RGYmJ6TVpLMjdxTTVFQjJ2dTZEWk8wUE94T0JSN0JITFhub1RMTEJIbW5PRVRsekRGSUlXSkxyT1U2RXBCRVdYNGNnSWlaUEh1cnRCTmRWVg?oc=5"
+    }
+   ],
+   "pending": true,
+   "_scan": "2026-12-24"
+  },
+  {
+   "date": "2026-12-23",
+   "title": "SpaceX Has Returned Both Stages of Starship to the Launch Tower After a Single Flight for the First Time - SFG Media",
+   "summary": "SpaceX Has Returned Both Stages of Starship to the Launch Tower After a Single Flight for the First Time&nbsp;&nbsp;SFG Media",
+   "treeIds": [
+    "space"
+   ],
+   "tree": "space",
+   "nodeIds": [],
+   "companyIds": [
+    "co-spacex"
+   ],
+   "importance": 3,
+   "tags": [
+    "sniff"
+   ],
+   "sources": [
+    {
+     "title": "rss / SpaceX Has Returned Both Stages of Stars",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBvRnF2M3pXeWlscGs0NG9OWHFhdXk5V3FTV3FIM0dpTFBLZktfZmNkLWZRdEN4N2JjZFdDTll0emlhQTEyWWtaRUFFRVloRVN6aXhjTXE3RzE3UFdWUmMtNk5zLVN4M05TQ1U4Mw?oc=5"
+    }
+   ],
+   "pending": true,
+   "_scan": "2026-12-24"
+  },
+  {
+   "date": "2026-12-23",
+   "title": "Best of 2026: SpaceX Catches Starship With Giant Launchpad Arms In Dramatic First - The Daily Wire",
+   "summary": "Best of 2026: SpaceX Catches Starship With Giant Launchpad Arms In Dramatic First&nbsp;&nbsp;The Daily Wire",
+   "treeIds": [
+    "space"
+   ],
+   "tree": "space",
+   "nodeIds": [],
+   "companyIds": [
+    "co-spacex"
+   ],
+   "importance": 3,
+   "tags": [
+    "sniff"
+   ],
+   "sources": [
+    {
+     "title": "rss / Best of 2026: SpaceX Catches Starship Wi",
+     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNbWxFdWJEcXdMX1F5UGhnVklOTWlrVl9ORUpnaTFCVmthRmYtM19lREZQaHA5b1hZZ3VEZk1xMDJjUHM0VHJtZ3hpZDBnWnFXbzBNQm9zUFFCanJmYkRZZFdBbGVTTUtXSG5Db2Rwck56bUs1NmIxVGtvVTBwU210S2Q0MUZoOTB2eDlTN2pRdHJnU1FubEdNaXBPVHRjc0Y4al9YNk5VYzFMbGxRTERJWA?oc=5"
+    }
+   ],
+   "pending": true,
+   "_scan": "2026-12-24"
+  },
+  {
+   "date": "2026-12-22",
+   "title": "Mitsui Fudosan to Share Automated Warehouse at Taiwan's First Logistics Facility, Targeting 2030 Launch - BigGo Finance",
+   "summary": "Mitsui Fudosan to Share Automated Warehouse at Taiwan's First Logistics Facility, Targeting 2030 Launch&nbsp;&nbsp;BigGo Finance",
+   "treeIds": [
+    "space"
+   ],
+   "tree": "space",
+   "nodeIds": [],
+   "companyIds": [],
+   "importance": 3,
+   "tags": [
+    "sniff"
+   ],
+   "sources": [
+    {
+     "title": "rss / Mitsui Fudosan to Share Automated Wareho",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9ZY3pHQ212NkUxUzMyOE1nblUyU2w4VS1hQVdxWUpVX00zZjdFZnNjUDJNUEhXMFVEZWlCZGRkRU5rNEdXazNhTDExY2hTc0wzenRubkJvMXV3TC1OT1kwRS1UbW13b0pLTGNYTEVKdF9oSS1kQVE?oc=5"
+    }
+   ],
+   "pending": true,
+   "_scan": "2026-12-24"
+  },
+  {
+   "date": "2026-12-22",
+   "title": "Double catch: historic milestone for SpaceX’s revolutionary Starship launcher - Spaceflight Now",
+   "summary": "Double catch: historic milestone for SpaceX’s revolutionary Starship launcher&nbsp;&nbsp;Spaceflight Now",
+   "treeIds": [
+    "space"
+   ],
+   "tree": "space",
+   "nodeIds": [],
+   "companyIds": [
+    "co-spacex",
+    "co-estone"
+   ],
+   "importance": 3,
+   "tags": [
+    "sniff"
+   ],
+   "sources": [
+    {
+     "title": "rss / Double catch: historic milestone for Spa",
+     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNbW5qbWdxS1E0c0lvLW9wQWRlZlhUbDlPT19HZy1ZM1FSb2tORnhUakhOU3pXRk1YTmRVcFdSN1NjMWN5cldEWWdXYTE1TUpxQ3c5SGtRb2U2d3hQRjlVSWlDSjZOV29IYi1qRTkyYWZ0ZzdZSHE4VTY5elJTUkt0Y1R1WWNRamF2T0oxWE1NbkRUYkNxQTNxNUd5TlJiMGlSdmExQ1RtelRhZmNlNFRxanY5VlM?oc=5"
+    }
+   ],
+   "pending": true,
+   "_scan": "2026-12-24"
+  },
+  {
+   "date": "2026-12-22",
+   "title": "448th Supply Chain Management Wing, Quantum Research Sciences and IBM Achieve Historic Milestone: Deployment of the Worl",
+   "summary": "448th Supply Chain Management Wing, Quantum Research Sciences and IBM Achieve Historic Milestone: Deployment of the World’s First Commercial Quantum Computing Solution&nbsp;&nbsp;Quantum Computing Report",
+   "treeIds": [
+    "quantum"
+   ],
+   "tree": "quantum",
+   "nodeIds": [],
+   "companyIds": [
+    "co-estone"
+   ],
+   "importance": 3,
+   "tags": [
+    "sniff"
+   ],
+   "sources": [
+    {
+     "title": "rss / 448th Supply Chain Management Wing, Quan",
+     "url": "https://news.google.com/rss/articles/CBMipwJBVV95cUxPRGRNU0J6YWdiWllFTW1SenR5VWtjMTBwUkdIX3RfdFVOcDQ4Y2JVdnFqRmZzWWdJaUdpdkhRcVAtaHoweGdWLXNmSWZBdDhudjNnNnNjUFg3aWpYMzFPWGJRTVYtRUQ1bHlCMXVha1hJbEhyUEFuNXV0Q05pazhzVzdsY3hQcjZBX1ZRRHhtVmxiYmtsX1R0cUxvZmRPRXRyMmlxLS1iMVFDYzAwWHFYajBXcHktOUdlODRaVEw3ZjI3WHh0V1dRczFjV1I1WDY3UG9CbDllanU5Tld3cFoxUkZUcmFRNERqUkhoMXRtZXhkeFZGeU9CWmwyZndOTExsR3NyekRpRXhpc0NVUDBlT19jWF9xdDdwdTJNWVY0cXBUcVlZNWpR0gGsAkFVX3lxTE1pMlVKUTNHNGZqX1hRWDVpLVJVQWU1T09KQWt3VUR4V095cXFkQ0RiSk9RdmczSm12dzdnTmsxWHE4a1dJTmtuWjlCVDZOekFzMk50RVJMa3QwU0czOVJnZTR1blNucGhyY0NucVNtSy03YnVTSGp1YjZVZ1ZZRnZNMVl1WDMyMW1peUFuc2xuN2U0cEpPNUVQRTNhc2xlZWx2bkJSclc2YkNrM0R4cFJyVkRFQi1wbGhZQUo5UVZyYnNvSTk1WmxZbHV2ZDl6bjBMekdDQXYwZHZ3VE5OUjN5X3NaR3ItWTFCZERFM2tvRmlINXhRV2VsUXdaREtwSmhOX1p5SHRWWXgycHhBVUtIaV9Kc1lyT2ZxUEJGRkc5QlQwSjE3VHJFc3VRdQ?oc=5"
+    }
+   ],
+   "pending": true,
+   "_scan": "2026-12-24"
+  },
+  {
+   "date": "2026-12-24",
+   "title": "STMicroelectronics Unveils AI Data Center Optical Engine Platform - THE ELEC, Korea Electronics Industry Media",
+   "summary": "STMicroelectronics Unveils AI Data Center Optical Engine Platform&nbsp;&nbsp;THE ELEC, Korea Electronics Industry Media",
+   "treeIds": [
+    "ai"
+   ],
+   "tree": "ai",
+   "nodeIds": [],
+   "companyIds": [
+    "co-stmicro"
+   ],
+   "importance": 2,
+   "tags": [
+    "sniff"
+   ],
+   "sources": [
+    {
+     "title": "rss / STMicroelectronics Unveils AI Data Cente",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5jYjlxRkFfWlF2dHNDZmEyME9LRWxjQjVrNTJxQnBjVEd0dkllQUJRZkdCQnU3NkN0MWk4SU93VzhLX2NBUWxhQ3RLNmpKX0hzLS1NYXR5aUd6UEJIeFpzZ21wb2syLTQ?oc=5"
+    }
+   ],
+   "pending": true,
+   "_scan": "2026-12-24"
+  },
+  {
+   "date": "2026-12-24",
+   "title": "NANO Nuclear Energy reports $563 million in liquidity and targets first reactor construction in 2027 - Energies Media",
+   "summary": "NANO Nuclear Energy reports $563 million in liquidity and targets first reactor construction in 2027&nbsp;&nbsp;Energies Media",
+   "treeIds": [
+    "energy"
+   ],
+   "tree": "energy",
+   "nodeIds": [],
+   "companyIds": [],
+   "importance": 2,
+   "tags": [
+    "sniff"
+   ],
+   "sources": [
+    {
+     "title": "rss / NANO Nuclear Energy reports $563 million",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5WWEtkMTZOUk9ZRzRYN2FpZ3ZxeUlIMm1GbklKeXBQUjFYVURWQWhOaW5NY1ktVnpTdEF5dXFtOGJfYWhYcmg1T1pWV0hJSTFMSEZOcVA1Y2NHbVdEN3Y4UWFWTkdiTjR0ME1qOQ?oc=5"
+    }
+   ],
+   "pending": true,
+   "_scan": "2026-12-24"
+  },
+  {
+   "date": "2026-12-24",
+   "title": "New angle shows SpaceX first double catch of Starship - NBC News",
+   "summary": "New angle shows SpaceX first double catch of Starship&nbsp;&nbsp;NBC News",
+   "treeIds": [
+    "space"
+   ],
+   "tree": "space",
+   "nodeIds": [],
+   "companyIds": [
+    "co-spacex"
+   ],
+   "importance": 2,
+   "tags": [
+    "sniff"
+   ],
+   "sources": [
+    {
+     "title": "rss / New angle shows SpaceX first double catc",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPLWtNUE9JQnNvR0p2d1JQdHE2b3hHNGlIam1nNXlyR2VUVTkxNXlJSS1naUpmZTVDemVLZXVET0VPVy1MNmd4Q1lxaHBKcno3S3l4QUVpa1NJZGh5UlVIeWtBZ29UMTFDM0RabnBxQVlYNFR1eGlhWl9qR09CSldDeGI5TXlFVGFZc3BHOFJYN1lnTkRzN3h0VVF4TnY4MnQ0cGpnVjNB?oc=5"
+    }
+   ],
+   "pending": true,
+   "_scan": "2026-12-24"
+  },
+  {
+   "date": "2026-12-24",
+   "title": "SpaceX Just Recovered an Entire Starship for the First Time. Here's What I Think It's Worth to the Stock. - The Motley F",
+   "summary": "SpaceX Just Recovered an Entire Starship for the First Time. Here's What I Think It's Worth to the Stock.&nbsp;&nbsp;The Motley Fool",
+   "treeIds": [
+    "space"
+   ],
+   "tree": "space",
+   "nodeIds": [],
+   "companyIds": [
+    "co-spacex"
+   ],
+   "importance": 2,
+   "tags": [
+    "sniff"
+   ],
+   "sources": [
+    {
+     "title": "rss / SpaceX Just Recovered an Entire Starship",
+     "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNNXBfRGl4UEdPanNYWDdEVDRvbm5jTTdGcDZWUzZEMTRRQW1SOE9QSnZ5SUZMeGJ2LXpGSllZN0lpTnRGbnRnT0xxVG1nck5haFVFem5JbWU5OVhSX29sNHpHQW5hc0IwajRhQ3J0UHo1Xy1wYXZnXzJranF0MURXd2FzeGpHSHdrb21qSlJtb0dKVy1ma2hVTUg0VEdmSEVOTTdWTXJWc21ZNmQtNkJFRUhVcUdsQXgwa1FmRVdNT1AwVHQ3RDFQVHY2aVMtZ2VDMklUdzd2T09xVk5XX2hJ?oc=5"
+    }
+   ],
+   "pending": true,
+   "_scan": "2026-12-24"
+  },
+  {
+   "date": "2026-12-24",
+   "title": "New angle shows SpaceX first double catch of Starship - Modern Ghana",
+   "summary": "New angle shows SpaceX first double catch of Starship&nbsp;&nbsp;Modern Ghana",
+   "treeIds": [
+    "space"
+   ],
+   "tree": "space",
+   "nodeIds": [],
+   "companyIds": [
+    "co-spacex"
+   ],
+   "importance": 2,
+   "tags": [
+    "sniff"
+   ],
+   "sources": [
+    {
+     "title": "rss / New angle shows SpaceX first double catc",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1qTV8zNjVUT2ZkSjFVU0Q4RElXZ0RGM1RFQ0lSVkZDSmtKWk9EemZPM1hJT0tpOG1BZjVpX2ktUEpVZjA4eHRlS0FFM2VRQkJ1UnpEb3FzOW9TcERnbFBF0gFcQVVfeXFMT1hRUnotRkg0cEtMaHNPOHlzM3FnSkRTQnlCcTFadEFJNWlLRFZ2czN4X1dfamhJNk91SG5CNDhyRGZfMVNNcW1SQUp4aGk5Q3JKazY1SzNKVHV6bVo?oc=5"
+    }
+   ],
+   "pending": true,
+   "_scan": "2026-12-24"
+  },
+  {
+   "date": "2026-12-24",
+   "title": "In a first, Starship executes flawless catch landing in Texas - The Mary Sue",
+   "summary": "In a first, Starship executes flawless catch landing in Texas&nbsp;&nbsp;The Mary Sue",
+   "treeIds": [
+    "space"
+   ],
+   "tree": "space",
+   "nodeIds": [],
+   "companyIds": [],
+   "importance": 2,
+   "tags": [
+    "sniff"
+   ],
+   "sources": [
+    {
+     "title": "rss / In a first, Starship executes flawless c",
+     "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxObEtsV1dHM3Jsa3NJcTdDVHFlcW9aZEdfRHFKWlo4VVhoM2lZQkhFRGpFRnRqWTBOQlBLOUlWNkQ1SXUxanZWM0RUZXREMUNPUUV1bzJhb0FHeEdVUFNtRVBUdm85eFpHcjlBdTV1eldnLW1xNFB4Z0t2aVV6ZXZTcDVqNnRRLVRrb1otQTJhdjF4WXAxbGRLREppNTdpVVBrNDdmLVl4NXY5LTFBNm1vb2otWFZkcE5pQ3J1Q2NuOHFLc1E2Mnl6M2xHRzNlSGNBLXlzcGo3YTZWcTZlQUc3dlh2ME54VzljT3hXUVVLcWZZbk5rTWpPTHdyUURBMHI1N0pRWQ?oc=5"
+    }
+   ],
+   "pending": true,
+   "_scan": "2026-12-24"
+  },
+  {
+   "date": "2026-12-24",
+   "title": "SpaceX's Starship breakthrough rewrites the economics of space access, but its rivals face a growing infrastructure dile",
+   "summary": "SpaceX's Starship breakthrough rewrites the economics of space access, but its rivals face a growing infrastructure dilemma&nbsp;&nbsp;digitimes",
+   "treeIds": [
+    "space"
+   ],
+   "tree": "space",
+   "nodeIds": [],
+   "companyIds": [
+    "co-spacex"
+   ],
+   "importance": 2,
+   "tags": [
+    "sniff"
+   ],
+   "sources": [
+    {
+     "title": "rss / SpaceX's Starship breakthrough rewrites ",
+     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQLWN5cmtuZjVpN2xDRkdtc3VqaV9jdkZIZTlNTWhVX0FOUTRzcmVUUGhaMlpEREd6THRMUDlEdXNpMmJ4NVZUR2tyUGtseVV3c1NBT29sTzRxTTByU0FwYkItUWZROEwwa2h4d1NUNl9FUHpBYXBmaE1Id19JVHpySWZ1cWZWSGVkQWZlWlZUcDF4cXRmalltX2lybXRkQk9F?oc=5"
+    }
+   ],
+   "pending": true,
+   "_scan": "2026-12-24"
+  },
+  {
+   "date": "2026-12-24",
+   "title": "Astronauts Are Shaking Bottles in Zero Gravity to Brew Japan’s First ‘Space Beer’ - Infomance",
+   "summary": "Astronauts Are Shaking Bottles in Zero Gravity to Brew Japan’s First ‘Space Beer’&nbsp;&nbsp;Infomance",
+   "treeIds": [
+    "space"
+   ],
+   "tree": "space",
+   "nodeIds": [],
+   "companyIds": [],
+   "importance": 2,
+   "tags": [
+    "sniff"
+   ],
+   "sources": [
+    {
+     "title": "rss / Astronauts Are Shaking Bottles in Zero G",
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPdnVJYjlMVGg5ay01a2x5UjhmMjF5bFJTMmhtX2dUQ1NHVkI2clhfbEo0N1NmalhQZEhmMGJkZDdWR0dYYjVTb3NBSkJNODF4UUJTdWlGVy1FOUdVeUhJZUFfMXZlX2hJTUhIU08ybThmcnd0M0hCaXdkZUxILTBxQlVXNWEteEw2Smt1REduVDdyQXh1UWo0cmxSVzFYQldVcEFYdHQxbTNUVWVlbUxj?oc=5"
+    }
+   ],
+   "pending": true,
+   "_scan": "2026-12-24"
+  },
+  {
+   "date": "2026-12-24",
+   "title": "Groups Call on FCC to Reconsider Approval for SpaceX to Launch One Million Data Centers into Space - Public Employees fo",
+   "summary": "Groups Call on FCC to Reconsider Approval for SpaceX to Launch One Million Data Centers into Space&nbsp;&nbsp;Public Employees for Environmental Responsibility - PEER",
+   "treeIds": [
+    "ai",
+    "space"
+   ],
+   "tree": "ai",
+   "nodeIds": [],
+   "companyIds": [
+    "co-spacex"
+   ],
+   "importance": 2,
+   "tags": [
+    "sniff"
+   ],
+   "sources": [
+    {
+     "title": "rss / Groups Call on FCC to Reconsider Approva",
+     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPbWtPQlBKVE5HbkF0cXVmNDk1cnVUb2tHYk1vNWRDblZtbExBR3NLTzZwRkFFSHg5eE1DWHlOcm9USUt4ejdUUkJPbUh6LVRnQW5aOWdJTzdDRUZ1U1E4X2M2VkJHYm9hbXkwRkNsMHdxbmVHUGkyc3huLXUwalFVYktUQ3EtSnJaOWlzbW1ISm1xbU5KUGhN?oc=5"
+    }
+   ],
+   "pending": true,
+   "_scan": "2026-12-24"
+  },
+  {
+   "date": "2026-12-24",
+   "title": "Red Hat Launches No-Cost PQC Readiness Review to Help Enterprises Prepare for Quantum Computing Threats - The Fast Mode",
+   "summary": "Red Hat Launches No-Cost PQC Readiness Review to Help Enterprises Prepare for Quantum Computing Threats&nbsp;&nbsp;The Fast Mode",
+   "treeIds": [
+    "space",
+    "quantum"
+   ],
+   "tree": "space",
+   "nodeIds": [],
+   "companyIds": [],
+   "importance": 2,
+   "tags": [
+    "sniff"
+   ],
+   "sources": [
+    {
+     "title": "rss / Red Hat Launches No-Cost PQC Readiness R",
+     "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOM2U1Mk5uMzZHNkdZT3NCVkFVRnlDRnl1Y2U4MkpzZzRwcGVBeEdqNXRzOUlHb0k0blFOTzVBaVU1SlNsYm1QMy1pc3lLeEVMd1RJdWx6Y3BYWmFPUmFHLUppQm52Q05GVExoZXA5T0ViTlZEbWdJa2NiSklRUjZBanQxbjhWUHVVOFhZMWotd2lGbUxvSGd5b0d0SkZVM0JZcHQ0d0JkRFU2S1NBMmVGbDdSTEFqWFUwYmtyQ3VUcUVNYmV6bENVNWxBV3hPTlZabkU3ZVpaNTFmSmxsbTZtSjlHWWtMQTNnX3cwWHdOVQ?oc=5"
+    }
+   ],
+   "pending": true,
+   "_scan": "2026-12-24"
+  },
+  {
+   "date": "2026-12-24",
+   "title": "Elon Musk’s Neuralink's Blindsight brain implant awaits first human use, can it help blind people see? - Education Times",
+   "summary": "Elon Musk’s Neuralink's Blindsight brain implant awaits first human use, can it help blind people see?&nbsp;&nbsp;Education Times",
+   "treeIds": [
+    "bci"
+   ],
+   "tree": "bci",
+   "nodeIds": [],
+   "companyIds": [
+    "co-neuralink"
+   ],
+   "importance": 2,
+   "tags": [
+    "sniff"
+   ],
+   "sources": [
+    {
+     "title": "rss / Elon Musk’s Neuralink's Blindsight brain",
+     "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQWTRvYzAxTk8yNjlucTVGSFlHbXhjeW9lX0lQRTU0VE53eExISjhESDhVc0ZyRmxncXlKQTkyUGJhV012VkpXeE43X1lUZ0xmMmh6WlIxNnE1WHRody1RNEQxelRkYmNxU0tKZEQ3V0NRMDU1Tms2bU9DOVJCbzJMMk5rY29xci1pVW9XR2JYNV81LXR5b0lXQkFIYVNHSTg0Z2xyVW9EQWxDRlA1MTRZXzduLThZeWZsNXpTcUo5RkZyMWZsWHpRZjNVblBjQXVmMGN6elpkTmVLSExlOEVoMVdzSnJZSndxc3pLNHp4YkhUMEJzbm5n0gH8AUFVX3lxTE9xelBrZTE0clNzLXBNdUZZNWZiemRNR2I5aVcyd2VwY3I2bnU5UTdLU3pwRHRvelRvcDNTU0pUVDNWUG1jTm03WnRvelFHSUpJb0RpeVV0VkF1UnpzaTR4RzFsTTZFQ2JrUmFvUl90ZG5hNjRFX2RlX1pIM0liQWUyUHlqMnpzX2JOblFmMWZhaDE0ZFhBcF95bFlVX2Z1V2J5YTdzSnVFNnEyN3MwQmdjQVVZanpBb0t2QktxVWxVSEZUdXJkeDFDbFhLY1ZSY2pRVWZRV005VUQ5QU9US3hfZ3RYc3pVZExxTlFyc1RNZUNnck5OVDlXWUNRYw?oc=5"
+    }
+   ],
+   "pending": true,
+   "_scan": "2026-12-24"
+  },
+  {
+   "date": "2026-12-24",
+   "title": "Colossal Disputes Reports First ‘Dire Wolves’ Had Only Five Gene Edits - findarticles.com",
+   "summary": "Colossal Disputes Reports First ‘Dire Wolves’ Had Only Five Gene Edits&nbsp;&nbsp;findarticles.com",
+   "treeIds": [
+    "bci"
+   ],
+   "tree": "bci",
+   "nodeIds": [],
+   "companyIds": [],
+   "importance": 2,
+   "tags": [
+    "sniff"
+   ],
+   "sources": [
+    {
+     "title": "rss / Colossal Disputes Reports First ‘Dire Wo",
+     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOUjB2R09oWjhHLU1tcF9nWmJYVjZEbGVBT0o1Y0o0T2owVFRSVlk3TE5sbjlEbkpMekg5N3pmekVtYlE2WW5ESGx4eE5XcjFWRjZSTEgzMDc4SGZDcHk3TkZmQ0lBOHhzZzZ5TGxDdGttWHFoVlBFNTZXVC1mX1pxY0ROTmxFWU9O?oc=5"
+    }
+   ],
+   "pending": true,
+   "_scan": "2026-12-24"
+  },
+  {
+   "date": "2026-12-24",
+   "title": "Pitt-Hopkins Syndrome Market 2026: First Gene Therapy Enters the Clinic as Pipeline Momentum Builds | Thelansis - openPR",
+   "summary": "Pitt-Hopkins Syndrome Market 2026: First Gene Therapy Enters the Clinic as Pipeline Momentum Builds | Thelansis&nbsp;&nbsp;openPR.com",
+   "treeIds": [
+    "bci"
+   ],
+   "tree": "bci",
+   "nodeIds": [],
+   "companyIds": [],
+   "importance": 2,
+   "tags": [
+    "sniff"
+   ],
+   "sources": [
+    {
+     "title": "rss / Pitt-Hopkins Syndrome Market 2026: First",
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPMmNrSnNTcFlGU2I0c3RtTVN6MHBNVkNzY0d5eHYzLVpkRDJZZmFRSDBmSUttcmJPOWczWU02VTVnY25DWFJMVmVqRWJIenZqd3ZydmRLOGhTN29ra1lGdHAxb2ZnZHp2V2VrdjdMVGpfZU9fTmZVN05NdkRiZEl4THlDM0tlN2dOVFpXeTRhYVZ4SDhVaXJUS0dXQQ?oc=5"
+    }
+   ],
+   "pending": true,
+   "_scan": "2026-12-24"
+  },
+  {
+   "date": "2026-12-24",
+   "title": "Can Meta's Smart Glasses Secretly Record You? Dutch Court To Decide On Ban - NDTV",
+   "summary": "Can Meta's Smart Glasses Secretly Record You? Dutch Court To Decide On Ban&nbsp;&nbsp;NDTV",
+   "treeIds": [
+    "network"
+   ],
+   "tree": "network",
+   "nodeIds": [],
+   "companyIds": [],
+   "importance": 2,
+   "tags": [
+    "sniff"
+   ],
+   "sources": [
+    {
+     "title": "rss / Can Meta's Smart Glasses Secretly Record",
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOWFlDTGlBQUNmRkVtTnk1TTJyQUdSb19NS3JuMUZVUXpNR0FfSUJnMk1WczZ3U3ctQ054bG55ODNuY3BRbkVPYnNEZXdIcHBKZEJUbG9odEJLM01ZeXUybWNXNFhuVWVUSkphZ0poQzNCcHV0WUVLXzNEY3QxeWZkS3JfMjRqWWk0SlNsVlZGelU3R29MWjFUUFdTQTBEYWY2eDlYOTA5enV6VzZ4WEVnNmJvOA?oc=5"
+    }
+   ],
+   "pending": true,
+   "_scan": "2026-12-24"
+  },
+  {
+   "date": "2026-12-24",
+   "title": "Meta Smart Glasses Face Possible Dutch Ban Over Secret Recording Concerns - The 420.in",
+   "summary": "Meta Smart Glasses Face Possible Dutch Ban Over Secret Recording Concerns&nbsp;&nbsp;The 420.in",
+   "treeIds": [
+    "network"
+   ],
+   "tree": "network",
+   "nodeIds": [],
+   "companyIds": [],
+   "importance": 2,
+   "tags": [
+    "sniff"
+   ],
+   "sources": [
+    {
+     "title": "rss / Meta Smart Glasses Face Possible Dutch B",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFA3NEczVTl5R3N2LVdlQTRqUWFGNFJjOW1hMU1rcndvVFJ2OXlqai0tc3NPTGpyV2IyMkFqelhrVk9qbFlwZFVpVFBmX1VVcEZBVS1GNGkxOGxHYnZjZnhqTnpYWkhBV2xxVFpUTTh3?oc=5"
+    }
+   ],
+   "pending": true,
+   "_scan": "2026-12-24"
+  },
+  {
+   "date": "2026-12-23",
+   "title": "US Congress approves new AI chip restrictions for China amid controversy over the Nvidia case - El Constitucional",
+   "summary": "US Congress approves new AI chip restrictions for China amid controversy over the Nvidia case&nbsp;&nbsp;El Constitucional",
+   "treeIds": [
+    "ai"
+   ],
+   "tree": "ai",
+   "nodeIds": [],
+   "companyIds": [
+    "co-nvidia"
+   ],
+   "importance": 2,
+   "tags": [
+    "sniff"
+   ],
+   "sources": [
+    {
+     "title": "rss / US Congress approves new AI chip restric",
+     "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPd3RFeU8yNlZObG8tcnQtUnFHOHFNWENFNjdBaFl4MTNrU0ZNSlpLeVFmdFg4YmQtWjlxY3BabUs0cHdkeVRPZlZ1RFMtT0FuelJvNVBSRnZMWFVzdlVJdUdzS01kaXpOVHRvWm9kZXZ5c1pTYUlaMEp5T0owd1hkT0M4MDR6a2V2a011YzZ2eXJBYU9lM2RTUHlUZ1RjRk1BMnVUUm0tRDhXMjhGeG5UUzRIaVdSRVd6R1YxLXVTc0g2ekxVM1dFWTNhQW9UWnlQaklmU0hVcVJ4azJrUVZob3U5dFI0RVRUNWc?oc=5"
+    }
+   ],
+   "pending": true,
+   "_scan": "2026-12-24"
+  },
+  {
+   "date": "2026-12-23",
+   "title": "Forget Nvidia: Welltower, the Stock That Rents to Grandma, Just Closed at Another Record - 24/7 Wall St.",
+   "summary": "Forget Nvidia: Welltower, the Stock That Rents to Grandma, Just Closed at Another Record&nbsp;&nbsp;24/7 Wall St.",
+   "treeIds": [
+    "ai",
+    "network"
+   ],
+   "tree": "ai",
+   "nodeIds": [],
+   "companyIds": [
+    "co-nvidia"
+   ],
+   "importance": 2,
+   "tags": [
+    "sniff"
+   ],
+   "sources": [
+    {
+     "title": "rss / Forget Nvidia: Welltower, the Stock That",
+     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNcHE1U1VieFAtSVpkLUtJXzM4eHE0b00zZ2lZeFVLOU5YQkdDMmlsVzhyeWJxWVZ2SzItVlFvSWFLLVd1UUpWdWR4Z19jYkhUYkNpQ3ZZVXpqdURRV1NfQm5PWWx0OGpJVTFYaWxZRm9LRXpRaDNybkpMSnI1NllMdXVra0cyTG1xaDB6THJ4NnBvNEhMeU83MUdkU0RvZGdUSklPTk9haHh2U1RXNkppWTBmYVBuVnR3YlVJdy14aUFjZ0k0cWsxVA?oc=5"
+    }
+   ],
+   "pending": true,
+   "_scan": "2026-12-24"
+  },
+  {
+   "date": "2026-12-23",
+   "title": "Samsung, Broadcom Validate 12-High HBM AI Chip Packaging; Square-Panel Tech Faces First Real Test at Cheonan C5 - BigGo ",
+   "summary": "Samsung, Broadcom Validate 12-High HBM AI Chip Packaging; Square-Panel Tech Faces First Real Test at Cheonan C5&nbsp;&nbsp;BigGo Finance",
+   "treeIds": [
+    "ai"
+   ],
+   "tree": "ai",
+   "nodeIds": [],
+   "companyIds": [
+    "co-broadcom"
+   ],
+   "importance": 2,
+   "tags": [
+    "sniff"
+   ],
+   "sources": [
+    {
+     "title": "rss / Samsung, Broadcom Validate 12-High HBM A",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBKMFBxQTBSNmI3aWJpMW51aHJUTkhFYWNYY1ZPSlN5MmRQZWFvZnJ2Q2pQa2RSeGlxTUZzRGxyS2dTYTdKLWRXZDMxU0lPcGF1YlNYRFNDdlZlWXFzSE1UbHpSQ0w3NUpvbTlvSWtqdXZoMGs4U3c?oc=5"
+    }
+   ],
+   "pending": true,
+   "_scan": "2026-12-24"
+  }
+ ],
+ "scanned": 1654
 }
