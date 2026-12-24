@@ -79,6 +79,36 @@ def parse_rss(xml_bytes):
             except Exception:
                 pass
         out.append({"title": title, "url": link, "summary": re.sub(r"\s+", " ", desc)[:280], "date": dt.isoformat() if dt else "", "source": "rss"})
+
+    def local(tag):
+        return tag.rsplit("}", 1)[-1]
+
+    for entry in root.iter():
+        if local(entry.tag) != "entry":
+            continue
+        title = ""; link = ""; desc = ""; pub = ""
+        for ch in entry:
+            nm = local(ch.tag)
+            if nm == "title":
+                title = (ch.text or "").strip()
+            elif nm == "link":
+                link = (ch.get("href") or "").strip() or link
+            elif nm in ("summary", "content") and not desc:
+                desc = re.sub(r"<[^>]+>", "", ch.text or "").strip()
+            elif nm in ("published", "updated") and not pub:
+                pub = (ch.text or "").strip()
+        if not title:
+            continue
+        dt = None
+        for fmt in ("%Y-%m-%dT%H:%M:%SZ", "%Y-%m-%dT%H:%M:%S%z", "%Y-%m-%d"):
+            try:
+                dt = datetime.strptime(pub, fmt)
+                if dt.tzinfo is None:
+                    dt = dt.replace(tzinfo=timezone.utc)
+                break
+            except Exception:
+                pass
+        out.append({"title": title, "url": link, "summary": re.sub(r"\s+", " ", desc)[:280], "date": dt.isoformat() if dt else "", "source": "rss"})
     return out
 
 
@@ -184,7 +214,7 @@ def main():
             for q in queries[:2]:
                 for it in hn_search(q):
                     it["_q"] = tid
-                    raw.extend(it)
+                    raw.append(it)
         # arXiv cs.AR / quant-ph 的少量 cs.AI 最新帖子（可选）
         for q in ["large language model", "humanoid robot", "quantum error correction"]:
             url = "http://export.arxiv.org/api/query?search_query=all:%s&sortBy=submittedDate&sortOrder=descending&max_results=6" % urllib.parse.quote(q)
@@ -207,6 +237,8 @@ def main():
     cands = []
     seen = set()
     for it in raw:
+        if not isinstance(it, dict):
+            continue
         title = (it.get("title") or "").strip()
         if not title or len(title) < 8:
             continue
@@ -247,7 +279,7 @@ def main():
         })
 
     # 按重要度 + 日期排序；截断 24 条
-    cands = sorted(cands, key=lambda c: (-(c.get("importance") or 0), str(c.get("date") or "")), reverse=True)[:24]
+    cands = sorted(cands, key=lambda c: (c.get("importance") or 0, str(c.get("date") or "")), reverse=True)[:24]
 
     # 合并上一版未处理候选
     if "--no-merge" not in sys.argv:
