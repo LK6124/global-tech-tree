@@ -1,6 +1,6 @@
 {
  "date": "2026-12-24",
- "generatedAt": "2026-12-24T06:51:38+00:00",
+ "generatedAt": "2026-12-24T08:48:00+00:00",
  "note": "每日嗅探候选：待人工确认后并入 data/events.json。确认方式：python tools/confirm_sniff.py <编号>（页面列表 #编号；可多个编号或 --all），再 python tools/build.py 并提交推送；静态站不会写回数据。只有「重大方向革新 / 重要公司进入 / 新重要方向」才应写入科技树。",
  "count": 24,
  "candidates": [
@@ -57,7 +57,7 @@
    "pending": true,
    "_scan": "2026-12-24",
    "titleZh": "SpaceX首次在一次飞行后将星舰的两级火箭送回发射塔——SFG Media",
-   "summaryZh": "SpaceX首次在一次飞行后将星舰的两级火箭送回发射塔 SFG Media"
+   "summaryZh": "SpaceX首次在一次飞行后将星舰的两级火箭送回发射塔SFG Media"
   },
   {
    "date": "2026-12-23",
@@ -78,13 +78,13 @@
    "sources": [
     {
      "title": "rss / Best of 2026: SpaceX Catches Starship Wi",
-     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNbWxFdWJEcXdMX1F5UGhnVklOTWlrVl9ORUpnaTFCVmthRmYtM19lREZQaHA5b1hZZ3VEZk1xMDJjUHM0VHJtZ3hpZDBnWnFXbzBNQm9zUFFCanJmYkRZZFdBbGVTTUtXSG5Db2Rwck56bUs1NmIxVGtvVTBwU210S2Q0MUZoOTB2eDlTN2pRdHJnU1FubEdNaXBPVHRjc0Y4al9YNk5VYzFMbGxRTERJWA?oc=5"
+     "url": "https://news.google.com/rss/articles/CBMi1ANBVV95cUxNTUZBY09MNmJ4OXlvUlZoa3BjaVhiUENUUmtmSmh3RkdNa055S3FwUmdHT2NhSTFTUEZ6SDJialFzZUdHS3Vudkw1UGZicVlZR0lyRXhLR3FXVXFsN1h2Q01KVjJNMVdNNHRUc3IwNjQ5TjBmeTlIX0QzOTU2SEpMMENSS184ZjZ5b2pCMUVLQi1oZWYxMTN5T3Y1dUtxN3VXMk9SV1pYckZLakstalNIWkRQRTA1LTZ1RnFTSEhVTFdIRWROWXRPdURuR185Yml4SGlOOURaUXdhcFF3YjE0Y0ZLeTUtR2NrNkk4QUtqcTI1cS03THRGMVlMV1k0WXBCNjJ6TzRXaG9yT0ZlNDlkUFlKdEViS0pJbE5lbHEtM25DQTZ1LWc5WXlabUZFRDQtdVVhd3hfclpGYXQ1VllJT2VJNjNYXy1XdzVuRy14Skg0M1laa1MtNzBfNlRIYzJRanhrbFIzdllWeEhqQkRYMzVKd0pCenl4Q0pnM0x2alZCTzNfQXB6Zy1pb1l4THQ0ejl0XzdsYUs1OVNITk5XQVBkbjVGaGtqR0M3TUpXS3JGWVQxQlZtVkNDRjlhdDVHQUZSdEozbWF1Wm96eGY0eFZuQWk?oc=5"
     }
    ],
    "pending": true,
    "_scan": "2026-12-24",
-   "titleZh": "2026年最佳：SpaceX首次以壮观方式用巨型发射台机械臂捕获星际飞船 - The Daily Wire",
-   "summaryZh": "2026年最佳：SpaceX首次以壮观方式用巨型发射台机械臂捕获星际飞船 The Daily Wire"
+   "titleZh": "2026年最佳：SpaceX首次用巨型发射台机械臂成功捕捉星际飞船——《每日电讯报》",
+   "summaryZh": "2026年最佳：SpaceX首次以壮观方式用巨型发射台机械臂成功捕捉星际飞船《每日电讯报》"
   },
   {
    "date": "2026-12-22",
@@ -136,7 +136,7 @@
    ],
    "pending": true,
    "_scan": "2026-12-24",
-   "titleZh": "双重捕捉：SpaceX 革命性星际飞船发射器的历史性里程碑 - Spaceflight Now",
+   "titleZh": "双重捕捉：SpaceX革命性星际飞船发射器的历史性里程碑 - Spaceflight Now",
    "summaryZh": "双重捕捉：SpaceX 革命性星际飞船发射器的历史性里程碑 Spaceflight Now"
   },
   {
@@ -191,7 +191,32 @@
    "pending": true,
    "_scan": "2026-12-24",
    "titleZh": "意法半导体推出人工智能数据中心光引擎平台 - THE ELEC，韩国电子行业媒体",
-   "summaryZh": "意法半导体推出人工智能数据中心光引擎平台 THE ELEC，韩国电子行业媒体"
+   "summaryZh": "意法半导体推出人工智能数据中心光引擎平台THE ELEC，韩国电子行业媒体"
+  },
+  {
+   "date": "2026-12-24",
+   "title": "New to Data Centers? Read These 30 Articles First - Global Data Center Hub",
+   "summary": "New to Data Centers? Read These 30 Articles First Global Data Center Hub",
+   "treeIds": [
+    "ai"
+   ],
+   "tree": "ai",
+   "nodeIds": [],
+   "companyIds": [],
+   "importance": 2,
+   "tags": [
+    "sniff"
+   ],
+   "sources": [
+    {
+     "title": "rss / New to Data Centers? Read These 30 Artic",
+     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9PVjlETFdnZjNJbGpBWDhfVk9pUTV2Wk9zNG5OT1hiVXdEbExCNUFwbHAta19KbnVZNEd6Q1BXYU54RFVneU9Lb3hVSXdTWTFKTTNtTDFMRTJZTWJ2bnZwdmVyYWN0c0txYldKWHFzZ1JPZlRwU2lkYlRnbw?oc=5"
+    }
+   ],
+   "pending": true,
+   "_scan": "2026-12-24",
+   "titleZh": "对数据中心还很陌生？请先阅读这 30 篇文章 - 全球数据中心枢纽",
+   "summaryZh": "对数据中心还很陌生？请先阅读这 30 篇文章 全球数据中心中心"
   },
   {
    "date": "2026-12-24",
@@ -243,7 +268,7 @@
    "pending": true,
    "_scan": "2026-12-24",
    "titleZh": "新角度展示了SpaceX首次双重捕捉星际飞船的画面 - NBC新闻",
-   "summaryZh": "新角度展示了SpaceX首次双重捕捉星际飞船的画面 NBC News"
+   "summaryZh": "新角度展示了SpaceX首次双重捕捉星际飞船的画面 NBC新闻"
   },
   {
    "date": "2026-12-24",
@@ -270,7 +295,7 @@
    "pending": true,
    "_scan": "2026-12-24",
    "titleZh": "SpaceX 刚刚首次成功回收了一艘完整的星际飞船。我认为这对股票的价值在于…… - The Motley Fool",
-   "summaryZh": "SpaceX刚刚首次成功回收了一艘完整的星际飞船。我认为这对股价有以下影响。The Motley Fool"
+   "summaryZh": "SpaceX 刚刚首次成功回收了一艘完整的星际飞船。我认为这对股价有以下价值。The Motley Fool"
   },
   {
    "date": "2026-12-24",
@@ -296,8 +321,8 @@
    ],
    "pending": true,
    "_scan": "2026-12-24",
-   "titleZh": "新角度展示了SpaceX首次双重捕捉星际飞船 - Modern Ghana",
-   "summaryZh": "新视角展示了SpaceX首次双臂接住星际飞船的壮观场面"
+   "titleZh": "新角度展示了SpaceX首次双重捕捉星际飞船的画面 - Modern Ghana",
+   "summaryZh": "新角度展示了SpaceX首次双重捕捉星际飞船的壮观场面"
   },
   {
    "date": "2026-12-24",
@@ -322,7 +347,35 @@
    "pending": true,
    "_scan": "2026-12-24",
    "titleZh": "星际飞船首次在德克萨斯州完美实现着陆捕捉——The Mary Sue",
-   "summaryZh": "星际飞船首次在德克萨斯州完美实现着陆捕捉 The Mary Sue"
+   "summaryZh": "星际飞船首次在得克萨斯州完美实现着陆捕捉 The Mary Sue"
+  },
+  {
+   "date": "2026-12-24",
+   "title": "’Seemingly impossible’: William Blair bullish on SpaceX after Starship milestone - Investing.com Australia",
+   "summary": "’Seemingly impossible’: William Blair bullish on SpaceX after Starship milestone Investing.com Australia",
+   "treeIds": [
+    "space"
+   ],
+   "tree": "space",
+   "nodeIds": [],
+   "companyIds": [
+    "co-spacex",
+    "co-estone"
+   ],
+   "importance": 2,
+   "tags": [
+    "sniff"
+   ],
+   "sources": [
+    {
+     "title": "rss / ’Seemingly impossible’: William Blair bu",
+     "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNWHFvNy1XS3J5VHEtbWZTUXZtMEQtbHphUDJSM0hQS2Iyb0d4NWktRXBObTRscWdNNjlJc2k4Sm91Mk4zMkFwTjZrazBiUEtOZkRiWEtqcF92TGYweHdiakcycmVub3JBblljV0NGYUZISy1VSWRBaW5zWWJBT3NfcFdDTVpuN2Z5WkdRYk4tZktTZEdPS3hhVGs3cmVwT1RYRlJ5c240SGFFVnVKVzVHWmhkN3d0SzVoTE9YaFJhV2RCRkh6S2dSYWhCRTV6dw?oc=5"
+    }
+   ],
+   "pending": true,
+   "_scan": "2026-12-24",
+   "titleZh": "“看似不可能”：William Blair 在 Starship 取得里程碑式进展后对 SpaceX 持乐观态度 - Investing.com Australia",
+   "summaryZh": "“看似不可能”：William Blair 在 Starship 取得里程碑式成就后对 SpaceX 持乐观态度 Investing.com Australia"
   },
   {
    "date": "2026-12-24",
@@ -348,8 +401,8 @@
    ],
    "pending": true,
    "_scan": "2026-12-24",
-   "titleZh": "SpaceX的星际飞船取得突破，重塑了进入太空的经济模式，但其竞争对手正面临日益严峻的基础设施难题。",
-   "summaryZh": "SpaceX的星际飞船取得突破，重塑了进入太空的经济模式，但其竞争对手正面临日益严峻的基础设施难题。"
+   "titleZh": "SpaceX的星际飞船取得突破，重塑了进入太空的经济模式，但其竞争对手面临着日益严峻的基础设施难题。",
+   "summaryZh": "SpaceX的星际飞船取得突破，重塑了进入太空的经济模式，但其竞争对手面临着日益严峻的基础设施难题。"
   },
   {
    "date": "2026-12-24",
@@ -401,7 +454,7 @@
    ],
    "pending": true,
    "_scan": "2026-12-24",
-   "titleZh": "多个团体呼吁联邦通信委员会（FCC）重新考虑批准SpaceX将一百万个数据中心发射到太空的申请——公共事业雇员",
+   "titleZh": "多个团体呼吁联邦通信委员会（FCC）重新考虑批准SpaceX将一百万个数据中心发射到太空的申请 - 公务员",
    "summaryZh": "多个团体呼吁FCC重新考虑批准SpaceX将一百万个数据中心发射到太空 公共雇员环境责任组织 - PEER"
   },
   {
@@ -427,8 +480,59 @@
    ],
    "pending": true,
    "_scan": "2026-12-24",
-   "titleZh": "Red Hat 推出免费的 PQC 准备情况评估，帮助企业应对量子计算威胁 - The Fast Mode",
+   "titleZh": "Red Hat推出免费的PQC就绪性评估，帮助企业应对量子计算威胁 - The Fast Mode",
    "summaryZh": "Red Hat 推出免费的 PQC 准备情况评估，帮助企业应对量子计算威胁 The Fast Mode"
+  },
+  {
+   "date": "2026-12-24",
+   "title": "Brale launches post-quantum protocol Nx, enabling stablecoin clearing across 30 blockchains - WEEX",
+   "summary": "Brale launches post-quantum protocol Nx, enabling stablecoin clearing across 30 blockchains WEEX",
+   "treeIds": [
+    "space",
+    "quantum"
+   ],
+   "tree": "space",
+   "nodeIds": [],
+   "companyIds": [],
+   "importance": 2,
+   "tags": [
+    "sniff"
+   ],
+   "sources": [
+    {
+     "title": "rss / Brale launches post-quantum protocol Nx,",
+     "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPQU5GbVpHX1BaeDBsSHgzMmNHRHo2UjZYaHdYa1JDR0hNQ04zVzhZMXd5NnlRX0k5NmtRdlVNQWFtSk55V1VNbFZma2gtNHJrZjE2QnF0dHV4TjktSFhpMkRXb25LY3FQVEItN0NTSnpYc3Nxd29fZU9HWHYwUVhfTTR5d2tsNFFja3hybnJETnhOZmZCVmZFY1hXUks1WjVXZWtValBWd1hGcVpSQkNldGlhb1Jnbi1CdC1PTkNjTXFFelBGdDFrS3ZWMVJ1U0VHOXFOYTc2V1JCUFRWT3NrN2hn?oc=5"
+    }
+   ],
+   "pending": true,
+   "_scan": "2026-12-24",
+   "titleZh": "Brale推出后量子协议Nx，实现30条区块链的稳定币清算 - WEEX",
+   "summaryZh": "Brale推出后量子协议Nx，实现30条区块链上的稳定币清算 WEEX"
+  },
+  {
+   "date": "2026-12-24",
+   "title": "AI Cryptography Breakthroughs Send Bitcoin Tumbling and Force Push for Post-Quantum Signatures - Briefs Finance",
+   "summary": "AI Cryptography Breakthroughs Send Bitcoin Tumbling and Force Push for Post-Quantum Signatures Briefs Finance",
+   "treeIds": [
+    "quantum"
+   ],
+   "tree": "quantum",
+   "nodeIds": [],
+   "companyIds": [],
+   "importance": 2,
+   "tags": [
+    "sniff"
+   ],
+   "sources": [
+    {
+     "title": "rss / AI Cryptography Breakthroughs Send Bitco",
+     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPNmxLcUNDdlhkOEQ5eTFKMm1VNDhzbnRTa2NFUUpUNUI5Q0lxemJ6aU1TZXpWSTdITW1fTzBCMXN3N3U5dzJOQUk1T2s2Vk4xOTdMRDFKTGFQSFBPcWU0a0JhN3FpUnNvNXZfYldzdEk2VHVtU0VBWU1qS3ZjNHRDcFRQUzFhTENRaVU5aFhqc2N1dw?oc=5"
+    }
+   ],
+   "pending": true,
+   "_scan": "2026-12-24",
+   "titleZh": "人工智能加密技术的突破导致比特币暴跌，并迫使人们推动后量子签名——财经简讯",
+   "summaryZh": "人工智能加密技术的突破导致比特币暴跌，并迫使人们推动后量子签名 Briefs Finance"
   },
   {
    "date": "2026-12-24",
@@ -449,13 +553,13 @@
    "sources": [
     {
      "title": "rss / Elon Musk’s Neuralink's Blindsight brain",
-     "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQWTRvYzAxTk8yNjlucTVGSFlHbXhjeW9lX0lQRTU0VE53eExISjhESDhVc0ZyRmxncXlKQTkyUGJhV012VkpXeE43X1lUZ0xmMmh6WlIxNnE1WHRody1RNEQxelRkYmNxU0tKZEQ3V0NRMDU1Tms2bU9DOVJCbzJMMk5rY29xci1pVW9XR2JYNV81LXR5b0lXQkFIYVNHSTg0Z2xyVW9EQWxDRlA1MTRZXzduLThZeWZsNXpTcUo5RkZyMWZsWHpRZjNVblBjQXVmMGN6elpkTmVLSExlOEVoMVdzSnJZSndxc3pLNHp4YkhUMEJzbm5n0gH8AUFVX3lxTE9xelBrZTE0clNzLXBNdUZZNWZiemRNR2I5aVcyd2VwY3I2bnU5UTdLU3pwRHRvelRvcDNTU0pUVDNWUG1jTm03WnRvelFHSUpJb0RpeVV0VkF1UnpzaTR4RzFsTTZFQ2JrUmFvUl90ZG5hNjRFX2RlX1pIM0liQWUyUHlqMnpzX2JOblFmMWZhaDE0ZFhBcF95bFlVX2Z1V2J5YTdzSnVFNnEyN3MwQmdjQVVZanpBb0t2QktxVWxVSEZUdXJkeDFDbFhLY1ZSY2pRVWZRV005VUQ5QU9US3hfZ3RYc3pVZExxTlFyc1RNZUNnck5OVDlXWUNRYw?oc=5"
+     "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOem1RbmYwT3JUQTVibDU5R2UzWUNkSmM2a0hmbGdQVVFwc3VjSXlyMVg2TUlQZlF2bVR0dDZoajV1MWVtYlFnRzJGUHlZQjRMeHlIaXdDNHRMRkl1bEZlY3VTeDdXRTZRbUdRRHlNclFrdk9BV3hmXzA4QlF0WTQtWTdGcE1tbVItMjAwRmd6OVpPQ01rcExYSkp5ZEJlOHgtcHR4cWNSVDZjN3BTcUV5c2J5ajBUekduN0lFMDBWZGhXU0lVb1lXd0QtNGZic2hiVzkxNjBVSXZfZXh5Yi1rdkhmMkhpVnhYLTVZZzFlenBZMEthcUlF0gH8AUFVX3lxTE9xelBrZTE0clNzLXBNdUZZNWZiemRNR2I5aVcyd2VwY3I2bnU5UTdLU3pwRHRvelRvcDNTU0pUVDNWUG1jTm03WnRvelFHSUpJb0RpeVV0VkF1UnpzaTR4RzFsTTZFQ2JrUmFvUl90ZG5hNjRFX2RlX1pIM0liQWUyUHlqMnpzX2JOblFmMWZhaDE0ZFhBcF95bFlVX2Z1V2J5YTdzSnVFNnEyN3MwQmdjQVVZanpBb0t2QktxVWxVSEZUdXJkeDFDbFhLY1ZSY2pRVWZRV005VUQ5QU9US3hfZ3RYc3pVZExxTlFyc1RNZUNnck5OVDlXWUNRYw?oc=5"
     }
    ],
    "pending": true,
    "_scan": "2026-12-24",
    "titleZh": "埃隆·马斯克的Neuralink盲视脑植入物正等待首次在人体上使用，它能帮助盲人重见光明吗？-《教育时报》",
-   "summaryZh": "埃隆·马斯克的Neuralink公司开发的Blindsight脑植入物正等待首次在人体上使用，它能帮助盲人重见光明吗？《教育时报》"
+   "summaryZh": "埃隆·马斯克的Neuralink盲视脑植入物正等待首次在人体上使用，它能帮助盲人重见光明吗？《教育时报》"
   },
   {
    "date": "2026-12-24",
@@ -505,7 +609,7 @@
    "pending": true,
    "_scan": "2026-12-24",
    "titleZh": "2026年皮特-霍普金斯综合征市场：随着产品线势头的增强，首款基因疗法进入临床 | Thelansis - openPR",
-   "summaryZh": "2026年皮特-霍普金斯综合征市场：随着产品管线势头的增强，首款基因疗法进入临床 | Thelansis openPR.com"
+   "summaryZh": "2026年Pitt-Hopkins综合征市场：随着研发管线势头的增强，首款基因疗法进入临床阶段 | Thelansis openPR.com"
   },
   {
    "date": "2026-12-24",
@@ -524,121 +628,14 @@
    "sources": [
     {
      "title": "rss / Can Meta's Smart Glasses Secretly Record",
-     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOWFlDTGlBQUNmRkVtTnk1TTJyQUdSb19NS3JuMUZVUXpNR0FfSUJnMk1WczZ3U3ctQ054bG55ODNuY3BRbkVPYnNEZXdIcHBKZEJUbG9odEJLM01ZeXUybWNXNFhuVWVUSkphZ0poQzNCcHV0WUVLXzNEY3QxeWZkS3JfMjRqWWk0SlNsVlZGelU3R29MWjFUUFdTQTBEYWY2eDlYOTA5enV6VzZ4WEVnNmJvOA?oc=5"
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOWFlDTGlBQUNmRkVtTnk1TTJyQUdSb19NS3JuMUZVUXpNR0FfSUJnMk1WczZ3U3ctQ054bG55ODNuY3BRbkVPYnNEZXdIcHBKZEJUbG9odEJLM01ZeXUybWNXNFhuVWVUSkphZ0poQzNCcHV0WUVLXzNEY3QxeWZkS3JfMjRqWWk0SlNsVlZGelU3R29MWjFUUFdTQTBEYWY2eDlYOTA5enV6VzZ4WEVnNmJvONIBuwFBVV95cUxQd0JON1dHbDVndEJMX28wSXN3OHJ1SENEMDlhMjB3ckViYXVGbHBiYW1BMmsyRF9KZk5lRGlmVERMOS02X2JMY0tDMlBRUkZkMW1Wa0tCNWt3ekFyaXoyTmFCNW93SndVc1N6bkFKZnB6MFpuZFNBM0VWSFRwYmdHWjFwal9iWjRMRkNEX19DWTdDOHRwOGR2NVdSb1E3ODZnODhheDhxbi1qdkhRTXRWQnM4VFBKYzlQZ1Vz?oc=5"
     }
    ],
    "pending": true,
    "_scan": "2026-12-24",
    "titleZh": "Meta的智能眼镜是否可以秘密录制您？荷兰法院将就禁令作出裁决 - NDTV",
-   "summaryZh": "Meta的智能眼镜是否会秘密录制您的影像？荷兰法院将就禁令作出裁决 NDTV"
-  },
-  {
-   "date": "2026-12-24",
-   "title": "Meta Smart Glasses Face Possible Dutch Ban Over Secret Recording Concerns - The 420.in",
-   "summary": "Meta Smart Glasses Face Possible Dutch Ban Over Secret Recording Concerns The 420.in",
-   "treeIds": [
-    "network"
-   ],
-   "tree": "network",
-   "nodeIds": [],
-   "companyIds": [],
-   "importance": 2,
-   "tags": [
-    "sniff"
-   ],
-   "sources": [
-    {
-     "title": "rss / Meta Smart Glasses Face Possible Dutch B",
-     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFA3NEczVTl5R3N2LVdlQTRqUWFGNFJjOW1hMU1rcndvVFJ2OXlqai0tc3NPTGpyV2IyMkFqelhrVk9qbFlwZFVpVFBmX1VVcEZBVS1GNGkxOGxHYnZjZnhqTnpYWkhBV2xxVFpUTTh3?oc=5"
-    }
-   ],
-   "pending": true,
-   "_scan": "2026-12-24",
-   "titleZh": "Meta智能眼镜可能因秘密录音问题在荷兰被禁 - The 420.in",
-   "summaryZh": "出于秘密录音方面的担忧，Meta智能眼镜可能在荷兰被禁The 420.in"
-  },
-  {
-   "date": "2026-12-23",
-   "title": "US Congress approves new AI chip restrictions for China amid controversy over the Nvidia case - El Constitucional",
-   "summary": "US Congress approves new AI chip restrictions for China amid controversy over the Nvidia case El Constitucional",
-   "treeIds": [
-    "ai"
-   ],
-   "tree": "ai",
-   "nodeIds": [],
-   "companyIds": [
-    "co-nvidia"
-   ],
-   "importance": 2,
-   "tags": [
-    "sniff"
-   ],
-   "sources": [
-    {
-     "title": "rss / US Congress approves new AI chip restric",
-     "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPd3RFeU8yNlZObG8tcnQtUnFHOHFNWENFNjdBaFl4MTNrU0ZNSlpLeVFmdFg4YmQtWjlxY3BabUs0cHdkeVRPZlZ1RFMtT0FuelJvNVBSRnZMWFVzdlVJdUdzS01kaXpOVHRvWm9kZXZ5c1pTYUlaMEp5T0owd1hkT0M4MDR6a2V2a011YzZ2eXJBYU9lM2RTUHlUZ1RjRk1BMnVUUm0tRDhXMjhGeG5UUzRIaVdSRVd6R1YxLXVTc0g2ekxVM1dFWTNhQW9UWnlQaklmU0hVcVJ4azJrUVZob3U5dFI0RVRUNWc?oc=5"
-    }
-   ],
-   "pending": true,
-   "_scan": "2026-12-24",
-   "titleZh": "在美国国会批准对中国实施新的AI芯片限制之际，Nvidia一案引发争议 - El Constitucional",
-   "summaryZh": "在美国国会批准对中国实施新的人工智能芯片限制之际，围绕英伟达一案的争议仍在继续 El Constitucional"
-  },
-  {
-   "date": "2026-12-23",
-   "title": "Forget Nvidia: Welltower, the Stock That Rents to Grandma, Just Closed at Another Record - 24/7 Wall St.",
-   "summary": "Forget Nvidia: Welltower, the Stock That Rents to Grandma, Just Closed at Another Record 24/7 Wall St.",
-   "treeIds": [
-    "ai",
-    "network"
-   ],
-   "tree": "ai",
-   "nodeIds": [],
-   "companyIds": [
-    "co-nvidia"
-   ],
-   "importance": 2,
-   "tags": [
-    "sniff"
-   ],
-   "sources": [
-    {
-     "title": "rss / Forget Nvidia: Welltower, the Stock That",
-     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNcHE1U1VieFAtSVpkLUtJXzM4eHE0b00zZ2lZeFVLOU5YQkdDMmlsVzhyeWJxWVZ2SzItVlFvSWFLLVd1UUpWdWR4Z19jYkhUYkNpQ3ZZVXpqdURRV1NfQm5PWWx0OGpJVTFYaWxZRm9LRXpRaDNybkpMSnI1NllMdXVra0cyTG1xaDB6THJ4NnBvNEhMeU83MUdkU0RvZGdUSklPTk9haHh2U1RXNkppWTBmYVBuVnR3YlVJdy14aUFjZ0k0cWsxVA?oc=5"
-    }
-   ],
-   "pending": true,
-   "_scan": "2026-12-24",
-   "titleZh": "别再盯着英伟达了：向老太太出租房产的Welltower刚刚创下又一个收盘纪录——24/7 Wall St.",
-   "summaryZh": "别再盯着英伟达了：向奶奶们出租房产的Welltower刚刚创下又一个收盘纪录 24/7 Wall St."
-  },
-  {
-   "date": "2026-12-23",
-   "title": "Samsung, Broadcom Validate 12-High HBM AI Chip Packaging; Square-Panel Tech Faces First Real Test at Cheonan C5 - BigGo",
-   "summary": "Samsung, Broadcom Validate 12-High HBM AI Chip Packaging; Square-Panel Tech Faces First Real Test at Cheonan C5 BigGo Finance",
-   "treeIds": [
-    "ai"
-   ],
-   "tree": "ai",
-   "nodeIds": [],
-   "companyIds": [
-    "co-broadcom"
-   ],
-   "importance": 2,
-   "tags": [
-    "sniff"
-   ],
-   "sources": [
-    {
-     "title": "rss / Samsung, Broadcom Validate 12-High HBM A",
-     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBKMFBxQTBSNmI3aWJpMW51aHJUTkhFYWNYY1ZPSlN5MmRQZWFvZnJ2Q2pQa2RSeGlxTUZzRGxyS2dTYTdKLWRXZDMxU0lPcGF1YlNYRFNDdlZlWXFzSE1UbHpSQ0w3NUpvbTlvSWtqdXZoMGs4U3c?oc=5"
-    }
-   ],
-   "pending": true,
-   "_scan": "2026-12-24",
-   "titleZh": "三星、博通验证 12-High HBM AI 芯片封装；方形面板技术在天安 C5 面临首次真正考验 - BigGo",
-   "summaryZh": "三星、博通验证12层堆叠HBM AI芯片封装；方形面板技术在天安C5 BigGo Finance首次接受实际测试"
+   "summaryZh": "Meta的智能眼镜是否能秘密录制您？荷兰法院将就禁令作出裁决 NDTV"
   }
  ],
- "scanned": 1654
+ "scanned": 1634
 }
