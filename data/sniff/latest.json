@@ -1,9 +1,115 @@
 {
- "date": "2026-12-24",
- "generatedAt": "2026-12-24T08:48:00+00:00",
+ "date": "2026-12-25",
+ "generatedAt": "2026-12-25T03:17:11+00:00",
  "note": "每日嗅探候选：待人工确认后并入 data/events.json。确认方式：python tools/confirm_sniff.py <编号>（页面列表 #编号；可多个编号或 --all），再 python tools/build.py 并提交推送；静态站不会写回数据。只有「重大方向革新 / 重要公司进入 / 新重要方向」才应写入科技树。",
- "count": 24,
+ "count": 30,
  "candidates": [
+  {
+   "date": "2026-12-25",
+   "title": "Starship’s First Florida Launch Penciled In for January 27 - Tesla North",
+   "summary": "Starship’s First Florida Launch Penciled In for January 27 Tesla North",
+   "treeIds": [
+    "space"
+   ],
+   "tree": "space",
+   "nodeIds": [],
+   "companyIds": [
+    "co-tesla"
+   ],
+   "importance": 3,
+   "tags": [
+    "sniff"
+   ],
+   "sources": [
+    {
+     "title": "rss / Starship’s First Florida Launch Penciled",
+     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNNUVuVkdWRVEycWVDSGswb1I3MWJrS1NpNnNDbGlmRWVFSzNSYUpXaERUQUd4TDdPdGh1TUZJSGlieGJMTmtyeW1sVExKVmlySGJLcEhkeXRmRkJLOTZ5T0htanU5NHU5N1psckZVYjkzb1VKb3lEUTdtVE45Zk5iNjFNM0NqUjB5MGc?oc=5"
+    }
+   ],
+   "pending": true,
+   "_scan": "2026-12-25",
+   "titleZh": "Starship 将于 1 月 27 日在佛罗里达州首次发射 - Tesla North",
+   "summaryZh": "Starship 将于 1 月 27 日在佛罗里达州首次发射 Tesla North"
+  },
+  {
+   "date": "2026-12-24",
+   "title": "Key facts: SATL sets Q3 revenue record; launches Merlin.01, signs satellite deal; appoints CFO - TradingView",
+   "summary": "Key facts: SATL sets Q3 revenue record; launches Merlin.01, signs satellite deal; appoints CFO TradingView",
+   "treeIds": [
+    "space"
+   ],
+   "tree": "space",
+   "nodeIds": [],
+   "companyIds": [],
+   "importance": 3,
+   "tags": [
+    "sniff"
+   ],
+   "sources": [
+    {
+     "title": "rss / Key facts: SATL sets Q3 revenue record; ",
+     "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQQXlCS1NlZTF4anBrSVZaT3VWamN2alBVUnFabVo1RUJzYk9wNXJnb2NEU19MN2xtV2ZpWkVUZkludm1heUxScWt3R3FrVGZveVkzNzIwOTl4QTJFVmd1bHhGSXNPOGdFc3BjQkZXUFZuQ2JhTGFJX21Ma0hKSnZBZDQxTHI2M1I2WkZkT2RWR1RxeURlV21aTEZ3SVhmX1lZWGFKWlJIbUhQamlNOGduRmUwdWNfNlpxMXJzUGo0R3QtWGxEREI2aDZTN3NzeDhWa0s0M1lxRFNnM0NmUlRIM1ZBdnNfSEE?oc=5"
+    }
+   ],
+   "pending": true,
+   "_scan": "2026-12-25",
+   "titleZh": "关键事实：SATL 创下第三季度营收纪录；发射 Merlin.01，签署卫星协议；任命首席财务官 - TradingView",
+   "summaryZh": "关键事实：SATL 创下第三季度营收纪录；发射 Merlin.01，签署卫星协议； TradingView 任命首席财务官"
+  },
+  {
+   "date": "2026-12-24",
+   "title": "PopDEX Launches Joint Post-Quantum Security Initiative and Unveils 2027 Roadmap for On-Chain Trading Infrastructure - Be",
+   "summary": "PopDEX Launches Joint Post-Quantum Security Initiative and Unveils 2027 Roadmap for On-Chain Trading Infrastructure BeInCrypto",
+   "treeIds": [
+    "space",
+    "quantum"
+   ],
+   "tree": "space",
+   "nodeIds": [],
+   "companyIds": [],
+   "importance": 3,
+   "tags": [
+    "sniff"
+   ],
+   "sources": [
+    {
+     "title": "rss / PopDEX Launches Joint Post-Quantum Secur",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE16NU1TVVlDc1RGU1JFTTJhbXVYb0N2dlBQNEJJb1BHNmZVLTF4enJZaHFxbXU0dEl4TktvU2h5YzNDdG9tUVRHNHZjSkVncEtobmRYTHRSWUxmYWlxTV8tWHdwemtrSDhRZjB3Tw?oc=5"
+    }
+   ],
+   "pending": true,
+   "_scan": "2026-12-25",
+   "titleZh": "PopDEX 启动联合后量子安全计划并公布 2027 年链上交易基础设施路线图 - Be",
+   "summaryZh": "PopDEX 启动联合后量子安全计划并公布 2027 年链上交易基础设施 BeInCrypto 路线图"
+  },
+  {
+   "date": "2026-12-23",
+   "title": "Oklo's First Aurora Reactor Targets 2028. Here Are the Regulatory Milestones That Decide Whether It Gets There. - The Mo",
+   "summary": "Oklo's First Aurora Reactor Targets 2028. Here Are the Regulatory Milestones That Decide Whether It Gets There. The Motley Fool",
+   "treeIds": [
+    "energy"
+   ],
+   "tree": "energy",
+   "nodeIds": [],
+   "companyIds": [
+    "co-oklo",
+    "co-estone"
+   ],
+   "importance": 3,
+   "tags": [
+    "sniff"
+   ],
+   "sources": [
+    {
+     "title": "rss / Oklo's First Aurora Reactor Targets 2028",
+     "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNRjRhd01vTU5EU0pJanFHRm5PZU9DTkhVRnRnakdOaHRhRTZtZ01JdXg2b1M0UjhkaGdTa2hiaEY0dkZ1TjdqdHU0RVNXYmlkOGNTVGd6dzd2QXN2RkpkTEI0Wk1xVllld2xuRjc5cWFHMGJTM0czOUpWajNneDdPMURzV2E5VG9IazNSRU5lUERTel8xRndVTHF3MzFBSDNvZ3BwVHlKeUhnRjE2R0I3bEh4NzFtdjREUnYwN1NocktTbEppV0QwbzU0MUxMd3ZseUlLZzFfY0k1TWNUSmpfSmhYRDNfVmhyam1Kbw?oc=5"
+    }
+   ],
+   "pending": true,
+   "_scan": "2026-12-25",
+   "titleZh": "Oklo 的第一个 Aurora 反应堆的目标是 2028 年。以下是决定它能否实现这一目标的监管里程碑。 - 莫",
+   "summaryZh": "Oklo 的第一个 Aurora 反应堆的目标是 2028 年。以下是决定它能否实现这一目标的监管里程碑。杂七杂八的傻瓜"
+  },
   {
    "date": "2026-12-23",
    "title": "SpaceX Achieves Historic, Double-Catch Milestone in Starship Launch - Defense Daily",
@@ -28,9 +134,505 @@
     }
    ],
    "pending": true,
-   "_scan": "2026-12-24",
-   "titleZh": "SpaceX在星舰发射中实现历史性双重回收里程碑——《防务日报》",
-   "summaryZh": "SpaceX在星际飞船发射中实现历史性双重回收里程碑《防务日报》"
+   "_scan": "2026-12-25",
+   "titleZh": "SpaceX 在星舰发射中实现了历史性的双捕获里程碑 - 《防务日报》",
+   "summaryZh": "SpaceX 在《星舰发射防御日报》中实现了历史性的双重里程碑"
+  },
+  {
+   "date": "2026-12-23",
+   "title": "SpaceX has achieved a historic \"double catch\" during Starship Flight 16 and brought both the Super Heavy booster and Sta",
+   "summary": "SpaceX has achieved a historic \"double catch\" during Starship Flight 16 and brought both the Super Heavy booster and Starship upper stage back to its launch tower at Starbase, Texas, marking the first full recovery of an orbital launch syst",
+   "treeIds": [
+    "space"
+   ],
+   "tree": "space",
+   "nodeIds": [],
+   "companyIds": [
+    "co-spacex"
+   ],
+   "importance": 3,
+   "tags": [
+    "sniff"
+   ],
+   "sources": [
+    {
+     "title": "rss / SpaceX has achieved a historic \"double c",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1LUHJyTzRDLTM2U0FESVJYQnBMaEtOVkdHT1p5c2Fxd3Y1UHIwVG55ZEJWTjhTT0lJX0RVRm5zQnoyck13YkJ4QnlrVF91c3drMGZ5Y0tn?oc=5"
+    }
+   ],
+   "pending": true,
+   "_scan": "2026-12-25",
+   "titleZh": "SpaceX 在 Starship Flight 16 中实现了历史性的“双抓”，带来了超重型助推器和 Sta",
+   "summaryZh": "SpaceX 在 Starship Flight 16 中实现了历史性的“双抓”，带来了超重型助推器和 Sta"
+  },
+  {
+   "date": "2026-12-23",
+   "title": "Best of 2026: SpaceX Catches Starship With Giant Launchpad Arms In Dramatic First - The Daily Wire",
+   "summary": "Best of 2026: SpaceX Catches Starship With Giant Launchpad Arms In Dramatic First The Daily Wire",
+   "treeIds": [
+    "space"
+   ],
+   "tree": "space",
+   "nodeIds": [],
+   "companyIds": [
+    "co-spacex"
+   ],
+   "importance": 3,
+   "tags": [
+    "sniff"
+   ],
+   "sources": [
+    {
+     "title": "rss / Best of 2026: SpaceX Catches Starship Wi",
+     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNbWxFdWJEcXdMX1F5UGhnVklOTWlrVl9ORUpnaTFCVmthRmYtM19lREZQaHA5b1hZZ3VEZk1xMDJjUHM0VHJtZ3hpZDBnWnFXbzBNQm9zUFFCanJmYkRZZFdBbGVTTUtXSG5Db2Rwck56bUs1NmIxVGtvVTBwU210S2Q0MUZoOTB2eDlTN2pRdHJnU1FubEdNaXBPVHRjc0Y4al9YNk5VYzFMbGxRTERJWA?oc=5"
+    }
+   ],
+   "pending": true,
+   "_scan": "2026-12-25",
+   "titleZh": "2026 年最佳业绩：SpaceX 戏剧性地首次用巨型发射台臂捕获星际飞船 - 每日电讯报",
+   "summaryZh": "2026 年最佳业绩：SpaceX 戏剧性地首次用巨型发射台臂捕获星际飞船 - 每日电讯报"
+  },
+  {
+   "date": "2026-12-25",
+   "title": "Globe at a glance: From Trump’s AI chip bill to deadly Congo floods - Firstpost",
+   "summary": "Globe at a glance: From Trump’s AI chip bill to deadly Congo floods Firstpost",
+   "treeIds": [
+    "ai"
+   ],
+   "tree": "ai",
+   "nodeIds": [],
+   "companyIds": [],
+   "importance": 2,
+   "tags": [
+    "sniff"
+   ],
+   "sources": [
+    {
+     "title": "rss / Globe at a glance: From Trump’s AI chip ",
+     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOanZCSkZrY2dXSjFfdTlaaElObjVhLUFONDNVeXBtNEVJaEJUeTQ3cncwLWphakZXMUdMRm5FRVBJRFpZMU5scmVFZkU4N1R1Tmp5NzF5T2V4R01CLXhuanI2NF9GLUg1cGV0Y1NFSlZKWm15RDBxR0VmQ19rTHZzcHd2OU9OMXgxUUFGUXRCNURqbXdud0RFajVVeFpqYjhmRVExakp5SlZHVmFPLU90cNIBtgFBVV95cUxQNVhiMnZTNmZfekxPQVRzWW1UbVVtbU4tRjM1dGF1TnFTbV9Cb251RGhNQUF1clRvVkd1MW0wTzB0NnJJMUN3T18tTEZjTWdTNUt0SXVWdF9fVEI5Zi1rLWpxOVVtTGwtYzFzSFJVQkgtVjB6UnVHblo4UjVXM3RuYkxGM2NHU09OdXdLbExBMUtBV2plQVlCU1JGODFZYW5PQ29JNGRwVFhFaFNQZWlxUjhheFZtUQ?oc=5"
+    }
+   ],
+   "pending": true,
+   "_scan": "2026-12-25",
+   "titleZh": "全球概览：从特朗普的人工智能芯片法案到致命的刚果洪水 - Firstpost",
+   "summaryZh": "全球概览：从特朗普的人工智能芯片法案到致命的刚果洪水"
+  },
+  {
+   "date": "2026-12-25",
+   "title": "NeuroXess Reports 10,000-Hour Motor BCI Milestone as Paralyzed Patient Walks With Exoskeleton - Pandaily",
+   "summary": "NeuroXess Reports 10,000-Hour Motor BCI Milestone as Paralyzed Patient Walks With Exoskeleton Pandaily",
+   "treeIds": [
+    "bci"
+   ],
+   "tree": "bci",
+   "nodeIds": [],
+   "companyIds": [
+    "co-neuroxess",
+    "co-estone"
+   ],
+   "importance": 2,
+   "tags": [
+    "sniff"
+   ],
+   "sources": [
+    {
+     "title": "rss / NeuroXess Reports 10,000-Hour Motor BCI ",
+     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQQ0cyNlF1YVltX0tjMW9pZHNqTFBoZEJWYnpPMl92LW1SSGZmSGNfNGc5TGhFa1hDRTVkSFNjZ0h3aDlmQXVvQ3AwcFAxTzBva2hqQ2xnaHNuejlsNWw4M3dvMFIwRkVlXzd5aWZrVXJ5cGJIdVd1NDI1NE1ZcmVLNGlEaXVHa1B1SXF4OHJ1MXQ1Z0Rt?oc=5"
+    }
+   ],
+   "pending": true,
+   "_scan": "2026-12-25",
+   "titleZh": "NeuroXess 报告瘫痪患者使用外骨骼行走达到 10,000 小时运动 BCI 里程碑 - Pandaily",
+   "summaryZh": "NeuroXess 报告瘫痪患者使用外骨骼行走达到 10,000 小时运动 BCI 里程碑 Pandaily"
+  },
+  {
+   "date": "2026-12-25",
+   "title": "Esavvo Defy smart sunglasses unveiled with on-board music, 32-person intercom, real-time translation, and bone-conductin",
+   "summary": "Esavvo Defy smart sunglasses unveiled with on-board music, 32-person intercom, real-time translation, and bone-conducting mic Notebookcheck",
+   "treeIds": [
+    "network"
+   ],
+   "tree": "network",
+   "nodeIds": [],
+   "companyIds": [],
+   "importance": 2,
+   "tags": [
+    "sniff"
+   ],
+   "sources": [
+    {
+     "title": "rss / Esavvo Defy smart sunglasses unveiled wi",
+     "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQSzZWcUY1STBsY05UNlAtNmhyTllURHlTS2xkQWt6Sl9wTHRLVVpHRlp1U3hCcWIyOTBuemNOUVQ1UnAwNW8xbXRPVHVvaXQ2OGNXRlBNVGFyNjNkWGxpT1VuMVZKWWRHVEs3RW1ZUDB6V2t3Z3JwYVVzUGNoMEl5ZUVXRmN0aUJJY3ktbUktMFZVUmJFSnJYUm9WTDdKOFh1bnBxQ0FEem1HcHFjMEdHZ251X0pXZ2ZUMjQ2Z00zSktoNnJsQ1d6dlRZeVowYWRUZjhTTTU2a3BxOENJNWd4ZUpCN3pUaEhHRC1FX1NwY19FaXhSWkhKNDFoTQ?oc=5"
+    }
+   ],
+   "pending": true,
+   "_scan": "2026-12-25",
+   "titleZh": "Esavvo Defy智能太阳镜亮相，具有车载音乐、32人对讲、实时翻译和骨传导功能",
+   "summaryZh": "Esavvo Defy智能太阳镜亮相，具有车载音乐、32人对讲、实时翻译和骨传导功能"
+  },
+  {
+   "date": "2026-12-24",
+   "title": "Trump says he will approve crackdown on Chinese access to advanced AI chips - The Guardian",
+   "summary": "Trump says he will approve crackdown on Chinese access to advanced AI chips The Guardian",
+   "treeIds": [
+    "ai"
+   ],
+   "tree": "ai",
+   "nodeIds": [],
+   "companyIds": [],
+   "importance": 2,
+   "tags": [
+    "sniff"
+   ],
+   "sources": [
+    {
+     "title": "rss / Trump says he will approve crackdown on ",
+     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPeUh4QXlUWWpwNkFrLXdpUWI5aE50TzFqRDMzbkFmNDNuT0ZYR280Y2NqNWJWalJSOUd2ZldJT1RxakVRNlNyYk9FZjJVUkE4R0ZDMERKLUhVOG5HMGtzcUNWT3RicFJ6cllwTVlHc3BzemJUT1FKdFNSaWhiNEtpUDgxclpmY2dhdFF2WVZfMTliZw?oc=5"
+    }
+   ],
+   "pending": true,
+   "_scan": "2026-12-25",
+   "titleZh": "特朗普表示他将批准打击中国获取先进人工智能芯片 - 英国卫报",
+   "summaryZh": "特朗普表示他将批准打击中国获取先进人工智能芯片的行为"
+  },
+  {
+   "date": "2026-12-24",
+   "title": "Hygon unveils 288GB AI chip in bid to challenge US dominance - dukagjini.com",
+   "summary": "Hygon unveils 288GB AI chip in bid to challenge US dominance dukagjini.com",
+   "treeIds": [
+    "ai"
+   ],
+   "tree": "ai",
+   "nodeIds": [],
+   "companyIds": [],
+   "importance": 2,
+   "tags": [
+    "sniff"
+   ],
+   "sources": [
+    {
+     "title": "rss / Hygon unveils 288GB AI chip in bid to ch",
+     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPVFN4T3J6Mm1jXy1Pb1Nyb3h1YkJrLVNLYlJaTXI0LTJ6ck81M2FmbGQ0VDVXSVlLSGtfdHFGLTY2X191QzRTN1lTLWRtQlR0Nm5zU1lkOWVUZlkyQ1lvdS1tVko3eFVOQ1Qzc1NmS1lraGx3TjVrcU03VkF3N25TY3hMalllVEEzem1lYzBKdw?oc=5"
+    }
+   ],
+   "pending": true,
+   "_scan": "2026-12-25",
+   "titleZh": "海光推出 288GB AI 芯片，挑战美国主导地位 - dukagjini.com",
+   "summaryZh": "海光推出 288GB AI 芯片，挑战美国主导地位 dukagjini.com"
+  },
+  {
+   "date": "2026-12-24",
+   "title": "'I'm going to sign it': Trump backs bill tightening AI chip exports to China despite trade concerns - Firstpost",
+   "summary": "'I'm going to sign it': Trump backs bill tightening AI chip exports to China despite trade concerns Firstpost",
+   "treeIds": [
+    "ai"
+   ],
+   "tree": "ai",
+   "nodeIds": [],
+   "companyIds": [],
+   "importance": 2,
+   "tags": [
+    "sniff"
+   ],
+   "sources": [
+    {
+     "title": "rss / 'I'm going to sign it': Trump backs bill",
+     "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOeDZCRG0tTnE4M2pjVVRvX0tqZTJZMzJZN0R4SnA3MUtmRTJlblFMMXFremFfV3l1ZjJRM1lGUHdrOXJhdXlXVTVxODI4M3htWWlKZndPTEJRRzhEd2RiV25EWVV4OEM1NXlqY3lDTXlKa2hOQjNta2s5ZE96Z2NwM3RNV1hneHN0eFhoeGlMbVJKQ2tVSENDUXhwUHBWWFh2bWY3TDMyOHE1RndxYTlFOUtoT2ZVcUN6SEVRa3NvT3N0S3E0NmMzajR6QjZNVy1QZnR6dDMyVdIB3AFBVV95cUxQSjY1U0pTeVJpN19HRk9wN01rWmwxYVE5cnhMc2pGVlJORVN6d1VxRl9MbFdnYjRldFJYNWxiZ0hONUVhWEl2c0hmZFFlcEJkRnZ3REl0cTdsbm1fZzJtQTZoazlEa2JxZFNLaU5ieHJQeElDN1JaNkFfZS1wVW5FSE95VkZCSHc3d19QT01IR3pobDE1WHZwNTFkQ1ptNnhfNU4xX21IV0FwTjBneG5NcjBDNVozOHpZbGM4bHlCdlZ6NkFHeWVVWEFCXzE1bExpTzdNVXpLdkwxWFI2?oc=5"
+    }
+   ],
+   "pending": true,
+   "_scan": "2026-12-25",
+   "titleZh": "“我要签署”：尽管存在贸易担忧，特朗普仍支持收紧对华人工智能芯片出口的法案 - Firstpost",
+   "summaryZh": "“我要签署”：尽管存在贸易担忧，特朗普仍支持收紧对华人工智能芯片出口的法案"
+  },
+  {
+   "date": "2026-12-24",
+   "title": "Nvidia's 2026: A roller coaster of record highs and damaging lows - Yahoo Finance",
+   "summary": "Nvidia's 2026: A roller coaster of record highs and damaging lows Yahoo Finance",
+   "treeIds": [
+    "ai"
+   ],
+   "tree": "ai",
+   "nodeIds": [],
+   "companyIds": [
+    "co-nvidia"
+   ],
+   "importance": 2,
+   "tags": [
+    "sniff"
+   ],
+   "sources": [
+    {
+     "title": "rss / Nvidia's 2026: A roller coaster of recor",
+     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOTm5XYXVKTHF5T2FLM1RmczBqUHJhMlZQWnVTbHlvSEJSbkIyZGZXZzZzazAtaDNfQXdFUzJQNUc0aVh2WGQ2MldqRlJubU84UXByVE9jYks4SDJNWXdGT2YweDA5cFE2LUJRUktBTjl5Ui04djRZZXk3cEtJdXJSaVVVTWY5YjdleVRRai1ma1ZrN1o0bjNXSGg2SjlHRkdTSThVWkZfS042bmN4b0NYNlg3RlQyRHpXaWxLWS1sc1k?oc=5"
+    }
+   ],
+   "pending": true,
+   "_scan": "2026-12-25",
+   "titleZh": "Nvidia 的 2026 年：历史高点和破坏性低点的过山车 - 雅虎财经",
+   "summaryZh": "Nvidia 的 2026 年：历史高点和破坏性低点的过山车 雅虎财经"
+  },
+  {
+   "date": "2026-12-24",
+   "title": "The night sky will change dramatically if SpaceX launches 1 million AI data centers - NPR",
+   "summary": "The night sky will change dramatically if SpaceX launches 1 million AI data centers NPR",
+   "treeIds": [
+    "ai",
+    "space"
+   ],
+   "tree": "ai",
+   "nodeIds": [],
+   "companyIds": [
+    "co-spacex"
+   ],
+   "importance": 2,
+   "tags": [
+    "sniff"
+   ],
+   "sources": [
+    {
+     "title": "rss / The night sky will change dramatically i",
+     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQS2xEamE2Q0V4cjd1N3l0TDJXMHZhN2dJd2ZYcV9lVlN1d291OHJZQkpVdENoWFExSWkzeWhRQUEzSWJXU0RGOERxVmM2cXlUSEhkMWxoZHlmeEtvUS13N3lFRkprYXVMMG1QTVk0VjQwYUNXWkdHSy1BaTJWclBEbHY5M0s1RHM?oc=5"
+    }
+   ],
+   "pending": true,
+   "_scan": "2026-12-25",
+   "titleZh": "如果 SpaceX 推出 100 万个人工智能数据中心，夜空将发生巨大变化 - NPR",
+   "summaryZh": "如果 SpaceX 推出 100 万个 AI 数据中心，夜空将发生巨大变化 NPR"
+  },
+  {
+   "date": "2026-12-24",
+   "title": "STMicroelectronics Unveils AI Data Center Optical Engine Platform - THE ELEC, Korea Electronics Industry Media",
+   "summary": "STMicroelectronics Unveils AI Data Center Optical Engine Platform THE ELEC, Korea Electronics Industry Media",
+   "treeIds": [
+    "ai"
+   ],
+   "tree": "ai",
+   "nodeIds": [],
+   "companyIds": [
+    "co-stmicro"
+   ],
+   "importance": 2,
+   "tags": [
+    "sniff"
+   ],
+   "sources": [
+    {
+     "title": "rss / STMicroelectronics Unveils AI Data Cente",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5jYjlxRkFfWlF2dHNDZmEyME9LRWxjQjVrNTJxQnBjVEd0dkllQUJRZkdCQnU3NkN0MWk4SU93VzhLX2NBUWxhQ3RLNmpKX0hzLS1NYXR5aUd6UEJIeFpzZ21wb2syLTQ?oc=5"
+    }
+   ],
+   "pending": true,
+   "_scan": "2026-12-25",
+   "titleZh": "意法半导体推出人工智能数据中心光引擎平台 - THE ELEC, 韩国电子产业媒体",
+   "summaryZh": "意法半导体推出人工智能数据中心光引擎平台 THE ELEC, 韩国电子产业媒体"
+  },
+  {
+   "date": "2026-12-24",
+   "title": "Natural gas power plants add up for Central Ohio data centers, bypassing the grid - Columbus Business First - The Busine",
+   "summary": "Natural gas power plants add up for Central Ohio data centers, bypassing the grid - Columbus Business First The Business Journals",
+   "treeIds": [
+    "ai",
+    "energy"
+   ],
+   "tree": "ai",
+   "nodeIds": [],
+   "companyIds": [],
+   "importance": 2,
+   "tags": [
+    "sniff"
+   ],
+   "sources": [
+    {
+     "title": "rss / Natural gas power plants add up for Cent",
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQTXo0bWNubkUzWURmMndQaGdVNXBIUnQ2UThzZ1JGNlVLQWFMcVd4Qm5Da011YmlXbWNvSjQ0bHNqZTJfdmN1S29xREhub3lQcVpadGthSVpZUXRiblBTSndURTNWcVVJX3ZYSEFFaklVUW5LbXpOcEp3TVNPR2J2M01XMHM0QUtIaGZEYkw2RnhoSVJjaF9ic2tmbEJRc3J5Z1lydVVmOA?oc=5"
+    }
+   ],
+   "pending": true,
+   "_scan": "2026-12-25",
+   "titleZh": "天然气发电厂绕过电网，为俄亥俄州中部数据中心加起来 - 哥伦布商业第一 - The Business",
+   "summaryZh": "天然气发电厂绕过电网，为俄亥俄州中部数据中心加起来 - 哥伦布商业第一 商业期刊"
+  },
+  {
+   "date": "2026-12-24",
+   "title": "Data Center Power Cuts to Spare Homes Unapproved as PJM Grid Auction Falls 16 GW Short - Tech Times",
+   "summary": "Data Center Power Cuts to Spare Homes Unapproved as PJM Grid Auction Falls 16 GW Short Tech Times",
+   "treeIds": [
+    "ai",
+    "energy"
+   ],
+   "tree": "ai",
+   "nodeIds": [],
+   "companyIds": [],
+   "importance": 2,
+   "tags": [
+    "sniff"
+   ],
+   "sources": [
+    {
+     "title": "rss / Data Center Power Cuts to Spare Homes Un",
+     "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQRFRWZmdRLVd5NEo4LW9ZZmRFQ3hWMGdfLXNSSGE3WjNjWjFlLTl1c25KYlJIRkZteVlFVm8xNzk1TjJiQ3k1d2tFQVliUUJzZ25CdzBDUjU0UThLYUNJbHJhQnVZMnF1dWI0N3FldWpBU0xjbTB6eWhxWWpfVnNwTVJnQ0NkRzB1TWpFNUthY0pZNlNScnFpUmZBdXI2MVZEOTBGQ2NOWjNtekdBeEdXYi1FY1NqM25Kc3lxVXlRYmdWUlp5N3J3RGdHMzdZbUgx?oc=5"
+    }
+   ],
+   "pending": true,
+   "_scan": "2026-12-25",
+   "titleZh": "PJM 电网拍卖缺口 16 吉瓦，数据中心对备用房屋的断电未获批准 - Tech Times",
+   "summaryZh": "PJM 电网拍卖减少 16 GW，数据中心对备用房屋的断电未获批准"
+  },
+  {
+   "date": "2026-12-24",
+   "title": "New to Data Centers? Read These 30 Articles First - Global Data Center Hub",
+   "summary": "New to Data Centers? Read These 30 Articles First Global Data Center Hub",
+   "treeIds": [
+    "ai"
+   ],
+   "tree": "ai",
+   "nodeIds": [],
+   "companyIds": [],
+   "importance": 2,
+   "tags": [
+    "sniff"
+   ],
+   "sources": [
+    {
+     "title": "rss / New to Data Centers? Read These 30 Artic",
+     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9PVjlETFdnZjNJbGpBWDhfVk9pUTV2Wk9zNG5OT1hiVXdEbExCNUFwbHAta19KbnVZNEd6Q1BXYU54RFVneU9Lb3hVSXdTWTFKTTNtTDFMRTJZTWJ2bnZwdmVyYWN0c0txYldKWHFzZ1JPZlRwU2lkYlRnbw?oc=5"
+    }
+   ],
+   "pending": true,
+   "_scan": "2026-12-25",
+   "titleZh": "数据中心新手？首先阅读这 30 篇文章 - 全球数据中心中心",
+   "summaryZh": "数据中心新手？阅读这 30 篇文章 第一个全球数据中心中心"
+  },
+  {
+   "date": "2026-12-24",
+   "title": "NANO Nuclear Energy reports $563 million in liquidity and targets first reactor construction in 2027 - Energies Media",
+   "summary": "NANO Nuclear Energy reports $563 million in liquidity and targets first reactor construction in 2027 Energies Media",
+   "treeIds": [
+    "energy"
+   ],
+   "tree": "energy",
+   "nodeIds": [],
+   "companyIds": [],
+   "importance": 2,
+   "tags": [
+    "sniff"
+   ],
+   "sources": [
+    {
+     "title": "rss / NANO Nuclear Energy reports $563 million",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5WWEtkMTZOUk9ZRzRYN2FpZ3ZxeUlIMm1GbklKeXBQUjFYVURWQWhOaW5NY1ktVnpTdEF5dXFtOGJfYWhYcmg1T1pWV0hJSTFMSEZOcVA1Y2NHbVdEN3Y4UWFWTkdiTjR0ME1qOQ?oc=5"
+    }
+   ],
+   "pending": true,
+   "_scan": "2026-12-25",
+   "titleZh": "NANO Nuclear Energy 报告流动资金为 5.63 亿美元，目标是在 2027 年建造第一座反应堆 - Energies Media",
+   "summaryZh": "NANO Nuclear Energy 报告流动性达 5.63 亿美元，目标是在 2027 年建造首座反应堆 Energies Media"
+  },
+  {
+   "date": "2026-12-24",
+   "title": "Prototype Fast Breeder Reactor (PFBR) at Kalpakkam achieves first criticality: What it means for India’s nuclear energy",
+   "summary": "Prototype Fast Breeder Reactor (PFBR) at Kalpakkam achieves first criticality: What it means for India’s nuclear energy plans DD News",
+   "treeIds": [
+    "energy"
+   ],
+   "tree": "energy",
+   "nodeIds": [],
+   "companyIds": [],
+   "importance": 2,
+   "tags": [
+    "sniff"
+   ],
+   "sources": [
+    {
+     "title": "rss / Prototype Fast Breeder Reactor (PFBR) at",
+     "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNOXBIZzVZN3E3NjJmdjVYemhXTnUtMnlTR1psaDFHNWZBY25ZN1o1bDhFQnBjandzaFVOMWNLMGVuLTlCX2h0M2NwbFBvTVNzdHpkREthZnRaNjVUZE0xaFljV2dJVmtIZXhTT2ctZzFoVmNqVUJUa1lhVVlxclM1WjZGNlJzUWNzUE1Jd2JKZWFxUWZlMnkxR2ZfRm1KbWFMRzdja3lhVDZzLUw2Mm9Gallhdm12eGc4aElNNDhadGQyeG5tWkZKM0QwWmFManRrUHNaRnllQWc5ZGo1V3VNVw?oc=5"
+    }
+   ],
+   "pending": true,
+   "_scan": "2026-12-25",
+   "titleZh": "卡尔帕卡姆的原型快中子增殖反应堆 (PFBR) 达到首次临界：这对印度核能意味着什么",
+   "summaryZh": "卡尔帕卡姆的原型快中子增殖反应堆 (PFBR) 达到首次临界：这对印度核能意味着什么"
+  },
+  {
+   "date": "2026-12-24",
+   "title": "Tata Power deploys its first Battery Energy Storage System-integrated EV charging station on NH48 in Maharashtra - Passi",
+   "summary": "Tata Power deploys its first Battery Energy Storage System-integrated EV charging station on NH48 in Maharashtra Passionate In Marketing",
+   "treeIds": [
+    "energy"
+   ],
+   "tree": "energy",
+   "nodeIds": [],
+   "companyIds": [],
+   "importance": 2,
+   "tags": [
+    "sniff"
+   ],
+   "sources": [
+    {
+     "title": "rss / Tata Power deploys its first Battery Ene",
+     "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNME9vTjFBdlNFSUptTDBMcnY1cmlwZUxtMGNFeTJuOHdpVHVmbGwzMWJZNXF6aE5acGZ0NkRPVDhTcHhKRG51UWhJazlMaWc0c1l3Yjdmdi1EU2hkYk9PNUtxQVc2TWUwLVN2X1lQcUVBc2ctajF4LUoxWHhfR0kxN3ZySmJ6cUtHaUFhRjd1c0QyRDQ4Ql9HUmQxYTVub0I0UWtEendFY1lLbElpTUR0N3d0V3U4VWVqQ0FERE1Ga3QyekZaLWJ2cGZ6S01TQ2xSOGlSb251bHFKTEUyTmRaN1Zlemd0QQ?oc=5"
+    }
+   ],
+   "pending": true,
+   "_scan": "2026-12-25",
+   "titleZh": "塔塔电力在马哈拉施特拉邦 NH48 公路上部署首个集成电池储能系统的电动汽车充电站 - Passi",
+   "summaryZh": "塔塔电力在马哈拉施特拉邦的 NH48 公路上部署了首个集成电池储能系统的电动汽车充电站"
+  },
+  {
+   "date": "2026-12-24",
+   "title": "William Blair Backs SpaceX Stock After First Full Starship Recovery - Yahoo Finance",
+   "summary": "William Blair Backs SpaceX Stock After First Full Starship Recovery Yahoo Finance",
+   "treeIds": [
+    "space"
+   ],
+   "tree": "space",
+   "nodeIds": [],
+   "companyIds": [
+    "co-spacex"
+   ],
+   "importance": 2,
+   "tags": [
+    "sniff"
+   ],
+   "sources": [
+    {
+     "title": "rss / William Blair Backs SpaceX Stock After F",
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQV1JXUUUybUV0aTYzNE8zQjZYMERmZk1SWE9VRFIyWFNWeVFFQVBVSDlCWWl0NF84b3FWa3pBVjhzUnduckdXbXM0OVpKcExER0NUZTJKZ2RBX0haeE02a2VqNXFRbGwzak5vMklMOVFScUJfSWgydTlZSkhQOUU1cE5xdVlxTmhIRGdzZDZDQWpCOHkwQW1hWEIzT3JCQQ?oc=5"
+    }
+   ],
+   "pending": true,
+   "_scan": "2026-12-25",
+   "titleZh": "威廉·布莱尔在首次完整星际飞船回收后支持 SpaceX 股票 - 雅虎财经",
+   "summaryZh": "威廉·布莱尔在首次完整星舰回收后支持 SpaceX 股票 雅虎财经"
+  },
+  {
+   "date": "2026-12-24",
+   "title": "SpaceX Stock Rises on Starship Milestone, AI Power Deals, and Ukraine Clarity - Barron's",
+   "summary": "SpaceX Stock Rises on Starship Milestone, AI Power Deals, and Ukraine Clarity Barron's",
+   "treeIds": [
+    "space"
+   ],
+   "tree": "space",
+   "nodeIds": [],
+   "companyIds": [
+    "co-spacex",
+    "co-estone"
+   ],
+   "importance": 2,
+   "tags": [
+    "sniff"
+   ],
+   "sources": [
+    {
+     "title": "rss / SpaceX Stock Rises on Starship Milestone",
+     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5FdjFTNjAzV1F0dV9XQ0s2TUdlRV9aMDAwSGZpX3p0Q3AxVFFpRi1YeGNJdWNNenoyTUNNdm85Ukg4WUdsbzhyRDhoNzRvWC1Gd3hZT0NxX1NzLW1tajFfSjlJcjZjYk5IcXNFZGQycDA4eTJ5VkJ5QnAtQV9UUnc?oc=5"
+    }
+   ],
+   "pending": true,
+   "_scan": "2026-12-25",
+   "titleZh": "SpaceX 股价因星际飞船里程碑、人工智能电力交易和乌克兰澄清而上涨 - 巴伦周刊",
+   "summaryZh": "SpaceX 股价因星际飞船里程碑、人工智能电力交易和乌克兰 Clarity Barron's 上涨"
   },
   {
    "date": "2026-12-23",
@@ -58,33 +660,6 @@
    "_scan": "2026-12-24",
    "titleZh": "SpaceX首次在一次飞行后将星舰的两级火箭送回发射塔——SFG Media",
    "summaryZh": "SpaceX首次在一次飞行后将星舰的两级火箭送回发射塔SFG Media"
-  },
-  {
-   "date": "2026-12-23",
-   "title": "Best of 2026: SpaceX Catches Starship With Giant Launchpad Arms In Dramatic First - The Daily Wire",
-   "summary": "Best of 2026: SpaceX Catches Starship With Giant Launchpad Arms In Dramatic First The Daily Wire",
-   "treeIds": [
-    "space"
-   ],
-   "tree": "space",
-   "nodeIds": [],
-   "companyIds": [
-    "co-spacex"
-   ],
-   "importance": 3,
-   "tags": [
-    "sniff"
-   ],
-   "sources": [
-    {
-     "title": "rss / Best of 2026: SpaceX Catches Starship Wi",
-     "url": "https://news.google.com/rss/articles/CBMi1ANBVV95cUxNTUZBY09MNmJ4OXlvUlZoa3BjaVhiUENUUmtmSmh3RkdNa055S3FwUmdHT2NhSTFTUEZ6SDJialFzZUdHS3Vudkw1UGZicVlZR0lyRXhLR3FXVXFsN1h2Q01KVjJNMVdNNHRUc3IwNjQ5TjBmeTlIX0QzOTU2SEpMMENSS184ZjZ5b2pCMUVLQi1oZWYxMTN5T3Y1dUtxN3VXMk9SV1pYckZLakstalNIWkRQRTA1LTZ1RnFTSEhVTFdIRWROWXRPdURuR185Yml4SGlOOURaUXdhcFF3YjE0Y0ZLeTUtR2NrNkk4QUtqcTI1cS03THRGMVlMV1k0WXBCNjJ6TzRXaG9yT0ZlNDlkUFlKdEViS0pJbE5lbHEtM25DQTZ1LWc5WXlabUZFRDQtdVVhd3hfclpGYXQ1VllJT2VJNjNYXy1XdzVuRy14Skg0M1laa1MtNzBfNlRIYzJRanhrbFIzdllWeEhqQkRYMzVKd0pCenl4Q0pnM0x2alZCTzNfQXB6Zy1pb1l4THQ0ejl0XzdsYUs1OVNITk5XQVBkbjVGaGtqR0M3TUpXS3JGWVQxQlZtVkNDRjlhdDVHQUZSdEozbWF1Wm96eGY0eFZuQWk?oc=5"
-    }
-   ],
-   "pending": true,
-   "_scan": "2026-12-24",
-   "titleZh": "2026年最佳：SpaceX首次用巨型发射台机械臂成功捕捉星际飞船——《每日电讯报》",
-   "summaryZh": "2026年最佳：SpaceX首次以壮观方式用巨型发射台机械臂成功捕捉星际飞船《每日电讯报》"
   },
   {
    "date": "2026-12-22",
@@ -168,137 +743,6 @@
   },
   {
    "date": "2026-12-24",
-   "title": "STMicroelectronics Unveils AI Data Center Optical Engine Platform - THE ELEC, Korea Electronics Industry Media",
-   "summary": "STMicroelectronics Unveils AI Data Center Optical Engine Platform THE ELEC, Korea Electronics Industry Media",
-   "treeIds": [
-    "ai"
-   ],
-   "tree": "ai",
-   "nodeIds": [],
-   "companyIds": [
-    "co-stmicro"
-   ],
-   "importance": 2,
-   "tags": [
-    "sniff"
-   ],
-   "sources": [
-    {
-     "title": "rss / STMicroelectronics Unveils AI Data Cente",
-     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5jYjlxRkFfWlF2dHNDZmEyME9LRWxjQjVrNTJxQnBjVEd0dkllQUJRZkdCQnU3NkN0MWk4SU93VzhLX2NBUWxhQ3RLNmpKX0hzLS1NYXR5aUd6UEJIeFpzZ21wb2syLTQ?oc=5"
-    }
-   ],
-   "pending": true,
-   "_scan": "2026-12-24",
-   "titleZh": "意法半导体推出人工智能数据中心光引擎平台 - THE ELEC，韩国电子行业媒体",
-   "summaryZh": "意法半导体推出人工智能数据中心光引擎平台THE ELEC，韩国电子行业媒体"
-  },
-  {
-   "date": "2026-12-24",
-   "title": "New to Data Centers? Read These 30 Articles First - Global Data Center Hub",
-   "summary": "New to Data Centers? Read These 30 Articles First Global Data Center Hub",
-   "treeIds": [
-    "ai"
-   ],
-   "tree": "ai",
-   "nodeIds": [],
-   "companyIds": [],
-   "importance": 2,
-   "tags": [
-    "sniff"
-   ],
-   "sources": [
-    {
-     "title": "rss / New to Data Centers? Read These 30 Artic",
-     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9PVjlETFdnZjNJbGpBWDhfVk9pUTV2Wk9zNG5OT1hiVXdEbExCNUFwbHAta19KbnVZNEd6Q1BXYU54RFVneU9Lb3hVSXdTWTFKTTNtTDFMRTJZTWJ2bnZwdmVyYWN0c0txYldKWHFzZ1JPZlRwU2lkYlRnbw?oc=5"
-    }
-   ],
-   "pending": true,
-   "_scan": "2026-12-24",
-   "titleZh": "对数据中心还很陌生？请先阅读这 30 篇文章 - 全球数据中心枢纽",
-   "summaryZh": "对数据中心还很陌生？请先阅读这 30 篇文章 全球数据中心中心"
-  },
-  {
-   "date": "2026-12-24",
-   "title": "NANO Nuclear Energy reports $563 million in liquidity and targets first reactor construction in 2027 - Energies Media",
-   "summary": "NANO Nuclear Energy reports $563 million in liquidity and targets first reactor construction in 2027 Energies Media",
-   "treeIds": [
-    "energy"
-   ],
-   "tree": "energy",
-   "nodeIds": [],
-   "companyIds": [],
-   "importance": 2,
-   "tags": [
-    "sniff"
-   ],
-   "sources": [
-    {
-     "title": "rss / NANO Nuclear Energy reports $563 million",
-     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5WWEtkMTZOUk9ZRzRYN2FpZ3ZxeUlIMm1GbklKeXBQUjFYVURWQWhOaW5NY1ktVnpTdEF5dXFtOGJfYWhYcmg1T1pWV0hJSTFMSEZOcVA1Y2NHbVdEN3Y4UWFWTkdiTjR0ME1qOQ?oc=5"
-    }
-   ],
-   "pending": true,
-   "_scan": "2026-12-24",
-   "titleZh": "NANO Nuclear Energy报告拥有5.63亿美元的流动资金，并计划于2027年建造首座反应堆 - Energies Media",
-   "summaryZh": "NANO Nuclear Energy报告拥有5.63亿美元的流动资金，并计划于2027年建造首座反应堆 Energies Media"
-  },
-  {
-   "date": "2026-12-24",
-   "title": "New angle shows SpaceX first double catch of Starship - NBC News",
-   "summary": "New angle shows SpaceX first double catch of Starship NBC News",
-   "treeIds": [
-    "space"
-   ],
-   "tree": "space",
-   "nodeIds": [],
-   "companyIds": [
-    "co-spacex"
-   ],
-   "importance": 2,
-   "tags": [
-    "sniff"
-   ],
-   "sources": [
-    {
-     "title": "rss / New angle shows SpaceX first double catc",
-     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPLWtNUE9JQnNvR0p2d1JQdHE2b3hHNGlIam1nNXlyR2VUVTkxNXlJSS1naUpmZTVDemVLZXVET0VPVy1MNmd4Q1lxaHBKcno3S3l4QUVpa1NJZGh5UlVIeWtBZ29UMTFDM0RabnBxQVlYNFR1eGlhWl9qR09CSldDeGI5TXlFVGFZc3BHOFJYN1lnTkRzN3h0VVF4TnY4MnQ0cGpnVjNB?oc=5"
-    }
-   ],
-   "pending": true,
-   "_scan": "2026-12-24",
-   "titleZh": "新角度展示了SpaceX首次双重捕捉星际飞船的画面 - NBC新闻",
-   "summaryZh": "新角度展示了SpaceX首次双重捕捉星际飞船的画面 NBC新闻"
-  },
-  {
-   "date": "2026-12-24",
-   "title": "SpaceX Just Recovered an Entire Starship for the First Time. Here's What I Think It's Worth to the Stock. - The Motley F",
-   "summary": "SpaceX Just Recovered an Entire Starship for the First Time. Here's What I Think It's Worth to the Stock. The Motley Fool",
-   "treeIds": [
-    "space"
-   ],
-   "tree": "space",
-   "nodeIds": [],
-   "companyIds": [
-    "co-spacex"
-   ],
-   "importance": 2,
-   "tags": [
-    "sniff"
-   ],
-   "sources": [
-    {
-     "title": "rss / SpaceX Just Recovered an Entire Starship",
-     "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNNXBfRGl4UEdPanNYWDdEVDRvbm5jTTdGcDZWUzZEMTRRQW1SOE9QSnZ5SUZMeGJ2LXpGSllZN0lpTnRGbnRnT0xxVG1nck5haFVFem5JbWU5OVhSX29sNHpHQW5hc0IwajRhQ3J0UHo1Xy1wYXZnXzJranF0MURXd2FzeGpHSHdrb21qSlJtb0dKVy1ma2hVTUg0VEdmSEVOTTdWTXJWc21ZNmQtNkJFRUhVcUdsQXgwa1FmRVdNT1AwVHQ3RDFQVHY2aVMtZ2VDMklUdzd2T09xVk5XX2hJ?oc=5"
-    }
-   ],
-   "pending": true,
-   "_scan": "2026-12-24",
-   "titleZh": "SpaceX 刚刚首次成功回收了一艘完整的星际飞船。我认为这对股票的价值在于…… - The Motley Fool",
-   "summaryZh": "SpaceX 刚刚首次成功回收了一艘完整的星际飞船。我认为这对股价有以下价值。The Motley Fool"
-  },
-  {
-   "date": "2026-12-24",
    "title": "New angle shows SpaceX first double catch of Starship - Modern Ghana",
    "summary": "New angle shows SpaceX first double catch of Starship Modern Ghana",
    "treeIds": [
@@ -348,294 +792,7 @@
    "_scan": "2026-12-24",
    "titleZh": "星际飞船首次在德克萨斯州完美实现着陆捕捉——The Mary Sue",
    "summaryZh": "星际飞船首次在得克萨斯州完美实现着陆捕捉 The Mary Sue"
-  },
-  {
-   "date": "2026-12-24",
-   "title": "’Seemingly impossible’: William Blair bullish on SpaceX after Starship milestone - Investing.com Australia",
-   "summary": "’Seemingly impossible’: William Blair bullish on SpaceX after Starship milestone Investing.com Australia",
-   "treeIds": [
-    "space"
-   ],
-   "tree": "space",
-   "nodeIds": [],
-   "companyIds": [
-    "co-spacex",
-    "co-estone"
-   ],
-   "importance": 2,
-   "tags": [
-    "sniff"
-   ],
-   "sources": [
-    {
-     "title": "rss / ’Seemingly impossible’: William Blair bu",
-     "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNWHFvNy1XS3J5VHEtbWZTUXZtMEQtbHphUDJSM0hQS2Iyb0d4NWktRXBObTRscWdNNjlJc2k4Sm91Mk4zMkFwTjZrazBiUEtOZkRiWEtqcF92TGYweHdiakcycmVub3JBblljV0NGYUZISy1VSWRBaW5zWWJBT3NfcFdDTVpuN2Z5WkdRYk4tZktTZEdPS3hhVGs3cmVwT1RYRlJ5c240SGFFVnVKVzVHWmhkN3d0SzVoTE9YaFJhV2RCRkh6S2dSYWhCRTV6dw?oc=5"
-    }
-   ],
-   "pending": true,
-   "_scan": "2026-12-24",
-   "titleZh": "“看似不可能”：William Blair 在 Starship 取得里程碑式进展后对 SpaceX 持乐观态度 - Investing.com Australia",
-   "summaryZh": "“看似不可能”：William Blair 在 Starship 取得里程碑式成就后对 SpaceX 持乐观态度 Investing.com Australia"
-  },
-  {
-   "date": "2026-12-24",
-   "title": "SpaceX's Starship breakthrough rewrites the economics of space access, but its rivals face a growing infrastructure dile",
-   "summary": "SpaceX's Starship breakthrough rewrites the economics of space access, but its rivals face a growing infrastructure dilemma digitimes",
-   "treeIds": [
-    "space"
-   ],
-   "tree": "space",
-   "nodeIds": [],
-   "companyIds": [
-    "co-spacex"
-   ],
-   "importance": 2,
-   "tags": [
-    "sniff"
-   ],
-   "sources": [
-    {
-     "title": "rss / SpaceX's Starship breakthrough rewrites ",
-     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQLWN5cmtuZjVpN2xDRkdtc3VqaV9jdkZIZTlNTWhVX0FOUTRzcmVUUGhaMlpEREd6THRMUDlEdXNpMmJ4NVZUR2tyUGtseVV3c1NBT29sTzRxTTByU0FwYkItUWZROEwwa2h4d1NUNl9FUHpBYXBmaE1Id19JVHpySWZ1cWZWSGVkQWZlWlZUcDF4cXRmalltX2lybXRkQk9F?oc=5"
-    }
-   ],
-   "pending": true,
-   "_scan": "2026-12-24",
-   "titleZh": "SpaceX的星际飞船取得突破，重塑了进入太空的经济模式，但其竞争对手面临着日益严峻的基础设施难题。",
-   "summaryZh": "SpaceX的星际飞船取得突破，重塑了进入太空的经济模式，但其竞争对手面临着日益严峻的基础设施难题。"
-  },
-  {
-   "date": "2026-12-24",
-   "title": "Astronauts Are Shaking Bottles in Zero Gravity to Brew Japan’s First ‘Space Beer’ - Infomance",
-   "summary": "Astronauts Are Shaking Bottles in Zero Gravity to Brew Japan’s First ‘Space Beer’ Infomance",
-   "treeIds": [
-    "space"
-   ],
-   "tree": "space",
-   "nodeIds": [],
-   "companyIds": [],
-   "importance": 2,
-   "tags": [
-    "sniff"
-   ],
-   "sources": [
-    {
-     "title": "rss / Astronauts Are Shaking Bottles in Zero G",
-     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPdnVJYjlMVGg5ay01a2x5UjhmMjF5bFJTMmhtX2dUQ1NHVkI2clhfbEo0N1NmalhQZEhmMGJkZDdWR0dYYjVTb3NBSkJNODF4UUJTdWlGVy1FOUdVeUhJZUFfMXZlX2hJTUhIU08ybThmcnd0M0hCaXdkZUxILTBxQlVXNWEteEw2Smt1REduVDdyQXh1UWo0cmxSVzFYQldVcEFYdHQxbTNUVWVlbUxj?oc=5"
-    }
-   ],
-   "pending": true,
-   "_scan": "2026-12-24",
-   "titleZh": "宇航员在失重状态下摇晃酒瓶，酿造日本首款“太空啤酒” - Infomance",
-   "summaryZh": "宇航员在失重状态下摇晃酒瓶，酿造日本首款“太空啤酒”"
-  },
-  {
-   "date": "2026-12-24",
-   "title": "Groups Call on FCC to Reconsider Approval for SpaceX to Launch One Million Data Centers into Space - Public Employees fo",
-   "summary": "Groups Call on FCC to Reconsider Approval for SpaceX to Launch One Million Data Centers into Space Public Employees for Environmental Responsibility - PEER",
-   "treeIds": [
-    "ai",
-    "space"
-   ],
-   "tree": "ai",
-   "nodeIds": [],
-   "companyIds": [
-    "co-spacex"
-   ],
-   "importance": 2,
-   "tags": [
-    "sniff"
-   ],
-   "sources": [
-    {
-     "title": "rss / Groups Call on FCC to Reconsider Approva",
-     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPbWtPQlBKVE5HbkF0cXVmNDk1cnVUb2tHYk1vNWRDblZtbExBR3NLTzZwRkFFSHg5eE1DWHlOcm9USUt4ejdUUkJPbUh6LVRnQW5aOWdJTzdDRUZ1U1E4X2M2VkJHYm9hbXkwRkNsMHdxbmVHUGkyc3huLXUwalFVYktUQ3EtSnJaOWlzbW1ISm1xbU5KUGhN?oc=5"
-    }
-   ],
-   "pending": true,
-   "_scan": "2026-12-24",
-   "titleZh": "多个团体呼吁联邦通信委员会（FCC）重新考虑批准SpaceX将一百万个数据中心发射到太空的申请 - 公务员",
-   "summaryZh": "多个团体呼吁FCC重新考虑批准SpaceX将一百万个数据中心发射到太空 公共雇员环境责任组织 - PEER"
-  },
-  {
-   "date": "2026-12-24",
-   "title": "Red Hat Launches No-Cost PQC Readiness Review to Help Enterprises Prepare for Quantum Computing Threats - The Fast Mode",
-   "summary": "Red Hat Launches No-Cost PQC Readiness Review to Help Enterprises Prepare for Quantum Computing Threats The Fast Mode",
-   "treeIds": [
-    "space",
-    "quantum"
-   ],
-   "tree": "space",
-   "nodeIds": [],
-   "companyIds": [],
-   "importance": 2,
-   "tags": [
-    "sniff"
-   ],
-   "sources": [
-    {
-     "title": "rss / Red Hat Launches No-Cost PQC Readiness R",
-     "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOM2U1Mk5uMzZHNkdZT3NCVkFVRnlDRnl1Y2U4MkpzZzRwcGVBeEdqNXRzOUlHb0k0blFOTzVBaVU1SlNsYm1QMy1pc3lLeEVMd1RJdWx6Y3BYWmFPUmFHLUppQm52Q05GVExoZXA5T0ViTlZEbWdJa2NiSklRUjZBanQxbjhWUHVVOFhZMWotd2lGbUxvSGd5b0d0SkZVM0JZcHQ0d0JkRFU2S1NBMmVGbDdSTEFqWFUwYmtyQ3VUcUVNYmV6bENVNWxBV3hPTlZabkU3ZVpaNTFmSmxsbTZtSjlHWWtMQTNnX3cwWHdOVQ?oc=5"
-    }
-   ],
-   "pending": true,
-   "_scan": "2026-12-24",
-   "titleZh": "Red Hat推出免费的PQC就绪性评估，帮助企业应对量子计算威胁 - The Fast Mode",
-   "summaryZh": "Red Hat 推出免费的 PQC 准备情况评估，帮助企业应对量子计算威胁 The Fast Mode"
-  },
-  {
-   "date": "2026-12-24",
-   "title": "Brale launches post-quantum protocol Nx, enabling stablecoin clearing across 30 blockchains - WEEX",
-   "summary": "Brale launches post-quantum protocol Nx, enabling stablecoin clearing across 30 blockchains WEEX",
-   "treeIds": [
-    "space",
-    "quantum"
-   ],
-   "tree": "space",
-   "nodeIds": [],
-   "companyIds": [],
-   "importance": 2,
-   "tags": [
-    "sniff"
-   ],
-   "sources": [
-    {
-     "title": "rss / Brale launches post-quantum protocol Nx,",
-     "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPQU5GbVpHX1BaeDBsSHgzMmNHRHo2UjZYaHdYa1JDR0hNQ04zVzhZMXd5NnlRX0k5NmtRdlVNQWFtSk55V1VNbFZma2gtNHJrZjE2QnF0dHV4TjktSFhpMkRXb25LY3FQVEItN0NTSnpYc3Nxd29fZU9HWHYwUVhfTTR5d2tsNFFja3hybnJETnhOZmZCVmZFY1hXUks1WjVXZWtValBWd1hGcVpSQkNldGlhb1Jnbi1CdC1PTkNjTXFFelBGdDFrS3ZWMVJ1U0VHOXFOYTc2V1JCUFRWT3NrN2hn?oc=5"
-    }
-   ],
-   "pending": true,
-   "_scan": "2026-12-24",
-   "titleZh": "Brale推出后量子协议Nx，实现30条区块链的稳定币清算 - WEEX",
-   "summaryZh": "Brale推出后量子协议Nx，实现30条区块链上的稳定币清算 WEEX"
-  },
-  {
-   "date": "2026-12-24",
-   "title": "AI Cryptography Breakthroughs Send Bitcoin Tumbling and Force Push for Post-Quantum Signatures - Briefs Finance",
-   "summary": "AI Cryptography Breakthroughs Send Bitcoin Tumbling and Force Push for Post-Quantum Signatures Briefs Finance",
-   "treeIds": [
-    "quantum"
-   ],
-   "tree": "quantum",
-   "nodeIds": [],
-   "companyIds": [],
-   "importance": 2,
-   "tags": [
-    "sniff"
-   ],
-   "sources": [
-    {
-     "title": "rss / AI Cryptography Breakthroughs Send Bitco",
-     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPNmxLcUNDdlhkOEQ5eTFKMm1VNDhzbnRTa2NFUUpUNUI5Q0lxemJ6aU1TZXpWSTdITW1fTzBCMXN3N3U5dzJOQUk1T2s2Vk4xOTdMRDFKTGFQSFBPcWU0a0JhN3FpUnNvNXZfYldzdEk2VHVtU0VBWU1qS3ZjNHRDcFRQUzFhTENRaVU5aFhqc2N1dw?oc=5"
-    }
-   ],
-   "pending": true,
-   "_scan": "2026-12-24",
-   "titleZh": "人工智能加密技术的突破导致比特币暴跌，并迫使人们推动后量子签名——财经简讯",
-   "summaryZh": "人工智能加密技术的突破导致比特币暴跌，并迫使人们推动后量子签名 Briefs Finance"
-  },
-  {
-   "date": "2026-12-24",
-   "title": "Elon Musk’s Neuralink's Blindsight brain implant awaits first human use, can it help blind people see? - Education Times",
-   "summary": "Elon Musk’s Neuralink's Blindsight brain implant awaits first human use, can it help blind people see? Education Times",
-   "treeIds": [
-    "bci"
-   ],
-   "tree": "bci",
-   "nodeIds": [],
-   "companyIds": [
-    "co-neuralink"
-   ],
-   "importance": 2,
-   "tags": [
-    "sniff"
-   ],
-   "sources": [
-    {
-     "title": "rss / Elon Musk’s Neuralink's Blindsight brain",
-     "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOem1RbmYwT3JUQTVibDU5R2UzWUNkSmM2a0hmbGdQVVFwc3VjSXlyMVg2TUlQZlF2bVR0dDZoajV1MWVtYlFnRzJGUHlZQjRMeHlIaXdDNHRMRkl1bEZlY3VTeDdXRTZRbUdRRHlNclFrdk9BV3hmXzA4QlF0WTQtWTdGcE1tbVItMjAwRmd6OVpPQ01rcExYSkp5ZEJlOHgtcHR4cWNSVDZjN3BTcUV5c2J5ajBUekduN0lFMDBWZGhXU0lVb1lXd0QtNGZic2hiVzkxNjBVSXZfZXh5Yi1rdkhmMkhpVnhYLTVZZzFlenBZMEthcUlF0gH8AUFVX3lxTE9xelBrZTE0clNzLXBNdUZZNWZiemRNR2I5aVcyd2VwY3I2bnU5UTdLU3pwRHRvelRvcDNTU0pUVDNWUG1jTm03WnRvelFHSUpJb0RpeVV0VkF1UnpzaTR4RzFsTTZFQ2JrUmFvUl90ZG5hNjRFX2RlX1pIM0liQWUyUHlqMnpzX2JOblFmMWZhaDE0ZFhBcF95bFlVX2Z1V2J5YTdzSnVFNnEyN3MwQmdjQVVZanpBb0t2QktxVWxVSEZUdXJkeDFDbFhLY1ZSY2pRVWZRV005VUQ5QU9US3hfZ3RYc3pVZExxTlFyc1RNZUNnck5OVDlXWUNRYw?oc=5"
-    }
-   ],
-   "pending": true,
-   "_scan": "2026-12-24",
-   "titleZh": "埃隆·马斯克的Neuralink盲视脑植入物正等待首次在人体上使用，它能帮助盲人重见光明吗？-《教育时报》",
-   "summaryZh": "埃隆·马斯克的Neuralink盲视脑植入物正等待首次在人体上使用，它能帮助盲人重见光明吗？《教育时报》"
-  },
-  {
-   "date": "2026-12-24",
-   "title": "Colossal Disputes Reports First ‘Dire Wolves’ Had Only Five Gene Edits - findarticles.com",
-   "summary": "Colossal Disputes Reports First ‘Dire Wolves’ Had Only Five Gene Edits findarticles.com",
-   "treeIds": [
-    "bci"
-   ],
-   "tree": "bci",
-   "nodeIds": [],
-   "companyIds": [],
-   "importance": 2,
-   "tags": [
-    "sniff"
-   ],
-   "sources": [
-    {
-     "title": "rss / Colossal Disputes Reports First ‘Dire Wo",
-     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOUjB2R09oWjhHLU1tcF9nWmJYVjZEbGVBT0o1Y0o0T2owVFRSVlk3TE5sbjlEbkpMekg5N3pmekVtYlE2WW5ESGx4eE5XcjFWRjZSTEgzMDc4SGZDcHk3TkZmQ0lBOHhzZzZ5TGxDdGttWHFoVlBFNTZXVC1mX1pxY0ROTmxFWU9O?oc=5"
-    }
-   ],
-   "pending": true,
-   "_scan": "2026-12-24",
-   "titleZh": "Colossal的争议报告称，首批“冰原狼”仅有五个基因编辑——findarticles.com",
-   "summaryZh": "Colossal的争议报告称，首批“冰原狼”仅有五个基因编辑 findarticles.com"
-  },
-  {
-   "date": "2026-12-24",
-   "title": "Pitt-Hopkins Syndrome Market 2026: First Gene Therapy Enters the Clinic as Pipeline Momentum Builds | Thelansis - openPR",
-   "summary": "Pitt-Hopkins Syndrome Market 2026: First Gene Therapy Enters the Clinic as Pipeline Momentum Builds | Thelansis openPR.com",
-   "treeIds": [
-    "bci"
-   ],
-   "tree": "bci",
-   "nodeIds": [],
-   "companyIds": [],
-   "importance": 2,
-   "tags": [
-    "sniff"
-   ],
-   "sources": [
-    {
-     "title": "rss / Pitt-Hopkins Syndrome Market 2026: First",
-     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPMmNrSnNTcFlGU2I0c3RtTVN6MHBNVkNzY0d5eHYzLVpkRDJZZmFRSDBmSUttcmJPOWczWU02VTVnY25DWFJMVmVqRWJIenZqd3ZydmRLOGhTN29ra1lGdHAxb2ZnZHp2V2VrdjdMVGpfZU9fTmZVN05NdkRiZEl4THlDM0tlN2dOVFpXeTRhYVZ4SDhVaXJUS0dXQQ?oc=5"
-    }
-   ],
-   "pending": true,
-   "_scan": "2026-12-24",
-   "titleZh": "2026年皮特-霍普金斯综合征市场：随着产品线势头的增强，首款基因疗法进入临床 | Thelansis - openPR",
-   "summaryZh": "2026年Pitt-Hopkins综合征市场：随着研发管线势头的增强，首款基因疗法进入临床阶段 | Thelansis openPR.com"
-  },
-  {
-   "date": "2026-12-24",
-   "title": "Can Meta's Smart Glasses Secretly Record You? Dutch Court To Decide On Ban - NDTV",
-   "summary": "Can Meta's Smart Glasses Secretly Record You? Dutch Court To Decide On Ban NDTV",
-   "treeIds": [
-    "network"
-   ],
-   "tree": "network",
-   "nodeIds": [],
-   "companyIds": [],
-   "importance": 2,
-   "tags": [
-    "sniff"
-   ],
-   "sources": [
-    {
-     "title": "rss / Can Meta's Smart Glasses Secretly Record",
-     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOWFlDTGlBQUNmRkVtTnk1TTJyQUdSb19NS3JuMUZVUXpNR0FfSUJnMk1WczZ3U3ctQ054bG55ODNuY3BRbkVPYnNEZXdIcHBKZEJUbG9odEJLM01ZeXUybWNXNFhuVWVUSkphZ0poQzNCcHV0WUVLXzNEY3QxeWZkS3JfMjRqWWk0SlNsVlZGelU3R29MWjFUUFdTQTBEYWY2eDlYOTA5enV6VzZ4WEVnNmJvONIBuwFBVV95cUxQd0JON1dHbDVndEJMX28wSXN3OHJ1SENEMDlhMjB3ckViYXVGbHBiYW1BMmsyRF9KZk5lRGlmVERMOS02X2JMY0tDMlBRUkZkMW1Wa0tCNWt3ekFyaXoyTmFCNW93SndVc1N6bkFKZnB6MFpuZFNBM0VWSFRwYmdHWjFwal9iWjRMRkNEX19DWTdDOHRwOGR2NVdSb1E3ODZnODhheDhxbi1qdkhRTXRWQnM4VFBKYzlQZ1Vz?oc=5"
-    }
-   ],
-   "pending": true,
-   "_scan": "2026-12-24",
-   "titleZh": "Meta的智能眼镜是否可以秘密录制您？荷兰法院将就禁令作出裁决 - NDTV",
-   "summaryZh": "Meta的智能眼镜是否能秘密录制您？荷兰法院将就禁令作出裁决 NDTV"
   }
  ],
- "scanned": 1634
+ "scanned": 1560
 }
