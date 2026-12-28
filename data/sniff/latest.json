@@ -1,9 +1,89 @@
 {
- "date": "2026-12-27",
- "generatedAt": "2026-12-27T02:42:41+00:00",
+ "date": "2026-12-28",
+ "generatedAt": "2026-12-28T03:03:31+00:00",
  "note": "每日嗅探候选：待人工确认后并入 data/events.json。确认方式：python tools/confirm_sniff.py <编号>（页面列表 #编号；可多个编号或 --all），再 python tools/build.py 并提交推送；静态站不会写回数据。只有「重大方向革新 / 重要公司进入 / 新重要方向」才应写入科技树。",
  "count": 30,
  "candidates": [
+  {
+   "date": "2026-12-27",
+   "title": "SpaceX Caps Landmark Year With Record $85.7 Billion IPO, First Double Starship Catch and a Pulled Tesla Deal - BigGo Fin",
+   "summary": "SpaceX Caps Landmark Year With Record $85.7 Billion IPO, First Double Starship Catch and a Pulled Tesla Deal BigGo Finance",
+   "treeIds": [
+    "space"
+   ],
+   "tree": "space",
+   "nodeIds": [],
+   "companyIds": [
+    "co-tesla",
+    "co-spacex"
+   ],
+   "importance": 3,
+   "tags": [
+    "sniff"
+   ],
+   "sources": [
+    {
+     "title": "rss / SpaceX Caps Landmark Year With Record $8",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1xNjAzM2NFcGV5d0VBLU9LVHQ5ZGllU3dJMzVENGFDblZmeXRCeGJxN0VQc1BhSEtWR0t1N2JkaUF4NzQyYlBZRWVDRXV2TWNyQ3A0aWhuSTQ1ODZKRG1hT0Jic2s2U09QYlhZOUxVZTk0Q0lRVUE?oc=5"
+    }
+   ],
+   "pending": true,
+   "_scan": "2026-12-28",
+   "titleZh": "SpaceX 以创纪录的 857 亿美元 IPO、首次双星舰回收和特斯拉交易撤回结束具有里程碑意义的一年 - BigGo Fin",
+   "summaryZh": "SpaceX 以创纪录的 857 亿美元 IPO、首次双星舰回收以及撤销的特斯拉交易收官具有里程碑意义的一年 BigGo Finance"
+  },
+  {
+   "date": "2026-12-27",
+   "title": "SpaceX Wins Upgrade and a Bigger Stifel Target as Starship's First Double Recovery Resets the Launch - AD HOC NEWS",
+   "summary": "SpaceX Wins Upgrade and a Bigger Stifel Target as Starship's First Double Recovery Resets the Launch AD HOC NEWS",
+   "treeIds": [
+    "space"
+   ],
+   "tree": "space",
+   "nodeIds": [],
+   "companyIds": [
+    "co-spacex"
+   ],
+   "importance": 3,
+   "tags": [
+    "sniff"
+   ],
+   "sources": [
+    {
+     "title": "rss / SpaceX Wins Upgrade and a Bigger Stifel ",
+     "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxObGtDQ1JGN1hwSmZMRnhBUllNQ2xDVUtWQmM5TENoVTZFUEdMNzRTR1BJT29QaXhJdjJXYmtfTkFVeUlJcHBkRVFqNExuQ1RTQkZkZ0NEaGRBQTZQRGNNSWNHaGVpX1MyMW8zazF2cEZuZTMxV3FMZ291cGlMdGZ6YW44OEt2bmg1T3BMTEx1ODh1UmcxNDNfZ2huZ2NDa1FqWE1KQUt6cUdCUVNmTUZGV05HdTZoa3dTZE9nWE93UTVOcnAyUjAxUzkyckc5UDBzTVg3aVJlQl8yc3h4dDRSbmlBSnpRWWdxZWlxS0stbkVlcUYwaUEtcA?oc=5"
+    }
+   ],
+   "pending": true,
+   "_scan": "2026-12-28",
+   "titleZh": "SpaceX获得评级上调和更高的Stifel目标价，原因是星舰首次双重回收重置了发射——特别新闻",
+   "summaryZh": "SpaceX获评级上调，斯蒂费尔上调目标价，星舰首次双回收刷新发射纪录\n特别新闻"
+  },
+  {
+   "date": "2026-12-27",
+   "title": "China launches 12 satellites, completing first phase of Geely constellation - سانا",
+   "summary": "China launches 12 satellites, completing first phase of Geely constellation سانا",
+   "treeIds": [
+    "space"
+   ],
+   "tree": "space",
+   "nodeIds": [],
+   "companyIds": [],
+   "importance": 3,
+   "tags": [
+    "sniff"
+   ],
+   "sources": [
+    {
+     "title": "rss / China launches 12 satellites, completing",
+     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE40aE9ZQnUtUnd2VVJiSjJ4VU1tRUlOX19GQ1JvM2gxUFpMeFJDS1A0ejNPWktLVTZ3V3VBX3c0ckdYeFE5bVRlSnQwTktHNlZkbzM4?oc=5"
+    }
+   ],
+   "pending": true,
+   "_scan": "2026-12-28",
+   "titleZh": "中国发射12颗卫星，吉利星座第一阶段圆满完成 - 叙利亚通讯社",
+   "summaryZh": "中国发射12颗卫星，完成吉利星座的第一阶段建设 سانا"
+  },
   {
    "date": "2026-12-27",
    "title": "Aselsan to launch first Gokbagi satellite in 2028 for 198-satellite network - Türkiye Today",
@@ -25,9 +105,86 @@
     }
    ],
    "pending": true,
-   "_scan": "2026-12-27",
-   "titleZh": "Aselsan将于2028年发射首颗Gokbagi卫星，用于198颗卫星组成的网络 - Türkiye Today",
-   "summaryZh": "Aselsan将于2028年发射首颗Gokbagi卫星，用于198颗卫星组成的网络 Türkiye Today"
+   "_scan": "2026-12-28",
+   "titleZh": "Aselsan将于2028年发射首颗Gokbagi卫星，用于198颗卫星组成的网络 - 土耳其今日新闻",
+   "summaryZh": "Aselsan将于2028年发射首颗Gokbagi卫星，以建立198颗卫星的网络 Türkiye Today"
+  },
+  {
+   "date": "2026-12-27",
+   "title": "China approaches 100 orbital launches in 2026, setting new annual record: tracking data - Global Times",
+   "summary": "China approaches 100 orbital launches in 2026, setting new annual record: tracking data Global Times",
+   "treeIds": [
+    "space"
+   ],
+   "tree": "space",
+   "nodeIds": [],
+   "companyIds": [],
+   "importance": 3,
+   "tags": [
+    "sniff"
+   ],
+   "sources": [
+    {
+     "title": "rss / China approaches 100 orbital launches in",
+     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE45bi05clo0WmpSaERsbnhSb1drNXptV1dUbzZZdWdLRnNWeVhpZjFQSUpCNnhpczhpbHM5LUNtaHdrSUxlcmFWWG15LW5nYldMTDYxc3pFMHJlYUs5TTh5dDdR?oc=5"
+    }
+   ],
+   "pending": true,
+   "_scan": "2026-12-28",
+   "titleZh": "跟踪数据显示，中国2026年将接近100次轨道发射，创下新的年度纪录——《环球时报》",
+   "summaryZh": "中国2026年将接近100次轨道发射，创下新的年度纪录：跟踪数据《环球时报》"
+  },
+  {
+   "date": "2026-12-27",
+   "title": "Rocket Lab ends 2026 with 26th Electron launch, a fifth straight record - MLQ.ai",
+   "summary": "Rocket Lab ends 2026 with 26th Electron launch, a fifth straight record MLQ.ai",
+   "treeIds": [
+    "space"
+   ],
+   "tree": "space",
+   "nodeIds": [],
+   "companyIds": [
+    "co-rocket-lab"
+   ],
+   "importance": 3,
+   "tags": [
+    "sniff"
+   ],
+   "sources": [
+    {
+     "title": "rss / Rocket Lab ends 2026 with 26th Electron ",
+     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPRFNkY0xTZkFWWC15MGtHUmFJa2E1aFQ1VWxscGdhZklQZ1NMN3hhT1VWWUh1dkMwV1ZGZW5HYVVqd1hNZnhYVnA1TkpkQVRCeW9sa3k2bkZkTTVHcDVMcXhITS1XY1dHMm9mQTc0R0hhTHZfVjFLTlVoRlpkd1drdGU0QXNraGtlOVVUak5pbzdqcnJnZnc?oc=5"
+    }
+   ],
+   "pending": true,
+   "_scan": "2026-12-28",
+   "titleZh": "Rocket Lab以第26次Electron发射结束2026年，创下第五次连续纪录 - MLQ.ai",
+   "summaryZh": "Rocket Lab以第26次Electron发射结束2026年，创下连续第五次季度发射记录 MLQ.ai"
+  },
+  {
+   "date": "2026-12-27",
+   "title": "Solana Co-Founder Unveils 2027 Outlook: Skeptical on Fed Pivot and Quantum Computing Breakthroughs - BigGo Finance",
+   "summary": "Solana Co-Founder Unveils 2027 Outlook: Skeptical on Fed Pivot and Quantum Computing Breakthroughs BigGo Finance",
+   "treeIds": [
+    "quantum"
+   ],
+   "tree": "quantum",
+   "nodeIds": [],
+   "companyIds": [],
+   "importance": 3,
+   "tags": [
+    "sniff"
+   ],
+   "sources": [
+    {
+     "title": "rss / Solana Co-Founder Unveils 2027 Outlook: ",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBJYXhDYkNKVnNIMk9UdWFXUFBWcEpzRTF4LThUQ3huQllSZzRRdEM3MmpjMHljOC1IdTNwTzAyaDFjckJMZlJXTmYzQ2JtdG9qVFcteVNXTkcwam9HTTU1bXk4dnF0QWs4akdIcnZocm9saXVGc0E?oc=5"
+    }
+   ],
+   "pending": true,
+   "_scan": "2026-12-28",
+   "titleZh": "Solana 联合创始人揭示 2027 年展望：对美联储政策转向和量子计算突破持怀疑态度 - BigGo Finance",
+   "summaryZh": "Solana 联合创始人揭示 2027 年展望：对美联储政策转向和量子计算突破持怀疑态度 BigGo Finance"
   },
   {
    "date": "2026-12-26",
@@ -54,9 +211,9 @@
     }
    ],
    "pending": true,
-   "_scan": "2026-12-27",
+   "_scan": "2026-12-28",
    "titleZh": "SpaceX的首次佛罗里达星际飞船发射计划于1月27日进行 - Drive Tesla Canada",
-   "summaryZh": "SpaceX的佛罗里达州首次星舰发射计划于1月27日进行 驾驶特斯拉加拿大"
+   "summaryZh": "SpaceX的首次佛罗里达星际飞船发射计划于1月27日进行 驾驶特斯拉加拿大"
   },
   {
    "date": "2026-12-26",
@@ -81,9 +238,36 @@
     }
    ],
    "pending": true,
-   "_scan": "2026-12-27",
-   "titleZh": "SpaceX引领全球发射运营商，首次星舰双臂回收标志着可重复使用性的飞跃——《新闻国际报》",
+   "_scan": "2026-12-28",
+   "titleZh": "SpaceX引领全球发射运营商，首次星际飞船双臂回收标志着可重复使用性的飞跃——《新闻国际报》",
    "summaryZh": "SpaceX引领全球发射运营商，首次星舰双臂回收标志着可重复使用性的飞跃《新闻国际报》"
+  },
+  {
+   "date": "2026-12-26",
+   "title": "SpaceX’s Starship returned from orbit into the embrace of its immense launch pad arms earlier this week, adding another",
+   "summary": "SpaceX’s Starship returned from orbit into the embrace of its immense launch pad arms earlier this week, adding another first for Elon Musk’s rocket repertoire: full reusability. Its return marks the first time that every major part of an o",
+   "treeIds": [
+    "space"
+   ],
+   "tree": "space",
+   "nodeIds": [],
+   "companyIds": [
+    "co-spacex"
+   ],
+   "importance": 3,
+   "tags": [
+    "sniff"
+   ],
+   "sources": [
+    {
+     "title": "rss / SpaceX’s Starship returned from orbit in",
+     "url": "https://news.google.com/rss/articles/CBMiugNBVV95cUxPRUoxOTczeE43UHg0Y01tajB6VkVkSzdCLVZ0aHJEOWVUMHdnQThrYWlkU3pVTlVmNU8zd29LR1hnbTlrQXNJNU15WlRXSHRzSlBqMDVOV3FBTHVySnFQdFF0Y1l0RGlJTnNGVXhOTEgtbDZZNmF6RXNqRUtqZGt4eWFaSkZaMEdsUk5XYlljN2NmTVZ1cDZjNWVqamxjQzMyS0xkVkY2d093dU5fRTNQUXVIZkNHS1MxVFI1SmpzLUxnbWZseXQ4d09JUzAzaFotRzljeFZ6VWdmQjRCZXhuQjZNN3A1U3R2YUprNUdkMTVfSXllR1JWTkluRWt3X3FlcjllZ2hNRElsTWVuOV9xWnQ1aUVyWXNVWlplUTR3RTZYaWFkQWJGOEZYMkpqcnFuVk9NNV8xdXR3YzE3X0lQT09pMjFLUThyc3l5REVXdzBDSVZKcDczQ3A1R0x2VGIxT1JQRGV0elJWVEF5OXd5OGhqckl5dVdFbEQxNmEwSTdIb0RIRmxDVHdaUmxPaFYycDZQUTIyRjFIdWtVZ01lb1hNSW1ZS0puRXUtdU9HMHFTQlZPVGNTaS1B?oc=5"
+    }
+   ],
+   "pending": true,
+   "_scan": "2026-12-28",
+   "titleZh": "本周早些时候，SpaceX的星际飞船从轨道返回，被其巨大的发射台臂拥抱，又一次",
+   "summaryZh": "本周早些时候，SpaceX的星际飞船从轨道返回，被其巨大的发射台臂拥抱，又一次"
   },
   {
    "date": "2026-12-26",
@@ -109,8 +293,8 @@
     }
    ],
    "pending": true,
-   "_scan": "2026-12-27",
-   "titleZh": "SpaceX完成首次星际飞船双臂回收，创下可重复使用里程碑 - Minute Mirror",
+   "_scan": "2026-12-28",
+   "titleZh": "SpaceX完成首次星际飞船双臂回收，创下可重复使用里程碑——《分钟镜报》",
    "summaryZh": "SpaceX完成首次星际飞船双臂回收，创下可重复使用里程碑 Minute Mirror"
   },
   {
@@ -134,7 +318,7 @@
     }
    ],
    "pending": true,
-   "_scan": "2026-12-27",
+   "_scan": "2026-12-28",
    "titleZh": "人类首枚完全可重复使用的轨道火箭刚刚载入史册。星际飞船飞向太空，然后……",
    "summaryZh": "人类首枚完全可重复使用的轨道火箭刚刚载入史册。星际飞船飞向太空，然后……"
   },
@@ -159,9 +343,306 @@
     }
    ],
    "pending": true,
-   "_scan": "2026-12-27",
+   "_scan": "2026-12-28",
    "titleZh": "FDA批准Casgevy：首个获批的CRISPR疗法背后的故事 - Pipol.News",
    "summaryZh": "FDA批准Casgevy：首款获批的CRISPR疗法背后的故事 Pipol.News"
+  },
+  {
+   "date": "2026-12-28",
+   "title": "Trump's U-Turn: US president won't sign China AI chip bill, warns of fallout - Firstpost",
+   "summary": "Trump's U-Turn: US president won't sign China AI chip bill, warns of fallout Firstpost",
+   "treeIds": [
+    "ai"
+   ],
+   "tree": "ai",
+   "nodeIds": [],
+   "companyIds": [],
+   "importance": 2,
+   "tags": [
+    "sniff"
+   ],
+   "sources": [
+    {
+     "title": "rss / Trump's U-Turn: US president won't sign ",
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQY0VydFRlWjNVYlh3dVNuQXMyeEVXaTNVYTd1MUV6Nmc5eldPdEFZRlp2aU5tUEZxUGdBeFl1TXZRNlpFVlpQX2tpZW5uaXFYQlhkb2ZkU1oxOTAxbU1Ga0dIeWRTaHBXTW8xSUVjQ2E5aU0xV0tUMl9ZY29iaTN6Ulg0VUxYcU9xSk1ib1BhOWZhSmRDRTFMbVJsZ9IBoAFBVV95cUxOMGcybFNSSjVjNjhqVml4N0ZoNHQzblA3RUsxakFPTnJpaEpDNlRBWDg5bl9TUlNGT0MzWk1mb3hqcDBKZ1ltM1RuSnU3Vk9IU1dtWDJ3OEdjb1dYMVc2NTQ5X3E1U2stQTFzczBhMVZtaHhhNlprX2JvZ1ptT3pjOUZ0RkhGY2JkVFNtYXYwejJob2ZBOWw5MWFJMklfZFNK?oc=5"
+    }
+   ],
+   "pending": true,
+   "_scan": "2026-12-28",
+   "titleZh": "特朗普的U形转弯：美国总统不会签署中国人工智能芯片法案，并警告其后果——Firstpost",
+   "summaryZh": "特朗普的U形转弯：美国总统不会签署中国人工智能芯片法案，并警告其后果——Firstpost"
+  },
+  {
+   "date": "2026-12-28",
+   "title": "Wall Street Is Paying Record Prices to Insure Nvidia and Oracle Debt - Coinpaper",
+   "summary": "Wall Street Is Paying Record Prices to Insure Nvidia and Oracle Debt Coinpaper",
+   "treeIds": [
+    "ai"
+   ],
+   "tree": "ai",
+   "nodeIds": [],
+   "companyIds": [
+    "co-oracle",
+    "co-nvidia"
+   ],
+   "importance": 2,
+   "tags": [
+    "sniff"
+   ],
+   "sources": [
+    {
+     "title": "rss / Wall Street Is Paying Record Prices to I",
+     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPaFdmbnBGc0QwUjhfZ3hVTVZDX2hwM2ZFQUxHZTFHSC1BMzhaaUp2NnRpQk93enpydFliSTM5aEhZei1JcHVzamh2d0haX1RNLUlQVTllR0hUeEROaVdGYzYydlVTNENwemR0T2NaOVExR0swMFk1bUJkZkhHX1BjM21vc0xBUnlUNTF1U1I4MWRJNEpSY3YyWmo5WTI?oc=5"
+    }
+   ],
+   "pending": true,
+   "_scan": "2026-12-28",
+   "titleZh": "华尔街正以创纪录的价格为英伟达和甲骨文的债务提供保险 - Coinpaper",
+   "summaryZh": "华尔街正以创纪录的价格为英伟达和甲骨文的债务提供保险 Coinpaper"
+  },
+  {
+   "date": "2026-12-28",
+   "title": "Nvidia-powered mini PC with up to 128 GB RAM and Blackwell GPU detailed ahead of launch - Notebookcheck",
+   "summary": "Nvidia-powered mini PC with up to 128 GB RAM and Blackwell GPU detailed ahead of launch Notebookcheck",
+   "treeIds": [
+    "ai",
+    "space"
+   ],
+   "tree": "ai",
+   "nodeIds": [],
+   "companyIds": [
+    "co-nvidia"
+   ],
+   "importance": 2,
+   "tags": [
+    "sniff"
+   ],
+   "sources": [
+    {
+     "title": "rss / Nvidia-powered mini PC with up to 128 GB",
+     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNZFZhdUhtbnExaWtmUE1xNFpqTExqWWxrSFRIaU9LTHU1X25QQVV0dWtsTUE5c0kzWEdKQWx6NEVtZXBVSDZJc0V2VGNzSV9YRTBuT1JSbm03R2FPRnFCemZCZ09oZlhGRWZyQUoxLVZ2ZWptQXpTZXJsUFprTTFrQ1p3Q013LWR6VEhzOGZOaGxCMzJzQlNlMDdINXBnR1VzRVd0ZGN6b3JDWEZ5UG1SOVFIVDJ6cmhsa3Q2YnJsbUQwVVFTOEJTWEZqUkM?oc=5"
+    }
+   ],
+   "pending": true,
+   "_scan": "2026-12-28",
+   "titleZh": "搭载英伟达芯片的迷你电脑，配备高达 128 GB 的 RAM 和 Blackwell GPU，发布前详细信息抢先看 - Notebookcheck",
+   "summaryZh": "搭载Nvidia的迷你电脑，配备高达128 GB的RAM和Blackwell GPU，发布前已披露详情 Notebookcheck"
+  },
+  {
+   "date": "2026-12-28",
+   "title": "NVIDIA garak LLM Scanner: Install, Probes and First Run - OrcaRouter",
+   "summary": "NVIDIA garak LLM Scanner: Install, Probes and First Run OrcaRouter",
+   "treeIds": [
+    "ai"
+   ],
+   "tree": "ai",
+   "nodeIds": [],
+   "companyIds": [
+    "co-nvidia"
+   ],
+   "importance": 2,
+   "tags": [
+    "sniff"
+   ],
+   "sources": [
+    {
+     "title": "rss / NVIDIA garak LLM Scanner: Install, Probe",
+     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNcDluam1MNld5QVFIV3BMLW80Sk03aHFkX1lIRE5veU9jai01dk0wTmRvOS1DdDJUTEFOLUJIbGZfSXhySjR1RE1BV01xNVlYa0p3aEFFNTNJelh5R2JRUjZiYWlpWjZ1b0pWUEZlU1BLZDB0d3RXT2JUVmgyNG8tVFFBV242Q1hvenFJZ21wSDhxZ2o5M093?oc=5"
+    }
+   ],
+   "pending": true,
+   "_scan": "2026-12-28",
+   "titleZh": "NVIDIA garak LLM 扫描器：安装、探测和首次运行 - OrcaRouter",
+   "summaryZh": "NVIDIA garak LLM 扫描器：安装、探测和首次运行 OrcaRouter"
+  },
+  {
+   "date": "2026-12-28",
+   "title": "Hyundai Motor to Roll Out Nvidia-Based Autonomous Driving in 2028, 'Atria AI' in 2029 — Mass-Production Roadmap Unveiled",
+   "summary": "Hyundai Motor to Roll Out Nvidia-Based Autonomous Driving in 2028, 'Atria AI' in 2029 — Mass-Production Roadmap Unveiled BigGo Finance",
+   "treeIds": [
+    "ai"
+   ],
+   "tree": "ai",
+   "nodeIds": [],
+   "companyIds": [
+    "co-nvidia"
+   ],
+   "importance": 2,
+   "tags": [
+    "sniff"
+   ],
+   "sources": [
+    {
+     "title": "rss / Hyundai Motor to Roll Out Nvidia-Based A",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFA0ZWhSYjBZc2xiYlVUTHF3TEh3OEJGNEFuaTJRaV9wR0NVVlN3ckVhMmdBOEFNUllORjI3aW42ZWJuRnpHeUxpWmE1emc1eHhTNUw5Mk5KWlhDTThTM3ZYZDhoSTdOYkJIZXFTbDFxUDFUR1BIUWc?oc=5"
+    }
+   ],
+   "pending": true,
+   "_scan": "2026-12-28",
+   "titleZh": "现代汽车将于2028年推出基于Nvidia的自动驾驶技术，2029年推出“Atria AI”——大规模量产路线图揭晓",
+   "summaryZh": "现代汽车将于2028年推出基于Nvidia的自动驾驶技术，2029年推出“Atria AI”——大规模量产路线图揭晓"
+  },
+  {
+   "date": "2026-12-28",
+   "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal - BBC",
+   "summary": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal BBC",
+   "treeIds": [
+    "ai"
+   ],
+   "tree": "ai",
+   "nodeIds": [],
+   "companyIds": [
+    "co-nvidia"
+   ],
+   "importance": 2,
+   "tags": [
+    "sniff"
+   ],
+   "sources": [
+    {
+     "title": "rss / Singapore becomes first country to charg",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9tU3EzbzdBQi0xX01DZGs2dXp5RkFpV05tbG1vbWFyVUlCeTdYVlo3amxpeE5HWjllR1pIM2lOY0xnYk92QlNPTzF0TzY3Y3hreXRGVXUybVZOaGJEZWc?oc=5"
+    }
+   ],
+   "pending": true,
+   "_scan": "2026-12-28",
+   "titleZh": "新加坡成为首个对Megaspeed提起诉讼的国家——英伟达芯片丑闻——BBC",
+   "summaryZh": "新加坡成为首个在Nvidia芯片丑闻中对Megaspeed提起诉讼的国家BBC"
+  },
+  {
+   "date": "2026-12-28",
+   "title": "[News] SK hynix Hits HBM4E Mass Production Milestone, Betting on 8-High over 12-High as NVIDIA Demand Reportedly Shifts",
+   "summary": "[News] SK hynix Hits HBM4E Mass Production Milestone, Betting on 8-High over 12-High as NVIDIA Demand Reportedly Shifts Howl.link",
+   "treeIds": [
+    "ai"
+   ],
+   "tree": "ai",
+   "nodeIds": [],
+   "companyIds": [
+    "co-nvidia",
+    "co-sk-hynix",
+    "co-estone"
+   ],
+   "importance": 2,
+   "tags": [
+    "sniff"
+   ],
+   "sources": [
+    {
+     "title": "rss / [News] SK hynix Hits HBM4E Mass Producti",
+     "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE85ajVLa2lHeHM4bUhhRlpteEo2WG4xVVgtTHlxcy1jc015cEFYRjl5V3dEV2VhaW5CdC1R?oc=5"
+    }
+   ],
+   "pending": true,
+   "_scan": "2026-12-28",
+   "titleZh": "[新闻] SK海力士达到HBM4E量产里程碑，随着NVIDIA需求 reportedly发生变化，押注8-High而非12-High",
+   "summaryZh": "[新闻] SK海力士达到HBM4E量产里程碑，随着NVIDIA需求 reportedly发生变化，押注8-High而非12-High"
+  },
+  {
+   "date": "2026-12-28",
+   "title": "Rocket Lab Completes Iridium Acquisition, Creating an End-to-End Space Company That Builds, Launches, and Operates Satel",
+   "summary": "Rocket Lab Completes Iridium Acquisition, Creating an End-to-End Space Company That Builds, Launches, and Operates Satellite Constellations Rocket Lab",
+   "treeIds": [
+    "space"
+   ],
+   "tree": "space",
+   "nodeIds": [],
+   "companyIds": [
+    "co-rocket-lab"
+   ],
+   "importance": 2,
+   "tags": [
+    "sniff"
+   ],
+   "sources": [
+    {
+     "title": "rss / Rocket Lab Completes Iridium Acquisition",
+     "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOakthSUVDZVR5QWxLVHJBU0xxUXhsUjJIbk1LWHhwMVY3T25WMkpvemF0WmFlNnZMTDhaSnIzckZSYnJqUkhVT2tUVHd6eDZJQUxXTHhOdmdkLW9MTmh0MlZ2c08tRHVZQW81dUdpS1hkRXVob3J6N19hdVRRN1pIbi1VQ2ljZUtrZjhaT3VpS0R6cl9YYW1hMHA5OE9GTjV0bkpEdWNnMnBockhvamZiaEtEbzBFX3F4MldOallmTkhCaDUzeURVU0ZUNHk4ZmtVTUR1ODE1dTVVOUdZbzJ4TF93eGJOVjBUYU00ZUhyRnoyVFFnOVlCUldubktpWVNw?oc=5"
+    }
+   ],
+   "pending": true,
+   "_scan": "2026-12-28",
+   "titleZh": "Rocket Lab 完成对铱星的收购，打造一家集卫星制造、发射和运营于一体的端到端航天公司",
+   "summaryZh": "Rocket Lab 完成对铱星的收购，打造一家集卫星制造、发射和运营于一体的端到端航天公司"
+  },
+  {
+   "date": "2026-12-28",
+   "title": "Why Is XRP Down 46% This Quarter? Its Worst Q4 on Record - Howl.link",
+   "summary": "Why Is XRP Down 46% This Quarter? Its Worst Q4 on Record Howl.link",
+   "treeIds": [
+    "network"
+   ],
+   "tree": "network",
+   "nodeIds": [],
+   "companyIds": [],
+   "importance": 2,
+   "tags": [
+    "sniff"
+   ],
+   "sources": [
+    {
+     "title": "rss / Why Is XRP Down 46% This Quarter? Its Wo",
+     "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9yNWlTelFPNHQ1aDYtNEpIM3pDZ2tKVzg4bHVsX2tiZzkyMldEdFpjd2w0dkZGZkw3dEVj?oc=5"
+    }
+   ],
+   "pending": true,
+   "_scan": "2026-12-28",
+   "titleZh": "为什么XRP本季度下跌46%？其有史以来最糟糕的第四季度 - Howl.link",
+   "summaryZh": "为什么XRP本季度下跌46%？这是有史以来最糟糕的第四季度 Howl.link"
+  },
+  {
+   "date": "2026-12-28",
+   "title": "[Security Focus] Suprema 'Passes Facial Authentication Forgery Prevention Test' · Hunecion 'Applying Quantum-Resistant E",
+   "summary": "[Security Focus] Suprema 'Passes Facial Authentication Forgery Prevention Test' · Hunecion 'Applying Quantum-Resistant Encryption to CDS' · MS 'AI Agent Attack Analysis' · Kaspersky 'Q3 Industry Threat Report' · Fortinet 'Launch of FortiAge",
+   "treeIds": [
+    "ai",
+    "space"
+   ],
+   "tree": "ai",
+   "nodeIds": [],
+   "companyIds": [],
+   "importance": 2,
+   "tags": [
+    "sniff"
+   ],
+   "sources": [
+    {
+     "title": "rss / [Security Focus] Suprema 'Passes Facial ",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE0yaGpEQW1QQ3hXaFcyOXBVbXNVejhBNjk1Tk9RNHV6VVdfS0pEcU9PSTFFTTlDOEpEV0RGdF9UT0pmRzd1SnFWbmFScWNNSEhkZmw4WlNQVVNXd2R4d3ZIQS0wQk1hYVc5SWNlZA?oc=5"
+    }
+   ],
+   "pending": true,
+   "_scan": "2026-12-28",
+   "titleZh": "[安全聚焦] Suprema“通过面部身份验证防伪测试”·Hunecion“应用抗量子E”",
+   "summaryZh": "[安全聚焦] Suprema“通过面部身份验证防伪测试”·Hunecion“应用抗量子E”"
+  },
+  {
+   "date": "2026-12-27",
+   "title": "Nvidia's China troubles could hand Intel its biggest AI breakthrough yet - TechRadar",
+   "summary": "Nvidia's China troubles could hand Intel its biggest AI breakthrough yet TechRadar",
+   "treeIds": [
+    "ai"
+   ],
+   "tree": "ai",
+   "nodeIds": [],
+   "companyIds": [
+    "co-nvidia",
+    "co-intel"
+   ],
+   "importance": 2,
+   "tags": [
+    "sniff"
+   ],
+   "sources": [
+    {
+     "title": "rss / Nvidia's China troubles could hand Intel",
+     "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxOdTA2b0ExQzE4a0hNaG5yUXMweXgxSVUzNHNicHp2TThKT1laSDJ4N0Ywc3Zrc2lmZmNPN0lyOFRXOTBHM2FPT1c3Q1dPeklIRkJ6WDB3MzZTU2RnMzU5QnJBTC1JZ2tOcWNmY25MNFJQNVViOFhXbTVLMENmU0FLR2VrOTBvdGRtbWI1T1NqZm5VS1BYSUxUeE5HOEtndXRVXzZTWmg0VTFvZlBCb3p3NnBzMXNqYWJCc0NtUW90cmJSdHJOLWtWSFNObHVtc3luc3lnQWtSdkwzTFlUdXdVNzlEOTJTVXRrdkNnWjhNeXAtbkg2UUpEZ2xINGVNZ25YQXZieWNIMUFxQXI2MDhR?oc=5"
+    }
+   ],
+   "pending": true,
+   "_scan": "2026-12-28",
+   "titleZh": "英伟达在中国遭遇的困境可能为英特尔带来迄今为止最大的AI突破 - TechRadar",
+   "summaryZh": "英伟达在中国遭遇的困境可能为英特尔带来迄今为止最大的AI突破——TechRadar"
   },
   {
    "date": "2026-12-25",
@@ -187,34 +668,6 @@
    "_scan": "2026-12-27",
    "titleZh": "得克萨斯州监管机构批准为数据中心建设燃气发电厂，但该机构的许可记录仍处于离线状态 - The Cool Down",
    "summaryZh": "得克萨斯州监管机构批准为数据中心建设燃气发电厂，但该机构的许可证记录仍处于离线状态 The Cool Down"
-  },
-  {
-   "date": "2026-12-25",
-   "title": "SpaceX Caps Landmark Year With Record $85.7 Billion IPO, First Double Starship Catch and a Pulled Tesla Deal - BigGo Fin",
-   "summary": "SpaceX Caps Landmark Year With Record $85.7 Billion IPO, First Double Starship Catch and a Pulled Tesla Deal BigGo Finance",
-   "treeIds": [
-    "space"
-   ],
-   "tree": "space",
-   "nodeIds": [],
-   "companyIds": [
-    "co-tesla",
-    "co-spacex"
-   ],
-   "importance": 3,
-   "tags": [
-    "sniff"
-   ],
-   "sources": [
-    {
-     "title": "rss / SpaceX Caps Landmark Year With Record $8",
-     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1xNjAzM2NFcGV5d0VBLU9LVHQ5ZGllU3dJMzVENGFDblZmeXRCeGJxN0VQc1BhSEtWR0t1N2JkaUF4NzQyYlBZRWVDRXV2TWNyQ3A0aWhuSTQ1ODZKRG1hT0Jic2s2U09QYlhZOUxVZTk0Q0lRVUE?oc=5"
-    }
-   ],
-   "pending": true,
-   "_scan": "2026-12-27",
-   "titleZh": "SpaceX 以创纪录的 857 亿美元 IPO、首次双星舰回收和特斯拉交易撤回结束具有里程碑意义的一年 - BigGo Fin",
-   "summaryZh": "SpaceX 以创纪录的 857 亿美元 IPO、首次双星舰回收以及撤销的特斯拉交易收官具有里程碑意义的一年 BigGo Finance"
   },
   {
    "date": "2026-12-25",
@@ -344,455 +797,7 @@
    "_scan": "2026-12-27",
    "titleZh": "中国从海上发射卫星——《中国日报》全球版",
    "summaryZh": "中国从海上发射卫星《中国日报》全球版"
-  },
-  {
-   "date": "2026-12-27",
-   "title": "Behind Blue Origin's 66.7 Billion Yuan Series A: Can Rocket Launches Support a $140 Billion Valuation? - BigGo Finance",
-   "summary": "Behind Blue Origin's 66.7 Billion Yuan Series A: Can Rocket Launches Support a $140 Billion Valuation? BigGo Finance",
-   "treeIds": [
-    "space"
-   ],
-   "tree": "space",
-   "nodeIds": [],
-   "companyIds": [
-    "co-blue-origin"
-   ],
-   "importance": 2,
-   "tags": [
-    "sniff"
-   ],
-   "sources": [
-    {
-     "title": "rss / Behind Blue Origin's 66.7 Billion Yuan S",
-     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE40cVZldDBiZjZMMHBJQWNWTV8xSk1jNWwzZ2hLbzA3djFMS1ZOX05FRDFyZllwZ29lbGI0cFZJZ3lHeUdkUUJ1LTUyUDl3b3hKYkluYmF6TE1mTG53WnpVUjJQQ2FkejZ6TFFyTV8zbF9HRVlPTUE?oc=5"
-    }
-   ],
-   "pending": true,
-   "_scan": "2026-12-27",
-   "titleZh": "Blue Origin 667 亿元人民币 A 轮融资背后：火箭发射能否支撑 1400 亿美元的估值？- BigGo Finance",
-   "summaryZh": "Blue Origin 667 亿元人民币 A 轮融资背后：火箭发射能否支撑 1400 亿美元的估值？BigGo Finance"
-  },
-  {
-   "date": "2026-12-27",
-   "title": "Srsti Quantum and SRMIST Unveil 10-Qubit Superconducting Processor in Amaravati, Target 65 Qubits in Mid-2027 - Quantum",
-   "summary": "Srsti Quantum and SRMIST Unveil 10-Qubit Superconducting Processor in Amaravati, Target 65 Qubits in Mid-2027 Quantum Computing Report",
-   "treeIds": [
-    "quantum"
-   ],
-   "tree": "quantum",
-   "nodeIds": [],
-   "companyIds": [],
-   "importance": 2,
-   "tags": [
-    "sniff"
-   ],
-   "sources": [
-    {
-     "title": "rss / Srsti Quantum and SRMIST Unveil 10-Qubit",
-     "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOTDMzQVVUNGNEN25mcFNBbDN4THRLVUNjR0pTYklkcmtsNjVHTTFWUmMxOEhqb21tTEItbHNWc0RZemVSVXdhZlBHYTk4SDg5b05mOExuS08weFJPNzdZYUVud2EwVG1FN0lMV3RQbm1VWlU5aElTUXhfTElPLWVRajI5N3I2elVjbXdjN3czZ3lzSWQzdld3U0l6LW91UVlYRlAxMWd5a0ExVGFHVzdEa3F5S2Q4NHdaQW8xZTAtOUZfUEZyUDdaQnBSMGVvYzBpQkZGay1RV1pYZXUy0gHiAUFVX3lxTE9SU3lBZGVhWjVRd0lxQm1obFhObXJkUmM1Y2J0SW44azlvSmNVWUEtYkI4R0JjNGowV09DMzZxaVh5MENoT3dvMUZJOTMwMVBtdFJ3R2FmXzFBbUw1c0ZFVTRvb2VJcTB3MFNmWWFldHA5c1JhTXRHY3IxeTJuX0NnVUxDcUphQzFFX3VfZ0FraEExdTlMODRjb05HQ0RReGxmN0NRbkZuVnNQNlR3Q0NhWUFYNFlLQk5LamtSZmVWamoySzllZDFodUM3NGpVQXE1b0QtTEpKS0lraGxHaXNCR0E?oc=5"
-    }
-   ],
-   "pending": true,
-   "_scan": "2026-12-27",
-   "titleZh": "Srsti Quantum和SRMIST在阿马拉瓦蒂发布10量子比特超导处理器，目标是到2027年中期达到65量子比特 - 量子",
-   "summaryZh": "Srsti Quantum与SRMIST在阿马拉瓦蒂发布10量子比特超导处理器，量子计算报告显示目标为2027年中期实现65量子比特"
-  },
-  {
-   "date": "2026-12-26",
-   "title": "Prototype Fast Breeder Reactor (PFBR) at Kalpakkam achieves first criticality: What it means for India’s nuclear energy",
-   "summary": "Prototype Fast Breeder Reactor (PFBR) at Kalpakkam achieves first criticality: What it means for India’s nuclear energy plans DD News",
-   "treeIds": [
-    "energy"
-   ],
-   "tree": "energy",
-   "nodeIds": [],
-   "companyIds": [],
-   "importance": 2,
-   "tags": [
-    "sniff"
-   ],
-   "sources": [
-    {
-     "title": "rss / Prototype Fast Breeder Reactor (PFBR) at",
-     "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNOXBIZzVZN3E3NjJmdjVYemhXTnUtMnlTR1psaDFHNWZBY25ZN1o1bDhFQnBjandzaFVOMWNLMGVuLTlCX2h0M2NwbFBvTVNzdHpkREthZnRaNjVUZE0xaFljV2dJVmtIZXhTT2ctZzFoVmNqVUJUa1lhVVlxclM1WjZGNlJzUWNzUE1Jd2JKZWFxUWZlMnkxR2ZfRm1KbWFMRzdja3lhVDZzLUw2Mm9Gallhdm12eGc4aElNNDhadGQyeG5tWkZKM0QwWmFManRrUHNaRnllQWc5ZGo1V3VNVw?oc=5"
-    }
-   ],
-   "pending": true,
-   "_scan": "2026-12-27",
-   "titleZh": "卡尔帕卡姆的原型快中子增殖反应堆（PFBR）首次达到临界状态：这对印度的核能意味着什么",
-   "summaryZh": "卡尔帕卡姆的原型快中子增殖反应堆（PFBR）首次达到临界状态：这对印度的核能意味着什么"
-  },
-  {
-   "date": "2026-12-26",
-   "title": "China's first heavy-duty combined-cycle Floating POWER plant sets sail for Côte d'Ivoire - Mjengo Hub",
-   "summary": "China's first heavy-duty combined-cycle Floating POWER plant sets sail for Côte d'Ivoire Mjengo Hub",
-   "treeIds": [
-    "energy"
-   ],
-   "tree": "energy",
-   "nodeIds": [],
-   "companyIds": [],
-   "importance": 2,
-   "tags": [
-    "sniff"
-   ],
-   "sources": [
-    {
-     "title": "rss / China's first heavy-duty combined-cycle ",
-     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxONTI0YWJoU1dxWmRZSHRndVJWdkZpd1NjaUdQTnRyWTRhVzZ2X2dJWlpNU0t1MjdvcUh6OFEwd3l5MVUtZlJuU3lfVm9MVlFCNkpYYU5abVNseTlVX2ppZEhuY05HRk9BZlNMYU1FUDEwOEVCQXRKYjNQSkdRMHh0QzA0cGF2cDBreHVIMXRXRDVjN2tGWWJvWV9faXBmMVhyZmlubnZ4RElBTDItRGtLSUtsNTFyekdEbm9VVkpuMDQ2bUU?oc=5"
-    }
-   ],
-   "pending": true,
-   "_scan": "2026-12-27",
-   "titleZh": "中国首座重型燃气-蒸汽联合循环式海上浮动发电厂启航驶往科特迪瓦 - Mjengo Hub",
-   "summaryZh": "中国首座重型燃气-蒸汽联合循环式海上发电厂启航驶向科特迪瓦Mjengo Hub"
-  },
-  {
-   "date": "2026-12-26",
-   "title": "SpaceX Starship’s First Double Catch Marks Start of Full Reusability - Payload Space",
-   "summary": "SpaceX Starship’s First Double Catch Marks Start of Full Reusability Payload Space",
-   "treeIds": [
-    "space"
-   ],
-   "tree": "space",
-   "nodeIds": [],
-   "companyIds": [
-    "co-spacex"
-   ],
-   "importance": 2,
-   "tags": [
-    "sniff"
-   ],
-   "sources": [
-    {
-     "title": "rss / SpaceX Starship’s First Double Catch Mar",
-     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOdXI1X3JUQUhqdnZVX1JBT0lKSXZKSE5HcXViQ2V1QnNKLVhqNzJnOHlGWnhGYnFBeUlDTE9IWExrNVl1ZFVOZ3BNV1plVmNiazJ2dzdwa19PRGFkTzlNaW9VRzFmNGNCSnNKcmZHSUV6R01KQXJVY0Rac2dzRTZjdFVtUE1mTW52ZWx6akJFUUxtbmg2ZENzMA?oc=5"
-    }
-   ],
-   "pending": true,
-   "_scan": "2026-12-27",
-   "titleZh": "SpaceX星际飞船首次双臂回收标志着完全可重复使用时代的开始 - Payload Space",
-   "summaryZh": "SpaceX星际飞船首次双臂回收标志着全可重复使用有效载荷空间的开端"
-  },
-  {
-   "date": "2026-12-26",
-   "title": "SpaceX postpones Starship launch after leak derails latest test flight - Yahoo News Australia",
-   "summary": "SpaceX postpones Starship launch after leak derails latest test flight Yahoo News Australia",
-   "treeIds": [
-    "space"
-   ],
-   "tree": "space",
-   "nodeIds": [],
-   "companyIds": [
-    "co-spacex"
-   ],
-   "importance": 2,
-   "tags": [
-    "sniff"
-   ],
-   "sources": [
-    {
-     "title": "rss / SpaceX postpones Starship launch after l",
-     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQbVVVTnNmZ0pERW9MU0NJaXNSaDlMUUVtenNBb3lXME1OUjlGSzMyNVNLdS1obmNYSHhVNzNTMWtvd1ZfQnlZSTlpVGpqRlF2WnhxeXZVTC1zUmp6R1RlR2JOOXMwcVBreFRwTkdJbm1Kd19vd1ZwaUhyVzByZXBSMUlrX0w?oc=5"
-    }
-   ],
-   "pending": true,
-   "_scan": "2026-12-27",
-   "titleZh": "SpaceX 在最新试飞因泄漏而受挫后推迟星舰发射 - 雅虎新闻澳大利亚",
-   "summaryZh": "SpaceX因泄漏导致最新试飞受阻而推迟星舰发射 Yahoo新闻澳大利亚"
-  },
-  {
-   "date": "2026-12-26",
-   "title": "Elon Musk’s Dramatic 2026: Starship’s Double Catch, Flying Roadster and the World’s First Trillionaire - Dainik Jagran M",
-   "summary": "Elon Musk’s Dramatic 2026: Starship’s Double Catch, Flying Roadster and the World’s First Trillionaire Dainik Jagran MP CG",
-   "treeIds": [
-    "space",
-    "network"
-   ],
-   "tree": "space",
-   "nodeIds": [],
-   "companyIds": [],
-   "importance": 2,
-   "tags": [
-    "sniff"
-   ],
-   "sources": [
-    {
-     "title": "rss / Elon Musk’s Dramatic 2026: Starship’s Do",
-     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOTVJyWm1Cd3B6UWhSUXgtVnVJVFNRR19CckpkckFmbzlhU1JScjhBSndQLTBzZGp4TGdNclhWd2I2elA1ajVJTnpLaDBKVzRxa1VzU2FvcHJiZVRoWmYtd2lvbmN3blh0WkhyaHpGZzhWaGRWajEyMEZtVmxMd1Y3c3JCdGdObEZxdmZzNF9NUTRjTEJmMzlIRThIaWlvUE9zR2dtWGNNeTc3bVlpM1JfMHdoUTQydWtXMG8wczY1TQ?oc=5"
-    }
-   ],
-   "pending": true,
-   "_scan": "2026-12-27",
-   "titleZh": "埃隆·马斯克的戏剧性2026年：星际飞船的双重捕捉、飞行跑车和全球首位万亿富豪 - Dainik Jagran M",
-   "summaryZh": "埃隆·马斯克的戏剧性2026年：星际飞船的双重捕捉、飞行跑车和全球首位万亿富豪《Dainik Jagran MP CG》"
-  },
-  {
-   "date": "2026-12-26",
-   "title": "SpaceX stock marks first full recovery of orbital rocket - AD HOC NEWS",
-   "summary": "SpaceX stock marks first full recovery of orbital rocket AD HOC NEWS",
-   "treeIds": [
-    "space"
-   ],
-   "tree": "space",
-   "nodeIds": [],
-   "companyIds": [
-    "co-spacex"
-   ],
-   "importance": 2,
-   "tags": [
-    "sniff"
-   ],
-   "sources": [
-    {
-     "title": "rss / SpaceX stock marks first full recovery o",
-     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNS25idVBpN05kUDQ5OEtQdG16c3NWV3BuNU91ZTNkOTJiOTdLZ25TSlc0X0p2d1ZCODVnSndHRUFLU0lwMnUwR2hUVWMyVE1MWWJiWDd3VER1V1BETzBjNXd3NEY0aHBmaXpaYUJtZ1g1YlpjcnZRWHgtbzBjRTZNOTBGM0dBS0ZqSlZVbmREYVpEYVFYeERLT3ZqVzh1RXRUMUhudTZoSWRBTGxMNVpBc3JXZS1iOGd5X3hr?oc=5"
-    }
-   ],
-   "pending": true,
-   "_scan": "2026-12-27",
-   "titleZh": "SpaceX股票创下轨道火箭首次完全回收的纪录 - AD HOC NEWS",
-   "summaryZh": "SpaceX股价首次完全恢复至轨道火箭发射前的水平\n突发新闻"
-  },
-  {
-   "date": "2026-12-26",
-   "title": "SpaceX's Revenue Engine Has Shifted From the Launch Pad to the Data Center - AD HOC NEWS",
-   "summary": "SpaceX's Revenue Engine Has Shifted From the Launch Pad to the Data Center AD HOC NEWS",
-   "treeIds": [
-    "ai",
-    "space"
-   ],
-   "tree": "ai",
-   "nodeIds": [],
-   "companyIds": [
-    "co-spacex"
-   ],
-   "importance": 2,
-   "tags": [
-    "sniff"
-   ],
-   "sources": [
-    {
-     "title": "rss / SpaceX's Revenue Engine Has Shifted From",
-     "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQNHNBSFprNXRnY2l4b2dhOTBVeGhHamk5aDhFM3VsSW1vQjdVVXlhSERuQXFKdEU0aFhURjExalhMSlppT05JekRIdU9JUUduYzBUbUx6c3dZUHBXamEwQ2hmZWh2R2JfdzU5aGFWeHRYLXpQYkJNTmZBd1R6UXRISkJaSVo0ZUlXX1RKNF8zUG95NWJNcjJLWVZPd1d3U1V2Tm1pZDkwREFCT2prSU91MU1rZkoxUzNaU0RxR0ZadzVmbm5DMVNPWWpjaXhxNWZRa0o3dGtZUTNNOUZ5a1BF?oc=5"
-    }
-   ],
-   "pending": true,
-   "_scan": "2026-12-27",
-   "titleZh": "SpaceX的收入引擎已从发射台转向数据中心 - 特别新闻",
-   "summaryZh": "SpaceX的营收引擎已从发射台转向数据中心\n特别新闻"
-  },
-  {
-   "date": "2026-12-26",
-   "title": "Falcon 9 Starlink Launch: 27 Satellites From Vandenberg - shattered.io",
-   "summary": "Falcon 9 Starlink Launch: 27 Satellites From Vandenberg shattered.io",
-   "treeIds": [
-    "space"
-   ],
-   "tree": "space",
-   "nodeIds": [],
-   "companyIds": [],
-   "importance": 2,
-   "tags": [
-    "sniff"
-   ],
-   "sources": [
-    {
-     "title": "rss / Falcon 9 Starlink Launch: 27 Satellites ",
-     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOUWx2ZWpSS3lIWUlVTDE0TXVTcnYtb1FCUlJkZG02QlFJSnNjc1ZiUFhlLThieXk1ai1NZHFlclVvS2ZiOEJvT2Z2R2xHZnFtOHJPb21YNU83UVdPaXRmMWdJUkQ0VXBqVWxyZTRzRmlCdGx6ZVNmcDk3VmRHdmlVcTV4Z2J1d05nUXlha19KWnZUNzgtVkE?oc=5"
-    }
-   ],
-   "pending": true,
-   "_scan": "2026-12-27",
-   "titleZh": "猎鹰 9 号 Starlink 发射：从范登堡基地发射 27 颗卫星 - shattered.io",
-   "summaryZh": "猎鹰 9 号 Starlink 发射：从范登堡基地发射 27 颗卫星 shattered.io"
-  },
-  {
-   "date": "2026-12-26",
-   "title": "Equatys awards Viasat $2.6bn contract for first 160 satellites - SatellitePro ME",
-   "summary": "Equatys awards Viasat $2.6bn contract for first 160 satellites SatellitePro ME",
-   "treeIds": [
-    "space"
-   ],
-   "tree": "space",
-   "nodeIds": [],
-   "companyIds": [
-    "co-viasat"
-   ],
-   "importance": 2,
-   "tags": [
-    "sniff"
-   ],
-   "sources": [
-    {
-     "title": "rss / Equatys awards Viasat $2.6bn contract fo",
-     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOdy1UcG8zS3JiMlZJczE4WDJVRTVxQVEzZWo1Ml8xRnFibVZBa2szTHNOYUJaU0FOVjB4UjJlTHZLLUEzaGZsR2FGdzZDVndGUHQxek1BcGJxME1SRDZMbjhCYUZIalo0MlQzOWNLRTRqLXRFWjBsRXFpcXhYR3F6SDM1WFVEZTVhMFFzZldyU0FVV0k1cUFCeWF3?oc=5"
-    }
-   ],
-   "pending": true,
-   "_scan": "2026-12-27",
-   "titleZh": "Equatys与Viasat签订价值26亿美元的首批160颗卫星合同 - SatellitePro ME",
-   "summaryZh": "Equatys授予Viasat价值26亿美元的首批160颗卫星合同 SatellitePro ME"
-  },
-  {
-   "date": "2026-12-25",
-   "title": "Starship’s First Florida Launch Penciled In for January 27 - Tesla North",
-   "summary": "Starship’s First Florida Launch Penciled In for January 27 Tesla North",
-   "treeIds": [
-    "space"
-   ],
-   "tree": "space",
-   "nodeIds": [],
-   "companyIds": [
-    "co-tesla"
-   ],
-   "importance": 3,
-   "tags": [
-    "sniff"
-   ],
-   "sources": [
-    {
-     "title": "rss / Starship’s First Florida Launch Penciled",
-     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNNUVuVkdWRVEycWVDSGswb1I3MWJrS1NpNnNDbGlmRWVFSzNSYUpXaERUQUd4TDdPdGh1TUZJSGlieGJMTmtyeW1sVExKVmlySGJLcEhkeXRmRkJLOTZ5T0htanU5NHU5N1psckZVYjkzb1VKb3lEUTdtVE45Zk5iNjFNM0NqUjB5MGc?oc=5"
-    }
-   ],
-   "pending": true,
-   "_scan": "2026-12-26",
-   "titleZh": "Starship 将于 1 月 27 日在佛罗里达州首次发射 - Tesla North",
-   "summaryZh": "Starship 将于 1 月 27 日在佛罗里达州首次发射 Tesla North"
-  },
-  {
-   "date": "2026-12-24",
-   "title": "SpaceX scores first double catch of Starship rocket, marking new milestone - InnovationMap",
-   "summary": "SpaceX scores first double catch of Starship rocket, marking new milestone InnovationMap",
-   "treeIds": [
-    "space"
-   ],
-   "tree": "space",
-   "nodeIds": [],
-   "companyIds": [
-    "co-spacex",
-    "co-estone"
-   ],
-   "importance": 3,
-   "tags": [
-    "sniff"
-   ],
-   "sources": [
-    {
-     "title": "rss / SpaceX scores first double catch of Star",
-     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQR1ZwMmhmUEpSamlmeGhNVnJvS2hWbWNoZF9ycHNHbG9LODE5ZzBuQjRTdnFXb1BfTDhFVTN3SVhmZXNZMkE4Y2ZRZjMtdEp4S3prVmdXeXZIeFk3VEhkOVJ3Y0Z1OVkxamltY3FGVVBTREJwbDdXQ3l2bGNWQ0gtQjVqLVg0b3lNVW9oR3Z1dENJdw?oc=5"
-    }
-   ],
-   "pending": true,
-   "_scan": "2026-12-26",
-   "titleZh": "SpaceX 首次实现 Starship 火箭双捕获，标志着新的里程碑 - InnovationMap",
-   "summaryZh": "SpaceX 首次实现 Starship 火箭双捕获，标志着新的里程碑 InnovationMap"
-  },
-  {
-   "date": "2026-12-24",
-   "title": "Key facts: SATL sets Q3 revenue record; launches Merlin.01, signs satellite deal; appoints CFO - TradingView",
-   "summary": "Key facts: SATL sets Q3 revenue record; launches Merlin.01, signs satellite deal; appoints CFO TradingView",
-   "treeIds": [
-    "space"
-   ],
-   "tree": "space",
-   "nodeIds": [],
-   "companyIds": [],
-   "importance": 3,
-   "tags": [
-    "sniff"
-   ],
-   "sources": [
-    {
-     "title": "rss / Key facts: SATL sets Q3 revenue record; ",
-     "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQQXlCS1NlZTF4anBrSVZaT3VWamN2alBVUnFabVo1RUJzYk9wNXJnb2NEU19MN2xtV2ZpWkVUZkludm1heUxScWt3R3FrVGZveVkzNzIwOTl4QTJFVmd1bHhGSXNPOGdFc3BjQkZXUFZuQ2JhTGFJX21Ma0hKSnZBZDQxTHI2M1I2WkZkT2RWR1RxeURlV21aTEZ3SVhmX1lZWGFKWlJIbUhQamlNOGduRmUwdWNfNlpxMXJzUGo0R3QtWGxEREI2aDZTN3NzeDhWa0s0M1lxRFNnM0NmUlRIM1ZBdnNfSEE?oc=5"
-    }
-   ],
-   "pending": true,
-   "_scan": "2026-12-26",
-   "titleZh": "关键事实：SATL 创下第三季度营收纪录；发射 Merlin.01，签署卫星协议；任命首席财务官 - TradingView",
-   "summaryZh": "关键事实：SATL 创下第三季度营收纪录；发射 Merlin.01，签署卫星协议； TradingView 任命首席财务官"
-  },
-  {
-   "date": "2026-12-24",
-   "title": "PopDEX Launches Joint Post-Quantum Security Initiative and Unveils 2027 Roadmap for On-Chain Trading Infrastructure - Be",
-   "summary": "PopDEX Launches Joint Post-Quantum Security Initiative and Unveils 2027 Roadmap for On-Chain Trading Infrastructure BeInCrypto",
-   "treeIds": [
-    "space",
-    "quantum"
-   ],
-   "tree": "space",
-   "nodeIds": [],
-   "companyIds": [],
-   "importance": 3,
-   "tags": [
-    "sniff"
-   ],
-   "sources": [
-    {
-     "title": "rss / PopDEX Launches Joint Post-Quantum Secur",
-     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE16NU1TVVlDc1RGU1JFTTJhbXVYb0N2dlBQNEJJb1BHNmZVLTF4enJZaHFxbXU0dEl4TktvU2h5YzNDdG9tUVRHNHZjSkVncEtobmRYTHRSWUxmYWlxTV8tWHdwemtrSDhRZjB3Tw?oc=5"
-    }
-   ],
-   "pending": true,
-   "_scan": "2026-12-26",
-   "titleZh": "PopDEX 启动联合后量子安全计划并公布 2027 年链上交易基础设施路线图 - Be",
-   "summaryZh": "PopDEX 启动联合后量子安全计划并公布 2027 年链上交易基础设施 BeInCrypto 路线图"
-  },
-  {
-   "date": "2026-12-24",
-   "title": "Injective Submits IIP-729 Proposal to Launch First Public Post-Quantum Testnet, Frontier - TradingView",
-   "summary": "Injective Submits IIP-729 Proposal to Launch First Public Post-Quantum Testnet, Frontier TradingView",
-   "treeIds": [
-    "space",
-    "quantum"
-   ],
-   "tree": "space",
-   "nodeIds": [],
-   "companyIds": [],
-   "importance": 3,
-   "tags": [
-    "sniff"
-   ],
-   "sources": [
-    {
-     "title": "rss / Injective Submits IIP-729 Proposal to La",
-     "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOSHJlcExPLTh2UU5lNklSclNJekhuVXhFZ0FJZjRka3VEVkhzUkNDTzJrQlBTRXVHamlKX2QyQTRseUNEMkdqSFZud3piWjA0V0h5dFVIN2lGdVVQa2xidW9fUDhuWFdYTXVQU08zZmswWFNUbmxESndnM1dXYW5lSE9xRDJkV2V0azNGLUxDU0Z5QmlVQVRyMGh2ODV3X2hzUXRPTE83blFqb05qSjBoNFdTVWJxWXNZUmxWbEJRaHVXT0dFOGwxMjFtNHdCX1JWVlBaTm13NHFmMXZsZkJ2R1lNcDg?oc=5"
-    }
-   ],
-   "pending": true,
-   "_scan": "2026-12-26",
-   "titleZh": "Injective 提交 IIP-729 提案以启动第一个公共后量子测试网 Frontier - TradingView",
-   "summaryZh": "Injective 提交 IIP-729 提案以启动第一个公共后量子测试网 Frontier TradingView"
-  },
-  {
-   "date": "2026-12-26",
-   "title": "New angle shows SpaceX first double catch of Starship - NBC News",
-   "summary": "New angle shows SpaceX first double catch of Starship NBC News",
-   "treeIds": [
-    "space"
-   ],
-   "tree": "space",
-   "nodeIds": [],
-   "companyIds": [
-    "co-spacex"
-   ],
-   "importance": 2,
-   "tags": [
-    "sniff"
-   ],
-   "sources": [
-    {
-     "title": "rss / New angle shows SpaceX first double catc",
-     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPLWtNUE9JQnNvR0p2d1JQdHE2b3hHNGlIam1nNXlyR2VUVTkxNXlJSS1naUpmZTVDemVLZXVET0VPVy1MNmd4Q1lxaHBKcno3S3l4QUVpa1NJZGh5UlVIeWtBZ29UMTFDM0RabnBxQVlYNFR1eGlhWl9qR09CSldDeGI5TXlFVGFZc3BHOFJYN1lnTkRzN3h0VVF4TnY4MnQ0cGpnVjNB?oc=5"
-    }
-   ],
-   "pending": true,
-   "_scan": "2026-12-26",
-   "titleZh": "新角度展示 SpaceX 首次双抓 Starship - NBC News",
-   "summaryZh": "新角度展示 SpaceX 首次双抓星舰 NBC News"
   }
  ],
- "scanned": 1303
+ "scanned": 1301
 }
