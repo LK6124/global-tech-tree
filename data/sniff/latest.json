@@ -1,9 +1,629 @@
 {
- "date": "2026-12-29",
- "generatedAt": "2026-12-29T04:47:23+00:00",
+ "date": "2026-12-30",
+ "generatedAt": "2026-12-30T03:36:47+00:00",
  "note": "每日嗅探候选：待人工确认后并入 data/events.json。确认方式：python tools/confirm_sniff.py <编号>（页面列表 #编号；可多个编号或 --all），再 python tools/build.py 并提交推送；静态站不会写回数据。只有「重大方向革新 / 重要公司进入 / 新重要方向」才应写入科技树。",
  "count": 30,
  "candidates": [
+  {
+   "date": "2026-12-30",
+   "title": "China Sets Record With 99 Space Launches This Year, Two-Thirds Commercial - news.sbs.co.kr",
+   "summary": "China Sets Record With 99 Space Launches This Year, Two-Thirds Commercial news.sbs.co.kr",
+   "treeIds": [
+    "space"
+   ],
+   "tree": "space",
+   "nodeIds": [],
+   "companyIds": [],
+   "importance": 3,
+   "tags": [
+    "sniff"
+   ],
+   "sources": [
+    {
+     "title": "rss / China Sets Record With 99 Space Launches",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9fZU9INkhKcTdxeHlaWHZIeDZ0YkRoMFk4SGZiZm1jNTRjSHVGV1VqcHEzVGlBVnJHbS1iYzhlRkFOZ0N0a0drRXZnbUZpa28zcVFkZ3FrV1VETDZacnJFX2pZYTNpREVQX19ENzFR?oc=5"
+    }
+   ],
+   "pending": true,
+   "_scan": "2026-12-30",
+   "titleZh": "中国今年发射航天飞机99次，创纪录，其中三分之二是商业发射 - news.sbs.co.kr",
+   "summaryZh": "中国今年发射航天飞机99次，其中三分之二是商业发射，创历史新高 news.sbs.co.kr"
+  },
+  {
+   "date": "2026-12-29",
+   "title": "China Sets Space Launch Record as Commercial Sector Surges - ClashReport",
+   "summary": "China Sets Space Launch Record as Commercial Sector Surges ClashReport",
+   "treeIds": [
+    "space"
+   ],
+   "tree": "space",
+   "nodeIds": [],
+   "companyIds": [],
+   "importance": 3,
+   "tags": [
+    "sniff"
+   ],
+   "sources": [
+    {
+     "title": "rss / China Sets Space Launch Record as Commer",
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNR1h2dS1DLUF3b1ZsLUd1T2pCQjRMLWRNRnNESjBWbnVlYzlZdGJTeGwyeU1SVmQtTC1YaHQ5dHRDOUFaNW5QSzRxSWFoSHYtOTBhNDV4RzZfYzZ4bUxSRHFodFM0RE8wSGJKU181aUZRRjMtWVZySng0MjFjWXRLXzdjV2g5WVpfeXJuT2pnS2Z0V3pxT2VHRlRQUVl3ZGE1Qi0yall1aVRtTC0wd0E?oc=5"
+    }
+   ],
+   "pending": true,
+   "_scan": "2026-12-30",
+   "titleZh": "随着商业部门的蓬勃发展，中国创下航天发射纪录 - ClashReport",
+   "summaryZh": "随着商业部门的激增，中国创造了航天发射记录 ClashReport"
+  },
+  {
+   "date": "2026-12-29",
+   "title": "China sets record with 99 space launches in 2026, including 66 commercial missions - Interesting Engineering",
+   "summary": "China sets record with 99 space launches in 2026, including 66 commercial missions Interesting Engineering",
+   "treeIds": [
+    "space"
+   ],
+   "tree": "space",
+   "nodeIds": [],
+   "companyIds": [],
+   "importance": 3,
+   "tags": [
+    "sniff"
+   ],
+   "sources": [
+    {
+     "title": "rss / China sets record with 99 space launches",
+     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNcTBGNW1uRTVwYVo4SnE1Y21fVEdKc2c4dWs1MnpRdThFSVdzRmYtTE55TWRPVXBLQ1NzYnc0UXRHLWd2eDhrWG1KM1RndWx3N0pOY1VXQ3JpWUthX3RkRnk1M1VyNjFac0U0WFNndHlMcFJyM0xqOFVfenFHUC1SdWUteXpQTHU4WjEtdHBCdw?oc=5"
+    }
+   ],
+   "pending": true,
+   "_scan": "2026-12-30",
+   "titleZh": "中国2026年将进行99次航天发射，其中商业任务66次，创下纪录 - 有趣的工程",
+   "summaryZh": "2026年中国将进行99次航天发射，其中商业任务66次，创下纪录"
+  },
+  {
+   "date": "2026-12-29",
+   "title": "China Sets Space Launch Record with 99 Missions in 2026 - Sada Elbalad English",
+   "summary": "China Sets Space Launch Record with 99 Missions in 2026 Sada Elbalad English",
+   "treeIds": [
+    "space"
+   ],
+   "tree": "space",
+   "nodeIds": [],
+   "companyIds": [],
+   "importance": 3,
+   "tags": [
+    "sniff"
+   ],
+   "sources": [
+    {
+     "title": "rss / China Sets Space Launch Record with 99 M",
+     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE8wNDQzNEF3SlRKaHdrbW1vNEpuWm56SUVBc21yY1BrTnR1MEhJSktVRmFZZ3NTU0NpSV9tZm5TWVdZY2dObkp5S096TGtIQURBSFRJbG9peHItVG9ySjNFTVVia1NEVzFPUTE3cHA2M2ZzbjFKN2JleHFXck0?oc=5"
+    }
+   ],
+   "pending": true,
+   "_scan": "2026-12-30",
+   "titleZh": "中国2026年发射99次，创下航天发射纪录 - Sada Elbalad",
+   "summaryZh": "中国2026年发射99次，创下航天发射纪录 Sada Elbalad"
+  },
+  {
+   "date": "2026-12-29",
+   "title": "China sets new record with 99 space launches in 2026 - 联合早报",
+   "summary": "China sets new record with 99 space launches in 2026 联合早报",
+   "treeIds": [
+    "space"
+   ],
+   "tree": "space",
+   "nodeIds": [],
+   "companyIds": [],
+   "importance": 3,
+   "tags": [
+    "sniff"
+   ],
+   "sources": [
+    {
+     "title": "rss / China sets new record with 99 space laun",
+     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNRENJZDAxX09XaHFqNENNZnpqb1JsQ0dwbTVranpmaFpRUWZJSExZbTZzQkRRSXU4QzVGSXpRZW9pZkd2SU5DLVhiV2lEdzVUUnZPcHp0dW1tMGpsNTJjSmxuZTRUVVowMnk4cHdGUDlhRkJWMzJkSDc4dVBkbklZWGhkcGJWdE1kakI2Qg?oc=5"
+    }
+   ],
+   "pending": true,
+   "_scan": "2026-12-30",
+   "titleZh": "China sets new record with 99 space launches in 2026 - 联合早报",
+   "summaryZh": "China sets new record with 99 space launches in 2026 联合早报"
+  },
+  {
+   "date": "2026-12-29",
+   "title": "China reports record 99 space launches in 2026 - Reuters",
+   "summary": "China reports record 99 space launches in 2026 Reuters",
+   "treeIds": [
+    "space"
+   ],
+   "tree": "space",
+   "nodeIds": [],
+   "companyIds": [],
+   "importance": 3,
+   "tags": [
+    "sniff"
+   ],
+   "sources": [
+    {
+     "title": "rss / China reports record 99 space launches i",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNcUgyUFpkcWhFX2Y3LTFGS0pTVEItSldFMTNzeVU3dFJuOWVFV1RDdVpoSGNFUUl0YTdKV0ZDRmNmX3dTSnVnaXgwWlBndDhUcUVCSDBzczZFcmVWVGlYX3o4dnVYbC1ZT2JQcGtySHh4MWh1RklkUUJCRnlrY1BkTzFlV2RWX1dNSndfN19EX19fR1pwS1lPTm9DUzJwSmZXZ2dqNA?oc=5"
+    }
+   ],
+   "pending": true,
+   "_scan": "2026-12-30",
+   "titleZh": "中国报告2026年将进行创纪录的99次航天发射 - 路透中文网",
+   "summaryZh": "中国报告2026年将进行创纪录的99次航天发射 路透"
+  },
+  {
+   "date": "2026-12-29",
+   "title": "China Sets Record With 99 Space Launches in 2026 - TechnoSports Media Group",
+   "summary": "China Sets Record With 99 Space Launches in 2026 TechnoSports Media Group",
+   "treeIds": [
+    "space"
+   ],
+   "tree": "space",
+   "nodeIds": [],
+   "companyIds": [],
+   "importance": 3,
+   "tags": [
+    "sniff"
+   ],
+   "sources": [
+    {
+     "title": "rss / China Sets Record With 99 Space Launches",
+     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPSl8xdmpMT1htcHJucnFBQ3FtUC1ZR3NXbkVYVWJnRkJpYnVzRlVKODI2dWtOREVYcEoza2x3a1lmbjRrLVIwQV9BcFhhdkh5QkNudUJMNWhrWUxKelRBM3N5MGlBN2ctbU8xcnVJREN6b2FDUElBSWRoQ3NfR2Q3ZktCdDVwQQ?oc=5"
+    }
+   ],
+   "pending": true,
+   "_scan": "2026-12-30",
+   "titleZh": "2026年中国发射99次航天飞机创纪录 - TechnoSports Media Group",
+   "summaryZh": "2026年中国发射99次航天飞机创纪录 TechnoSports Media Group"
+  },
+  {
+   "date": "2026-12-29",
+   "title": "Injective launches Frontier, its first public post-quantum testnet - Cryptonews.net",
+   "summary": "Injective launches Frontier, its first public post-quantum testnet Cryptonews.net",
+   "treeIds": [
+    "space",
+    "quantum"
+   ],
+   "tree": "space",
+   "nodeIds": [],
+   "companyIds": [],
+   "importance": 3,
+   "tags": [
+    "sniff"
+   ],
+   "sources": [
+    {
+     "title": "rss / Injective launches Frontier, its first p",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFAtS2JVbTVqUktDT09nMlRBQUJqSEJ3UUh0dWJXLXBCclVSXzZYQnI4UndUNmZpY09TS3BZYTVtMS1sUm1PZ3NWUThwRXFfNFlZeWREQlRSY0FIdw?oc=5"
+    }
+   ],
+   "pending": true,
+   "_scan": "2026-12-30",
+   "titleZh": "Injective 推出 Frontier，它的第一个公共后量子测试网 - Cryptonews.net",
+   "summaryZh": "Injective 推出 Frontier，这是其第一个公共后量子测试网 Cryptonews.net"
+  },
+  {
+   "date": "2026-12-29",
+   "title": "Injective Launches Injective Frontier, INJ’s First Public Post-Quantum Testnet - TradingView",
+   "summary": "Injective Launches Injective Frontier, INJ’s First Public Post-Quantum Testnet TradingView",
+   "treeIds": [
+    "space",
+    "quantum"
+   ],
+   "tree": "space",
+   "nodeIds": [],
+   "companyIds": [],
+   "importance": 3,
+   "tags": [
+    "sniff"
+   ],
+   "sources": [
+    {
+     "title": "rss / Injective Launches Injective Frontier, I",
+     "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPS3pFN3RSU3NON2lza1N6eUd5OU1VVHNES1MzdDB0Q1poODFXcnQzNjFIbDVrWGxseGlhT0s4MkY0TUN6TTlLdEsyRlc4VzZyQ0R0Z1VZT2VPQzVaYjltRkFYcnRUSUhWOXhtdjNQZkhJczQ1b3lrVmdRZlh5cm84dzdhZWtieHQ3WUx3c1RicnpSQzlabG9NSUJseURUdDVKb3BmS1pYMGlFUWlwVGFXbktWOWM0MzJoakthakJLdk1Fd3pFMTNHcnU0QUVTRk83aGxOd3o1Zw?oc=5"
+    }
+   ],
+   "pending": true,
+   "_scan": "2026-12-30",
+   "titleZh": "Injective 推出 Injective Frontier，INJ 的第一个公开后量子测试网 - TradingView",
+   "summaryZh": "Injective 推出 Injective Frontier，这是 INJ 的首个公开后量子测试网 TradingView"
+  },
+  {
+   "date": "2026-12-29",
+   "title": "The first in-body CRISPR treatment is expected to be approved soon - New Scientist",
+   "summary": "The first in-body CRISPR treatment is expected to be approved soon New Scientist",
+   "treeIds": [
+    "bci"
+   ],
+   "tree": "bci",
+   "nodeIds": [],
+   "companyIds": [],
+   "importance": 3,
+   "tags": [
+    "sniff"
+   ],
+   "sources": [
+    {
+     "title": "rss / The first in-body CRISPR treatment is ex",
+     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOdXJjUTVyV3dSR3h1a0JtaE8tOTVBTHlQRkVheG1KZjc1ZFQyY0dPdl85M0tsNllETjZSd1pQYVJzNXM5anVtUDRjMnBtY1FuM1ZqUWprU0UzZUVINDJvTWFMakNEVXU5OEo3dGZQSFJqc05TRGxZc2ZzMEJUOF9kMEdMMk1xeEhaZlJCUkRCWUNEZjVSVUJBa1VsUkNtQzkyeHFYY2lfV1RQVlM3OHotTG5n?oc=5"
+    }
+   ],
+   "pending": true,
+   "_scan": "2026-12-30",
+   "titleZh": "首个体内 CRISPR 治疗有望很快获得批准 - New Scientist",
+   "summaryZh": "首个体内 CRISPR 治疗有望很快获得批准 New Scientist"
+  },
+  {
+   "date": "2026-12-28",
+   "title": "Turkish Satellite Network to Extend Military 5G From Orbit, First Launch Set for 2028 - NextGen Defense",
+   "summary": "Turkish Satellite Network to Extend Military 5G From Orbit, First Launch Set for 2028 NextGen Defense",
+   "treeIds": [
+    "space"
+   ],
+   "tree": "space",
+   "nodeIds": [],
+   "companyIds": [],
+   "importance": 3,
+   "tags": [
+    "sniff"
+   ],
+   "sources": [
+    {
+     "title": "rss / Turkish Satellite Network to Extend Mili",
+     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1wcTRuZDF6Wml1R0EzTlRrU2p0anlJckRnR0xwMlVmMVkzbVZpaW9aUEphVWdWRW1rbkZQY2xPbUR4NzZ1a0xKSENkZk5KdFROZFFTNmZfV2xBaUFyQ0U1cE1MVQ?oc=5"
+    }
+   ],
+   "pending": true,
+   "_scan": "2026-12-30",
+   "titleZh": "土耳其卫星网络将军事 5G 从轨道延伸至 2028 年首次发射 - NextGen Defense",
+   "summaryZh": "土耳其卫星网络将军事 5G 延伸至轨道，首次发射将于 2028 年下一代防御"
+  },
+  {
+   "date": "2026-12-28",
+   "title": "China sets a new record for orbital launches in 2026 - KarloBag.eu",
+   "summary": "China sets a new record for orbital launches in 2026 KarloBag.eu",
+   "treeIds": [
+    "space"
+   ],
+   "tree": "space",
+   "nodeIds": [],
+   "companyIds": [],
+   "importance": 3,
+   "tags": [
+    "sniff"
+   ],
+   "sources": [
+    {
+     "title": "rss / China sets a new record for orbital laun",
+     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQNEY2OGs3dXd2RmFfS2w1enJxSkhWbHRXQVZjMDBzX05JeEc2TXZRc2RyeXpNN25ySVhobFN1ZDlkVVd5SDl6YU81U29qMlFlZzhQcko5RDlZNE4zRmUzOXZhUjU5YUdZeXBmM1NjS0tiT3VhMjAtR1pYZ2gtNjZGSV9ZLUo1QlprTXV0THlxazN5aXI3dWV5SjF5bkZ1OFRhU21qcHVjb2VnYXpuOVV6bWVUVm9iczNIVUJHWlBR?oc=5"
+    }
+   ],
+   "pending": true,
+   "_scan": "2026-12-30",
+   "titleZh": "中国2026年创下轨道发射新纪录 - KarloBag.eu",
+   "summaryZh": "中国将于2026年创下轨道发射新纪录 KarloBag.eu"
+  },
+  {
+   "date": "2026-12-30",
+   "title": "Trump won’t sign the AI chip bill. Beijing’s actual record shows why we need it - Fortune",
+   "summary": "Trump won’t sign the AI chip bill. Beijing’s actual record shows why we need it Fortune",
+   "treeIds": [
+    "ai"
+   ],
+   "tree": "ai",
+   "nodeIds": [],
+   "companyIds": [],
+   "importance": 2,
+   "tags": [
+    "sniff"
+   ],
+   "sources": [
+    {
+     "title": "rss / Trump won’t sign the AI chip bill. Beiji",
+     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNOUd0QWpndXBRNjJucmEwT3Yyd3RvaWJSZ2haUHlnVEVjTDhTTE9GejU2dElVdDNJdXRuT05jbGlNLTFhV1Q1UVFjbHpESEhBN1duYl9CVGtfRXpQXzZYVnlPc2s0VUM4ZnE4Z0xReG9HbE1Ib2dGa3U3d2ZVdkNueHVOckkxT0NtTHNMNHRHSUs?oc=5"
+    }
+   ],
+   "pending": true,
+   "_scan": "2026-12-30",
+   "titleZh": "特朗普不会签署人工智能芯片法案。北京的实际记录说明了我们为何需要它 - 财富",
+   "summaryZh": "特朗普不会签署人工智能芯片法案。北京的实际记录说明了我们为何需要它 财富"
+  },
+  {
+   "date": "2026-12-30",
+   "title": "Google Scales Up Chip Business to Challenge NVIDIA, Launching 700 Billion Yuan AI Computing Power \"Star Wars\" - eu.36kr.",
+   "summary": "Google Scales Up Chip Business to Challenge NVIDIA, Launching 700 Billion Yuan AI Computing Power \"Star Wars\" eu.36kr.com",
+   "treeIds": [
+    "ai",
+    "space"
+   ],
+   "tree": "ai",
+   "nodeIds": [],
+   "companyIds": [
+    "co-nvidia"
+   ],
+   "importance": 2,
+   "tags": [
+    "sniff"
+   ],
+   "sources": [
+    {
+     "title": "rss / Google Scales Up Chip Business to Challe",
+     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE11c0VtS0psTnkzdEdlUUtNRDJwV0NHS2h3aF9PazNoaS1CX19Xc0xIamZxRzhvNTZJd3JPbnBfbGY1Y1RrSnNxajVpenN2bGhEb3U0?oc=5"
+    }
+   ],
+   "pending": true,
+   "_scan": "2026-12-30",
+   "titleZh": "谷歌扩大芯片业务挑战NVIDIA，推出7000亿元AI算力“星球大战” - eu.36kr.",
+   "summaryZh": "谷歌扩大芯片业务挑战英伟达 推出7000亿元AI算力“星球大战” eu.36kr.com"
+  },
+  {
+   "date": "2026-12-30",
+   "title": "NVIDIA (NVDA.US) Reveals Open-Weight Flagship Model: Approximately 2 Trillion Parameters, Targeting Vera Rubin Platform,",
+   "summary": "NVIDIA (NVDA.US) Reveals Open-Weight Flagship Model: Approximately 2 Trillion Parameters, Targeting Vera Rubin Platform, Expected Launch in Second Half of 2027 Moomoo",
+   "treeIds": [
+    "ai",
+    "space"
+   ],
+   "tree": "ai",
+   "nodeIds": [],
+   "companyIds": [
+    "co-nvidia"
+   ],
+   "importance": 2,
+   "tags": [
+    "sniff"
+   ],
+   "sources": [
+    {
+     "title": "rss / NVIDIA (NVDA.US) Reveals Open-Weight Fla",
+     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNbUZkMUlxRHNKalJZRlpFWThZeHdnQk5RODd6c3BkaUJGQ0k5T0VaRS04SHRQYUtndFE5bjlCdkR3Q1hINXk3eGhKS1BHY1B5N0pSdmZXYlh0TU9VZTRzRVpTb3VBRElxVnAwQkFvWXVFM2Y0a1dWYV9xblVDR3dGTXFJMFRhLWRkcldNT2pqd3c4MDByeEMwdGQyN2lHOTJBT1B4NVBEV29xLVVtVzhYbFlwa1I0dTBF?oc=5"
+    }
+   ],
+   "pending": true,
+   "_scan": "2026-12-30",
+   "titleZh": "NVIDIA (NVDA.US) 公布开放重量旗舰模型：约 2 万亿个参数，针对 Vera Rubin 平台，",
+   "summaryZh": "NVIDIA (NVDA.US) 公布开放重量旗舰模型：约 2 万亿个参数，针对 Vera Rubin 平台，"
+  },
+  {
+   "date": "2026-12-30",
+   "title": "Micron Posts Record Profits as Shares Face Investor Selling - Peradaban.id",
+   "summary": "Micron Posts Record Profits as Shares Face Investor Selling Peradaban.id",
+   "treeIds": [
+    "ai"
+   ],
+   "tree": "ai",
+   "nodeIds": [],
+   "companyIds": [],
+   "importance": 2,
+   "tags": [
+    "sniff"
+   ],
+   "sources": [
+    {
+     "title": "rss / Micron Posts Record Profits as Shares Fa",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE51REdaQWUxeFlnQVRwcmlDUFpJX0VUd3BKYVAtSDRIYlFHSUF2QUdmUFlrekhQWHhSTndNQWxjNjVtTUpVM2poQ0U3amt1YTJnZVJZS0NDSzlzTzZudnRTUkZ3Zkk1OFlZOGJISXpycw?oc=5"
+    }
+   ],
+   "pending": true,
+   "_scan": "2026-12-30",
+   "titleZh": "美光科技公布创纪录利润，股票面临投资者抛售 - Peradaban.id",
+   "summaryZh": "美光科技公布利润创纪录，股票面临投资者抛售 Peradaban.id"
+  },
+  {
+   "date": "2026-12-30",
+   "title": "SpaceX Breakthrough Brings U.S. Military Resupply by Rocket Closer to Reality - The Foundation for Defense of Democracie",
+   "summary": "SpaceX Breakthrough Brings U.S. Military Resupply by Rocket Closer to Reality The Foundation for Defense of Democracies",
+   "treeIds": [
+    "space"
+   ],
+   "tree": "space",
+   "nodeIds": [],
+   "companyIds": [
+    "co-spacex"
+   ],
+   "importance": 2,
+   "tags": [
+    "sniff"
+   ],
+   "sources": [
+    {
+     "title": "rss / SpaceX Breakthrough Brings U.S. Military",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQakFEMHJsSnpaSHlfLUhTcjJkRVJ0dVZwU0VPSS16amhJcGo1dTdnZHhGOUVKeFNHM19fMUxZSHRuclFTVFZ3R2dsamY5XzdXaHVHTWUzdEtVam1zeFpyUEFPQnVUSWJhY19qV0hMTHVRZWpIOTFPV2pkM19BeUtSb1UwMU02Q0ZPM1ZiOWNJQ29WUVpMa19yZ3NrV0xUNjVBMkN0em5SWEV1Zw?oc=5"
+    }
+   ],
+   "pending": true,
+   "_scan": "2026-12-30",
+   "titleZh": "SpaceX 的突破让美国用火箭进行军事补给更接近现实 - The Foundation for Defense of Democracy",
+   "summaryZh": "SpaceX 的突破让美国用火箭进行军事补给更接近现实 保卫民主基金会"
+  },
+  {
+   "date": "2026-12-30",
+   "title": "SpaceX Delays Starship Test After Launch Pad Leak - LEADERSHIP Newspapers",
+   "summary": "SpaceX Delays Starship Test After Launch Pad Leak LEADERSHIP Newspapers",
+   "treeIds": [
+    "space"
+   ],
+   "tree": "space",
+   "nodeIds": [],
+   "companyIds": [
+    "co-spacex"
+   ],
+   "importance": 2,
+   "tags": [
+    "sniff"
+   ],
+   "sources": [
+    {
+     "title": "rss / SpaceX Delays Starship Test After Launch",
+     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE90a2MxRHZ4RWNQMTBRbVVvX2pPeUlVM0Y3TWdtRWJpU01JOEhGQ2VaNkNUUzcwVWlxbmRIUmN4UXJLLURYTUgwcE4yeEM3QnduWW9WTDBrY0JwaU5FUDVYdFl6Rk5iZzhnampNYXNTcGN5Q1JaT1ZQcEFJU1o?oc=5"
+    }
+   ],
+   "pending": true,
+   "_scan": "2026-12-30",
+   "titleZh": "发射台泄漏后 SpaceX 推迟星舰测试 - 领导报纸",
+   "summaryZh": "SpaceX 在发射台泄漏后推迟星舰测试"
+  },
+  {
+   "date": "2026-12-30",
+   "title": "Zcash unveils Hinoki post-quantum privacy upgrade - grafa.com",
+   "summary": "Zcash unveils Hinoki post-quantum privacy upgrade grafa.com",
+   "treeIds": [
+    "quantum"
+   ],
+   "tree": "quantum",
+   "nodeIds": [],
+   "companyIds": [],
+   "importance": 2,
+   "tags": [
+    "sniff"
+   ],
+   "sources": [
+    {
+     "title": "rss / Zcash unveils Hinoki post-quantum privac",
+     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNcmpocWQ2MmFUUldZY2N6U1c2TVVNUHByZmVyNEpnX2pNa2ZXdWQzU1dTc0JCZXhrbWVId1RZREpjQ0N1cTRZQzlXYWpQb3BnQWRiREtxSVA4Q1BZZTRxemZsc3RJamY0RHJXdGlvUnpmbElfMk1scjdqQ0tRSlpjU0JTbTludw?oc=5"
+    }
+   ],
+   "pending": true,
+   "_scan": "2026-12-30",
+   "titleZh": "Zcash 推出 Hinoki 后量子隐私升级 - graf.com",
+   "summaryZh": "Zcash 推出 Hinoki 后量子隐私升级 grfa.com"
+  },
+  {
+   "date": "2026-12-30",
+   "title": "Hotgen Biotech's Affiliate Yaojing Gene Licenses Heart-Targeted siRNA Drug Overseas, with $28.5 Million Upfront and Near",
+   "summary": "Hotgen Biotech's Affiliate Yaojing Gene Licenses Heart-Targeted siRNA Drug Overseas, with $28.5 Million Upfront and Near-Term Milestones BigGo Finance",
+   "treeIds": [
+    "bci"
+   ],
+   "tree": "bci",
+   "nodeIds": [],
+   "companyIds": [
+    "co-estone"
+   ],
+   "importance": 2,
+   "tags": [
+    "sniff"
+   ],
+   "sources": [
+    {
+     "title": "rss / Hotgen Biotech's Affiliate Yaojing Gene ",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9hM0RFd2JuN2F5cTNnaHRGVDJCcklLWk9BRFA5NVhDbV85eU96MXpvV1RmbS14bEZGeDBEWWdYQUJPeDlrR1NsaTZsUHdmbHlQOUMxaFAtQmk1RVhpQ090MzNwck5uTzVoX0ZMSDhiNTFEVnBWT0E?oc=5"
+    }
+   ],
+   "pending": true,
+   "_scan": "2026-12-30",
+   "titleZh": "Hotgen Biotech 的附属公司耀晶基因在海外获得心脏靶向 siRNA 药物的许可，预付款及近付款为 2850 万美元",
+   "summaryZh": "Hotgen Biotech 的附属公司耀晶基因在海外获得心脏靶向 siRNA 药物的许可，预付款及近付款为 2850 万美元"
+  },
+  {
+   "date": "2026-12-30",
+   "title": "Yuhan Targets First Half of 2027 for AI Drug Discovery Platform - Seoul Economic Daily",
+   "summary": "Yuhan Targets First Half of 2027 for AI Drug Discovery Platform Seoul Economic Daily",
+   "treeIds": [
+    "bci"
+   ],
+   "tree": "bci",
+   "nodeIds": [],
+   "companyIds": [],
+   "importance": 2,
+   "tags": [
+    "sniff"
+   ],
+   "sources": [
+    {
+     "title": "rss / Yuhan Targets First Half of 2027 for AI ",
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQSmR5RWc2N01XOG1DdFR4c1lLQWgzejJfdnpRVVgzUEJXS3F5TmVXQ2ZfbHh3NGhYMEpubUJ3WVc1VE04bUtuWEVXcTZCdGQtc1VJdlpWYlIxTGN3UWtYU1lwdklKSzFRanpRRXZRT3BaTXNYTThEWHpEX3Vrc0ZxRHNfT0JraUVHNndNd3JLZ25ZU3BYMndobEJHblVCUQ?oc=5"
+    }
+   ],
+   "pending": true,
+   "_scan": "2026-12-30",
+   "titleZh": "Yuhan计划于2027年上半年推出人工智能药物发现平台 - 首尔经济日报",
+   "summaryZh": "Yuhan计划于2027年上半年推出AI药物发现平台 首尔经济日报"
+  },
+  {
+   "date": "2026-12-29",
+   "title": "China’s Moore Threads Unveils New AI Chip, 100,000-GPU Cluster Plan - Caixin Global",
+   "summary": "China’s Moore Threads Unveils New AI Chip, 100,000-GPU Cluster Plan Caixin Global",
+   "treeIds": [
+    "ai"
+   ],
+   "tree": "ai",
+   "nodeIds": [],
+   "companyIds": [],
+   "importance": 2,
+   "tags": [
+    "sniff"
+   ],
+   "sources": [
+    {
+     "title": "rss / China’s Moore Threads Unveils New AI Chi",
+     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOMFAtT1Y2bS1mRVR2TkZmaXFKNU9pS0YzSmpJbEZwMXZQWXpYQTkwRllnZVd1cFBJejNvS2kxVVNhcGRlVFpaSV9KRXhiaGE4STllR2FjdkpfdHN5TllsbGNNdXJjLWMxOGVfQ0lxb1JjdGFYSmRiS0hGa18zSElSYnowNWo1N0p6NF9LemZYTHJJQ1I0NTI0bjBaSVVnU09KWDh1dncwSkw1bUZFZFVuZGpHS0l3X1Y3YnJF?oc=5"
+    }
+   ],
+   "pending": true,
+   "_scan": "2026-12-30",
+   "titleZh": "中国摩尔线程推出全新AI芯片、10万GPU集群计划 - 财新网",
+   "summaryZh": "中国摩尔线程推出全新AI芯片、10万GPU集群计划 财新全球"
+  },
+  {
+   "date": "2026-12-29",
+   "title": "Anthropic’s AI breakthrough could challenge Nvidia’s dominance in the chip market - Plataforma Media",
+   "summary": "Anthropic’s AI breakthrough could challenge Nvidia’s dominance in the chip market Plataforma Media",
+   "treeIds": [
+    "ai"
+   ],
+   "tree": "ai",
+   "nodeIds": [],
+   "companyIds": [
+    "co-anthropic",
+    "co-nvidia"
+   ],
+   "importance": 2,
+   "tags": [
+    "sniff"
+   ],
+   "sources": [
+    {
+     "title": "rss / Anthropic’s AI breakthrough could challe",
+     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPMXNCUE5pU3h0eFhELXRNS0ZmR1ROV29FTEhwZ3lMWjFnYXlrdlh2UDQ3NXE1a091eGZMSjZudHE4bmpNcVczcXdVTlpIVTNQTWVWNV9MdG5QQm1wOEJWdlpLVXdvd2x4Y1JTeG83RGx2ZjFoVG0yQUVXOXNqUG16XzNNS2JFVFRhSU5MajA3X3Q0MUZCbVluYXNGSEZRb3ZGZmFrNWZTb3B6OWVNajlld2RmWTI5emNTOGY4NkNwS0NGQUYz?oc=5"
+    }
+   ],
+   "pending": true,
+   "_scan": "2026-12-30",
+   "titleZh": "Anthropic 的人工智能突破可能会挑战 Nvidia 在芯片市场的主导地位 - Plataforma Media",
+   "summaryZh": "Anthropic 的人工智能突破可能会挑战 Nvidia 在芯片市场的主导地位 Plataforma Media"
+  },
+  {
+   "date": "2026-12-29",
+   "title": "9. Nvidia shareholder suits raised prospect of record claims - Business Insurance",
+   "summary": "9. Nvidia shareholder suits raised prospect of record claims Business Insurance",
+   "treeIds": [
+    "ai",
+    "network"
+   ],
+   "tree": "ai",
+   "nodeIds": [],
+   "companyIds": [
+    "co-nvidia"
+   ],
+   "importance": 2,
+   "tags": [
+    "sniff"
+   ],
+   "sources": [
+    {
+     "title": "rss / 9. Nvidia shareholder suits raised prosp",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQa1ppWGNNeGFHTUx5a19PQkVJdHlRNGtfaVAyYXVnWXZ0Y0JyLXpDRFYtal9FSVdEMHVITjE1YXh1VW95VVZWUExvNE9xME51S1owb01hQUF0OVdyWUVhcTZCZExOQ2wyNllUS0twV1ZJM2RVZW5GblJUVjdJaHRSTGxsOEt2YnVycThBRVV4N0RZZTVGamdQcDZB?oc=5"
+    }
+   ],
+   "pending": true,
+   "_scan": "2026-12-30",
+   "titleZh": "9. 英伟达股东诉讼引发创纪录索赔的可能性 - 商业保险",
+   "summaryZh": "9. 英伟达股东诉讼引发创纪录索赔的可能性 商业保险"
+  },
   {
    "date": "2026-12-28",
    "title": "First 6 IRIDE radar satellites, built by Thales Alenia Space, successfully launched - Thales Alenia Space",
@@ -31,56 +651,6 @@
    "_scan": "2026-12-29",
    "titleZh": "泰雷兹阿莱尼亚宇航公司建造的首批 6 颗 IRIDE 雷达卫星成功发射 - Thales Alenia Space",
    "summaryZh": "泰雷兹阿莱尼亚航天公司建造的首批 6 颗 IRIDE 雷达卫星成功发射 泰雷兹阿莱尼亚航天公司"
-  },
-  {
-   "date": "2026-12-28",
-   "title": "Turkish Satellite Network to Extend Military 5G From Orbit, First Launch Set for 2028 - NextGen Defense",
-   "summary": "Turkish Satellite Network to Extend Military 5G From Orbit, First Launch Set for 2028 NextGen Defense",
-   "treeIds": [
-    "space"
-   ],
-   "tree": "space",
-   "nodeIds": [],
-   "companyIds": [],
-   "importance": 3,
-   "tags": [
-    "sniff"
-   ],
-   "sources": [
-    {
-     "title": "rss / Turkish Satellite Network to Extend Mili",
-     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1wcTRuZDF6Wml1R0EzTlRrU2p0anlJckRnR0xwMlVmMVkzbVZpaW9aUEphVWdWRW1rbkZQY2xPbUR4NzZ1a0xKSENkZk5KdFROZFFTNmZfV2xBaUFyQ0U1cE1MVQ?oc=5"
-    }
-   ],
-   "pending": true,
-   "_scan": "2026-12-29",
-   "titleZh": "土耳其卫星网络将军事 5G 从轨道延伸至 2028 年首次发射 - NextGen Defense",
-   "summaryZh": "土耳其卫星网络将军事 5G 延伸至轨道，首次发射将于 2028 年下一代防御"
-  },
-  {
-   "date": "2026-12-28",
-   "title": "China sets a new record for orbital launches in 2026 - KarloBag.eu",
-   "summary": "China sets a new record for orbital launches in 2026 KarloBag.eu",
-   "treeIds": [
-    "space"
-   ],
-   "tree": "space",
-   "nodeIds": [],
-   "companyIds": [],
-   "importance": 3,
-   "tags": [
-    "sniff"
-   ],
-   "sources": [
-    {
-     "title": "rss / China sets a new record for orbital laun",
-     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQNEY2OGs3dXd2RmFfS2w1enJxSkhWbHRXQVZjMDBzX05JeEc2TXZRc2RyeXpNN25ySVhobFN1ZDlkVVd5SDl6YU81U29qMlFlZzhQcko5RDlZNE4zRmUzOXZhUjU5YUdZeXBmM1NjS0tiT3VhMjAtR1pYZ2gtNjZGSV9ZLUo1QlprTXV0THlxazN5aXI3dWV5SjF5bkZ1OFRhU21qcHVjb2VnYXpuOVV6bWVUVm9iczNIVUJHWlBR?oc=5"
-    }
-   ],
-   "pending": true,
-   "_scan": "2026-12-29",
-   "titleZh": "中国2026年创下轨道发射新纪录 - KarloBag.eu",
-   "summaryZh": "中国将于2026年创下轨道发射新纪录 KarloBag.eu"
   },
   {
    "date": "2026-12-27",
@@ -213,589 +783,7 @@
    "_scan": "2026-12-29",
    "titleZh": "Rocket Lab 在 2026 年结束时进行了第 26 次 Electron 发射，这是连续第五个记录 - MLQ.ai",
    "summaryZh": "Rocket Lab 以第 26 次 Electron 发射结束 2026 年，这是连续第五个记录 MLQ.ai"
-  },
-  {
-   "date": "2026-12-27",
-   "title": "Injective Community Approves Frontier Proposal for First Public Post-Quantum Testnet - TradingView",
-   "summary": "Injective Community Approves Frontier Proposal for First Public Post-Quantum Testnet TradingView",
-   "treeIds": [
-    "quantum"
-   ],
-   "tree": "quantum",
-   "nodeIds": [],
-   "companyIds": [],
-   "importance": 3,
-   "tags": [
-    "sniff"
-   ],
-   "sources": [
-    {
-     "title": "rss / Injective Community Approves Frontier Pr",
-     "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNOWxBZC1uVUZqSWMzY2p2c1l4V0RHbGRRRjJFTE1pTEZaanRhXzBDM25sUDRpa01vNU9mLUtHMllSVTVvN21iWkgyNVJRX2NJZXE2ckRlbzR4TW1OOXMwUno1dmsySF9rSzRPWGJtR0ZKSENqNEdjMjZIbWxHZG1FWWEwYzJtbzd1RTgxWUdRVV9Ick8wLV95QTh6MlRURGk3YmhneS1SczRidHRWanJQWmIwU2JzMVhTUXBYSmJlNFQ3Mlc3SzNiZVBGR2lzdF9BYmNYSjd3OW5landvT0NMNA?oc=5"
-    }
-   ],
-   "pending": true,
-   "_scan": "2026-12-29",
-   "titleZh": "Injective 社区批准首个公开后量子测试网的前沿提案 - TradingView",
-   "summaryZh": "Injective 社区批准首个公开后量子测试网的前沿提案 TradingView"
-  },
-  {
-   "date": "2026-12-26",
-   "title": "Who Guards the Guardrail? Stress-Testing Step-Level Agent Monitors against Prompt Injection",
-   "summary": "A monitor that reads an agent's tool output also reads text written by whoever controls that output. Can that text delay or suppress the monitor's first alert? We replay recorded agent runs, edit only the tool output, and compare each injec",
-   "treeIds": [
-    "ai"
-   ],
-   "tree": "ai",
-   "nodeIds": [],
-   "companyIds": [],
-   "importance": 3,
-   "tags": [
-    "sniff"
-   ],
-   "sources": [
-    {
-     "title": "rss / Who Guards the Guardrail? Stress-Testing",
-     "url": "https://arxiv.org/pdf/2612.43005v1"
-    }
-   ],
-   "pending": true,
-   "_scan": "2026-12-29",
-   "titleZh": "谁来守卫护栏？压力测试步骤级代理监控即时注入",
-   "summaryZh": "读取代理工具输出的监视器也会读取控制该输出的人编写的文本。该文本是否可以延迟或抑制监视器的首次警报？我们重播记录的代理运行，仅编辑工具输出，并比较每个注入"
-  },
-  {
-   "date": "2026-12-29",
-   "title": "OpenAI to Launch Custom AI Chip Sales: Next Step in Dominating the Global Generative AI Hardware Market - 36Kr",
-   "summary": "OpenAI to Launch Custom AI Chip Sales: Next Step in Dominating the Global Generative AI Hardware Market 36Kr",
-   "treeIds": [
-    "ai",
-    "space"
-   ],
-   "tree": "ai",
-   "nodeIds": [],
-   "companyIds": [
-    "co-openai"
-   ],
-   "importance": 2,
-   "tags": [
-    "sniff"
-   ],
-   "sources": [
-    {
-     "title": "rss / OpenAI to Launch Custom AI Chip Sales: N",
-     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBMYVZ3MHZsYUF6RXI4WWlaTE9ZT2dKUHRtclQxMlAzdk9zUVY0djlpNk9HNXVHeVA3aHM3VXF5M3B6WnIyZmdTdmRjbDNIX1lKTWZZ?oc=5"
-    }
-   ],
-   "pending": true,
-   "_scan": "2026-12-29",
-   "titleZh": "OpenAI将启动定制AI芯片销售：下一步主导全球生成式AI硬件市场 - 36氪",
-   "summaryZh": "OpenAI将启动定制AI芯片销售：下一步主导全球生成式AI硬件市场 36氪"
-  },
-  {
-   "date": "2026-12-29",
-   "title": "A look back on 2026: milestones that defined China’s chip self-sufficiency drive - South China Morning Post",
-   "summary": "A look back on 2026: milestones that defined China’s chip self-sufficiency drive South China Morning Post",
-   "treeIds": [
-    "ai"
-   ],
-   "tree": "ai",
-   "nodeIds": [],
-   "companyIds": [
-    "co-estone"
-   ],
-   "importance": 2,
-   "tags": [
-    "sniff"
-   ],
-   "sources": [
-    {
-     "title": "rss / A look back on 2026: milestones that def",
-     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOVGJxUjEtWmdES0tMb05ZeGlOdFMycml6UlZXZnFTNU5HM0NGcG9vMjJBclZRemM2RlBxb2pyWGEtQmF5d29WTnFFR0dwQ0ZQY2RkRm9hcnBsdnB3UUZIeFJyWkxuWjhPek5HVlpCVlNLcmhnQjExVmVBdGJGbWw5UU50aHFxQ01EQnUzRVEzRzI0ZVdkcEVPWFJNel9ub0RhMlNmYVBpU0dENFlqZmhvbWxJUWNTQ0lCeV9XM3lB0gG-AUFVX3lxTE5aNy1oa2tHdmJOclVkcGpCWDNkUUtBYUdydVZqVlNJUVItNHM2cGJCTU9YM2dBMGdueEFGaklqTXcwV1VmRllLWE9HM3FPZ1RraFFFWVhMTThycmVMd1dCRFgycURHcUhTcUR0SmNKSkpJcnJ1Tno1anAxWlhCeEFHUVJGRjMtNGNWWXRPX0pUZkFzM2JKc1JKeWVQY2RoT01TVHRnTlhlZXlkOWJ2NHRMbW9rV0Y2Ui1ycEI1dWc?oc=5"
-    }
-   ],
-   "pending": true,
-   "_scan": "2026-12-29",
-   "titleZh": "回顾 2026 年：定义中国芯片自给自足的里程碑 - 南华早报",
-   "summaryZh": "回顾 2026 年：定义中国芯片自给自足的里程碑"
-  },
-  {
-   "date": "2026-12-29",
-   "title": "SK Hynix Reportedly Plans to Launch Next-Generation AI Memory Samples in 2027 - NewsBreak: Local News & Alerts",
-   "summary": "SK Hynix Reportedly Plans to Launch Next-Generation AI Memory Samples in 2027 NewsBreak: Local News & Alerts",
-   "treeIds": [
-    "space"
-   ],
-   "tree": "space",
-   "nodeIds": [],
-   "companyIds": [
-    "co-sk-hynix"
-   ],
-   "importance": 2,
-   "tags": [
-    "sniff"
-   ],
-   "sources": [
-    {
-     "title": "rss / SK Hynix Reportedly Plans to Launch Next",
-     "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNdFBVbGNid0xYb0JZanVGMXRuek82dUdXUU84dkRNeE1rRG9ZZ1FFUlZlZTZpRVUxcG50cW9TRHZ3Q1RUR0RIOG56bUIwakRWZWNRYzktemFGUFBxb1hEU01CTkRUd1owcXlDUVNPNTRWRG5IR29jaG9xbEdtZ0pYZEJ1MDNLaTJfcFhyV3VzMzJldzItWFc1S2s4SHBOUjFBUVVTM1gwSkJNNV9SZjMydzh3NzJfeWRTaTlQRlpWUXlUSkZSakxnY2lRc0hGTWZUQ0p0eQ?oc=5"
-    }
-   ],
-   "pending": true,
-   "_scan": "2026-12-29",
-   "titleZh": "据报道 SK 海力士计划在 2027 年推出下一代 AI 内存样品 - NewsBreak：本地新闻和警报",
-   "summaryZh": "据报道 SK 海力士计划在 2027 年推出下一代 AI 内存样品 NewsBreak：本地新闻和警报"
-  },
-  {
-   "date": "2026-12-29",
-   "title": "SK hynix Mass-Produces HBM4E AI Memory, Putting Smaller 32GB Stack First - Tech Times",
-   "summary": "SK hynix Mass-Produces HBM4E AI Memory, Putting Smaller 32GB Stack First Tech Times",
-   "treeIds": [
-    "ai"
-   ],
-   "tree": "ai",
-   "nodeIds": [],
-   "companyIds": [
-    "co-sk-hynix"
-   ],
-   "importance": 2,
-   "tags": [
-    "sniff"
-   ],
-   "sources": [
-    {
-     "title": "rss / SK hynix Mass-Produces HBM4E AI Memory, ",
-     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQVVBmMUVKQVowbjNyQ2FIMUJ4c0gxUDZjY2c1VXliU2EzNTJtanZ3ZzhfM2QxbENRZFpDbnV3dC1JVndZVFlKOWkySllJVXZwbEp1ZmF6RkpFUndhdWFEaWNnaHdMYktMWG9QVVVlSkMxUUZpYlloZjMzcmNlS25WeDlObFRtYkhibld5OWxQckJPMHZGSUJVZ3NBZWtISnRTMlh2Y21XLWZQT0doazJoV3kyWXVKWXlLYjgyLU9IV3ZHWURE?oc=5"
-    }
-   ],
-   "pending": true,
-   "_scan": "2026-12-29",
-   "titleZh": "SK海力士量产HBM4E AI内存，首先推出更小的32GB堆栈 - 科技时报",
-   "summaryZh": "SK 海力士量产 HBM4E AI 内存，率先推出更小的 32GB 堆栈"
-  },
-  {
-   "date": "2026-12-29",
-   "title": "SK Hynix Reportedly Plans to Launch Next-Generation AI Memory Samples in 2027 - TradingKey",
-   "summary": "SK Hynix Reportedly Plans to Launch Next-Generation AI Memory Samples in 2027 TradingKey",
-   "treeIds": [
-    "space"
-   ],
-   "tree": "space",
-   "nodeIds": [],
-   "companyIds": [
-    "co-sk-hynix"
-   ],
-   "importance": 2,
-   "tags": [
-    "sniff"
-   ],
-   "sources": [
-    {
-     "title": "rss / SK Hynix Reportedly Plans to Launch Next",
-     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPNXpmU08yYkFNQW0yaG1xZXJKMW5FanJtYWstaVVLZ1hiUEZXek1yNmc5UVlqLUFadUVjMjhTTXAzdWNKWVdPdTg4MHZVT0std0FhYTJpN2VsMVFqM0lKU3JqZzRydnMxdXUyNXlLOG5adHhQZW03TWJFcDdZUURNUS04ZDR1cmZGMTVMM0trb3B5eGlaemFiMEgydGJoSUJJMkZYSGhyZjQ5aThBdWxkeVdJUjFQTWlKMGFiS3FMZw?oc=5"
-    }
-   ],
-   "pending": true,
-   "_scan": "2026-12-29",
-   "titleZh": "据报道 SK 海力士计划于 2027 年推出下一代 AI 内存样品 - TradingKey",
-   "summaryZh": "据报道 SK 海力士计划于 2027 年推出下一代 AI 内存样品 TradingKey"
-  },
-  {
-   "date": "2026-12-29",
-   "title": "China Mobile Beijing's Moore Threads-powered AI data center reaches full load in its first month of operation - digitime",
-   "summary": "China Mobile Beijing's Moore Threads-powered AI data center reaches full load in its first month of operation digitimes",
-   "treeIds": [
-    "ai"
-   ],
-   "tree": "ai",
-   "nodeIds": [],
-   "companyIds": [
-    "co-chinamobile"
-   ],
-   "importance": 2,
-   "tags": [
-    "sniff"
-   ],
-   "sources": [
-    {
-     "title": "rss / China Mobile Beijing's Moore Threads-pow",
-     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPdHFOd0NSaXFKMDk5VlNBODh5M2tGSUphaGdMLVZld3J4cmdRZG82N0pIckNVeWhack9UTkVEaW01dldDanFLdEhRbTRIZkhBSERvdFMtMm1fWWdkVFpnaTFLZ2ljOERDT3FXUEo3dUM0SXhYMWxZbGhLbUdtX2xxeU1nbkIybWYxZHNURXFzMERpaVpmM3dJODdfN0g?oc=5"
-    }
-   ],
-   "pending": true,
-   "_scan": "2026-12-29",
-   "titleZh": "中国移动北京摩尔线程人工智能数据中心运营首月满负荷_数字时代",
-   "summaryZh": "中国移动北京摩尔线程人工智能数据中心运营首月满负荷"
-  },
-  {
-   "date": "2026-12-29",
-   "title": "Japan AI Data Center Plan Approved: Grid Forecast Covers Only About 4 of 15 GW Power Goal - Tech Times",
-   "summary": "Japan AI Data Center Plan Approved: Grid Forecast Covers Only About 4 of 15 GW Power Goal Tech Times",
-   "treeIds": [
-    "ai",
-    "energy"
-   ],
-   "tree": "ai",
-   "nodeIds": [],
-   "companyIds": [],
-   "importance": 2,
-   "tags": [
-    "sniff"
-   ],
-   "sources": [
-    {
-     "title": "rss / Japan AI Data Center Plan Approved: Grid",
-     "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNdGZuQ1hOMlMxSk5tUTZfUVlHNkYxMFI5UWE5bWhTRW1LcGg2M3A3Z3lKbUh1Q0lJQThfWXdUc21yTmk3bmRMQ3hON0Fyc3lXbV84Yk4yUFdKQkhZNTJFVEY4Q3YwclJYY2FORVBZdmF0aTFXdkFCLV9QOV9xVnlRbTlSbFoxNlBDS0lqa2VSWDlva25BcEFORWpBS0RJenhLM1pES0pCWXpjekZ6RHUzWlgtQzRna1ZEYVN4RFhBZHlMWTFXWGMyVXYyQXRKWFhtWUZ3V2Jxaw?oc=5"
-    }
-   ],
-   "pending": true,
-   "_scan": "2026-12-29",
-   "titleZh": "日本AI数据中心计划获批：电网预测仅涵盖15吉瓦电力目标中的约4个 - Tech Times",
-   "summaryZh": "日本人工智能数据中心计划获批：电网预测仅覆盖 15 吉瓦电力目标中的约 4 吉瓦 Tech Times"
-  },
-  {
-   "date": "2026-12-29",
-   "title": "Fosse Green Solar Farm Approved With 240 MW Grid Connection - JournalArta",
-   "summary": "Fosse Green Solar Farm Approved With 240 MW Grid Connection JournalArta",
-   "treeIds": [
-    "energy"
-   ],
-   "tree": "energy",
-   "nodeIds": [],
-   "companyIds": [],
-   "importance": 2,
-   "tags": [
-    "sniff"
-   ],
-   "sources": [
-    {
-     "title": "rss / Fosse Green Solar Farm Approved With 240",
-     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPNDdoSzBnT0VzblRISGJJT2o2LXBrMjh1SlJzUjhXSFpMS2RxOGE4SW05Q0hvdzhrT3ItQVh3Tm1QYU9DcnFRNWxjNzRKa2ZBc2xNNnoyb01yUHBfcXQtMHA2NGFDb0xWY3V1ekI0MmZOODNBMl8xQVhySlphVkJ3WWMxMGh2MkJ1SzlWd0Q2U25acGNnSk9BUFRBc0U3UQ?oc=5"
-    }
-   ],
-   "pending": true,
-   "_scan": "2026-12-29",
-   "titleZh": "Fosse Green 太阳能发电场获批并网发电 240 MW - JournalArta",
-   "summaryZh": "Fosse Green 太阳能发电场获批并网发电 240 兆瓦 JournalArta"
-  },
-  {
-   "date": "2026-12-29",
-   "title": "Musk: Starship Will Outlaunch All of Earth's Rockets Combined in 3-4 Years - BASENOR",
-   "summary": "Musk: Starship Will Outlaunch All of Earth's Rockets Combined in 3-4 Years BASENOR",
-   "treeIds": [
-    "space"
-   ],
-   "tree": "space",
-   "nodeIds": [],
-   "companyIds": [],
-   "importance": 2,
-   "tags": [
-    "sniff"
-   ],
-   "sources": [
-    {
-     "title": "rss / Musk: Starship Will Outlaunch All of Ear",
-     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQQUo0Q1JoYWZSZjNXUEpSUlczQ0NUeXFRaGlBQklScmxGU1pnZ3c1SVZOdldKUXJuTXVCTUNpaUZMcWIyVU91RmFhVE1fd3VJUC1CTDlQN3NDdUlhTUNwZWU0WUszNnVDdzdRYVl0T20tZHVsOTdySXFsRnJZYzRJSTBDSVpJdU5qZlppakpVanVnNDV6TkFPeVZJU0VtUWRIMG4tT0MwUUdTemc?oc=5"
-    }
-   ],
-   "pending": true,
-   "_scan": "2026-12-29",
-   "titleZh": "马斯克：星舰将在 3-4 年内发射地球上所有火箭的总和 - BASENOR",
-   "summaryZh": "马斯克：星舰将在 3-4 年内发射地球上所有火箭的总和"
-  },
-  {
-   "date": "2026-12-29",
-   "title": "Equatys awards Viasat $2.6bn contract for first 160 satellites - SatellitePro ME",
-   "summary": "Equatys awards Viasat $2.6bn contract for first 160 satellites SatellitePro ME",
-   "treeIds": [
-    "space"
-   ],
-   "tree": "space",
-   "nodeIds": [],
-   "companyIds": [
-    "co-viasat"
-   ],
-   "importance": 2,
-   "tags": [
-    "sniff"
-   ],
-   "sources": [
-    {
-     "title": "rss / Equatys awards Viasat $2.6bn contract fo",
-     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOdy1UcG8zS3JiMlZJczE4WDJVRTVxQVEzZWo1Ml8xRnFibVZBa2szTHNOYUJaU0FOVjB4UjJlTHZLLUEzaGZsR2FGdzZDVndGUHQxek1BcGJxME1SRDZMbjhCYUZIalo0MlQzOWNLRTRqLXRFWjBsRXFpcXhYR3F6SDM1WFVEZTVhMFFzZldyU0FVV0k1cUFCeWF3?oc=5"
-    }
-   ],
-   "pending": true,
-   "_scan": "2026-12-29",
-   "titleZh": "Equatys 授予 Viasat 价值 26 亿美元的首批 160 颗卫星合同 - SatellitePro ME",
-   "summaryZh": "Equatys 授予 Viasat 价值 26 亿美元的合同，生产首批 160 颗卫星 SatellitePro ME"
-  },
-  {
-   "date": "2026-12-29",
-   "title": "Rocket Lab Completes Iridium Acquisition, Creating an End-to-End Space Company That Builds, Launches, and Operates Satel",
-   "summary": "Rocket Lab Completes Iridium Acquisition, Creating an End-to-End Space Company That Builds, Launches, and Operates Satellite Constellations Rocket Lab",
-   "treeIds": [
-    "space"
-   ],
-   "tree": "space",
-   "nodeIds": [],
-   "companyIds": [
-    "co-rocket-lab"
-   ],
-   "importance": 2,
-   "tags": [
-    "sniff"
-   ],
-   "sources": [
-    {
-     "title": "rss / Rocket Lab Completes Iridium Acquisition",
-     "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOakthSUVDZVR5QWxLVHJBU0xxUXhsUjJIbk1LWHhwMVY3T25WMkpvemF0WmFlNnZMTDhaSnIzckZSYnJqUkhVT2tUVHd6eDZJQUxXTHhOdmdkLW9MTmh0MlZ2c08tRHVZQW81dUdpS1hkRXVob3J6N19hdVRRN1pIbi1VQ2ljZUtrZjhaT3VpS0R6cl9YYW1hMHA5OE9GTjV0bkpEdWNnMnBockhvamZiaEtEbzBFX3F4MldOallmTkhCaDUzeURVU0ZUNHk4ZmtVTUR1ODE1dTVVOUdZbzJ4TF93eGJOVjBUYU00ZUhyRnoyVFFnOVlCUldubktpWVNw?oc=5"
-    }
-   ],
-   "pending": true,
-   "_scan": "2026-12-29",
-   "titleZh": "Rocket Lab 完成对 Iridium 的收购，创建一家建造、发射和运营卫星的端到端航天公司",
-   "summaryZh": "Rocket Lab 完成对 Iridium 的收购，创建一家建造、发射和运营卫星的端到端航天公司"
-  },
-  {
-   "date": "2026-12-29",
-   "title": "Ethereum launches orb-devnet-1 post-quantum testnet with 45,216 validators - Crypto Briefing",
-   "summary": "Ethereum launches orb-devnet-1 post-quantum testnet with 45,216 validators Crypto Briefing",
-   "treeIds": [
-    "space",
-    "quantum"
-   ],
-   "tree": "space",
-   "nodeIds": [],
-   "companyIds": [],
-   "importance": 2,
-   "tags": [
-    "sniff"
-   ],
-   "sources": [
-    {
-     "title": "rss / Ethereum launches orb-devnet-1 post-quan",
-     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBGZTV5UzdsTHJ3SlR6UkhKZzhnVDBwVXFaeE5uUnh5WWFpZzRvUzAxdEpWLWRRU0xHaXhGUTdhS181S1cwSUtpbjhmNXZUbUxKX2JfWnhNcmlqaVhNOUdGMmdFREszRTNzV3NsWklMLTVmQldxVmUzU053?oc=5"
-    }
-   ],
-   "pending": true,
-   "_scan": "2026-12-29",
-   "titleZh": "以太坊推出 orb-devnet-1 后量子测试网，拥有 45,216 名验证者 - Crypto Briefing",
-   "summaryZh": "以太坊推出 orb-devnet-1 后量子测试网，拥有 45,216 名验证者 Crypto Briefing"
-  },
-  {
-   "date": "2026-12-29",
-   "title": "China's First Exposed AI Fund Embezzlement Case: Millions Yuan Transferred Overnight from Enterprise Account – Beyond Un",
-   "summary": "China's First Exposed AI Fund Embezzlement Case: Millions Yuan Transferred Overnight from Enterprise Account – Beyond Unplugging Network Cable, What More Can Be Done? 36Kr",
-   "treeIds": [
-    "network"
-   ],
-   "tree": "network",
-   "nodeIds": [],
-   "companyIds": [],
-   "importance": 2,
-   "tags": [
-    "sniff"
-   ],
-   "sources": [
-    {
-     "title": "rss / China's First Exposed AI Fund Embezzleme",
-     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9pY1hXdEtUUVBvVE1LdkxURUxwV043bENEa0dJbTZyUkxtczBJeFNBRHAyVUx2ZjZiRk1sX3hYbHJwcUZVR3AxRjVDNXlKZ19Qc2d3?oc=5"
-    }
-   ],
-   "pending": true,
-   "_scan": "2026-12-29",
-   "titleZh": "国内首例被曝人工智能基金挪用案：企业账户一夜转移数百万元 - Beyond Un",
-   "summaryZh": "国内首例被曝人工智能基金挪用案：企业账户一夜转移数百万元 - Beyond Un"
-  },
-  {
-   "date": "2026-12-29",
-   "title": "Saudi Arabia Approves IASO Bio’s FUCASO for Multiple Myeloma - Securities.io",
-   "summary": "Saudi Arabia Approves IASO Bio’s FUCASO for Multiple Myeloma Securities.io",
-   "treeIds": [
-    "bci"
-   ],
-   "tree": "bci",
-   "nodeIds": [],
-   "companyIds": [
-    "co-iaso-bio"
-   ],
-   "importance": 2,
-   "tags": [
-    "sniff"
-   ],
-   "sources": [
-    {
-     "title": "rss / Saudi Arabia Approves IASO Bio’s FUCASO ",
-     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQTUpsRmVzOTRCYlBUbXNQQkh5NkZUSVNZanUxZDRJZ0pJWGVCRHRyQ3hTOVRjYTdEeTBnaGlCOTJKUF9zNXBtRWo3ekxRZzdxWGdkbUdDNGIyLVZkNUI4cUdPbFVTSk12ZTJpcl9kRTRXdlM1X0N1am56RTZFR0trTzFOZ29QOTdzX3FnMXhPSQ?oc=5"
-    }
-   ],
-   "pending": true,
-   "_scan": "2026-12-29",
-   "titleZh": "沙特阿拉伯批准 IASO Bio 的 FUCASO 治疗多发性骨髓瘤 - Securities.io",
-   "summaryZh": "沙特阿拉伯批准 IASO Bio 的 FUCASO 用于多发性骨髓瘤 Securities.io"
-  },
-  {
-   "date": "2026-12-27",
-   "title": "Aselsan to launch first Gokbagi satellite in 2028 for 198-satellite network - Türkiye Today",
-   "summary": "Aselsan to launch first Gokbagi satellite in 2028 for 198-satellite network Türkiye Today",
-   "treeIds": [
-    "space"
-   ],
-   "tree": "space",
-   "nodeIds": [],
-   "companyIds": [],
-   "importance": 3,
-   "tags": [
-    "sniff"
-   ],
-   "sources": [
-    {
-     "title": "rss / Aselsan to launch first Gokbagi satellit",
-     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQYXRLVERLXzh5a09HblVRR0E4aHZiWk92VU1EOUx0YUx0MEUxdWZpWjMzdFp2eHp5OFVUZWxvcGdPWXRSZjFGZXdMYldqS0NiNTZWRWNGYVhaSzJaYm9lcGlZVnZLcEo3VkhTSVVoQnlTbG1VNW5ZU0V3a2c1OHp6S3NjRTlpaC1wcFllSGJjTHlvNDZOR0VuWlhIMW9LS1VEYk91Wk04N1F1VnFzd2hCcS1kV2xJUDVTSG1xZXpR?oc=5"
-    }
-   ],
-   "pending": true,
-   "_scan": "2026-12-28",
-   "titleZh": "Aselsan将于2028年发射首颗Gokbagi卫星，用于198颗卫星组成的网络 - 土耳其今日新闻",
-   "summaryZh": "Aselsan将于2028年发射首颗Gokbagi卫星，以建立198颗卫星的网络 Türkiye Today"
-  },
-  {
-   "date": "2026-12-27",
-   "title": "Solana Co-Founder Unveils 2027 Outlook: Skeptical on Fed Pivot and Quantum Computing Breakthroughs - BigGo Finance",
-   "summary": "Solana Co-Founder Unveils 2027 Outlook: Skeptical on Fed Pivot and Quantum Computing Breakthroughs BigGo Finance",
-   "treeIds": [
-    "quantum"
-   ],
-   "tree": "quantum",
-   "nodeIds": [],
-   "companyIds": [],
-   "importance": 3,
-   "tags": [
-    "sniff"
-   ],
-   "sources": [
-    {
-     "title": "rss / Solana Co-Founder Unveils 2027 Outlook: ",
-     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBJYXhDYkNKVnNIMk9UdWFXUFBWcEpzRTF4LThUQ3huQllSZzRRdEM3MmpjMHljOC1IdTNwTzAyaDFjckJMZlJXTmYzQ2JtdG9qVFcteVNXTkcwam9HTTU1bXk4dnF0QWs4akdIcnZocm9saXVGc0E?oc=5"
-    }
-   ],
-   "pending": true,
-   "_scan": "2026-12-28",
-   "titleZh": "Solana 联合创始人揭示 2027 年展望：对美联储政策转向和量子计算突破持怀疑态度 - BigGo Finance",
-   "summaryZh": "Solana 联合创始人揭示 2027 年展望：对美联储政策转向和量子计算突破持怀疑态度 BigGo Finance"
-  },
-  {
-   "date": "2026-12-26",
-   "title": "SpaceX’s First Florida Starship Launch Gets January 27 Planning Date - Drive Tesla Canada",
-   "summary": "SpaceX’s First Florida Starship Launch Gets January 27 Planning Date Drive Tesla Canada",
-   "treeIds": [
-    "space"
-   ],
-   "tree": "space",
-   "nodeIds": [],
-   "companyIds": [
-    "co-tesla",
-    "co-spacex",
-    "co-ada-space"
-   ],
-   "importance": 3,
-   "tags": [
-    "sniff"
-   ],
-   "sources": [
-    {
-     "title": "rss / SpaceX’s First Florida Starship Launch G",
-     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBCRF9JbExMWl9ia1Q0RjV0UjNQQ2kyeEVSWnIwRU9idVdJdWFESlJ2Rnpwa01VRGNnOXhNVmNnaE9DbU5POU91UDVPZVdNMGpJdTM1SnZSVU9vNW8zZWpWTEdjb2tfeG5mcWNCS2tINEVBM09JWlZn?oc=5"
-    }
-   ],
-   "pending": true,
-   "_scan": "2026-12-28",
-   "titleZh": "SpaceX的首次佛罗里达星际飞船发射计划于1月27日进行 - Drive Tesla Canada",
-   "summaryZh": "SpaceX的首次佛罗里达星际飞船发射计划于1月27日进行 驾驶特斯拉加拿大"
-  },
-  {
-   "date": "2026-12-26",
-   "title": "SpaceX leads global launch operators as first Starship double catch marks reusability leap - The News International",
-   "summary": "SpaceX leads global launch operators as first Starship double catch marks reusability leap The News International",
-   "treeIds": [
-    "space"
-   ],
-   "tree": "space",
-   "nodeIds": [],
-   "companyIds": [
-    "co-spacex"
-   ],
-   "importance": 3,
-   "tags": [
-    "sniff"
-   ],
-   "sources": [
-    {
-     "title": "rss / SpaceX leads global launch operators as ",
-     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNZWEwSUk4c21qM2xkT0ctVTN2NEV4ckMzTVlwbU00TFRrQUcxaVZfbFdaS3EwVUpIWEVwZlRZRDNkY3NFMzF4bDZKUExhRF9RemRheGhzeldMX0FPbXdMbTlBRE9XT2E0dFhjVERFdExWV044UFJ5Qmo2Snhtc184aUhzUENpSXUtZjU2U0FRRW9Fb2xlMDFGVjA5N3FuOGtEcWxZZldVM2NLNFNvaldGUEVsR2JwYVM4cDBCaVN0UXhMN0JxaWVsRFkySVDSAcgBQVVfeXFMTW94bzE3NUtvTmVCX3psZXZ2c19qX1EyLXo0VGRmcGZTb3dRZXVHOGR4X1Q3REQ4Rk4yRE5UUUs2dkZ5Sy1fUlE2NkZDLVZnNmZFcm43ell0b1g1X181eHJkRzJpbHFUMDY3ak5kaGFQSWRvaXRpV0JPR3VLTlJEc1VkbGlibzcyc002Smt1bnNUN3BTMXdtOERGN19GSGhTajhFYU5MUjZXTHdDRnRhUG5Yenp0TkxtOEtEaWhrNmtlTURhWG9CSlI?oc=5"
-    }
-   ],
-   "pending": true,
-   "_scan": "2026-12-28",
-   "titleZh": "SpaceX引领全球发射运营商，首次星际飞船双臂回收标志着可重复使用性的飞跃——《新闻国际报》",
-   "summaryZh": "SpaceX引领全球发射运营商，首次星舰双臂回收标志着可重复使用性的飞跃《新闻国际报》"
-  },
-  {
-   "date": "2026-12-26",
-   "title": "SpaceX’s Starship returned from orbit into the embrace of its immense launch pad arms earlier this week, adding another",
-   "summary": "SpaceX’s Starship returned from orbit into the embrace of its immense launch pad arms earlier this week, adding another first for Elon Musk’s rocket repertoire: full reusability. Its return marks the first time that every major part of an o",
-   "treeIds": [
-    "space"
-   ],
-   "tree": "space",
-   "nodeIds": [],
-   "companyIds": [
-    "co-spacex"
-   ],
-   "importance": 3,
-   "tags": [
-    "sniff"
-   ],
-   "sources": [
-    {
-     "title": "rss / SpaceX’s Starship returned from orbit in",
-     "url": "https://news.google.com/rss/articles/CBMiugNBVV95cUxPRUoxOTczeE43UHg0Y01tajB6VkVkSzdCLVZ0aHJEOWVUMHdnQThrYWlkU3pVTlVmNU8zd29LR1hnbTlrQXNJNU15WlRXSHRzSlBqMDVOV3FBTHVySnFQdFF0Y1l0RGlJTnNGVXhOTEgtbDZZNmF6RXNqRUtqZGt4eWFaSkZaMEdsUk5XYlljN2NmTVZ1cDZjNWVqamxjQzMyS0xkVkY2d093dU5fRTNQUXVIZkNHS1MxVFI1SmpzLUxnbWZseXQ4d09JUzAzaFotRzljeFZ6VWdmQjRCZXhuQjZNN3A1U3R2YUprNUdkMTVfSXllR1JWTkluRWt3X3FlcjllZ2hNRElsTWVuOV9xWnQ1aUVyWXNVWlplUTR3RTZYaWFkQWJGOEZYMkpqcnFuVk9NNV8xdXR3YzE3X0lQT09pMjFLUThyc3l5REVXdzBDSVZKcDczQ3A1R0x2VGIxT1JQRGV0elJWVEF5OXd5OGhqckl5dVdFbEQxNmEwSTdIb0RIRmxDVHdaUmxPaFYycDZQUTIyRjFIdWtVZ01lb1hNSW1ZS0puRXUtdU9HMHFTQlZPVGNTaS1B?oc=5"
-    }
-   ],
-   "pending": true,
-   "_scan": "2026-12-28",
-   "titleZh": "本周早些时候，SpaceX的星际飞船从轨道返回，被其巨大的发射台臂拥抱，又一次",
-   "summaryZh": "本周早些时候，SpaceX的星际飞船从轨道返回，被其巨大的发射台臂拥抱，又一次"
-  },
-  {
-   "date": "2026-12-26",
-   "title": "SpaceX completes first Starship double catch in reusability milestone - Minute Mirror",
-   "summary": "SpaceX completes first Starship double catch in reusability milestone Minute Mirror",
-   "treeIds": [
-    "space"
-   ],
-   "tree": "space",
-   "nodeIds": [],
-   "companyIds": [
-    "co-spacex",
-    "co-estone"
-   ],
-   "importance": 3,
-   "tags": [
-    "sniff"
-   ],
-   "sources": [
-    {
-     "title": "rss / SpaceX completes first Starship double c",
-     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQSFVZcmVhQnZlY1ZsTklvdTZQUkpoMmxsWEhybUR3cXJCc3pNbDBCSXdORjhFNFF3SnpfU0JnSTV4dnZnQlpMczFieTA0WlpNYXZuZmQ3a0xpSTVtLVd1VXN3TWM3VlYyUTBzMEQ1VVhfb2JvcndKRUtXMHl3bTE0R0dMeHZ4dVZkZ3NDNy1mUUNYaVk1X2FXN09LQ0t4VlNva0hKQ0ZTX3E?oc=5"
-    }
-   ],
-   "pending": true,
-   "_scan": "2026-12-28",
-   "titleZh": "SpaceX完成首次星际飞船双臂回收，创下可重复使用里程碑——《分钟镜报》",
-   "summaryZh": "SpaceX完成首次星际飞船双臂回收，创下可重复使用里程碑 Minute Mirror"
   }
  ],
- "scanned": 1368
+ "scanned": 1487
 }
