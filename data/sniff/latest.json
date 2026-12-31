@@ -1,9 +1,596 @@
 {
- "date": "2026-12-30",
- "generatedAt": "2026-12-30T03:36:47+00:00",
+ "date": "2026-12-31",
+ "generatedAt": "2026-12-31T03:47:25+00:00",
  "note": "每日嗅探候选：待人工确认后并入 data/events.json。确认方式：python tools/confirm_sniff.py <编号>（页面列表 #编号；可多个编号或 --all），再 python tools/build.py 并提交推送；静态站不会写回数据。只有「重大方向革新 / 重要公司进入 / 新重要方向」才应写入科技树。",
  "count": 30,
  "candidates": [
+  {
+   "date": "2026-12-30",
+   "title": "SpaceX caught both halves of Starship on one flight, the first full recovery of an orbital rocket",
+   "summary": "SpaceX caught both stages of its Starship rocket with the launch tower at Starbase, Texas, on a single flight this month, the first time an entire orbital launch system has been recovered. The Super ...",
+   "treeIds": [
+    "space"
+   ],
+   "tree": "space",
+   "nodeIds": [],
+   "companyIds": [
+    "co-spacex"
+   ],
+   "importance": 3,
+   "tags": [
+    "sniff"
+   ],
+   "sources": [
+    {
+     "title": "rss / SpaceX caught both halves of Starship on",
+     "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b35d090cb1647aa9f4e9f3cb7cc252e&url=https%3a%2f%2fwww.msn.com%2fen-us%2fnews%2fother%2fspacex-caught-both-halves-of-starship-on-one-flight-the-first-full-recovery-of-an-orbital-rocket%2far-AA2kDN5O&c=6155235830895240679&mkt=en-us"
+    }
+   ],
+   "pending": true,
+   "_scan": "2026-12-31"
+  },
+  {
+   "date": "2026-12-30",
+   "title": "China begins developing artificial intelligence constellation in space with satellite launch",
+   "summary": "A Long March-2D rocket launched the first batch of the Three-Body Computing Constellation from the Jiuquan Satellite Launch Center in northwest China. The constellation is designed to \"host thousands ...",
+   "treeIds": [
+    "space"
+   ],
+   "tree": "space",
+   "nodeIds": [],
+   "companyIds": [
+    "co-intel"
+   ],
+   "importance": 3,
+   "tags": [
+    "sniff"
+   ],
+   "sources": [
+    {
+     "title": "rss / China begins developing artificial intel",
+     "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b35d097b8a74a88807036cdf2c52606&url=https%3a%2f%2fwww.msn.com%2fen-us%2fnews%2fother%2fchina-begins-developing-artificial-intelligence-constellation-in-space-with-satellite-launch%2fvi-AA2kDrYE&c=1525094002991812580&mkt=en-us"
+    }
+   ],
+   "pending": true,
+   "_scan": "2026-12-31"
+  },
+  {
+   "date": "2026-12-28",
+   "title": "‘Starship Will Enable Radical Breakthroughs in Understanding the Universe,’ Says Elon Musk. SpaceX Stock Has Surged 22%",
+   "summary": "Fresh Starship claims from its founder are capping a strong month for SpaceX (NASDAQ:SPCX | SPCX Price Prediction), which is closing out its first year as a public company. On X on SpaceX founder Elon ...",
+   "treeIds": [
+    "space"
+   ],
+   "tree": "space",
+   "nodeIds": [],
+   "companyIds": [
+    "co-spacex"
+   ],
+   "importance": 3,
+   "tags": [
+    "sniff"
+   ],
+   "sources": [
+    {
+     "title": "rss / ‘Starship Will Enable Radical Breakthrou",
+     "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b35d090cb1647aa9f4e9f3cb7cc252e&url=https%3a%2f%2f247wallst.com%2finvesting%2f2026%2f12%2f28%2fstarship-will-enable-radical-breakthroughs-in-understanding-the-universe-says-elon-musk-spacex-stock-has-surged-22-in-a-month%2f&c=12224821385773853200&mkt=en-us"
+    }
+   ],
+   "pending": true,
+   "_scan": "2026-12-31"
+  },
+  {
+   "date": "2026-12-30",
+   "title": "Google Now Expects to Build as Many AI Chips as Nvidia in 2027",
+   "summary": "Google owns no chip factories, yet it is racing toward a production milestone that once belonged to Nvidia alone. A Meta lease, a swelling inventory pile, and one February earnings call will decide ...",
+   "treeIds": [
+    "ai"
+   ],
+   "tree": "ai",
+   "nodeIds": [],
+   "companyIds": [
+    "co-nvidia",
+    "co-estone"
+   ],
+   "importance": 2,
+   "tags": [
+    "sniff"
+   ],
+   "sources": [
+    {
+     "title": "rss / Google Now Expects to Build as Many AI C",
+     "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b35d053b8af49aa82c118ba3b269908&url=https%3a%2f%2f247wallst.com%2finvesting%2f2026%2f12%2f30%2fgoogle-now-expects-to-build-as-many-ai-chips-as-nvidia-in-2027%2f&c=12125613951994801096&mkt=en-us"
+    }
+   ],
+   "pending": true,
+   "_scan": "2026-12-31"
+  },
+  {
+   "date": "2026-12-30",
+   "title": "US firm builds data center in just 60 days as demand for computing power surges",
+   "summary": "River API, a U.S.- based artificial intelligence company, has built its first data center ...",
+   "treeIds": [
+    "ai"
+   ],
+   "tree": "ai",
+   "nodeIds": [],
+   "companyIds": [
+    "co-intel"
+   ],
+   "importance": 2,
+   "tags": [
+    "sniff"
+   ],
+   "sources": [
+    {
+     "title": "rss / US firm builds data center in just 60 da",
+     "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b35d06c643544a7905083826b551bef&url=https%3a%2f%2fwww.msn.com%2fen-us%2fnews%2fother%2fus-firm-builds-data-center-in-just-60-days-as-demand-for-computing-power-surges%2far-AA2kEaCe&c=2316623359473555000&mkt=en-us"
+    }
+   ],
+   "pending": true,
+   "_scan": "2026-12-31"
+  },
+  {
+   "date": "2026-12-30",
+   "title": "Democrats’ promises to get tough on data centers face a big test in booming Texas",
+   "summary": "Gov.-elect Gina Hinojosa, who will be sworn in on Jan. 19 as Texas’ first Democratic governor in decades, ran on a pledge to block data center permits, unless it’s a good deal for Texans, in a state ...",
+   "treeIds": [
+    "ai",
+    "network"
+   ],
+   "tree": "ai",
+   "nodeIds": [],
+   "companyIds": [],
+   "importance": 2,
+   "tags": [
+    "sniff"
+   ],
+   "sources": [
+    {
+     "title": "rss / Democrats’ promises to get tough on data",
+     "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b35d075c5644d4893dfd9f2c96ae560&url=https%3a%2f%2fwww.seattletimes.com%2fbusiness%2fdemocrats-promises-to-get-tough-on-data-centers-face-a-big-test-in-booming-texas%2f&c=6556574033290297189&mkt=en-us"
+    }
+   ],
+   "pending": true,
+   "_scan": "2026-12-31"
+  },
+  {
+   "date": "2026-12-30",
+   "title": "NSA Issues Updated Post-Quantum Warning Covering Elliptic Curves Like Bitcoin’s",
+   "summary": "The NSA and four other U.S. government offices named the cryptography to replace with post-quantum standards first, including elliptic curves like bitcoin's.",
+   "treeIds": [
+    "quantum"
+   ],
+   "tree": "quantum",
+   "nodeIds": [],
+   "companyIds": [],
+   "importance": 2,
+   "tags": [
+    "sniff"
+   ],
+   "sources": [
+    {
+     "title": "rss / NSA Issues Updated Post-Quantum Warning ",
+     "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b35d0c7c4f2441691276057c446b3db&url=https%3a%2f%2fbitcoinmagazine.com%2fnews%2fnsa-urges-faster-post-quantum-migration&c=5141363422899234364&mkt=en-us"
+    }
+   ],
+   "pending": true,
+   "_scan": "2026-12-31"
+  },
+  {
+   "date": "2026-12-30",
+   "title": "Per-Relation Reliability of LLM-Based Knowledge Graph Extraction: A Verification-First Study on Scientific Abstracts",
+   "summary": "LLMs can extract triples for knowledge graphs, but some relation types may be less reliable than others. We extracted six relation types from 200 arXiv computer-science abstracts. One annotator checked 360 triples from 155 abstracts against",
+   "treeIds": [
+    "ai",
+    "network"
+   ],
+   "tree": "ai",
+   "nodeIds": [],
+   "companyIds": [],
+   "importance": 2,
+   "tags": [
+    "sniff"
+   ],
+   "sources": [
+    {
+     "title": "rss / Per-Relation Reliability of LLM-Based Kn",
+     "url": "https://arxiv.org/pdf/2612.48295v1"
+    }
+   ],
+   "pending": true,
+   "_scan": "2026-12-31"
+  },
+  {
+   "date": "2026-12-29",
+   "title": "Huawei Touts Sales Record and Massive AI Chip Demand",
+   "summary": "Huawei Technologies Co. reached a new high with 1 trillion yuan ($150 billion) in sales in 2026 and committed to investing to overcome supply bottlenecks in the AI era.",
+   "treeIds": [
+    "ai"
+   ],
+   "tree": "ai",
+   "nodeIds": [],
+   "companyIds": [
+    "co-huawei"
+   ],
+   "importance": 2,
+   "tags": [
+    "sniff"
+   ],
+   "sources": [
+    {
+     "title": "rss / Huawei Touts Sales Record and Massive AI",
+     "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b35d053b8af49aa82c118ba3b269908&url=https%3a%2f%2fwww.bloomberg.com%2fnews%2farticles%2f2026-12-30%2fhuawei-touts-sales-record-and-massive-ai-chip-demand&c=4473752274460605238&mkt=en-us"
+    }
+   ],
+   "pending": true,
+   "_scan": "2026-12-31"
+  },
+  {
+   "date": "2026-12-29",
+   "title": "APh ePower and Gold Standard Launch G-RESET Methodology for Grid-Connected Energy Storage",
+   "summary": "APh ePower collaborated with the international carbon standard body Gold Standard to co-develop a new grid-connected energy storage carbon credit methodology—G-RESET (Grid-connected Renewables, ...",
+   "treeIds": [
+    "energy",
+    "space"
+   ],
+   "tree": "energy",
+   "nodeIds": [],
+   "companyIds": [],
+   "importance": 2,
+   "tags": [
+    "sniff"
+   ],
+   "sources": [
+    {
+     "title": "rss / APh ePower and Gold Standard Launch G-RE",
+     "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b35d0824d064831835234003b852677&url=https%3a%2f%2ffinance.yahoo.com%2fenergy%2farticles%2faph-epower-gold-standard-launch-071800078.html&c=6650599170462955830&mkt=en-us"
+    }
+   ],
+   "pending": true,
+   "_scan": "2026-12-31"
+  },
+  {
+   "date": "2026-12-29",
+   "title": "ISRO finalises test vehicle design, launch and landing site for reusable rocket",
+   "summary": "Isro has finalised the LAT-01 vehicle design and its launch and landing sites. The programme will validate reusable rocket, vertical landing and human spaceflight technologies.",
+   "treeIds": [
+    "space"
+   ],
+   "tree": "space",
+   "nodeIds": [],
+   "companyIds": [],
+   "importance": 2,
+   "tags": [
+    "sniff"
+   ],
+   "sources": [
+    {
+     "title": "rss / ISRO finalises test vehicle design, laun",
+     "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b35d09edca74423923ad89b8be4bf7b&url=https%3a%2f%2fwww.msn.com%2fen-in%2fscience%2fgeneral%2fisro-finalises-test-vehicle-design-launch-and-landing-site-for-reusable-rocket%2far-AA2kAV1f&c=16523181799824997362&mkt=en-us"
+    }
+   ],
+   "pending": true,
+   "_scan": "2026-12-31"
+  },
+  {
+   "date": "2026-12-29",
+   "title": "Elon Musk's brain implant is ‘leaps and bounds above everything else,’ says Neuralink's first human patient",
+   "summary": "Noland Arbaugh, the first human recipient of a brain-computer interface implant from Elon Musk-backed Neuralink, detailed his daily experience with the technology, stating that the technology has ...",
+   "treeIds": [
+    "bci"
+   ],
+   "tree": "bci",
+   "nodeIds": [],
+   "companyIds": [
+    "co-neuralink"
+   ],
+   "importance": 2,
+   "tags": [
+    "sniff"
+   ],
+   "sources": [
+    {
+     "title": "rss / Elon Musk's brain implant is ‘leaps and ",
+     "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b35d0d1495d4653a1652b54799fdcbe&url=https%3a%2f%2fwww.msn.com%2fen-us%2fnews%2fother%2felon-musks-brain-implant-is-leaps-and-bounds-above-everything-else-says-neuralinks-first-human-patient%2far-AA2kxMCv&c=13862318613737699015&mkt=en-us"
+    }
+   ],
+   "pending": true,
+   "_scan": "2026-12-31"
+  },
+  {
+   "date": "2026-12-29",
+   "title": "Neuralink's first patient calls Elon Musk's implant 'leaps and bounds above everything else' in clip",
+   "summary": "Noland Arbaugh, Neuralink's first human patient, has praised the experimental brain implant for making daily computer use far more comfortable nearly three years after his surgery. The Elon ...",
+   "treeIds": [
+    "bci"
+   ],
+   "tree": "bci",
+   "nodeIds": [],
+   "companyIds": [
+    "co-neuralink"
+   ],
+   "importance": 2,
+   "tags": [
+    "sniff"
+   ],
+   "sources": [
+    {
+     "title": "rss / Neuralink's first patient calls Elon Mus",
+     "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b35d0d78bed4aeb98c1129458071837&url=https%3a%2f%2fwww.msn.com%2fen-gb%2ftechnology%2fbiotechnology%2fneuralink-s-first-patient-calls-elon-musk-s-implant-leaps-and-bounds-above-everything-else-in-clip%2far-AA2kyABx&c=2533279481493334566&mkt=en-us"
+    }
+   ],
+   "pending": true,
+   "_scan": "2026-12-31"
+  },
+  {
+   "date": "2026-12-28",
+   "title": "Texas data center projects seek nearly twice the state's record peak power demand",
+   "summary": "Just 14 sites projected no net electricity draw from the grid in 2032.",
+   "treeIds": [
+    "ai",
+    "energy"
+   ],
+   "tree": "ai",
+   "nodeIds": [],
+   "companyIds": [],
+   "importance": 2,
+   "tags": [
+    "sniff"
+   ],
+   "sources": [
+    {
+     "title": "rss / Texas data center projects seek nearly t",
+     "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b35d075c5644d4893dfd9f2c96ae560&url=https%3a%2f%2fwww.msn.com%2fen-us%2fnews%2fother%2ftexas-data-center-projects-seek-nearly-twice-the-states-record-peak-power-demand%2far-AA2ktXQK&c=6757604846985514672&mkt=en-us"
+    }
+   ],
+   "pending": true,
+   "_scan": "2026-12-31"
+  },
+  {
+   "date": "2026-12-28",
+   "title": "SpaceX assembles Starship for a test flight to attempt recovery of both stages",
+   "summary": "SpaceX is preparing for one of the most ambitious tests in Starship’s development. For the first time, the company will attempt to catch both stages of its giant rocket during a single mission, ...",
+   "treeIds": [
+    "space"
+   ],
+   "tree": "space",
+   "nodeIds": [],
+   "companyIds": [
+    "co-spacex"
+   ],
+   "importance": 2,
+   "tags": [
+    "sniff"
+   ],
+   "sources": [
+    {
+     "title": "rss / SpaceX assembles Starship for a test fli",
+     "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b35d090cb1647aa9f4e9f3cb7cc252e&url=https%3a%2f%2fwww.msn.com%2fen-us%2fnews%2fother%2fspacex-assembles-starship-for-a-test-flight-to-attempt-recovery-of-both-stages%2far-AA2jWl1W&c=1328947771559479609&mkt=en-us"
+    }
+   ],
+   "pending": true,
+   "_scan": "2026-12-31"
+  },
+  {
+   "date": "2026-12-28",
+   "title": "Aptos tests a new NIST-backed signature against quantum computers",
+   "summary": "Aptos tests ML-DSA-44, a second NIST-backed quantum-resistant signature, a week after its first went live on mainnet.",
+   "treeIds": [
+    "quantum"
+   ],
+   "tree": "quantum",
+   "nodeIds": [],
+   "companyIds": [],
+   "importance": 2,
+   "tags": [
+    "sniff"
+   ],
+   "sources": [
+    {
+     "title": "rss / Aptos tests a new NIST-backed signature ",
+     "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b35d0ac20534266a746be54bdec9054&url=https%3a%2f%2fwww.msn.com%2fen-us%2fnews%2fother%2faptos-tests-a-new-nist-backed-signature-against-quantum-computers%2far-AA2ku8ZK&c=2551342415527190085&mkt=en-us"
+    }
+   ],
+   "pending": true,
+   "_scan": "2026-12-31"
+  },
+  {
+   "date": "2026-12-30",
+   "title": "Chinese chip smuggler builds legitimate datacenter business while selling $400M in banned B200 chips",
+   "summary": "The intersection of chip smuggling and legitimate businesses highlight the complexity that U.S. export controls face.",
+   "treeIds": [
+    "ai"
+   ],
+   "tree": "ai",
+   "nodeIds": [],
+   "companyIds": [],
+   "importance": 1,
+   "tags": [
+    "sniff"
+   ],
+   "sources": [
+    {
+     "title": "rss / Chinese chip smuggler builds legitimate ",
+     "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b35d053b8af49aa82c118ba3b269908&url=https%3a%2f%2fwww.msn.com%2fen-us%2fnews%2fother%2fchinese-chip-smuggler-builds-legitimate-datacenter-business-while-selling-400m-in-banned-b200-chips%2far-AA2kDECd&c=16756217205148865824&mkt=en-us"
+    }
+   ],
+   "pending": true,
+   "_scan": "2026-12-31"
+  },
+  {
+   "date": "2026-12-30",
+   "title": "The Best Artificial Intelligence (AI) Chip Stocks to Buy With $1,000 Right Now",
+   "summary": "Management expects very strong growth in its AI chips segment over the next two years. The segment, which also includes its networking chips, is expected to more than double next year, reaching $125 ...",
+   "treeIds": [
+    "ai"
+   ],
+   "tree": "ai",
+   "nodeIds": [],
+   "companyIds": [
+    "co-intel"
+   ],
+   "importance": 1,
+   "tags": [
+    "sniff"
+   ],
+   "sources": [
+    {
+     "title": "rss / The Best Artificial Intelligence (AI) Ch",
+     "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b35d053b8af49aa82c118ba3b269908&url=https%3a%2f%2fwww.fool.com%2finvesting%2f2026%2f12%2f30%2fthe-best-artificial-intelligence-ai-chip-stocks-to-buy-with-1000-right-now%2f&c=15333856067772963933&mkt=en-us"
+    }
+   ],
+   "pending": true,
+   "_scan": "2026-12-31"
+  },
+  {
+   "date": "2026-12-30",
+   "title": "One of China’s budding Nvidia challengers debuts a new AI training chip just days before new US export controls take eff",
+   "summary": "Moore Threads is one of several Chinese chip designers trying to build a homegrown GPU industry.",
+   "treeIds": [
+    "ai"
+   ],
+   "tree": "ai",
+   "nodeIds": [],
+   "companyIds": [
+    "co-nvidia"
+   ],
+   "importance": 1,
+   "tags": [
+    "sniff"
+   ],
+   "sources": [
+    {
+     "title": "rss / One of China’s budding Nvidia challenger",
+     "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b35d053b8af49aa82c118ba3b269908&url=https%3a%2f%2fwww.msn.com%2fen-us%2fnews%2fother%2fone-of-china-s-budding-nvidia-challengers-debuts-a-new-ai-training-chip-just-days-before-new-us-export-controls-take-effect%2far-AA2kBeUN&c=7609079446054795805&mkt=en-us"
+    }
+   ],
+   "pending": true,
+   "_scan": "2026-12-31"
+  },
+  {
+   "date": "2026-12-30",
+   "title": "Got $10,000 to Invest? Here's 1 Artificial Intelligence (AI) Chip Stock to Buy Hand Over Fist in 2027.",
+   "summary": "Silicon Motion Technology is quietly enabling the largest memory-chip makers while winning big deals with hyperscalers.",
+   "treeIds": [
+    "ai"
+   ],
+   "tree": "ai",
+   "nodeIds": [],
+   "companyIds": [
+    "co-intel",
+    "co-silicon-motion"
+   ],
+   "importance": 1,
+   "tags": [
+    "sniff"
+   ],
+   "sources": [
+    {
+     "title": "rss / Got $10,000 to Invest? Here's 1 Artifici",
+     "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b35d053b8af49aa82c118ba3b269908&url=https%3a%2f%2fwww.fool.com%2finvesting%2f2026%2f12%2f30%2fgot-usd10-000-to-invest-here-s-1-artificial-intelligence-ai-chip-stock-to-buy-hand-over-fist-in-2027%2f&c=6769665050303629865&mkt=en-us"
+    }
+   ],
+   "pending": true,
+   "_scan": "2026-12-31"
+  },
+  {
+   "date": "2026-12-30",
+   "title": "Bill barring advanced AI chip sales to China set to become law",
+   "summary": "The Export Controls Modernization Act, which is set to become law on Friday, aims to stop top-end chips from reaching China and other U.S. rivals.",
+   "treeIds": [
+    "ai"
+   ],
+   "tree": "ai",
+   "nodeIds": [],
+   "companyIds": [],
+   "importance": 1,
+   "tags": [
+    "sniff"
+   ],
+   "sources": [
+    {
+     "title": "rss / Bill barring advanced AI chip sales to C",
+     "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b35d053b8af49aa82c118ba3b269908&url=https%3a%2f%2fwww.msn.com%2fen-us%2fnews%2fother%2fbill-barring-advanced-ai-chip-sales-to-china-set-to-become-law%2far-AA2kDOSX&c=8746431244033599200&mkt=en-us"
+    }
+   ],
+   "pending": true,
+   "_scan": "2026-12-31"
+  },
+  {
+   "date": "2026-12-30",
+   "title": "Nvidia’s AI Chip Dominance Faces a 2027 Inference Test",
+   "summary": "Nvidia's revenue keeps climbing, yet its biggest customers are quietly building chips of their own. As AI shifts from training models to running them, which of four chipmakers stands to gain, and who ...",
+   "treeIds": [
+    "ai"
+   ],
+   "tree": "ai",
+   "nodeIds": [],
+   "companyIds": [
+    "co-nvidia"
+   ],
+   "importance": 1,
+   "tags": [
+    "sniff"
+   ],
+   "sources": [
+    {
+     "title": "rss / Nvidia’s AI Chip Dominance Faces a 2027 ",
+     "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b35d053b8af49aa82c118ba3b269908&url=https%3a%2f%2f247wallst.com%2finvesting%2f2026%2f12%2f30%2fnvidias-ai-chip-dominance-faces-a-2027-inference-test%2f&c=5169988472118587048&mkt=en-us"
+    }
+   ],
+   "pending": true,
+   "_scan": "2026-12-31"
+  },
+  {
+   "date": "2026-12-30",
+   "title": "2 beaten-down AI chip stocks that could help make you a fortune",
+   "summary": "Wall Street has been quick to punish AI chip stocks this fall, but I think two beaten-down names are still growing fast enough to reward patient investors.",
+   "treeIds": [
+    "ai"
+   ],
+   "tree": "ai",
+   "nodeIds": [],
+   "companyIds": [],
+   "importance": 1,
+   "tags": [
+    "sniff"
+   ],
+   "sources": [
+    {
+     "title": "rss / 2 beaten-down AI chip stocks that could ",
+     "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b35d053b8af49aa82c118ba3b269908&url=https%3a%2f%2fwww.msn.com%2fen-us%2fmoney%2ftop-stocks%2f2-beaten-down-ai-chip-stocks-that-could-help-make-you-a-fortune%2far-AA2kCDUD&c=15811035277535543066&mkt=en-us"
+    }
+   ],
+   "pending": true,
+   "_scan": "2026-12-31"
+  },
+  {
+   "date": "2026-12-30",
+   "title": "Why AI hardware wins or loses before customers ever use it",
+   "summary": "Tech giants are consuming chip inventory at an unprecedented rate. Goldman Sachs announced in May that it expects major tech companies, including Amazon, Oracle, Alphabet, Meta, and Microsoft, to ...",
+   "treeIds": [
+    "ai"
+   ],
+   "tree": "ai",
+   "nodeIds": [],
+   "companyIds": [
+    "co-microsoft",
+    "co-oracle"
+   ],
+   "importance": 1,
+   "tags": [
+    "sniff"
+   ],
+   "sources": [
+    {
+     "title": "rss / Why AI hardware wins or loses before cus",
+     "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b35d053b8af49aa82c118ba3b269908&url=https%3a%2f%2ffinance.yahoo.com%2ftechnology%2fai%2farticles%2fwhy-ai-hardware-wins-loses-020300830.html&c=13635292798523087159&mkt=en-us"
+    }
+   ],
+   "pending": true,
+   "_scan": "2026-12-31"
+  },
   {
    "date": "2026-12-30",
    "title": "China Sets Record With 99 Space Launches This Year, Two-Thirds Commercial - news.sbs.co.kr",
@@ -153,637 +740,7 @@
    "_scan": "2026-12-30",
    "titleZh": "中国报告2026年将进行创纪录的99次航天发射 - 路透中文网",
    "summaryZh": "中国报告2026年将进行创纪录的99次航天发射 路透"
-  },
-  {
-   "date": "2026-12-29",
-   "title": "China Sets Record With 99 Space Launches in 2026 - TechnoSports Media Group",
-   "summary": "China Sets Record With 99 Space Launches in 2026 TechnoSports Media Group",
-   "treeIds": [
-    "space"
-   ],
-   "tree": "space",
-   "nodeIds": [],
-   "companyIds": [],
-   "importance": 3,
-   "tags": [
-    "sniff"
-   ],
-   "sources": [
-    {
-     "title": "rss / China Sets Record With 99 Space Launches",
-     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPSl8xdmpMT1htcHJucnFBQ3FtUC1ZR3NXbkVYVWJnRkJpYnVzRlVKODI2dWtOREVYcEoza2x3a1lmbjRrLVIwQV9BcFhhdkh5QkNudUJMNWhrWUxKelRBM3N5MGlBN2ctbU8xcnVJREN6b2FDUElBSWRoQ3NfR2Q3ZktCdDVwQQ?oc=5"
-    }
-   ],
-   "pending": true,
-   "_scan": "2026-12-30",
-   "titleZh": "2026年中国发射99次航天飞机创纪录 - TechnoSports Media Group",
-   "summaryZh": "2026年中国发射99次航天飞机创纪录 TechnoSports Media Group"
-  },
-  {
-   "date": "2026-12-29",
-   "title": "Injective launches Frontier, its first public post-quantum testnet - Cryptonews.net",
-   "summary": "Injective launches Frontier, its first public post-quantum testnet Cryptonews.net",
-   "treeIds": [
-    "space",
-    "quantum"
-   ],
-   "tree": "space",
-   "nodeIds": [],
-   "companyIds": [],
-   "importance": 3,
-   "tags": [
-    "sniff"
-   ],
-   "sources": [
-    {
-     "title": "rss / Injective launches Frontier, its first p",
-     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFAtS2JVbTVqUktDT09nMlRBQUJqSEJ3UUh0dWJXLXBCclVSXzZYQnI4UndUNmZpY09TS3BZYTVtMS1sUm1PZ3NWUThwRXFfNFlZeWREQlRSY0FIdw?oc=5"
-    }
-   ],
-   "pending": true,
-   "_scan": "2026-12-30",
-   "titleZh": "Injective 推出 Frontier，它的第一个公共后量子测试网 - Cryptonews.net",
-   "summaryZh": "Injective 推出 Frontier，这是其第一个公共后量子测试网 Cryptonews.net"
-  },
-  {
-   "date": "2026-12-29",
-   "title": "Injective Launches Injective Frontier, INJ’s First Public Post-Quantum Testnet - TradingView",
-   "summary": "Injective Launches Injective Frontier, INJ’s First Public Post-Quantum Testnet TradingView",
-   "treeIds": [
-    "space",
-    "quantum"
-   ],
-   "tree": "space",
-   "nodeIds": [],
-   "companyIds": [],
-   "importance": 3,
-   "tags": [
-    "sniff"
-   ],
-   "sources": [
-    {
-     "title": "rss / Injective Launches Injective Frontier, I",
-     "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPS3pFN3RSU3NON2lza1N6eUd5OU1VVHNES1MzdDB0Q1poODFXcnQzNjFIbDVrWGxseGlhT0s4MkY0TUN6TTlLdEsyRlc4VzZyQ0R0Z1VZT2VPQzVaYjltRkFYcnRUSUhWOXhtdjNQZkhJczQ1b3lrVmdRZlh5cm84dzdhZWtieHQ3WUx3c1RicnpSQzlabG9NSUJseURUdDVKb3BmS1pYMGlFUWlwVGFXbktWOWM0MzJoakthakJLdk1Fd3pFMTNHcnU0QUVTRk83aGxOd3o1Zw?oc=5"
-    }
-   ],
-   "pending": true,
-   "_scan": "2026-12-30",
-   "titleZh": "Injective 推出 Injective Frontier，INJ 的第一个公开后量子测试网 - TradingView",
-   "summaryZh": "Injective 推出 Injective Frontier，这是 INJ 的首个公开后量子测试网 TradingView"
-  },
-  {
-   "date": "2026-12-29",
-   "title": "The first in-body CRISPR treatment is expected to be approved soon - New Scientist",
-   "summary": "The first in-body CRISPR treatment is expected to be approved soon New Scientist",
-   "treeIds": [
-    "bci"
-   ],
-   "tree": "bci",
-   "nodeIds": [],
-   "companyIds": [],
-   "importance": 3,
-   "tags": [
-    "sniff"
-   ],
-   "sources": [
-    {
-     "title": "rss / The first in-body CRISPR treatment is ex",
-     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOdXJjUTVyV3dSR3h1a0JtaE8tOTVBTHlQRkVheG1KZjc1ZFQyY0dPdl85M0tsNllETjZSd1pQYVJzNXM5anVtUDRjMnBtY1FuM1ZqUWprU0UzZUVINDJvTWFMakNEVXU5OEo3dGZQSFJqc05TRGxZc2ZzMEJUOF9kMEdMMk1xeEhaZlJCUkRCWUNEZjVSVUJBa1VsUkNtQzkyeHFYY2lfV1RQVlM3OHotTG5n?oc=5"
-    }
-   ],
-   "pending": true,
-   "_scan": "2026-12-30",
-   "titleZh": "首个体内 CRISPR 治疗有望很快获得批准 - New Scientist",
-   "summaryZh": "首个体内 CRISPR 治疗有望很快获得批准 New Scientist"
-  },
-  {
-   "date": "2026-12-28",
-   "title": "Turkish Satellite Network to Extend Military 5G From Orbit, First Launch Set for 2028 - NextGen Defense",
-   "summary": "Turkish Satellite Network to Extend Military 5G From Orbit, First Launch Set for 2028 NextGen Defense",
-   "treeIds": [
-    "space"
-   ],
-   "tree": "space",
-   "nodeIds": [],
-   "companyIds": [],
-   "importance": 3,
-   "tags": [
-    "sniff"
-   ],
-   "sources": [
-    {
-     "title": "rss / Turkish Satellite Network to Extend Mili",
-     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1wcTRuZDF6Wml1R0EzTlRrU2p0anlJckRnR0xwMlVmMVkzbVZpaW9aUEphVWdWRW1rbkZQY2xPbUR4NzZ1a0xKSENkZk5KdFROZFFTNmZfV2xBaUFyQ0U1cE1MVQ?oc=5"
-    }
-   ],
-   "pending": true,
-   "_scan": "2026-12-30",
-   "titleZh": "土耳其卫星网络将军事 5G 从轨道延伸至 2028 年首次发射 - NextGen Defense",
-   "summaryZh": "土耳其卫星网络将军事 5G 延伸至轨道，首次发射将于 2028 年下一代防御"
-  },
-  {
-   "date": "2026-12-28",
-   "title": "China sets a new record for orbital launches in 2026 - KarloBag.eu",
-   "summary": "China sets a new record for orbital launches in 2026 KarloBag.eu",
-   "treeIds": [
-    "space"
-   ],
-   "tree": "space",
-   "nodeIds": [],
-   "companyIds": [],
-   "importance": 3,
-   "tags": [
-    "sniff"
-   ],
-   "sources": [
-    {
-     "title": "rss / China sets a new record for orbital laun",
-     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQNEY2OGs3dXd2RmFfS2w1enJxSkhWbHRXQVZjMDBzX05JeEc2TXZRc2RyeXpNN25ySVhobFN1ZDlkVVd5SDl6YU81U29qMlFlZzhQcko5RDlZNE4zRmUzOXZhUjU5YUdZeXBmM1NjS0tiT3VhMjAtR1pYZ2gtNjZGSV9ZLUo1QlprTXV0THlxazN5aXI3dWV5SjF5bkZ1OFRhU21qcHVjb2VnYXpuOVV6bWVUVm9iczNIVUJHWlBR?oc=5"
-    }
-   ],
-   "pending": true,
-   "_scan": "2026-12-30",
-   "titleZh": "中国2026年创下轨道发射新纪录 - KarloBag.eu",
-   "summaryZh": "中国将于2026年创下轨道发射新纪录 KarloBag.eu"
-  },
-  {
-   "date": "2026-12-30",
-   "title": "Trump won’t sign the AI chip bill. Beijing’s actual record shows why we need it - Fortune",
-   "summary": "Trump won’t sign the AI chip bill. Beijing’s actual record shows why we need it Fortune",
-   "treeIds": [
-    "ai"
-   ],
-   "tree": "ai",
-   "nodeIds": [],
-   "companyIds": [],
-   "importance": 2,
-   "tags": [
-    "sniff"
-   ],
-   "sources": [
-    {
-     "title": "rss / Trump won’t sign the AI chip bill. Beiji",
-     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNOUd0QWpndXBRNjJucmEwT3Yyd3RvaWJSZ2haUHlnVEVjTDhTTE9GejU2dElVdDNJdXRuT05jbGlNLTFhV1Q1UVFjbHpESEhBN1duYl9CVGtfRXpQXzZYVnlPc2s0VUM4ZnE4Z0xReG9HbE1Ib2dGa3U3d2ZVdkNueHVOckkxT0NtTHNMNHRHSUs?oc=5"
-    }
-   ],
-   "pending": true,
-   "_scan": "2026-12-30",
-   "titleZh": "特朗普不会签署人工智能芯片法案。北京的实际记录说明了我们为何需要它 - 财富",
-   "summaryZh": "特朗普不会签署人工智能芯片法案。北京的实际记录说明了我们为何需要它 财富"
-  },
-  {
-   "date": "2026-12-30",
-   "title": "Google Scales Up Chip Business to Challenge NVIDIA, Launching 700 Billion Yuan AI Computing Power \"Star Wars\" - eu.36kr.",
-   "summary": "Google Scales Up Chip Business to Challenge NVIDIA, Launching 700 Billion Yuan AI Computing Power \"Star Wars\" eu.36kr.com",
-   "treeIds": [
-    "ai",
-    "space"
-   ],
-   "tree": "ai",
-   "nodeIds": [],
-   "companyIds": [
-    "co-nvidia"
-   ],
-   "importance": 2,
-   "tags": [
-    "sniff"
-   ],
-   "sources": [
-    {
-     "title": "rss / Google Scales Up Chip Business to Challe",
-     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE11c0VtS0psTnkzdEdlUUtNRDJwV0NHS2h3aF9PazNoaS1CX19Xc0xIamZxRzhvNTZJd3JPbnBfbGY1Y1RrSnNxajVpenN2bGhEb3U0?oc=5"
-    }
-   ],
-   "pending": true,
-   "_scan": "2026-12-30",
-   "titleZh": "谷歌扩大芯片业务挑战NVIDIA，推出7000亿元AI算力“星球大战” - eu.36kr.",
-   "summaryZh": "谷歌扩大芯片业务挑战英伟达 推出7000亿元AI算力“星球大战” eu.36kr.com"
-  },
-  {
-   "date": "2026-12-30",
-   "title": "NVIDIA (NVDA.US) Reveals Open-Weight Flagship Model: Approximately 2 Trillion Parameters, Targeting Vera Rubin Platform,",
-   "summary": "NVIDIA (NVDA.US) Reveals Open-Weight Flagship Model: Approximately 2 Trillion Parameters, Targeting Vera Rubin Platform, Expected Launch in Second Half of 2027 Moomoo",
-   "treeIds": [
-    "ai",
-    "space"
-   ],
-   "tree": "ai",
-   "nodeIds": [],
-   "companyIds": [
-    "co-nvidia"
-   ],
-   "importance": 2,
-   "tags": [
-    "sniff"
-   ],
-   "sources": [
-    {
-     "title": "rss / NVIDIA (NVDA.US) Reveals Open-Weight Fla",
-     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNbUZkMUlxRHNKalJZRlpFWThZeHdnQk5RODd6c3BkaUJGQ0k5T0VaRS04SHRQYUtndFE5bjlCdkR3Q1hINXk3eGhKS1BHY1B5N0pSdmZXYlh0TU9VZTRzRVpTb3VBRElxVnAwQkFvWXVFM2Y0a1dWYV9xblVDR3dGTXFJMFRhLWRkcldNT2pqd3c4MDByeEMwdGQyN2lHOTJBT1B4NVBEV29xLVVtVzhYbFlwa1I0dTBF?oc=5"
-    }
-   ],
-   "pending": true,
-   "_scan": "2026-12-30",
-   "titleZh": "NVIDIA (NVDA.US) 公布开放重量旗舰模型：约 2 万亿个参数，针对 Vera Rubin 平台，",
-   "summaryZh": "NVIDIA (NVDA.US) 公布开放重量旗舰模型：约 2 万亿个参数，针对 Vera Rubin 平台，"
-  },
-  {
-   "date": "2026-12-30",
-   "title": "Micron Posts Record Profits as Shares Face Investor Selling - Peradaban.id",
-   "summary": "Micron Posts Record Profits as Shares Face Investor Selling Peradaban.id",
-   "treeIds": [
-    "ai"
-   ],
-   "tree": "ai",
-   "nodeIds": [],
-   "companyIds": [],
-   "importance": 2,
-   "tags": [
-    "sniff"
-   ],
-   "sources": [
-    {
-     "title": "rss / Micron Posts Record Profits as Shares Fa",
-     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE51REdaQWUxeFlnQVRwcmlDUFpJX0VUd3BKYVAtSDRIYlFHSUF2QUdmUFlrekhQWHhSTndNQWxjNjVtTUpVM2poQ0U3amt1YTJnZVJZS0NDSzlzTzZudnRTUkZ3Zkk1OFlZOGJISXpycw?oc=5"
-    }
-   ],
-   "pending": true,
-   "_scan": "2026-12-30",
-   "titleZh": "美光科技公布创纪录利润，股票面临投资者抛售 - Peradaban.id",
-   "summaryZh": "美光科技公布利润创纪录，股票面临投资者抛售 Peradaban.id"
-  },
-  {
-   "date": "2026-12-30",
-   "title": "SpaceX Breakthrough Brings U.S. Military Resupply by Rocket Closer to Reality - The Foundation for Defense of Democracie",
-   "summary": "SpaceX Breakthrough Brings U.S. Military Resupply by Rocket Closer to Reality The Foundation for Defense of Democracies",
-   "treeIds": [
-    "space"
-   ],
-   "tree": "space",
-   "nodeIds": [],
-   "companyIds": [
-    "co-spacex"
-   ],
-   "importance": 2,
-   "tags": [
-    "sniff"
-   ],
-   "sources": [
-    {
-     "title": "rss / SpaceX Breakthrough Brings U.S. Military",
-     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQakFEMHJsSnpaSHlfLUhTcjJkRVJ0dVZwU0VPSS16amhJcGo1dTdnZHhGOUVKeFNHM19fMUxZSHRuclFTVFZ3R2dsamY5XzdXaHVHTWUzdEtVam1zeFpyUEFPQnVUSWJhY19qV0hMTHVRZWpIOTFPV2pkM19BeUtSb1UwMU02Q0ZPM1ZiOWNJQ29WUVpMa19yZ3NrV0xUNjVBMkN0em5SWEV1Zw?oc=5"
-    }
-   ],
-   "pending": true,
-   "_scan": "2026-12-30",
-   "titleZh": "SpaceX 的突破让美国用火箭进行军事补给更接近现实 - The Foundation for Defense of Democracy",
-   "summaryZh": "SpaceX 的突破让美国用火箭进行军事补给更接近现实 保卫民主基金会"
-  },
-  {
-   "date": "2026-12-30",
-   "title": "SpaceX Delays Starship Test After Launch Pad Leak - LEADERSHIP Newspapers",
-   "summary": "SpaceX Delays Starship Test After Launch Pad Leak LEADERSHIP Newspapers",
-   "treeIds": [
-    "space"
-   ],
-   "tree": "space",
-   "nodeIds": [],
-   "companyIds": [
-    "co-spacex"
-   ],
-   "importance": 2,
-   "tags": [
-    "sniff"
-   ],
-   "sources": [
-    {
-     "title": "rss / SpaceX Delays Starship Test After Launch",
-     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE90a2MxRHZ4RWNQMTBRbVVvX2pPeUlVM0Y3TWdtRWJpU01JOEhGQ2VaNkNUUzcwVWlxbmRIUmN4UXJLLURYTUgwcE4yeEM3QnduWW9WTDBrY0JwaU5FUDVYdFl6Rk5iZzhnampNYXNTcGN5Q1JaT1ZQcEFJU1o?oc=5"
-    }
-   ],
-   "pending": true,
-   "_scan": "2026-12-30",
-   "titleZh": "发射台泄漏后 SpaceX 推迟星舰测试 - 领导报纸",
-   "summaryZh": "SpaceX 在发射台泄漏后推迟星舰测试"
-  },
-  {
-   "date": "2026-12-30",
-   "title": "Zcash unveils Hinoki post-quantum privacy upgrade - grafa.com",
-   "summary": "Zcash unveils Hinoki post-quantum privacy upgrade grafa.com",
-   "treeIds": [
-    "quantum"
-   ],
-   "tree": "quantum",
-   "nodeIds": [],
-   "companyIds": [],
-   "importance": 2,
-   "tags": [
-    "sniff"
-   ],
-   "sources": [
-    {
-     "title": "rss / Zcash unveils Hinoki post-quantum privac",
-     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNcmpocWQ2MmFUUldZY2N6U1c2TVVNUHByZmVyNEpnX2pNa2ZXdWQzU1dTc0JCZXhrbWVId1RZREpjQ0N1cTRZQzlXYWpQb3BnQWRiREtxSVA4Q1BZZTRxemZsc3RJamY0RHJXdGlvUnpmbElfMk1scjdqQ0tRSlpjU0JTbTludw?oc=5"
-    }
-   ],
-   "pending": true,
-   "_scan": "2026-12-30",
-   "titleZh": "Zcash 推出 Hinoki 后量子隐私升级 - graf.com",
-   "summaryZh": "Zcash 推出 Hinoki 后量子隐私升级 grfa.com"
-  },
-  {
-   "date": "2026-12-30",
-   "title": "Hotgen Biotech's Affiliate Yaojing Gene Licenses Heart-Targeted siRNA Drug Overseas, with $28.5 Million Upfront and Near",
-   "summary": "Hotgen Biotech's Affiliate Yaojing Gene Licenses Heart-Targeted siRNA Drug Overseas, with $28.5 Million Upfront and Near-Term Milestones BigGo Finance",
-   "treeIds": [
-    "bci"
-   ],
-   "tree": "bci",
-   "nodeIds": [],
-   "companyIds": [
-    "co-estone"
-   ],
-   "importance": 2,
-   "tags": [
-    "sniff"
-   ],
-   "sources": [
-    {
-     "title": "rss / Hotgen Biotech's Affiliate Yaojing Gene ",
-     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9hM0RFd2JuN2F5cTNnaHRGVDJCcklLWk9BRFA5NVhDbV85eU96MXpvV1RmbS14bEZGeDBEWWdYQUJPeDlrR1NsaTZsUHdmbHlQOUMxaFAtQmk1RVhpQ090MzNwck5uTzVoX0ZMSDhiNTFEVnBWT0E?oc=5"
-    }
-   ],
-   "pending": true,
-   "_scan": "2026-12-30",
-   "titleZh": "Hotgen Biotech 的附属公司耀晶基因在海外获得心脏靶向 siRNA 药物的许可，预付款及近付款为 2850 万美元",
-   "summaryZh": "Hotgen Biotech 的附属公司耀晶基因在海外获得心脏靶向 siRNA 药物的许可，预付款及近付款为 2850 万美元"
-  },
-  {
-   "date": "2026-12-30",
-   "title": "Yuhan Targets First Half of 2027 for AI Drug Discovery Platform - Seoul Economic Daily",
-   "summary": "Yuhan Targets First Half of 2027 for AI Drug Discovery Platform Seoul Economic Daily",
-   "treeIds": [
-    "bci"
-   ],
-   "tree": "bci",
-   "nodeIds": [],
-   "companyIds": [],
-   "importance": 2,
-   "tags": [
-    "sniff"
-   ],
-   "sources": [
-    {
-     "title": "rss / Yuhan Targets First Half of 2027 for AI ",
-     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQSmR5RWc2N01XOG1DdFR4c1lLQWgzejJfdnpRVVgzUEJXS3F5TmVXQ2ZfbHh3NGhYMEpubUJ3WVc1VE04bUtuWEVXcTZCdGQtc1VJdlpWYlIxTGN3UWtYU1lwdklKSzFRanpRRXZRT3BaTXNYTThEWHpEX3Vrc0ZxRHNfT0JraUVHNndNd3JLZ25ZU3BYMndobEJHblVCUQ?oc=5"
-    }
-   ],
-   "pending": true,
-   "_scan": "2026-12-30",
-   "titleZh": "Yuhan计划于2027年上半年推出人工智能药物发现平台 - 首尔经济日报",
-   "summaryZh": "Yuhan计划于2027年上半年推出AI药物发现平台 首尔经济日报"
-  },
-  {
-   "date": "2026-12-29",
-   "title": "China’s Moore Threads Unveils New AI Chip, 100,000-GPU Cluster Plan - Caixin Global",
-   "summary": "China’s Moore Threads Unveils New AI Chip, 100,000-GPU Cluster Plan Caixin Global",
-   "treeIds": [
-    "ai"
-   ],
-   "tree": "ai",
-   "nodeIds": [],
-   "companyIds": [],
-   "importance": 2,
-   "tags": [
-    "sniff"
-   ],
-   "sources": [
-    {
-     "title": "rss / China’s Moore Threads Unveils New AI Chi",
-     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOMFAtT1Y2bS1mRVR2TkZmaXFKNU9pS0YzSmpJbEZwMXZQWXpYQTkwRllnZVd1cFBJejNvS2kxVVNhcGRlVFpaSV9KRXhiaGE4STllR2FjdkpfdHN5TllsbGNNdXJjLWMxOGVfQ0lxb1JjdGFYSmRiS0hGa18zSElSYnowNWo1N0p6NF9LemZYTHJJQ1I0NTI0bjBaSVVnU09KWDh1dncwSkw1bUZFZFVuZGpHS0l3X1Y3YnJF?oc=5"
-    }
-   ],
-   "pending": true,
-   "_scan": "2026-12-30",
-   "titleZh": "中国摩尔线程推出全新AI芯片、10万GPU集群计划 - 财新网",
-   "summaryZh": "中国摩尔线程推出全新AI芯片、10万GPU集群计划 财新全球"
-  },
-  {
-   "date": "2026-12-29",
-   "title": "Anthropic’s AI breakthrough could challenge Nvidia’s dominance in the chip market - Plataforma Media",
-   "summary": "Anthropic’s AI breakthrough could challenge Nvidia’s dominance in the chip market Plataforma Media",
-   "treeIds": [
-    "ai"
-   ],
-   "tree": "ai",
-   "nodeIds": [],
-   "companyIds": [
-    "co-anthropic",
-    "co-nvidia"
-   ],
-   "importance": 2,
-   "tags": [
-    "sniff"
-   ],
-   "sources": [
-    {
-     "title": "rss / Anthropic’s AI breakthrough could challe",
-     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPMXNCUE5pU3h0eFhELXRNS0ZmR1ROV29FTEhwZ3lMWjFnYXlrdlh2UDQ3NXE1a091eGZMSjZudHE4bmpNcVczcXdVTlpIVTNQTWVWNV9MdG5QQm1wOEJWdlpLVXdvd2x4Y1JTeG83RGx2ZjFoVG0yQUVXOXNqUG16XzNNS2JFVFRhSU5MajA3X3Q0MUZCbVluYXNGSEZRb3ZGZmFrNWZTb3B6OWVNajlld2RmWTI5emNTOGY4NkNwS0NGQUYz?oc=5"
-    }
-   ],
-   "pending": true,
-   "_scan": "2026-12-30",
-   "titleZh": "Anthropic 的人工智能突破可能会挑战 Nvidia 在芯片市场的主导地位 - Plataforma Media",
-   "summaryZh": "Anthropic 的人工智能突破可能会挑战 Nvidia 在芯片市场的主导地位 Plataforma Media"
-  },
-  {
-   "date": "2026-12-29",
-   "title": "9. Nvidia shareholder suits raised prospect of record claims - Business Insurance",
-   "summary": "9. Nvidia shareholder suits raised prospect of record claims Business Insurance",
-   "treeIds": [
-    "ai",
-    "network"
-   ],
-   "tree": "ai",
-   "nodeIds": [],
-   "companyIds": [
-    "co-nvidia"
-   ],
-   "importance": 2,
-   "tags": [
-    "sniff"
-   ],
-   "sources": [
-    {
-     "title": "rss / 9. Nvidia shareholder suits raised prosp",
-     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQa1ppWGNNeGFHTUx5a19PQkVJdHlRNGtfaVAyYXVnWXZ0Y0JyLXpDRFYtal9FSVdEMHVITjE1YXh1VW95VVZWUExvNE9xME51S1owb01hQUF0OVdyWUVhcTZCZExOQ2wyNllUS0twV1ZJM2RVZW5GblJUVjdJaHRSTGxsOEt2YnVycThBRVV4N0RZZTVGamdQcDZB?oc=5"
-    }
-   ],
-   "pending": true,
-   "_scan": "2026-12-30",
-   "titleZh": "9. 英伟达股东诉讼引发创纪录索赔的可能性 - 商业保险",
-   "summaryZh": "9. 英伟达股东诉讼引发创纪录索赔的可能性 商业保险"
-  },
-  {
-   "date": "2026-12-28",
-   "title": "First 6 IRIDE radar satellites, built by Thales Alenia Space, successfully launched - Thales Alenia Space",
-   "summary": "First 6 IRIDE radar satellites, built by Thales Alenia Space, successfully launched Thales Alenia Space",
-   "treeIds": [
-    "space"
-   ],
-   "tree": "space",
-   "nodeIds": [],
-   "companyIds": [
-    "co-thales",
-    "co-thales-alenia-space"
-   ],
-   "importance": 3,
-   "tags": [
-    "sniff"
-   ],
-   "sources": [
-    {
-     "title": "rss / First 6 IRIDE radar satellites, built by",
-     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOaWlSMFBMSWR3SnFDTHBkV1Z4aGNkWV9sSTlNS0Z1WFIwbUZmQTFJbmwyZkl1MjliT0xMamtocFZ3MzFWQWtINUhhcjJnQ2UwNm9VdVdPN29pTF9MNy15cTUyLXlDaDFWa0ZaTG9pSTNwT3B5QkJrTGFRc2NNS2w3ZG9Ubjg4c0pyLWZQa3R2MEJqUzc0eDB1bVdxNXljckdYYkVGRkQtdHdiSXNBMDc3VFNxdVMyLWFxWm9VUG85MHB6S0ZidnFFU2Rn?oc=5"
-    }
-   ],
-   "pending": true,
-   "_scan": "2026-12-29",
-   "titleZh": "泰雷兹阿莱尼亚宇航公司建造的首批 6 颗 IRIDE 雷达卫星成功发射 - Thales Alenia Space",
-   "summaryZh": "泰雷兹阿莱尼亚航天公司建造的首批 6 颗 IRIDE 雷达卫星成功发射 泰雷兹阿莱尼亚航天公司"
-  },
-  {
-   "date": "2026-12-27",
-   "title": "SpaceX Caps Landmark Year With Record $85.7 Billion IPO, First Double Starship Catch and a Pulled Tesla Deal - BigGo Fin",
-   "summary": "SpaceX Caps Landmark Year With Record $85.7 Billion IPO, First Double Starship Catch and a Pulled Tesla Deal BigGo Finance",
-   "treeIds": [
-    "space"
-   ],
-   "tree": "space",
-   "nodeIds": [],
-   "companyIds": [
-    "co-tesla",
-    "co-spacex"
-   ],
-   "importance": 3,
-   "tags": [
-    "sniff"
-   ],
-   "sources": [
-    {
-     "title": "rss / SpaceX Caps Landmark Year With Record $8",
-     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1xNjAzM2NFcGV5d0VBLU9LVHQ5ZGllU3dJMzVENGFDblZmeXRCeGJxN0VQc1BhSEtWR0t1N2JkaUF4NzQyYlBZRWVDRXV2TWNyQ3A0aWhuSTQ1ODZKRG1hT0Jic2s2U09QYlhZOUxVZTk0Q0lRVUE?oc=5"
-    }
-   ],
-   "pending": true,
-   "_scan": "2026-12-29",
-   "titleZh": "SpaceX 以创纪录的 857 亿美元 IPO、首次捕获双星飞船和取消特斯拉交易，为具有里程碑意义的一年画上句号 - BigGo Fin",
-   "summaryZh": "SpaceX 以创纪录的 857 亿美元 IPO、首次捕获双星飞船以及取消特斯拉交易，为具有里程碑意义的一年画上句号 BigGo Finance"
-  },
-  {
-   "date": "2026-12-27",
-   "title": "SpaceX Wins Upgrade and a Bigger Stifel Target as Starship's First Double Recovery Resets the Launch - AD HOC NEWS",
-   "summary": "SpaceX Wins Upgrade and a Bigger Stifel Target as Starship's First Double Recovery Resets the Launch AD HOC NEWS",
-   "treeIds": [
-    "space"
-   ],
-   "tree": "space",
-   "nodeIds": [],
-   "companyIds": [
-    "co-spacex"
-   ],
-   "importance": 3,
-   "tags": [
-    "sniff"
-   ],
-   "sources": [
-    {
-     "title": "rss / SpaceX Wins Upgrade and a Bigger Stifel ",
-     "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxObGtDQ1JGN1hwSmZMRnhBUllNQ2xDVUtWQmM5TENoVTZFUEdMNzRTR1BJT29QaXhJdjJXYmtfTkFVeUlJcHBkRVFqNExuQ1RTQkZkZ0NEaGRBQTZQRGNNSWNHaGVpX1MyMW8zazF2cEZuZTMxV3FMZ291cGlMdGZ6YW44OEt2bmg1T3BMTEx1ODh1UmcxNDNfZ2huZ2NDa1FqWE1KQUt6cUdCUVNmTUZGV05HdTZoa3dTZE9nWE93UTVOcnAyUjAxUzkyckc5UDBzTVg3aVJlQl8yc3h4dDRSbmlBSnpRWWdxZWlxS0stbkVlcUYwaUEtcA?oc=5"
-    }
-   ],
-   "pending": true,
-   "_scan": "2026-12-29",
-   "titleZh": "SpaceX 赢得升级并实现更大的 Stifel 目标，星际飞船首次双回收重置发射 - AD HOC NEWS",
-   "summaryZh": "SpaceX 赢得升级并实现更大的 Stifel 目标，星际飞船首次双回收重置发射临时新闻"
-  },
-  {
-   "date": "2026-12-27",
-   "title": "China launches 12 satellites, completing first phase of Geely constellation - سانا",
-   "summary": "China launches 12 satellites, completing first phase of Geely constellation سانا",
-   "treeIds": [
-    "space"
-   ],
-   "tree": "space",
-   "nodeIds": [],
-   "companyIds": [],
-   "importance": 3,
-   "tags": [
-    "sniff"
-   ],
-   "sources": [
-    {
-     "title": "rss / China launches 12 satellites, completing",
-     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE40aE9ZQnUtUnd2VVJiSjJ4VU1tRUlOX19GQ1JvM2gxUFpMeFJDS1A0ejNPWktLVTZ3V3VBX3c0ckdYeFE5bVRlSnQwTktHNlZkbzM4?oc=5"
-    }
-   ],
-   "pending": true,
-   "_scan": "2026-12-29",
-   "titleZh": "中国发射12颗卫星，完成吉利星座一期工程",
-   "summaryZh": "中国发射12颗卫星，完成吉利星座一期工程"
-  },
-  {
-   "date": "2026-12-27",
-   "title": "China approaches 100 orbital launches in 2026, setting new annual record: tracking data - Global Times",
-   "summary": "China approaches 100 orbital launches in 2026, setting new annual record: tracking data Global Times",
-   "treeIds": [
-    "space"
-   ],
-   "tree": "space",
-   "nodeIds": [],
-   "companyIds": [],
-   "importance": 3,
-   "tags": [
-    "sniff"
-   ],
-   "sources": [
-    {
-     "title": "rss / China approaches 100 orbital launches in",
-     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE45bi05clo0WmpSaERsbnhSb1drNXptV1dUbzZZdWdLRnNWeVhpZjFQSUpCNnhpczhpbHM5LUNtaHdrSUxlcmFWWG15LW5nYldMTDYxc3pFMHJlYUs5TTh5dDdR?oc=5"
-    }
-   ],
-   "pending": true,
-   "_scan": "2026-12-29",
-   "titleZh": "跟踪数据显示，中国2026年将进行100次轨道发射，创下年度新纪录 - 环球时报",
-   "summaryZh": "环球时报追踪数据显示，中国2026年将进行100次轨道发射，创下年度新纪录"
-  },
-  {
-   "date": "2026-12-27",
-   "title": "Rocket Lab ends 2026 with 26th Electron launch, a fifth straight record - MLQ.ai",
-   "summary": "Rocket Lab ends 2026 with 26th Electron launch, a fifth straight record MLQ.ai",
-   "treeIds": [
-    "space"
-   ],
-   "tree": "space",
-   "nodeIds": [],
-   "companyIds": [
-    "co-rocket-lab"
-   ],
-   "importance": 3,
-   "tags": [
-    "sniff"
-   ],
-   "sources": [
-    {
-     "title": "rss / Rocket Lab ends 2026 with 26th Electron ",
-     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPRFNkY0xTZkFWWC15MGtHUmFJa2E1aFQ1VWxscGdhZklQZ1NMN3hhT1VWWUh1dkMwV1ZGZW5HYVVqd1hNZnhYVnA1TkpkQVRCeW9sa3k2bkZkTTVHcDVMcXhITS1XY1dHMm9mQTc0R0hhTHZfVjFLTlVoRlpkd1drdGU0QXNraGtlOVVUak5pbzdqcnJnZnc?oc=5"
-    }
-   ],
-   "pending": true,
-   "_scan": "2026-12-29",
-   "titleZh": "Rocket Lab 在 2026 年结束时进行了第 26 次 Electron 发射，这是连续第五个记录 - MLQ.ai",
-   "summaryZh": "Rocket Lab 以第 26 次 Electron 发射结束 2026 年，这是连续第五个记录 MLQ.ai"
   }
  ],
- "scanned": 1487
+ "scanned": 439
 }
