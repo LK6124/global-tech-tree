@@ -1,9 +1,173 @@
 {
- "date": "2027-01-01",
- "generatedAt": "2027-01-01T03:54:26+00:00",
+ "date": "2027-01-02",
+ "generatedAt": "2027-01-02T03:36:07+00:00",
  "note": "每日嗅探候选：待人工确认后并入 data/events.json。确认方式：python tools/confirm_sniff.py <编号>（页面列表 #编号；可多个编号或 --all），再 python tools/build.py 并提交推送；静态站不会写回数据。只有「重大方向革新 / 重要公司进入 / 新重要方向」才应写入科技树。",
  "count": 30,
  "candidates": [
+  {
+   "date": "2027-01-01",
+   "title": "Nuclear's milestone year: zero reactor closures in 2026, first since 2001 - Dealroom",
+   "summary": "Nuclear's milestone year: zero reactor closures in 2026, first since 2001 Dealroom",
+   "treeIds": [
+    "energy"
+   ],
+   "tree": "energy",
+   "nodeIds": [],
+   "companyIds": [
+    "co-estone"
+   ],
+   "importance": 3,
+   "tags": [
+    "sniff"
+   ],
+   "sources": [
+    {
+     "title": "rss / Nuclear's milestone year: zero reactor c",
+     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNeF9wNEpxc1JGR0tmaUxoVFR2ZGRGc2NubDlRSWRpLUoxVGd2NFhKTVVYNXIzaS1kTlFYdkZKUGhadnUwUUdEdkEwYTA4aTlSUFNmUFR5QVMyNkpwN0JKY2ZEOHFkLTVQeUk4OUJySlpsRnlhcWZvRWpuSWxDLThpdHpPQU00T0tXRFdZOU9vRHRQMENVeHJpTWtsdDBiazFxTm5wMjJRNHY?oc=5"
+    }
+   ],
+   "pending": true,
+   "_scan": "2027-01-02",
+   "titleZh": "核电里程碑年：2026 年反应堆零关闭，这是自 2001 年以来首次 - Dealroom",
+   "summaryZh": "核电的里程碑年：2026 年反应堆零关闭，这是自 2001 年以来的首次 Dealroom"
+  },
+  {
+   "date": "2027-01-01",
+   "title": "SpaceX CFO Says First Paying Starship Flight Is Weeks Away, Reiterates $100B ARR Milestone By Year-End - Stocktwits",
+   "summary": "SpaceX CFO Says First Paying Starship Flight Is Weeks Away, Reiterates $100B ARR Milestone By Year-End Stocktwits",
+   "treeIds": [
+    "space"
+   ],
+   "tree": "space",
+   "nodeIds": [],
+   "companyIds": [
+    "co-spacex",
+    "co-estone"
+   ],
+   "importance": 3,
+   "tags": [
+    "sniff"
+   ],
+   "sources": [
+    {
+     "title": "rss / SpaceX CFO Says First Paying Starship Fl",
+     "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNWW94MEFJZTU1cnp6QjgwdnRCV0M3UDFJLVQwVWtFdDA2NmQySkwxU0phS1R4Tm5Tb1JYX0JGZnVreUxFdGdpNHNya2xIbmp6UFhoaHBleEpBeFYxQ0VtWDRxVmtnVExtR0gxT1pXVXV2c1JZazhRcklmdVFHaEdNVDVoRTl3Vy1CUjduYmVkeXFkclVSMi1nZmhGaVhxYW9VVEpNZ0VUSEdYa0NPT3JpSmFWRTJaMlB3WW1USC1rT29sQTIxYzFsTmRkVzFENGdMX3RRNFRTX0loUl9IY09iTkI0SE1qbGlvaDBfaHU4UmNJREo2YV83cWVn?oc=5"
+    }
+   ],
+   "pending": true,
+   "_scan": "2027-01-02",
+   "titleZh": "SpaceX 首席财务官表示，距离首次付费星舰飞行还有几周时间，重​​申年底前实现 1000 亿美元 ARR 里程碑 - Stocktwits",
+   "summaryZh": "SpaceX 首席财务官表示，距离首次付费星舰飞行还有几周时间，并重申年底前实现 1000 亿美元 ARR 里程碑 Stocktwits"
+  },
+  {
+   "date": "2027-01-01",
+   "title": "SpaceX in 2026: a record 136 launches and a historic double landing - HiTech.Expert",
+   "summary": "SpaceX in 2026: a record 136 launches and a historic double landing HiTech.Expert",
+   "treeIds": [
+    "space"
+   ],
+   "tree": "space",
+   "nodeIds": [],
+   "companyIds": [
+    "co-spacex"
+   ],
+   "importance": 3,
+   "tags": [
+    "sniff"
+   ],
+   "sources": [
+    {
+     "title": "rss / SpaceX in 2026: a record 136 launches an",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9HNk9QYW0temx3QWw4UnZ6M242Z0NjeFBqeUp1ZEtsdTJSeW9Wc1VJUDhKamdXcmkzWW1zWGRpV1lUTExab28xeFZQcGNSV0ozTkppWXhKYWM1TWM2WEt4UjNqUXJySGM?oc=5"
+    }
+   ],
+   "pending": true,
+   "_scan": "2027-01-02",
+   "titleZh": "2026 年 SpaceX：创纪录的 136 次发射和历史性的双着陆 - HiTech.Expert",
+   "summaryZh": "2026 年 SpaceX：创纪录的 136 次发射和历史性的双着陆 HiTech.Expert"
+  },
+  {
+   "date": "2027-01-01",
+   "title": "FCC Approves Starcloud’s Plan to Launch 88,000 Satellites for Orbital Data Centers by 2040 - Inkorr",
+   "summary": "FCC Approves Starcloud’s Plan to Launch 88,000 Satellites for Orbital Data Centers by 2040 Inkorr",
+   "treeIds": [
+    "ai",
+    "space"
+   ],
+   "tree": "ai",
+   "nodeIds": [],
+   "companyIds": [
+    "co-starcloud"
+   ],
+   "importance": 3,
+   "tags": [
+    "sniff"
+   ],
+   "sources": [
+    {
+     "title": "rss / FCC Approves Starcloud’s Plan to Launch ",
+     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNdFhpT2pvQnI4VTVNTjJ6Y0hxekFLX3FXWFBVa0VXMGdTNnNaRktKVnZIN0RGN3lGYzB0UGxkVHZBQk01c25POFBaTkFFZWM1UkVIeTFZTkVoQlVRcjVzWlJ0TnZqNTFqTV9KaTk2UXJRbk5hOXdZV0dkcXpRN2ItT3h6NjItM1ZwZ3RscW1QRG1MMG9wcVQ1SWJ3U18zM1ZNd1VPb21iMTlsS1E3RWRzOGQ0TC1PcjlSYzhNQU9vMGdpUXlCcklSQnpQMNIB0AFBVV95cUxNYlUzR2xSVzdNYUhNNDQ1VjY0VkxkajRxUGRIbF9rTzBmZDBvS1ZqcXBwck1uZDV5NHY5UUhlOFBqTjJnRHA2am04THlyc0wtN20tX21sTy1Cem1QaXNpXzVZdkw2OE5uX0F2MVpXZkQ0YXF3MHBGVW9PMXpsSXFGakRxZm01SmN1RnNzTlNlQUg3SUN5VFgyZF9CSk1tNlBjNFo2eXhhQXpPV1dzUnZEVGUzVjhYYm1OLVpDSHM4Mzd1NU80QTdXRnc3d29XSzVI?oc=5"
+    }
+   ],
+   "pending": true,
+   "_scan": "2027-01-02",
+   "titleZh": "FCC 批准 Starcloud 到 2040 年为轨道数据中心发射 88,000 颗卫星的计划 - Inkorr",
+   "summaryZh": "FCC 批准 Starcloud 到 2040 年为轨道数据中心发射 88,000 颗卫星的计划 Inkorr"
+  },
+  {
+   "date": "2027-01-01",
+   "title": "US approves plan to launch 88,000 satellites to power AI from space - Dexerto",
+   "summary": "US approves plan to launch 88,000 satellites to power AI from space Dexerto",
+   "treeIds": [
+    "space"
+   ],
+   "tree": "space",
+   "nodeIds": [],
+   "companyIds": [],
+   "importance": 3,
+   "tags": [
+    "sniff"
+   ],
+   "sources": [
+    {
+     "title": "rss / US approves plan to launch 88,000 satell",
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPZUNJUDRrcldWOGRpRUQzeDVKYXpyNGtVQ2RMQzdPRENpXzRVY3ZKclZ2Q2E0blVxcTJaLVcxX3ZwMDRHSVpxUFUzcGY3eXNFVm5FNFJBdkxSdm9rS2ZsLVU5UmlrRkszTFFRZmwxYUJIRDdfYjNCOWZyRGprb0VDRzdWMVE1dEF6UzVFeVkyUllVSFNwNVdnUnlOaDk5dDQtcUFNQkFfNUpOMG55czNsREFINA?oc=5"
+    }
+   ],
+   "pending": true,
+   "_scan": "2027-01-02",
+   "titleZh": "美国批准发射 88,000 颗卫星为太空人工智能提供动力的计划 - Dexerto",
+   "summaryZh": "美国批准发射 88,000 颗卫星为太空人工智能提供动力的计划 Dexerto"
+  },
+  {
+   "date": "2027-01-01",
+   "title": "Starcloud and Nvidia get FCC green light for 88,000 space data center",
+   "summary": "The first launch is required by December 2033 ...",
+   "treeIds": [
+    "ai",
+    "space"
+   ],
+   "tree": "ai",
+   "nodeIds": [],
+   "companyIds": [
+    "co-starcloud",
+    "co-nvidia"
+   ],
+   "importance": 3,
+   "tags": [
+    "sniff"
+   ],
+   "sources": [
+    {
+     "title": "rss / Starcloud and Nvidia get FCC green light",
+     "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3870ad37c442c3a37ac85a08f6be64&url=https%3a%2f%2fwww.msn.com%2fen-us%2ftechnology%2ftech-companies%2fstarcloud-and-nvidia-get-fcc-green-light-for-88-000-space-data-center%2far-AA2kJIzi&c=13291024951059886411&mkt=en-us"
+    }
+   ],
+   "pending": true,
+   "_scan": "2027-01-02",
+   "titleZh": "Starcloud 和 Nvidia 获得 FCC 批准建设 88,000 个空间数据中心",
+   "summaryZh": "首次发射要求在 2033 年 12 月之前..."
+  },
   {
    "date": "2026-12-31",
    "title": "SpaceX's AI Buildout Outpaces Its Launch Business as Stifel Lifts Target on Starship Milestone - AD HOC NEWS",
@@ -28,7 +192,7 @@
     }
    ],
    "pending": true,
-   "_scan": "2027-01-01",
+   "_scan": "2027-01-02",
    "titleZh": "随着 Stifel 实现星际飞船里程碑目标，SpaceX 的人工智能建设速度超过了发射业务 - AD HOC NEWS",
    "summaryZh": "随着 Stifel 实现星舰里程碑目标，SpaceX 的人工智能建设速度超过了发射业务"
   },
@@ -53,9 +217,427 @@
     }
    ],
    "pending": true,
-   "_scan": "2027-01-01",
+   "_scan": "2027-01-02",
    "titleZh": "NINKI-NANKA：塞内加尔批准其由 14 颗卫星组成的星座，计划在 2029 年之前发射两颗 - Socialnetlink",
    "summaryZh": "NINKI-NANKA：塞内加尔批准其由 14 颗卫星组成的星座，计划于 2029 年发射两颗卫星"
+  },
+  {
+   "date": "2026-12-31",
+   "title": "China Sets Record with 99 Space Launches in 2026 - GK Today",
+   "summary": "China Sets Record with 99 Space Launches in 2026 GK Today",
+   "treeIds": [
+    "space"
+   ],
+   "tree": "space",
+   "nodeIds": [],
+   "companyIds": [],
+   "importance": 3,
+   "tags": [
+    "sniff"
+   ],
+   "sources": [
+    {
+     "title": "rss / China Sets Record with 99 Space Launches",
+     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFA1TExOc2NwdGQ3a1ItM2VPb1hpUFJ4U1BNUE14azRZZUdrZlJhNE1qTEtzX3ZjekFmeEtJdUMtUlh2NWVtbWRpUy1pTmY3ZHUyc0k1a0FoakxiOVJvYzUtMmNHNDdMVHZUazhOa0I5UUNUaWlxbnpRZzJFWng?oc=5"
+    }
+   ],
+   "pending": true,
+   "_scan": "2027-01-02",
+   "titleZh": "2026年中国发射99次航天发射创纪录 - GK Today",
+   "summaryZh": "2026年中国发射99次航天飞机创纪录 GK Today"
+  },
+  {
+   "date": "2027-01-02",
+   "title": "Trump won’t sign the AI chip bill. Beijing’s actual record shows why we need it - Fortune",
+   "summary": "Trump won’t sign the AI chip bill. Beijing’s actual record shows why we need it Fortune",
+   "treeIds": [
+    "ai"
+   ],
+   "tree": "ai",
+   "nodeIds": [],
+   "companyIds": [],
+   "importance": 2,
+   "tags": [
+    "sniff"
+   ],
+   "sources": [
+    {
+     "title": "rss / Trump won’t sign the AI chip bill. Beiji",
+     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNOUd0QWpndXBRNjJucmEwT3Yyd3RvaWJSZ2haUHlnVEVjTDhTTE9GejU2dElVdDNJdXRuT05jbGlNLTFhV1Q1UVFjbHpESEhBN1duYl9CVGtfRXpQXzZYVnlPc2s0VUM4ZnE4Z0xReG9HbE1Ib2dGa3U3d2ZVdkNueHVOckkxT0NtTHNMNHRHSUs?oc=5"
+    }
+   ],
+   "pending": true,
+   "_scan": "2027-01-02",
+   "titleZh": "特朗普不会签署人工智能芯片法案。北京的实际记录说明了我们为何需要它 - 财富",
+   "summaryZh": "特朗普不会签署人工智能芯片法案。北京的实际记录说明了我们为何需要它 财富"
+  },
+  {
+   "date": "2027-01-02",
+   "title": "China Mobile launches tender for 11,000 AI chips; Alibaba T-Head wins major order - BigGo Finance",
+   "summary": "China Mobile launches tender for 11,000 AI chips; Alibaba T-Head wins major order BigGo Finance",
+   "treeIds": [
+    "ai",
+    "space"
+   ],
+   "tree": "ai",
+   "nodeIds": [],
+   "companyIds": [
+    "co-chinamobile"
+   ],
+   "importance": 2,
+   "tags": [
+    "sniff"
+   ],
+   "sources": [
+    {
+     "title": "rss / China Mobile launches tender for 11,000 ",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5VajluS09NV29RYmI1Vl9XdXZESnVWQkt3VVRfa09nakFjaUE5OGNMd2ZobnRDN3dBaFlmRjZDMkRzTkM2VkF4YkZQWDR0NldrcVVtaXBfU1pMbzA3OTdDdEllNHctUGJFLUUtcUtIaVFRNFc0V2c?oc=5"
+    }
+   ],
+   "pending": true,
+   "_scan": "2027-01-02",
+   "titleZh": "中国移动启动11000颗AI芯片招标；阿里巴巴T-Head赢得大订单 - BigGo财经",
+   "summaryZh": "中国移动启动11000颗AI芯片招标；阿里巴巴T-Head赢得大订单 BigGo Finance"
+  },
+  {
+   "date": "2027-01-02",
+   "title": "Huawei developed multiple Ascend 960 AI chip versions before Q3 launch: Rumor - Huawei Central",
+   "summary": "Huawei developed multiple Ascend 960 AI chip versions before Q3 launch: Rumor Huawei Central",
+   "treeIds": [
+    "ai",
+    "space"
+   ],
+   "tree": "ai",
+   "nodeIds": [],
+   "companyIds": [
+    "co-huawei"
+   ],
+   "importance": 2,
+   "tags": [
+    "sniff"
+   ],
+   "sources": [
+    {
+     "title": "rss / Huawei developed multiple Ascend 960 AI ",
+     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxONkdQNGFZNm5NWWszWHFZNjUzMW1TOFFhNEFmcUpIMDJyMkpqU1lCZGNpZ2JxcnhHdE9DZ3Nfbld2LXlJRTcyX2xPcGloV01oYlFFZm9zRzM4dkVGY01MWVdEZmp6MlptYmluSnZWMHpkUk93YlFKQTl3NXN3QUZPMVJLUzl5R2VIRXY5a9IBkgFBVV95cUxPOWh0YW5XLXE4WTZCZGE0LU82UXh4NFU3Mng0Z0RINFNpT3had2t4blJWRDZJSWlKcGxaN1lSWF9faGhpcC1VeldYN1lpa1F6ZTltbUU1ZFI5eE5INWRVUXpoZkppeFZNX0REVm9keHBrRjRodUl5YmRZd2RZYk1VNzAxUHJscC12MXV3NktVY2V0dw?oc=5"
+    }
+   ],
+   "pending": true,
+   "_scan": "2027-01-02",
+   "titleZh": "传闻华为在第三季度发布前开发了多个Ascend 960 AI芯片版本 - 华为中心",
+   "summaryZh": "华为在第三季度发布前开发了多个Ascend 960 AI芯片版本：传闻华为中心"
+  },
+  {
+   "date": "2027-01-02",
+   "title": "The FCC has approved two AI data center constellations, more are coming - Space Explored",
+   "summary": "The FCC has approved two AI data center constellations, more are coming Space Explored",
+   "treeIds": [
+    "ai",
+    "space"
+   ],
+   "tree": "ai",
+   "nodeIds": [],
+   "companyIds": [],
+   "importance": 2,
+   "tags": [
+    "sniff"
+   ],
+   "sources": [
+    {
+     "title": "rss / The FCC has approved two AI data center ",
+     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQWDNwUl8wQ2dYbUc3RlN6T0tsQ2FUVHNwMW1qV3owUFFBbFdtdFNwYkQ2M2h6b292YmtxUTE1czd0YnczbXJIMGxRV05rNzNPcU8xNnVhSTgzbFdLa29ib0p6VUlUQTZpVGN1WUM4UExpVlZHVGNlb2VGT1NPd2pfa0laaFNfUDN0c0hkdVpXdXJ1VzNFbFRsWUVtQzlyUXFmVVhiNEpJU0tXN0tJ?oc=5"
+    }
+   ],
+   "pending": true,
+   "_scan": "2027-01-02",
+   "titleZh": "FCC 已批准两个人工智能数据中心星座，更多数据中心星座即将推出 - Space Explored",
+   "summaryZh": "FCC 已批准两个人工智能数据中心星座，更多即将到来"
+  },
+  {
+   "date": "2027-01-02",
+   "title": "2027 Space Missions: 12 to Watch, Artemis III First - shattered.io",
+   "summary": "2027 Space Missions: 12 to Watch, Artemis III First shattered.io",
+   "treeIds": [
+    "space"
+   ],
+   "tree": "space",
+   "nodeIds": [],
+   "companyIds": [],
+   "importance": 2,
+   "tags": [
+    "sniff"
+   ],
+   "sources": [
+    {
+     "title": "rss / 2027 Space Missions: 12 to Watch, Artemi",
+     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNYnNCMDhjWHRILUFSZGhtRUZNRS1pWTBmb01mTjd0U0FRRHJwRHRuQ2RXWTJmVkltNkI5OHh2VkYtcDRwbURmZ01BaVF3bjZjMDVlTE9nbnpreXdNaWFPd1V5MlZFS1JoOWFrUzZQaW94dEctdTFTWXhTamw0c1BpZ3JqdUgybTR6?oc=5"
+    }
+   ],
+   "pending": true,
+   "_scan": "2027-01-02",
+   "titleZh": "2027 年太空任务：12 个值得关注的任务，首先是阿耳忒弥斯 III - shattered.io",
+   "summaryZh": "2027 年太空任务：12 个值得关注的项目，阿尔忒弥斯 III 首次 shattered.io"
+  },
+  {
+   "date": "2027-01-02",
+   "title": "Starcloud to launch 88,000 satellites for second set of data centers - The Mary Sue",
+   "summary": "Starcloud to launch 88,000 satellites for second set of data centers The Mary Sue",
+   "treeIds": [
+    "ai",
+    "space"
+   ],
+   "tree": "ai",
+   "nodeIds": [],
+   "companyIds": [
+    "co-starcloud"
+   ],
+   "importance": 2,
+   "tags": [
+    "sniff"
+   ],
+   "sources": [
+    {
+     "title": "rss / Starcloud to launch 88,000 satellites fo",
+     "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxObE9EcnpjQl9VZVZZRkNFUGN0alNUUXNKQU42elNMbTQ4dXhGNzRqR0dsb05ROS11WjRpQjVrSkt0Sk1RQ0RBUlk3amQwSlRjUDU3LTA2WUpyamUtQThyTUl0T2J5LXFmQUh6Q1A3M3FqREZmcGliblY3NGY5N3dxU1cxc2xEOUgycnhNeXNfSVNDbU84azlzOGpnM0ZZbWJJNjZNSnc4SExvdk1rMXN0Ykc0TlZzV1RleHFDTkZaWTZ4MUdndkNiQ0psZVBzNWs3YmpWa1JhWkxjRVRwbzFMekFldXpLXzcxUWVKYmVNa3RYLTVhZDcyelZ3T1U4MXhPTVU0?oc=5"
+    }
+   ],
+   "pending": true,
+   "_scan": "2027-01-02",
+   "titleZh": "星云将发射88,000颗卫星用于第二组数据中心 - 玛丽苏",
+   "summaryZh": "星云将为第二组数据中心发射88,000颗卫星 玛丽苏"
+  },
+  {
+   "date": "2027-01-02",
+   "title": "Ojanvu unveils 336-qubit quantum computer - The Hans India",
+   "summary": "Ojanvu unveils 336-qubit quantum computer The Hans India",
+   "treeIds": [
+    "quantum"
+   ],
+   "tree": "quantum",
+   "nodeIds": [],
+   "companyIds": [],
+   "importance": 2,
+   "tags": [
+    "sniff"
+   ],
+   "sources": [
+    {
+     "title": "rss / Ojanvu unveils 336-qubit quantum compute",
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPM0tBRmRwcXFOQ29Zd21YVE12VXM0M3gtc3dyWTBaeTNoNmxoNW55SVFhUmFXWUdLWFNFNDdjTHd5U1dOMlhsRUI3OXplcGpjX0xBdDNEbnBISVNyMTJ6Rzg5M3hRZ3NDTjZkVlpMclFncTRXenQxamd0czBEWDJ2YjEzS0p4WUpQbzlzblF3TDh2dThPaGpuVFE3RlVBam9Db3ZLeTFPd9IBrAFBVV95cUxORmlkek84UXJINVllMGtWLWU2REFpaEZPNXZWTUlQSEZkQmluQ0RMZXFPS0VlRkROTGxubkFJaWRFc25fdklHSnN1aGtjaG5DWS0yRWZscExJb05PZS1vU2NpN3lWQ2p1dkJXbnJaSVlfMmgtTEd2V0xVWVNid04tNzFjZElub0dqOTNtd2toUmszRnhPaThGSTRRZzVObUpSbzl5czREN3ZsOVRQ?oc=5"
+    }
+   ],
+   "pending": true,
+   "_scan": "2027-01-02",
+   "titleZh": "Ojanvu 推出 336 量子位量子计算机 - The Hans India",
+   "summaryZh": "Ojanvu 推出 336 量子位量子计算机 The Hans India"
+  },
+  {
+   "date": "2027-01-02",
+   "title": "Ethereum Price Prediction After Post-Quantum Devnet-2 Launches With 200 Nodes - Cryptonews.net",
+   "summary": "Ethereum Price Prediction After Post-Quantum Devnet-2 Launches With 200 Nodes Cryptonews.net",
+   "treeIds": [
+    "space",
+    "quantum"
+   ],
+   "tree": "space",
+   "nodeIds": [],
+   "companyIds": [],
+   "importance": 2,
+   "tags": [
+    "sniff"
+   ],
+   "sources": [
+    {
+     "title": "rss / Ethereum Price Prediction After Post-Qua",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9kVUY1eTdGVlV6LTA4OXFUNkZVWnF6NE5jV1RoX0R6RFBsOEZ5Z1prRTVJdmRUTkthV1hLUHJ3NkhmVkVyTk1NZmxCbFh3WWgyeVRrZFAtYTY1QQ?oc=5"
+    }
+   ],
+   "pending": true,
+   "_scan": "2027-01-02",
+   "titleZh": "后量子 Devnet-2 推出 200 个节点后以太坊价格预测 - Cryptonews.net",
+   "summaryZh": "后量子 Devnet-2 推出 200 个节点后以太坊价格预测 Cryptonews.net"
+  },
+  {
+   "date": "2027-01-01",
+   "title": "South Korea Records Strongest Export Growth In 53 Years As AI Boom Drives Chip Sales - Arise News",
+   "summary": "South Korea Records Strongest Export Growth In 53 Years As AI Boom Drives Chip Sales Arise News",
+   "treeIds": [
+    "ai"
+   ],
+   "tree": "ai",
+   "nodeIds": [],
+   "companyIds": [],
+   "importance": 2,
+   "tags": [
+    "sniff"
+   ],
+   "sources": [
+    {
+     "title": "rss / South Korea Records Strongest Export Gro",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOQkNzc3N5cW9rY1NfNjJOakFtWXRnS25WT2pYdUd2ZDNlTTZwd0pXN3BxVVl2bEUtT2FIVi1qSUVuRHBXcG9qSVJuUW92UUFEd0ljOE5KamZfb3p3MkthOVhHUVhPcThobGY0WDlfaTZqMEY5bTJnYm9QOTJkOEp0VW8takdUUGxYWk1Bd3RHcTYtNkRSUE5rMDJzQlFIVUhFWTl3R3pxTnFXZw?oc=5"
+    }
+   ],
+   "pending": true,
+   "_scan": "2027-01-02",
+   "titleZh": "AI 繁荣推动芯片销售，韩国出口创 5​​3 年来最强劲增长 - Arise News",
+   "summaryZh": "人工智能繁荣带动芯片销量上升，韩国出口创 5​​3 年来最强劲增长"
+  },
+  {
+   "date": "2027-01-01",
+   "title": "Sabi Unveils Nimbus-1, a Non-Contact EEG Chip With 0.5 pF Input - MarkTechPost",
+   "summary": "Sabi Unveils Nimbus-1, a Non-Contact EEG Chip With 0.5 pF Input MarkTechPost",
+   "treeIds": [
+    "ai"
+   ],
+   "tree": "ai",
+   "nodeIds": [],
+   "companyIds": [],
+   "importance": 2,
+   "tags": [
+    "sniff"
+   ],
+   "sources": [
+    {
+     "title": "rss / Sabi Unveils Nimbus-1, a Non-Contact EEG",
+     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxObGlfeEhQdTVLdXN3eTh5STRQMUZWYTJrVXg5X2x6S1FlaEpaa2dmTmcwNTFnaFRZN0NGN0pZVXVKbmNfOVNIdTlmN0d6QURLamFEbEJ4WnVHTlVISVZ4b2FmdE90cUt2ZjNfemFwSTRyR3lNRFJ4RE9jdEU0SFh2c9IBgAFBVV95cUxObGlfeEhQdTVLdXN3eTh5STRQMUZWYTJrVXg5X2x6S1FlaEpaa2dmTmcwNTFnaFRZN0NGN0pZVXVKbmNfOVNIdTlmN0d6QURLamFEbEJ4WnVHTlVISVZ4b2FmdE90cUt2ZjNfemFwSTRyR3lNRFJ4RE9jdEU0SFh2cw?oc=5"
+    }
+   ],
+   "pending": true,
+   "_scan": "2027-01-02",
+   "titleZh": "Sabi 推出 Nimbus-1，一款具有 0.5 pF 输入的非接触式脑电图芯片 - MarkTechPost",
+   "summaryZh": "Sabi 推出 Nimbus-1，一款具有 0.5 pF 输入的非接触式 EEG 芯片 MarkTechPost"
+  },
+  {
+   "date": "2027-01-01",
+   "title": "Micron Surged 139% in 2026 as AI Demand Delivered Record Revenue and Sold Out Its High-Bandwidth Memory for 2027 - The G",
+   "summary": "Micron Surged 139% in 2026 as AI Demand Delivered Record Revenue and Sold Out Its High-Bandwidth Memory for 2027 The Globe and Mail",
+   "treeIds": [
+    "ai"
+   ],
+   "tree": "ai",
+   "nodeIds": [],
+   "companyIds": [],
+   "importance": 2,
+   "tags": [
+    "sniff"
+   ],
+   "sources": [
+    {
+     "title": "rss / Micron Surged 139% in 2026 as AI Demand ",
+     "url": "https://news.google.com/rss/articles/CBMiogJBVV95cUxOaDlDNmpvNmgyUnRzLTdULVRsZFRkby11T2xaUUpFTVV4LXNWbnlaOW90cG5EemNLaS1lSHk2WnZJSDhtYU9weW9yOEdNNVg3NFQtQkNoRjdDcXhYRTIwdU1USVhTMnJoVTV0UmxzOU1QS1hrNWh4ZVVlRUxYY25ERjd3UHU2VThyU1pBLWllRmZsQmlzdlFWemlyTTJ6bFItVHBybFZSQ0huYjI5Xy1mOTh2ZEpuYU5FaFdBOExqYnJkd2VVSXp1aTZlcDNrN2U0Z3V5dzRCc1RLQWlUZmcwYlJpNVNCUnU4QTJRZkpBcVBkaXpSMGJGLTVBQThlWEVwRy1vbUZONVNCSTlVMTMyX1hueHZidlplTmpwQm9Pc09JZw?oc=5"
+    }
+   ],
+   "pending": true,
+   "_scan": "2027-01-02",
+   "titleZh": "随着 AI 需求带来创纪录的收入并在 2027 年售罄其高带宽内存，美光 2026 年飙升 139% - The G",
+   "summaryZh": "随着人工智能需求创造创纪录的收入并在 2027 年售完其高带宽内存，美光在 2026 年飙升 139%"
+  },
+  {
+   "date": "2027-01-01",
+   "title": "Samsung, SK hynix Set Another Record in Q4 - Seoul Economic Daily",
+   "summary": "Samsung, SK hynix Set Another Record in Q4 Seoul Economic Daily",
+   "treeIds": [
+    "ai"
+   ],
+   "tree": "ai",
+   "nodeIds": [],
+   "companyIds": [
+    "co-sk-hynix"
+   ],
+   "importance": 2,
+   "tags": [
+    "sniff"
+   ],
+   "sources": [
+    {
+     "title": "rss / Samsung, SK hynix Set Another Record in ",
+     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQX0VQT0ZLZ215TVMtZGlGZ09CaTNKWkQtclpmWkFCLWtBX0xVTW04V2xKVDczaUowUmo1MUhYSnBCXzhmOFlqNFh5RjY5MHp6SExQRzc5R1BZNDI2dV9zQ2duUzZmbkVMeUJsM1VsLXpXUEF5TnV3UzlqemQ5bElkdFZBalFhVV81bUJqVw?oc=5"
+    }
+   ],
+   "pending": true,
+   "_scan": "2027-01-02",
+   "titleZh": "三星、SK海力士第四季度再创新高 - 首尔经济日报",
+   "summaryZh": "三星、SK海力士第四季度再创新高 首尔经济日报"
+  },
+  {
+   "date": "2027-01-01",
+   "title": "FCC approves Starcloud’s plan to put 88,000 AI data center satellites into orbit - SiliconANGLE",
+   "summary": "FCC approves Starcloud’s plan to put 88,000 AI data center satellites into orbit SiliconANGLE",
+   "treeIds": [
+    "ai",
+    "space"
+   ],
+   "tree": "ai",
+   "nodeIds": [],
+   "companyIds": [
+    "co-starcloud"
+   ],
+   "importance": 2,
+   "tags": [
+    "sniff"
+   ],
+   "sources": [
+    {
+     "title": "rss / FCC approves Starcloud’s plan to put 88,",
+     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNQXVkQjE5Nms4bFFXN2xXSnRibDlFU1oxN3RwdURVTjJMODFDQlhzQXBoMFNqQ1BFSHViNE1QM0YxX0luczY0c1hMNENScjZhMFF6TkpFUnhWNHduZzEtUUpnM0FrN2gtSW5jRHNCVWlPTk8yUEczb1R1ZmNPRnZBXzkza19YNG1mejlfcENGYVNvc0tKc1JsRzgyR251eTRGaVJickNOaHhQSllReWZQSWhIN3lzajFuTjBlX2xlUFZ2dw?oc=5"
+    }
+   ],
+   "pending": true,
+   "_scan": "2027-01-02",
+   "titleZh": "FCC 批准 Starcloud 将 88,000 颗人工智能数据中心卫星送入轨道的计划",
+   "summaryZh": "FCC 批准 Starcloud 将 88,000 颗人工智能数据中心卫星送入轨道的计划"
+  },
+  {
+   "date": "2027-01-01",
+   "title": "US Approves Additional Space AI Data Center... Rise of a SpaceX Rival? - news.sbs.co.kr",
+   "summary": "US Approves Additional Space AI Data Center... Rise of a SpaceX Rival? news.sbs.co.kr",
+   "treeIds": [
+    "ai"
+   ],
+   "tree": "ai",
+   "nodeIds": [],
+   "companyIds": [
+    "co-spacex"
+   ],
+   "importance": 2,
+   "tags": [
+    "sniff"
+   ],
+   "sources": [
+    {
+     "title": "rss / US Approves Additional Space AI Data Cen",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBFNklicEhBaWhBYk41MEstMjlHaC1wV1d5R1BpSnd5N3QxRkNuZElFVm4xZ1ZmbDgyc0NpX1NhLXJFdlNYV1M3MTFOZWVacXZtYTJxSkRtb0pzbE1fUGFIUXlvdXJQai1JNm5FMWpR?oc=5"
+    }
+   ],
+   "pending": true,
+   "_scan": "2027-01-02",
+   "titleZh": "美国批准增建太空人工智能数据中心……SpaceX 竞争对手崛起？ - news.sbs.co.kr",
+   "summaryZh": "美国批准增建太空人工智能数据中心……SpaceX 竞争对手崛起？韩国新闻网"
+  },
+  {
+   "date": "2027-01-01",
+   "title": "Subzero Engineering urges workload-first design for 2027 AI data centers - ET Datacenters",
+   "summary": "Subzero Engineering urges workload-first design for 2027 AI data centers ET Datacenters",
+   "treeIds": [
+    "ai"
+   ],
+   "tree": "ai",
+   "nodeIds": [],
+   "companyIds": [],
+   "importance": 2,
+   "tags": [
+    "sniff"
+   ],
+   "sources": [
+    {
+     "title": "rss / Subzero Engineering urges workload-first",
+     "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNdFczamd0dF9CWmVrbWhiZVdYbUtNbkZaRVpLMEREQ0NrN21NX1dQZWotODZwSWNSSWYxakw1V3NwM29zalJPeEkyeW1zeml1djhvNTJVR2FrQ3ZvSnlYM1RCQUpWcUdTVTlaMHhURlZZYU1odmVCLWVkeG95QVJCZFVIUEp3VFBpeFMzT3JoQjJ5ODNlNUtBV3hqVUJRNW9VWGR3R2R4YUlKa1o4Zjh5ZzFwQzR1WFNQTE50eHBPZnlyeWRpU3Y5c00wWEZfSDlDSTBpazVJYko0VmRmeU4tV3BZbFZ3NV91RFV2ZTVheW5zdnFjVXY1RDF30gH_AUFVX3lxTE9JU3l2V0pqVkl0d2xPRk10S3BLbFNwRElhTHFfaHdCV1V5elNqN1o0dkxLbTF1VGoxcnYwQ2NFZE5GcFRnZndYVmJZQmhGVmFqV210VHlQeVFNRGNPLVFnX2JlZ1RydDc0bzQwR1FGSFJXaV94MUFJNzhSeFpINWI5WnROdHJDWVBaaDlWTlJ1WkRiZkNibkF6TUxZYmZBcFhaeHJzeHU2bWcxMmo2ekVJWWdha1ctQkR1bTlGdW9sSzdiOFU0MVhINmtlb3E5STlwYnBlbXE0a2o1VUZNSktqbTVVLUtDZjFFU3RwcDY4czBqNjgycXpVd1JqNEFlZw?oc=5"
+    }
+   ],
+   "pending": true,
+   "_scan": "2027-01-02",
+   "titleZh": "Subzero Engineering 敦促 2027 年人工智能数据中心采用工作负载优先设计 - ET Datacenters",
+   "summaryZh": "Subzero Engineering 敦促 2027 年人工智能数据中心采用工作负载优先设计 ET Datacenters"
   },
   {
    "date": "2026-12-31",
@@ -206,598 +788,7 @@
    "_scan": "2027-01-01",
    "titleZh": "AI芯片需求推动韩国出口创纪录11931亿美元 - Chosunbiz",
    "summaryZh": "AI芯片需求推动韩国出口创纪录11931亿美元 Chosunbiz"
-  },
-  {
-   "date": "2027-01-01",
-   "title": "The FCC just approved Starcloud’s plan to put 88,000 AI data center satellites into orbit - SiliconANGLE",
-   "summary": "The FCC just approved Starcloud’s plan to put 88,000 AI data center satellites into orbit SiliconANGLE",
-   "treeIds": [
-    "ai",
-    "space"
-   ],
-   "tree": "ai",
-   "nodeIds": [],
-   "companyIds": [
-    "co-starcloud"
-   ],
-   "importance": 2,
-   "tags": [
-    "sniff"
-   ],
-   "sources": [
-    {
-     "title": "rss / The FCC just approved Starcloud’s plan t",
-     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNQXVkQjE5Nms4bFFXN2xXSnRibDlFU1oxN3RwdURVTjJMODFDQlhzQXBoMFNqQ1BFSHViNE1QM0YxX0luczY0c1hMNENScjZhMFF6TkpFUnhWNHduZzEtUUpnM0FrN2gtSW5jRHNCVWlPTk8yUEczb1R1ZmNPRnZBXzkza19YNG1mejlfcENGYVNvc0tKc1JsRzgyR251eTRGaVJickNOaHhQSllReWZQSWhIN3lzajFuTjBlX2xlUFZ2dw?oc=5"
-    }
-   ],
-   "pending": true,
-   "_scan": "2027-01-01",
-   "titleZh": "FCC 刚刚批准 Starcloud 将 88,000 颗人工智能数据中心卫星送入轨道的计划 - SiliconANGLE",
-   "summaryZh": "FCC 刚刚批准 Starcloud 将 88,000 颗人工智能数据中心卫星送入轨道的计划"
-  },
-  {
-   "date": "2027-01-01",
-   "title": "FCC Approves Starcloud’s 88,000-Satellite Orbital Data Center System - Broadband Breakfast",
-   "summary": "FCC Approves Starcloud’s 88,000-Satellite Orbital Data Center System Broadband Breakfast",
-   "treeIds": [
-    "ai",
-    "space"
-   ],
-   "tree": "ai",
-   "nodeIds": [],
-   "companyIds": [
-    "co-starcloud"
-   ],
-   "importance": 2,
-   "tags": [
-    "sniff"
-   ],
-   "sources": [
-    {
-     "title": "rss / FCC Approves Starcloud’s 88,000-Satellit",
-     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNQ1dSVVRFc2dTODJ6bHluTXBlWnpwR2FBZmFHWGNVMkNtQVZQRkNDUTZ1MVRsV3BIYllrRVk4d3M0UXgwbnlOaWt2cEVKZjNMczUtdmdlbzFHajFONHExQkVvbWN1ODNIbk01Y2daY0lTM3lXamw0LU9VQTdpNy1Wc0RsSjQ5OWpsbHMyRlZaX05yVmI3VE9hbnNNY0JTQjQ?oc=5"
-    }
-   ],
-   "pending": true,
-   "_scan": "2027-01-01",
-   "titleZh": "FCC 批准 Starcloud 的 88,000 颗卫星轨道数据中心系统 - 宽带早餐",
-   "summaryZh": "FCC 批准 Starcloud 的 88,000 颗卫星轨道数据中心系统宽带早餐"
-  },
-  {
-   "date": "2027-01-01",
-   "title": "FCC Approves Starcloud Plan for 88000 Orbital Data Center Satellites - BeritaJejaring.co.id",
-   "summary": "FCC Approves Starcloud Plan for 88000 Orbital Data Center Satellites BeritaJejaring.co.id",
-   "treeIds": [
-    "ai",
-    "space"
-   ],
-   "tree": "ai",
-   "nodeIds": [],
-   "companyIds": [
-    "co-starcloud"
-   ],
-   "importance": 2,
-   "tags": [
-    "sniff"
-   ],
-   "sources": [
-    {
-     "title": "rss / FCC Approves Starcloud Plan for 88000 Or",
-     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9zNGg3bk9yQnZ6TUptaGl2RnZaNDlkak90SUlGcDZuQlhqaUxVOUdVMWVVbFhkYWJFc082clpDNGFmZWhHRFB0OUFVNVZGWENSdnRlanRvRW0tTnVURjJSc2xjeWg2dVpzalRPX1JBVEItX1h3?oc=5"
-    }
-   ],
-   "pending": true,
-   "_scan": "2027-01-01",
-   "titleZh": "FCC 批准 88000 颗轨道数据中心卫星的 Starcloud 计划 - BeritaJejaring.co.id",
-   "summaryZh": "FCC 批准 88000 颗轨道数据中心卫星的 Starcloud 计划 BeritaJejaring.co.id"
-  },
-  {
-   "date": "2027-01-01",
-   "title": "FCC Approves Starcloud 88000 Satellite Data Center Network - Limapagi",
-   "summary": "FCC Approves Starcloud 88000 Satellite Data Center Network Limapagi",
-   "treeIds": [
-    "ai",
-    "space"
-   ],
-   "tree": "ai",
-   "nodeIds": [],
-   "companyIds": [
-    "co-starcloud"
-   ],
-   "importance": 2,
-   "tags": [
-    "sniff"
-   ],
-   "sources": [
-    {
-     "title": "rss / FCC Approves Starcloud 88000 Satellite D",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1xYTlGNVZjWW1rMTNhcjRGeUczWXdLOHRYTmU0UkFQVnNBYm9YM1liejlVSlFZTzBFUGd4WHZwbzBWM3dlRHNGNkhTQjl6S1hMaVlnMjVLdTRIdF9qTGoyTFVMWnloVEk4VHc4?oc=5"
-    }
-   ],
-   "pending": true,
-   "_scan": "2027-01-01",
-   "titleZh": "FCC 批准 Starcloud 88000 卫星数据中心网络 - Limapagi",
-   "summaryZh": "FCC 批准 Starcloud 88000 卫星数据中心网络 Limapagi"
-  },
-  {
-   "date": "2027-01-01",
-   "title": "FCC Approves Starcloud 88000 Satellite Orbital Data Center Network - Demokratis.co.id",
-   "summary": "FCC Approves Starcloud 88000 Satellite Orbital Data Center Network Demokratis.co.id",
-   "treeIds": [
-    "ai",
-    "space"
-   ],
-   "tree": "ai",
-   "nodeIds": [],
-   "companyIds": [
-    "co-starcloud"
-   ],
-   "importance": 2,
-   "tags": [
-    "sniff"
-   ],
-   "sources": [
-    {
-     "title": "rss / FCC Approves Starcloud 88000 Satellite O",
-     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1lWEN3YmRtQkNVWFlleUI3Y29uVXNRUW1LVEM4SjloZktrdFhxUkJhS2k0QW1mb2ttX3UyblYza29VUl9tWUxZTzBzU0dISE5VMWlyX0JTWXN1aDluNnAwR2hCcHhFaEVQMjRWaQ?oc=5"
-    }
-   ],
-   "pending": true,
-   "_scan": "2027-01-01",
-   "titleZh": "FCC 批准 Starcloud 88000 卫星轨道数据中心网络 - Demokratis.co.id",
-   "summaryZh": "FCC 批准 Starcloud 88000 卫星轨道数据中心网络 Demokratis.co.id"
-  },
-  {
-   "date": "2027-01-01",
-   "title": "Meta AI Chief's \"Illegal Recording\" Claim Sparks Backlash - Seoul Economic Daily",
-   "summary": "Meta AI Chief's \"Illegal Recording\" Claim Sparks Backlash Seoul Economic Daily",
-   "treeIds": [
-    "network"
-   ],
-   "tree": "network",
-   "nodeIds": [],
-   "companyIds": [],
-   "importance": 2,
-   "tags": [
-    "sniff"
-   ],
-   "sources": [
-    {
-     "title": "rss / Meta AI Chief's \"Illegal Recording\" Clai",
-     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNa01VYVNPNHQta3VTN0ZndlRJNWZIY0hnNkZ5VDNjbGRoa0lVSXlnRmcxRFBITFRWMGx0NXBOR3VyQ0JSZFlfOXdvUHZ4N182RVRaRm4taUJuUUw5LWJ1Rm9oRkFzV0hfaTBqZ0Q5RlZnZ293N1VTUUIyUi16N1RpU2E4cE55dWY2dlBrVVEybjBycXczZnc3OElB?oc=5"
-    }
-   ],
-   "pending": true,
-   "_scan": "2027-01-01",
-   "titleZh": "Meta AI负责人的“非法录音”主张引发强烈反对 - 首尔经济日报",
-   "summaryZh": "Meta AI负责人的“非法录音”主张引发强烈反对 首尔经济日报"
-  },
-  {
-   "date": "2026-12-31",
-   "title": "Huawei expects record revenue exceeding 1 trillion yuan as China's homegrown AI chips gain commercial traction - Global",
-   "summary": "Huawei expects record revenue exceeding 1 trillion yuan as China's homegrown AI chips gain commercial traction Global Times",
-   "treeIds": [
-    "ai"
-   ],
-   "tree": "ai",
-   "nodeIds": [],
-   "companyIds": [
-    "co-huawei"
-   ],
-   "importance": 2,
-   "tags": [
-    "sniff"
-   ],
-   "sources": [
-    {
-     "title": "rss / Huawei expects record revenue exceeding ",
-     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBBMFNobkVaLUlzclRhbG02WXNkcjl3Vzl3U0JfWnp2TkhvQWFzaHBvcF9jYlFJVDlpREw5MXJTNFZzSldSbUFNeWlqN3B4ak5nQjJ0MFloVS02Y1R5cG1TNFp3?oc=5"
-    }
-   ],
-   "pending": true,
-   "_scan": "2027-01-01",
-   "titleZh": "随着中国本土AI芯片获得商业吸引力，华为预计收入将突破1万亿元人民币",
-   "summaryZh": "随着中国本土AI芯片获得商业吸引力，华为预计收入将突破1万亿元人民币_环球时报"
-  },
-  {
-   "date": "2026-12-31",
-   "title": "Korea Approves Frontier AI Plan: Winner Will Borrow 2,000 Nvidia GPUs Toward 10,000-Chip Goal - Tech Times",
-   "summary": "Korea Approves Frontier AI Plan: Winner Will Borrow 2,000 Nvidia GPUs Toward 10,000-Chip Goal Tech Times",
-   "treeIds": [
-    "ai"
-   ],
-   "tree": "ai",
-   "nodeIds": [],
-   "companyIds": [
-    "co-nvidia"
-   ],
-   "importance": 2,
-   "tags": [
-    "sniff"
-   ],
-   "sources": [
-    {
-     "title": "rss / Korea Approves Frontier AI Plan: Winner ",
-     "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPQ1BIRGdBWW5KUW5IRko0eWl1cTkxdi01OUZoclVYaUdobGNqUl93aHJxVDd2dHViQVdQNTFRQVZOQjdqY1R5eW11bjVYVWdKS08wVUxnenZoQ2hray02RXBaeENudkd0bG11endGbGlIUC1Cb0cyd0Q0WHF4cmwxaUpJWnoyT1ZydGZxbk5sMXZSc09iUXJVOTlUNWpOZEdMMkNyaHp2VmtXRm96SUZWUzI0aFEyLW1uSUtXblR1NjhocmwycFcwTmxpV2RFMmVfaXNvdmdGR0owZUMxcnc?oc=5"
-    }
-   ],
-   "pending": true,
-   "_scan": "2027-01-01",
-   "titleZh": "韩国批准 Frontier AI 计划：获胜者将借用 2,000 个 Nvidia GPU 实现 10,000 个芯片的目标 - Tech Times",
-   "summaryZh": "韩国批准 Frontier AI 计划：获胜者将借用 2,000 个 Nvidia GPU 以实现 10,000 个芯片的目标 Tech Times"
-  },
-  {
-   "date": "2026-12-31",
-   "title": "Prediction: A $10,000 Investment in Nvidia on the First Trading Day of 2027 Will Be Worth This Much by Year's End - The",
-   "summary": "Prediction: A $10,000 Investment in Nvidia on the First Trading Day of 2027 Will Be Worth This Much by Year's End The Motley Fool",
-   "treeIds": [
-    "ai"
-   ],
-   "tree": "ai",
-   "nodeIds": [],
-   "companyIds": [
-    "co-nvidia"
-   ],
-   "importance": 2,
-   "tags": [
-    "sniff"
-   ],
-   "sources": [
-    {
-     "title": "rss / Prediction: A $10,000 Investment in Nvid",
-     "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOMWJIaFFqdDZPcE9VRTZxc1dRSDVYNGJvdzBicGRQR0NhSVcyMmRpZWlPR0ZXM2tLY0lFMmhGVWZ5WlJLT295bWs3MENySS1GMWRQWFFpZlQ3eFM3MVY5WFBwVGZoRk5aT19ZSlM5cUQ0dW02dHY1S3VUR1ZsNE1uSFYtanZtZWF5djNQVnlFRXdZSE9jQ0VRX0lyS1ExLTNCMFdCNWlfWDUxOVRRTFJIZ2ZwRHMzZEs4T3hEQWlKajJBOE9raW55RXVrSEhXX3NweENDbDRVY2ZNNDRydjdUZ0YtQm9qOUZ5dHlfMnBn?oc=5"
-    }
-   ],
-   "pending": true,
-   "_scan": "2027-01-01",
-   "titleZh": "预测：2027 年第一个交易日对 Nvidia 的 10,000 美元投资到年底将价值如此之多",
-   "summaryZh": "预测：2027 年第一个交易日对 Nvidia 的 10,000 美元投资到年底将价值这么多 - 96配资"
-  },
-  {
-   "date": "2026-12-31",
-   "title": "[New Year's Address] Mayor Lee Sangil: \"First 'Made in Yongin' HBM exports in October...; inaugural year of leap to a me",
-   "summary": "[New Year's Address] Mayor Lee Sangil: \"First 'Made in Yongin' HBM exports in October...; inaugural year of leap to a metropolis of 1.5 million\" 아시아경제",
-   "treeIds": [
-    "ai"
-   ],
-   "tree": "ai",
-   "nodeIds": [],
-   "companyIds": [],
-   "importance": 2,
-   "tags": [
-    "sniff"
-   ],
-   "sources": [
-    {
-     "title": "rss / [New Year's Address] Mayor Lee Sangil: \"",
-     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBEZUNUU0gwMG10UUM2SG8wVll5bzJ6RWdpV21BbWd0VXFyQ0FkZnNLQ2c5YUZBTW10aDVzb1RSN3ZpaXpWQTkxUmZSd2xmVG1GbDVxQXVCRmtPSllRQl9nclFJSTNkUVZ0OURua29JR3BzeFBzaTF1Nw?oc=5"
-    }
-   ],
-   "pending": true,
-   "_scan": "2027-01-01",
-   "titleZh": "[新年致辞]李尚一市长：“10 月首次‘龙仁制造’HBM 出口……；迈向自我飞跃的元年",
-   "summaryZh": "[新年致辞]李尚一市长：“10 月首次‘龙仁制造’HBM 出口……；迈向自我飞跃的元年"
-  },
-  {
-   "date": "2026-12-31",
-   "title": "Alphabet and SpaceX Race to Launch Space-Based AI Data Centers in 2027 — A Way Out of the Power Crunch? - BigGo Finance",
-   "summary": "Alphabet and SpaceX Race to Launch Space-Based AI Data Centers in 2027 — A Way Out of the Power Crunch? BigGo Finance",
-   "treeIds": [
-    "ai",
-    "space"
-   ],
-   "tree": "ai",
-   "nodeIds": [],
-   "companyIds": [
-    "co-spacex"
-   ],
-   "importance": 2,
-   "tags": [
-    "sniff"
-   ],
-   "sources": [
-    {
-     "title": "rss / Alphabet and SpaceX Race to Launch Space",
-     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE8ta2FqTFc2QnYySXZQX19FWDlMUFpBN2YwbmdIZm5UN1hzRTV0cmI0MUc3dzVFQk04S2VjblhFcHNncDRFdFFrVVNPeTQ2a1JYMG9hSk9hcmUyQzlTejRjRnNOaUdjNXVlQk9hVWZFelpjelVBVFE?oc=5"
-    }
-   ],
-   "pending": true,
-   "_scan": "2027-01-01",
-   "titleZh": "Alphabet 和 SpaceX 竞相在 2027 年推出天基人工智能数据中心——摆脱电力短缺的出路？ - BigGo财经",
-   "summaryZh": "Alphabet 和 SpaceX 竞相在 2027 年推出天基人工智能数据中心——摆脱电力短缺的出路？大高财经"
-  },
-  {
-   "date": "2026-12-31",
-   "title": "Cheaper AI Hurts “Whoever Paid for the Data Centers,” ZeroHedge Says of Citadel Securities Analysis. CoreWeave Is First",
-   "summary": "Cheaper AI Hurts “Whoever Paid for the Data Centers,” ZeroHedge Says of Citadel Securities Analysis. CoreWeave Is First in Line TIKR.com",
-   "treeIds": [
-    "ai"
-   ],
-   "tree": "ai",
-   "nodeIds": [],
-   "companyIds": [
-    "co-coreweave"
-   ],
-   "importance": 2,
-   "tags": [
-    "sniff"
-   ],
-   "sources": [
-    {
-     "title": "rss / Cheaper AI Hurts “Whoever Paid for the D",
-     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPYjQxYk4zNlZoMjh0R2YwUFgteklBRzNvS2tBdlhyQUxhbTlpcXBHOXZRVGVrM2ZuSTV2OUVIb0Z2b1BRaFN0QlFYaXZDdVR0c0dpQzkyVi1SYWIzM0RwMS1nMnBCV0I1bndZU0ZpcmhPdy1XQ2gxcVo2Q3RWQmNVS3R5UTlQc3JkdEVJSnVXT3dLU1MyTzdFalNaTGFPUQ?oc=5"
-    }
-   ],
-   "pending": true,
-   "_scan": "2027-01-01",
-   "titleZh": "ZeroHedge 在谈到 Citadel 证券分析时表示，更便宜的人工智能会伤害“为数据中心付费的人”。 CoreWeave 是第一",
-   "summaryZh": "ZeroHedge 在谈到 Citadel 证券分析时表示，更便宜的人工智能会伤害“为数据中心付费的人”。 CoreWeave 是第一"
-  },
-  {
-   "date": "2026-12-31",
-   "title": "Nevada regulators approve NV Energy expansion amid data center boom - Las Vegas Review-Journal",
-   "summary": "Nevada regulators approve NV Energy expansion amid data center boom Las Vegas Review-Journal",
-   "treeIds": [
-    "ai"
-   ],
-   "tree": "ai",
-   "nodeIds": [],
-   "companyIds": [],
-   "importance": 2,
-   "tags": [
-    "sniff"
-   ],
-   "sources": [
-    {
-     "title": "rss / Nevada regulators approve NV Energy expa",
-     "url": "https://news.google.com/rss/articles/CBMimANBVV95cUxOVDlGcUFPbFdtUFRQa0RoZG1TZ2FtSC1ncXh4RURnbUxQNzh1dk5CMVMyYjAwY3FIVFZET3pibGRNSFpZTmQtSkRKRXprT0ZNWV84SDQwd3pIYUI3ek5WbWJfUXh4d3pjaTZvZDE5UThYRk9lcEhMSFZacVBkTnJadjRhSnlMYm02ZTJ5c1ZiX1paRlVJVkpuenFPc2Zsd0lrYjJHUkR5LXdFUjI2eTBsd01rZ0ZEdzU3bVZjRE45eldrc2ExUG9LRm5Ka3pPUEk3ZHZSU0tfLThlNzdkNG1HZTFLdTRUZHZveWQ3eGV4R1p1Yl9lZWtFb1hRdzFVZVdVR1ZKbjZEYk4yUXhEMEU4UDRvUWwtZzV2U0hnMk55TFpIc1JFaHJnMXpZV2N4bkhkakhVVk9fazRBek9lTlZSSGpoQ01mOHVCcmtkXy1PVE5hcWR4VXV4WjlRcnNpemFlQ2p6ZHRWdTlxUTMwNnhHUG1DMFVyeTZZb1h5X0dfMzYycm5OMm1YYXBBUUtnRzI4cWZtT19oSzE?oc=5"
-    }
-   ],
-   "pending": true,
-   "_scan": "2027-01-01",
-   "titleZh": "内华达州监管机构批准 NV Energy 在数据中心繁荣之际进行扩建 - 拉斯维加斯评论杂志",
-   "summaryZh": "内华达州监管机构批准 NV Energy 因数据中心繁荣而扩建 拉斯维加斯评论杂志"
-  },
-  {
-   "date": "2026-12-31",
-   "title": "Kiewit, GE Vernova to Build $3.2B Texas Power Plant for Undisclosed AI Hyperscaler - Engineering News-Record",
-   "summary": "Kiewit, GE Vernova to Build $3.2B Texas Power Plant for Undisclosed AI Hyperscaler Engineering News-Record",
-   "treeIds": [
-    "energy"
-   ],
-   "tree": "energy",
-   "nodeIds": [],
-   "companyIds": [
-    "co-ge-vernova"
-   ],
-   "importance": 2,
-   "tags": [
-    "sniff"
-   ],
-   "sources": [
-    {
-     "title": "rss / Kiewit, GE Vernova to Build $3.2B Texas ",
-     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQcUlkdlhvSHNzX3pBdV91SkxyZHdBUWhMbVIwNjExQ2xOV3E4R1V3cDVRZmQ2M0ppSTlyTF9qQU93X0pnZlVNZHhVVHpIMVVLOUIzN29ReFNmZVZ1TnhfVWE4ZE9LRjFyS0EtOWZHYkVDU2VnbF91TnkycGhMbkZVVmNSYkdoTTE4MTFSLVhTVTlHd3BUckoyM2tUVC01VEZuN3FlWnFseTEzOEZSZkY5Skt3NUM?oc=5"
-    }
-   ],
-   "pending": true,
-   "_scan": "2027-01-01",
-   "titleZh": "Kiewit 和 GE Vernova 将为未公开的人工智能超大规模项目建造 3.2B 美元德克萨斯发电厂 - 工程新闻记录",
-   "summaryZh": "Kiewit 和 GE Vernova 将为未公开的人工智能超大规模工程新闻记录建造 3.2B 美元德克萨斯发电厂"
-  },
-  {
-   "date": "2026-12-31",
-   "title": "Nuclear Liberalisation: Hindalco set to become first private sector player in Bharat Small Reactor programme - Asia Insu",
-   "summary": "Nuclear Liberalisation: Hindalco set to become first private sector player in Bharat Small Reactor programme Asia Insurance Post",
-   "treeIds": [
-    "energy",
-    "network"
-   ],
-   "tree": "energy",
-   "nodeIds": [],
-   "companyIds": [],
-   "importance": 2,
-   "tags": [
-    "sniff"
-   ],
-   "sources": [
-    {
-     "title": "rss / Nuclear Liberalisation: Hindalco set to ",
-     "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBvZmpsYU9SYy1JV2FLVFRHTGxkWHNFZlF1OVNuMnBzMGhxcFdDTWpvQ2ZpeERKQjNrOVdQMHNaODltMEcwYUlqNXNXSzNaSTRkd2RHXzJhSQ?oc=5"
-    }
-   ],
-   "pending": true,
-   "_scan": "2027-01-01",
-   "titleZh": "核自由化：Hindalco 将成为巴拉特小型反应堆计划的首个私营部门参与者 - Asia Insu",
-   "summaryZh": "核自由化：Hindalco 将成为巴拉特小型反应堆计划的首个私营部门参与者 亚洲保险邮报"
-  },
-  {
-   "date": "2026-12-31",
-   "title": "APh ePower and Gold Standard Launch the G-RESET Methodology - iGrow News",
-   "summary": "APh ePower and Gold Standard Launch the G-RESET Methodology iGrow News",
-   "treeIds": [
-    "space"
-   ],
-   "tree": "space",
-   "nodeIds": [],
-   "companyIds": [],
-   "importance": 2,
-   "tags": [
-    "sniff"
-   ],
-   "sources": [
-    {
-     "title": "rss / APh ePower and Gold Standard Launch the ",
-     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5kZktQYmd2NE1CN05WZ0Z0cnAzOWxfLWs5WVdjZGNVaTRXbEVHeTJrVkxzZVpEVThsck9sSWVHVXVNZjVUM1RhMWJYNTFMVFFyN0JPX0Uwc3BFSDNja0dRdUc5VEZDdw?oc=5"
-    }
-   ],
-   "pending": true,
-   "_scan": "2027-01-01",
-   "titleZh": "APh ePower 和 Gold Standard 推出 G-RESET 方法 - iGrow 新闻",
-   "summaryZh": "APh ePower 和 Gold Standard 推出 G-RESET 方法 iGrow 新闻"
-  },
-  {
-   "date": "2026-12-30",
-   "title": "SpaceX caught both halves of Starship on one flight, the first full recovery of an orbital rocket",
-   "summary": "SpaceX caught both stages of its Starship rocket with the launch tower at Starbase, Texas, on a single flight this month, the first time an entire orbital launch system has been recovered. The Super ...",
-   "treeIds": [
-    "space"
-   ],
-   "tree": "space",
-   "nodeIds": [],
-   "companyIds": [
-    "co-spacex"
-   ],
-   "importance": 3,
-   "tags": [
-    "sniff"
-   ],
-   "sources": [
-    {
-     "title": "rss / SpaceX caught both halves of Starship on",
-     "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b35d090cb1647aa9f4e9f3cb7cc252e&url=https%3a%2f%2fwww.msn.com%2fen-us%2fnews%2fother%2fspacex-caught-both-halves-of-starship-on-one-flight-the-first-full-recovery-of-an-orbital-rocket%2far-AA2kDN5O&c=6155235830895240679&mkt=en-us"
-    }
-   ],
-   "pending": true,
-   "_scan": "2026-12-31",
-   "titleZh": "SpaceX 在一次飞行中捕获了星际飞船的两半，这是轨道火箭的首次完全回收",
-   "summaryZh": "SpaceX 本月在德克萨斯州 Starbase 的发射塔上进行了一次飞行，成功捕获了 Starship 火箭的两级，这是首次回收整个轨道发射系统。超级..."
-  },
-  {
-   "date": "2026-12-30",
-   "title": "China begins developing artificial intelligence constellation in space with satellite launch",
-   "summary": "A Long March-2D rocket launched the first batch of the Three-Body Computing Constellation from the Jiuquan Satellite Launch Center in northwest China. The constellation is designed to \"host thousands ...",
-   "treeIds": [
-    "space"
-   ],
-   "tree": "space",
-   "nodeIds": [],
-   "companyIds": [
-    "co-intel"
-   ],
-   "importance": 3,
-   "tags": [
-    "sniff"
-   ],
-   "sources": [
-    {
-     "title": "rss / China begins developing artificial intel",
-     "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b35d097b8a74a88807036cdf2c52606&url=https%3a%2f%2fwww.msn.com%2fen-us%2fnews%2fother%2fchina-begins-developing-artificial-intelligence-constellation-in-space-with-satellite-launch%2fvi-AA2kDrYE&c=1525094002991812580&mkt=en-us"
-    }
-   ],
-   "pending": true,
-   "_scan": "2026-12-31",
-   "titleZh": "中国通过卫星发射开始在太空开发人工智能星座",
-   "summaryZh": "长征二号丁运载火箭在酒泉卫星发射中心发射了首批三体计算星座。该星座旨在“容纳数千......"
-  },
-  {
-   "date": "2026-12-28",
-   "title": "‘Starship Will Enable Radical Breakthroughs in Understanding the Universe,’ Says Elon Musk. SpaceX Stock Has Surged 22%",
-   "summary": "Fresh Starship claims from its founder are capping a strong month for SpaceX (NASDAQ:SPCX | SPCX Price Prediction), which is closing out its first year as a public company. On X on SpaceX founder Elon ...",
-   "treeIds": [
-    "space"
-   ],
-   "tree": "space",
-   "nodeIds": [],
-   "companyIds": [
-    "co-spacex"
-   ],
-   "importance": 3,
-   "tags": [
-    "sniff"
-   ],
-   "sources": [
-    {
-     "title": "rss / ‘Starship Will Enable Radical Breakthrou",
-     "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b35d090cb1647aa9f4e9f3cb7cc252e&url=https%3a%2f%2f247wallst.com%2finvesting%2f2026%2f12%2f28%2fstarship-will-enable-radical-breakthroughs-in-understanding-the-universe-says-elon-musk-spacex-stock-has-surged-22-in-a-month%2f&c=12224821385773853200&mkt=en-us"
-    }
-   ],
-   "pending": true,
-   "_scan": "2026-12-31",
-   "titleZh": "埃隆·马斯克表示，“星舰将为理解宇宙带来根本性突破”。 SpaceX 股价飙升 22%",
-   "summaryZh": "其创始人的最新 Starship 声明为 SpaceX（纳斯达克股票代码：SPCX | SPCX 价格预测）强劲的月份画上句号，该公司即将结束其作为上市公司的第一年。关于 SpaceX 创始人埃隆的 X..."
-  },
-  {
-   "date": "2026-12-30",
-   "title": "Google Now Expects to Build as Many AI Chips as Nvidia in 2027",
-   "summary": "Google owns no chip factories, yet it is racing toward a production milestone that once belonged to Nvidia alone. A Meta lease, a swelling inventory pile, and one February earnings call will decide ...",
-   "treeIds": [
-    "ai"
-   ],
-   "tree": "ai",
-   "nodeIds": [],
-   "companyIds": [
-    "co-nvidia",
-    "co-estone"
-   ],
-   "importance": 2,
-   "tags": [
-    "sniff"
-   ],
-   "sources": [
-    {
-     "title": "rss / Google Now Expects to Build as Many AI C",
-     "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b35d053b8af49aa82c118ba3b269908&url=https%3a%2f%2f247wallst.com%2finvesting%2f2026%2f12%2f30%2fgoogle-now-expects-to-build-as-many-ai-chips-as-nvidia-in-2027%2f&c=12125613951994801096&mkt=en-us"
-    }
-   ],
-   "pending": true,
-   "_scan": "2026-12-31",
-   "titleZh": "谷歌预计 2027 年将生产与 Nvidia 一样多的 AI 芯片",
-   "summaryZh": "谷歌不拥有芯片工厂，但它正在努力实现曾经属于英伟达的生产里程碑。一项 Meta 租赁、不断膨胀的库存以及 2 月份的一次财报电话会议将决定……"
-  },
-  {
-   "date": "2026-12-30",
-   "title": "US firm builds data center in just 60 days as demand for computing power surges",
-   "summary": "River API, a U.S.- based artificial intelligence company, has built its first data center ...",
-   "treeIds": [
-    "ai"
-   ],
-   "tree": "ai",
-   "nodeIds": [],
-   "companyIds": [
-    "co-intel"
-   ],
-   "importance": 2,
-   "tags": [
-    "sniff"
-   ],
-   "sources": [
-    {
-     "title": "rss / US firm builds data center in just 60 da",
-     "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b35d06c643544a7905083826b551bef&url=https%3a%2f%2fwww.msn.com%2fen-us%2fnews%2fother%2fus-firm-builds-data-center-in-just-60-days-as-demand-for-computing-power-surges%2far-AA2kEaCe&c=2316623359473555000&mkt=en-us"
-    }
-   ],
-   "pending": true,
-   "_scan": "2026-12-31",
-   "titleZh": "随着计算能力需求激增，美国公司仅用 60 天就建成了数据中心",
-   "summaryZh": "美国人工智能公司 River API 建成首个数据中心..."
-  },
-  {
-   "date": "2026-12-30",
-   "title": "Democrats’ promises to get tough on data centers face a big test in booming Texas",
-   "summary": "Gov.-elect Gina Hinojosa, who will be sworn in on Jan. 19 as Texas’ first Democratic governor in decades, ran on a pledge to block data center permits, unless it’s a good deal for Texans, in a state ...",
-   "treeIds": [
-    "ai",
-    "network"
-   ],
-   "tree": "ai",
-   "nodeIds": [],
-   "companyIds": [],
-   "importance": 2,
-   "tags": [
-    "sniff"
-   ],
-   "sources": [
-    {
-     "title": "rss / Democrats’ promises to get tough on data",
-     "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b35d075c5644d4893dfd9f2c96ae560&url=https%3a%2f%2fwww.seattletimes.com%2fbusiness%2fdemocrats-promises-to-get-tough-on-data-centers-face-a-big-test-in-booming-texas%2f&c=6556574033290297189&mkt=en-us"
-    }
-   ],
-   "pending": true,
-   "_scan": "2026-12-31",
-   "titleZh": "民主党对数据中心采取强硬措施的承诺在蓬勃发展的德克萨斯州面临重大考验",
-   "summaryZh": "当选州长吉娜·伊诺霍萨 (Gina Hinojosa) 将于 1 月 19 日宣誓就职，成为德克萨斯州数十年来第一位民主党州长，她在竞选中承诺阻止数据中心许可，除非这对德克萨斯州人来说是一笔划算的交易……"
   }
  ],
- "scanned": 1443
+ "scanned": 1250
 }
